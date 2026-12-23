@@ -166,6 +166,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 00679-hcc-1,xa,01,00679,Ngọc Hồi,hcc,Điểm phục vụ hành chính công xã Ngọc Hồi,"Thôn Đại áng, xã ngọc Hồi",,,0975.936.899,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 00685-cong_an-1,xa,01,00685,Nam Phù,cong_an,Công an xã Nam Phù,"thôn 2, xã Nam Phù",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
 00685-hcc-1,xa,01,00685,Nam Phù,hcc,Điểm phục vụ hành chính công xã Nam Phù,"Thôn 2 Đông Mỹ, xã Nam Phù",,,0389.448.879,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
+01-thue-1,tinh,01,,,thue,Thuế thành phố Hà Nội,"Số 187 Giảng Võ, phường Ô Chợ Dừa",,,,,https://hanoi.gdt.gov.vn,,,,,gdt-hanoi-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 04930-cong_an-1,xa,01,04930,Yên Xuân,cong_an,Công an xã Yên Xuân,"thôn Cửa Khâu, xã Yên Xuân",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
 04930-hcc-1,xa,01,04930,Yên Xuân,hcc,Điểm phục vụ hành chính công xã Yên Xuân,"Yên Bình, xã Thạch Thất",,,0979.767.688,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 08974-cong_an-1,xa,01,08974,Quang Minh,cong_an,Công an xã Quang Minh,"số 5 đường Đại Thịnh, xã Quang Minh",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,

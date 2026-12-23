@@ -144,3 +144,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 09112-hcc-1,xa,25,09112,Thổ Tang,hcc,,Xã Thổ Tang,,,02113840118,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
 09154-hcc-1,xa,25,09154,Vĩnh Phú,hcc,,Xã Vĩnh Phú,,,02113791118,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
 25-hcc-1,tinh,25,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Phú Thọ,"Số 398, đường Trần Phú, phường Việt Trì",,,0210 2222 555,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 2 cơ sở khác
+25-thue-1,tinh,25,,,thue,Thuế tỉnh Phú Thọ,"Số 376, Đường Nguyễn Tất Thành, Phường Việt Trì",,,0210.220.6789,,https://phutho.gdt.gov.vn,,,,,gdt-phutho-2026,2026-12-23,transcribed,

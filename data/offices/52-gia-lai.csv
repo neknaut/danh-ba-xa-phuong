@@ -1,0 +1,3 @@
+office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+52-thue-1,tinh,52,,,thue,Thuế tỉnh Gia Lai,"Lô số CC - 02, Khu Đô thị - Du lịch - Văn hóa - Thể thao hồ Phú Hòa, phường Quy Nhơn Nam",,,0256.3821936,,https://gialai.gdt.gov.vn,,,,,gdt-gialai-2026,2026-12-23,transcribed,Trang ghi thêm 1 số điện thoại khác
+52-ubnd-1,tinh,52,,,ubnd,Ủy ban nhân dân tỉnh Gia Lai,"1 Trần Phú, phường Quy Nhơn",,,,,,,,,,gl-tru-so-2025,2026-12-23,transcribed,

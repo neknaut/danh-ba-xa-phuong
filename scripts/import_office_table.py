@@ -29,6 +29,13 @@ TABLES = [
     ("24", "24-bac-ninh.csv", "24-bac-ninh/co-quan-cap-tinh-2025.csv", "bn-tru-so-99-2025", {}),
     ("80", "80-tay-ninh.csv", "80-tay-ninh/ca-tay-ninh-2025.csv", "tn-ca-96-2025", {}),
     ("25", "25-phu-tho.csv", "25-phu-tho/ttpvhcc-phu-tho-2025.csv", "pt-ttpvhcc-148-2025", {}),
+    ("14", "14-son-la.csv", "14-son-la/ubnd-hcc-son-la-2025.csv", "sl-tru-so-75-2025", {}),
+    ("52", "52-gia-lai.csv", "52-gia-lai/co-quan-cap-tinh-2025.csv", "gl-tru-so-2025", {}),
+    ("66", "66-dak-lak.csv", "66-dak-lak/ca-dak-lak-2025.csv", "dlk-ca-102-2025",
+     {"m’đrắk": "m’drắk", "ea m’dróh": "ea m’droh"}),
+    ("75", "75-dong-nai.csv", "75-dong-nai/ca-dong-nai-2025.csv", "dni-ca-95-2025", {}),
+    ("20", "20-lang-son.csv", "20-lang-son/ca-lang-son-2025.csv", "ls-ca-65-2025", {}),
+    ("96", "96-ca-mau.csv", "96-ca-mau/ca-ca-mau-2025.csv", "cm-ca-64-2025", {}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
@@ -52,10 +59,13 @@ def phone_ok(phone):
     return bool(PHONE_RE.match(phone)) and len(digits) == (11 if digits.startswith("02") else 10)
 
 
+OTHER_SPELLINGS = {"Đắk Lắk": ["Đăk Lăk", "Đắk Lắc"]}
+
+
 def clean(addr, province_name):
     """Bỏ đuôi tên tỉnh (address_full tự thêm), kể cả khi văn bản ghi "tỉnh X" trước khi đổi tên."""
-    addr = re.sub(r",\s*(?:tỉnh|thành phố|tp\.?)?\s*" + re.escape(province_name) + r"\s*\.?\s*$", "",
-                  addr.strip(), flags=re.I)
+    names = "|".join(re.escape(n) for n in [province_name] + OTHER_SPELLINGS.get(province_name, []))
+    addr = re.sub(r",\s*(?:tỉnh|t\.|thành phố|tp\.?)?\s*(?:" + names + r")\s*\.?\s*$", "", addr.strip(), flags=re.I)
     return re.sub(r"\s*,\s*,", ",", addr).strip(" ,.")
 
 
@@ -68,11 +78,12 @@ def run(code, out_name, raw, source_id, alias, provinces, units):
         top = r["ten_don_vi"].strip().lower() == PROVINCE_ROW
         if not top:
             key = norm_name(PREFIX_RE.sub("", re.sub(r"^công an\s+", "", r["ten_don_vi"].strip(), flags=re.I)))
+            key = key.replace("'", "’")  # danh mục viết dấu nháy cong
             u = by_name.get(alias.get(key, key))
             if not u:
                 problems.append(f"{raw} STT {r['stt']}: không khớp '{r['ten_don_vi']}'")
                 continue
-        phones = [p.strip() for p in r.get("dien_thoai", "").split(";") if p.strip()]
+        phones = [p.strip() for p in re.split(r"[;/]", r.get("dien_thoai", "")) if p.strip()]
         notes = [r["ghi_chu"].strip()] if r.get("ghi_chu", "").strip() else []
         phone = phones[0] if phones else ""
         if phone and not phone_ok(phone):

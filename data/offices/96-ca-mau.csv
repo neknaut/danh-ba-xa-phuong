@@ -1,0 +1,66 @@
+office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+31825-cong_an-1,xa,96,31825,Bạc Liêu,cong_an,,"Số 01, đường Hòa Bình, Phường Bạc Liêu",,,0291.3932118,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở Công an Phường 1, thành phố Bạc Liêu cũ"
+31834-cong_an-1,xa,96,31834,Vĩnh Trạch,cong_an,,"Ấp Công Điền, Phường Vĩnh Trạch",,,02913.821.094,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an xã Vĩnh Trạch cũ
+31840-cong_an-1,xa,96,31840,Hiệp Thành,cong_an,,"Ấp Giồng Nhãn, Phường Hiệp Thành",,,0291.3836021,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31843-cong_an-1,xa,96,31843,Hồng Dân,cong_an,,"Ấp Nội Ô, xã Hồng Dân",,,0842.876959,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Hồng Dân cũ
+31858-cong_an-1,xa,96,31858,Vĩnh Lộc,cong_an,,"Ấp Cầu Đỏ, xã Vĩnh Lộc",,,0291.3875819,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31864-cong_an-1,xa,96,31864,Ninh Thạnh Lợi,cong_an,,"Ấp Ninh Thạnh Tây, xã Ninh Thạnh Lợi",,,0946.347.445,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31867-cong_an-1,xa,96,31867,Phước Long,cong_an,,"Ấp Hành Chính, xã Phước Long",,,0888.938838,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31876-cong_an-1,xa,96,31876,Vĩnh Phước,cong_an,,"Ấp Phước Tân, xã Vĩnh Phước",,,02913.886634,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31882-cong_an-1,xa,96,31882,Vĩnh Thanh,cong_an,,"Ấp Vĩnh Hòa, xã Vĩnh Thanh",,,0291.3869222,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31885-cong_an-1,xa,96,31885,Phong Hiệp,cong_an,,"Ấp 1A, xã Phong Hiệp",,,02913.866134,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Phong Thạnh Tây A cũ
+31891-cong_an-1,xa,96,31891,Hòa Bình,cong_an,,"Quốc lộ 1A, xã Hòa Bình",,,02913.880438,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Thị trấn Hòa Bình cũ
+31894-cong_an-1,xa,96,31894,Châu Thới,cong_an,,"Ấp Trung Hưng, xã Châu Thới",,,0291.3890723,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an xã Vĩnh Hưng A cũ
+31900-cong_an-1,xa,96,31900,Vĩnh Lợi,cong_an,,"Đường Hoa Lư, xã Vĩnh Lợi",,,0291.3830661,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Thị trấn Châu Hưng cũ
+31906-cong_an-1,xa,96,31906,Hưng Hội,cong_an,,"Ấp Gia Hội, xã Hưng Hội",,,0949.464789,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+31918-cong_an-1,xa,96,31918,Vĩnh Mỹ,cong_an,,"Ấp 18, xã Vĩnh Mỹ",,,0291.3893811,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31927-cong_an-1,xa,96,31927,Vĩnh Hậu,cong_an,,"Ấp Vĩnh Mẫu, xã Vĩnh Hậu",,,0291.3899007,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31942-cong_an-1,xa,96,31942,Giá Rai,cong_an,,"Số 007, QL1A, Khóm 1, Phường Giá Rai",,,02913.850201,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31951-cong_an-1,xa,96,31951,Láng Tròn,cong_an,,"Khóm 2, Phường Láng Tròn",,,0291.3852731,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31957-cong_an-1,xa,96,31957,Phong Thạnh,cong_an,,"Ấp Khúc Tréo A, xã Phong Thạnh",,,0291.3853455,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31972-cong_an-1,xa,96,31972,Gành Hào,cong_an,,"Ấp 4, xã Gành Hào",,,0291.3845115,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31975-cong_an-1,xa,96,31975,Đông Hải,cong_an,,"Ấp Bửu 2, xã Đông Hải",,,0913.430743,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31985-cong_an-1,xa,96,31985,Long Điền,cong_an,,"Ấp Gò Cát, xã Long Điền",,,0291.3840686,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31988-cong_an-1,xa,96,31988,An Trạch,cong_an,,"Ấp Ba Mến A, xã An Trạch",,,0854.108.729,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+31993-cong_an-1,xa,96,31993,Định Thành,cong_an,,"Ấp Lung Chim, xã Định Thành",,,0916.236969,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32002-cong_an-1,xa,96,32002,An Xuyên,cong_an,,"Số 09, đường số 02, Phường An Xuyên",,,0290.3831107,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Phường 2 cũ
+32014-cong_an-1,xa,96,32014,Lý Văn Lâm,cong_an,,"Đường Nguyễn Tất Thành, Phường Lý Văn Lâm",,,0290.3831050,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Phường 8 cũ
+32025-cong_an-1,xa,96,32025,Tân Thành,cong_an,,"Số 17 Khu đô thị Happy Home, Khóm 2, Phường Tân Thành",,,02903.696.588,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32041-cong_an-1,xa,96,32041,Hòa Thành,cong_an,,"Ấp Cái Nai, Phường Hoà Thành",,,0290.3675113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Hoà Tân cũ
+32044-cong_an-1,xa,96,32044,Nguyễn Phích,cong_an,,"Khóm 3, xã Nguyễn Phích",,,0290.3863064,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện U Minh cũ
+32047-cong_an-1,xa,96,32047,U Minh,cong_an,,"Ấp 5, xã U Minh",,,0290.3866976,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh Hoà cũ
+32059-cong_an-1,xa,96,32059,Khánh An,cong_an,,"Ấp 1, xã Khánh An",,,0941.539852,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh An cũ
+32062-cong_an-1,xa,96,32062,Khánh Lâm,cong_an,,"Ấp 3, xã Khánh Lâm",,,0290.386.5113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh Hội cũ
+32065-cong_an-1,xa,96,32065,Thới Bình,cong_an,,"Khóm 2, xã Thới Bình",,,0290.3610312,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Thới Bình cũ
+32069-cong_an-1,xa,96,32069,Biển Bạch,cong_an,,"Kinh 6, xã Biển Bạch",,,0290.3869213,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi cùng số điện thoại với Công an xã Hồ Thị Kỷ; Văn bản ghi đặt tại Trụ sở Công an xã Tân Bằng cũ
+32071-cong_an-1,xa,96,32071,Trí Phải,cong_an,,"Ấp 2, xã Trí Phải",,,0290.3862081,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Trí Phải cũ
+32083-cong_an-1,xa,96,32083,Tân Lộc,cong_an,,"Ấp 5, xã Tân Lộc",,,0290.3867103,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Tân Lộc Bắc cũ
+32092-cong_an-1,xa,96,32092,Hồ Thị Kỷ,cong_an,,"Ấp Tắc Thủ, xã Hồ Thị Kỷ",,,0290.3869213,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Hồ Thị Kỷ cũ
+32095-cong_an-1,xa,96,32095,Trần Văn Thời,cong_an,,"Khóm 1, xã Trần Văn Thời",,,0949.913113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Trần Văn Thời cũ
+32098-cong_an-1,xa,96,32098,Sông Đốc,cong_an,,"Khóm 7, xã Sông Đốc",,,0290.3891113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an thị trấn Sông Đốc cũ
+32104-cong_an-1,xa,96,32104,Đá Bạc,cong_an,,"Ấp Đá Bạc, xã Đá Bạc",,,0290.3897382,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh Bình Tây cũ
+32110-cong_an-1,xa,96,32110,Khánh Bình,cong_an,,"Ấp 19/5, xã Khánh Bình",,,0290.3912003,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32119-cong_an-1,xa,96,32119,Khánh Hưng,cong_an,,"Ấp Bình Minh 2, xã Khánh Hưng",,,0290.3920004,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32128-cong_an-1,xa,96,32128,Cái Nước,cong_an,,"Khóm 2, xã Cái Nước",,,0290.3883626,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Cái Nước cũ
+32134-cong_an-1,xa,96,32134,Lương Thế Trân,cong_an,,"Ấp Lộ Xe, xã Lương Thế Trân",,,0290.3773113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Phú Hưng cũ
+32137-cong_an-1,xa,96,32137,Tân Hưng,cong_an,,"Ấp Phong Lưu, xã Tân Hưng",,,0290.3770113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32140-cong_an-1,xa,96,32140,Hưng Mỹ,cong_an,,"Ấp Lý Ấn, xã Hưng Mỹ",,,0290.2224825,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32152-cong_an-1,xa,96,32152,Đầm Dơi,cong_an,,"Khóm 1, xã Đầm Dơi",,,0290.3856722,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Đầm Dơi cũ
+32155-cong_an-1,xa,96,32155,Tạ An Khương,cong_an,,"Ấp Mương Điều B, xã Tạ An Khương",,,0290.3858504,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32161-cong_an-1,xa,96,32161,Trần Phán,cong_an,,"Ấp Chà Là, xã Trần Phán",,,0913.447790,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32167-cong_an-1,xa,96,32167,Tân Thuận,cong_an,,"Ấp Lưu Hoa Thanh, xã Tân Thuận",,,0290.3853077,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32182-cong_an-1,xa,96,32182,Quách Phẩm,cong_an,,"Ấp Cái Keo, xã Quách Phẩm",,,0290.3850219,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32185-cong_an-1,xa,96,32185,Thanh Tùng,cong_an,,"Ấp Cái Ngay, xã Thanh Tùng",,,0918.906991,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32188-cong_an-1,xa,96,32188,Tân Tiến,cong_an,,"Ấp Vàm Đầm, xã Tân Tiến",,,0290.3859338,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Nguyễn Huân cũ
+32191-cong_an-1,xa,96,32191,Năm Căn,cong_an,,"Số 212 Đường Nguyễn Tất Thành, Khóm 6, xã Năm Căn",,,0290.3877163,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Năm Căn cũ
+32201-cong_an-1,xa,96,32201,Đất Mới,cong_an,,"Ấp Xẻo Sao, xã Đất Mới",,,0290.3740750,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Lâm Hải cũ
+32206-cong_an-1,xa,96,32206,Tam Giang,cong_an,,"Ấp Kinh 17, xã Tam Giang",,,0290.3875044,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32212-cong_an-1,xa,96,32212,Cái Đôi Vàm,cong_an,,"Khóm 8, xã Cái Đôi Vàm",,,0290.3889036,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Phú Tân cũ
+32214-cong_an-1,xa,96,32214,Phú Mỹ,cong_an,,"Ấp Vàm Đình, xã Phú Mỹ",,,0290.3886231,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Phú Thuận cũ
+32218-cong_an-1,xa,96,32218,Phú Tân,cong_an,,"Ấp Cái Đôi, xã Phú Tân",,,0290.3885472,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+32227-cong_an-1,xa,96,32227,Nguyễn Việt Khái,cong_an,,"Ấp Cái Bát, xã Nguyễn Việt Khái",,,0290.3888105,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Tân Hưng Tây cũ
+32236-cong_an-1,xa,96,32236,Tân Ân,cong_an,,"Ấp Tân Tiến, xã Tân Ân",,,0290.2244109,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Tân Ân Tây cũ
+32244-cong_an-1,xa,96,32244,Phan Ngọc Hiển,cong_an,,"Khóm 8, xã Phan Ngọc Hiển",,,0290.3874093,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Ngọc Hiển cũ
+32248-cong_an-1,xa,96,32248,Đất Mũi,cong_an,,"Ấp Kinh Đào, xã Đất Mũi",,,02903870760,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+96-cong_an-1,tinh,96,,,cong_an,Công an tỉnh Cà Mau,"Số 47, Bùi Thị Trường, phường Tân Thành",,,0693.809.393,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
+96-thue-1,tinh,96,,,thue,Thuế tỉnh Cà Mau,"292 Trần Hưng Đạo, Phường Tân Thành",,,,,https://camau.gdt.gov.vn,,,,,gdt-camau-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

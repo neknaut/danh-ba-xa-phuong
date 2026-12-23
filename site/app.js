@@ -1,6 +1,6 @@
 import { fold, searchUnits, groupOffices } from "./search.js";
 
-const TYPE_ORDER = ["ubnd", "hcc", "diem_tiep_nhan", "cong_an", "tram_y_te", "khac"];
+const TYPE_ORDER = ["ubnd", "hcc", "diem_tiep_nhan", "cong_an", "thue", "tram_y_te", "khac"];
 const VERIFY = {
   checked: ["Đã đối chiếu", "", "Đã đối chiếu lại với nguồn hoặc xác nhận trực tiếp"],
   transcribed: ["Chép từ văn bản", "", "Chép từ nguồn, chưa có người thứ hai đối chiếu"],

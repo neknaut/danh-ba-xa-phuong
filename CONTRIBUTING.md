@@ -98,7 +98,7 @@ Xem bảng cột ở [README](README.md#mô-tả-dữ-liệu). Một số quy t�
 
 - `office_id`: `<mã xã hoặc mã tỉnh>-<loại>-<số>`. Nhiều điểm cùng loại trong một xã thì tăng số:
   `00004-diem_tiep_nhan-1`, `00004-diem_tiep_nhan-2`.
-- `tram_y_te` chỉ dùng cho cấp xã; `khac` bắt buộc ghi `name`.
+- `thue` chỉ dùng cho cấp tỉnh (Thuế tỉnh, thành phố); `tram_y_te` chỉ dùng cho cấp xã; `khac` bắt buộc ghi `name`.
 - Toạ độ: tối đa 6 chữ số thập phân. Nếu lấy từ bản đồ, khai báo nguồn loại `map` và ghi tên bản đồ.
 - Nếu UBND và Đảng ủy dùng chung trụ sở, ghi `notes = Trụ sở chung Đảng ủy - UBND`.
   Dự án không thu thập trụ sở Đảng ủy riêng.
