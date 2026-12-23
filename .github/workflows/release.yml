@@ -59,8 +59,7 @@ jobs:
           TAG: ${{ steps.ver.outputs.tag }}
         run: |
           mkdir -p release
-          zip -qr "release/vietnam-administrative-data-$TAG.zip" data dist datapackage.json LICENSE-DATA.md CITATION.cff README.md README.en.md
-          zip -qr "release/vietnam-boundaries-osm-$TAG.zip" boundaries
+          python scripts/exporters/release.py "$TAG"
           cp dist/offices.csv dist/offices.json boundaries/provinces.geojson release/
           cp data/units/provinces.csv data/units/communes.csv release/
           (cd release && sha256sum * > SHA256SUMS.txt)

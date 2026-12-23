@@ -15,6 +15,7 @@ from collections import defaultdict
 
 from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGES_CSV, read_csv, write_csv, load_ref
 from validate import run
+from core.dates import last_observation
 from offices import merge
 from vn_text import nfc
 
@@ -74,7 +75,7 @@ def main():
     for r in (read_csv(VILLAGES_CSV) if VILLAGES_CSV.exists() else []):
         n_villages[r["unit_code"]] += 1
     site = {
-        "generated": max([o["provenance"][k]["checked_date"] for o in offices for k in o["provenance"]] or [""]),
+        "generated": last_observation(srcs, offices),
         "office_types": {k: v[0] for k, v in OFFICE_TYPES.items()},
         "provinces": [{"code": c, "name": p["province_name"], "full": p["province_full_name"], "type": p["province_type"]}
                       for c, p in sorted(prov.items())],

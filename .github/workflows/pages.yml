@@ -10,6 +10,8 @@ on:
     branches: [main]
     paths:
       - "data/**"
+      - "boundaries/**"
+      - "CITATION.cff"
       - "scripts/**"
       - "site/**"
       - ".github/workflows/pages.yml"
@@ -57,9 +59,10 @@ jobs:
       - name: Gom trang
         run: |
           mkdir -p _site
-          cp site/index.html site/app.js site/search.js site/style.css site/robots.txt site/sitemap.xml _site/
+          cp -R site/. _site/
+          sed -i "s/BUILD_REVISION/$GITHUB_SHA/g" _site/sw.js
           cp dist/site-data.json _site/
-          python scripts/build_api.py _site/api
+          API_BASE_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/api/v1" python scripts/build_api.py _site/api
           touch _site/.nojekyll
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

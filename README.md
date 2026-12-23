@@ -2,6 +2,10 @@
 
 [English](README.en.md) · [Tra cứu trực tuyến](https://neknaut.github.io/vietnam-administrative-database/) · [Tải bản phát hành](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
 
+[Thử API](https://neknaut.github.io/vietnam-administrative-database/#api) · [Báo cáo chất lượng](https://neknaut.github.io/vietnam-administrative-database/#chatluong) · [Bản đồ](https://neknaut.github.io/vietnam-administrative-database/#bando) · [Tìm thôn](https://neknaut.github.io/vietnam-administrative-database/#thon) · [Hướng dẫn API và triển khai](docs/open-api.md)
+
+Chạy `python scripts/serve.py` bằng Python 3.12 rồi mở [trang tra cứu cục bộ](http://127.0.0.1:8080/). Các gói CSV, Excel và JSON theo tỉnh có trên trang của từng tỉnh.
+
 Tra cứu 34 tỉnh, thành phố, 3.321 xã, phường, đặc khu và 4.347 bản ghi cơ quan theo mô hình chính quyền địa phương hai cấp. Dữ liệu có thể dùng qua API JSON tĩnh hoặc tải về dạng CSV và GeoJSON.
 
 [![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)

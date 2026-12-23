@@ -19,7 +19,7 @@
     "@type": "Dataset",
     "name": "Cơ sở dữ liệu hành chính Việt Nam (vietnam-administrative-database)",
     "alternateName": ["Vietnam administrative database", "Danh sách xã phường sau sáp nhập", "Danh muc don vi hanh chinh Viet Nam 2 cap"],
-    "description": "34 tỉnh, thành phố và 3.321 xã, phường, đặc khu theo địa chính 2 cấp từ 1/7/2025, kèm mã đơn vị hành chính, mã bưu chính, ranh giới GeoJSON và địa chỉ trụ sở cơ quan nhà nước (UBND, trung tâm phục vụ hành chính công, công an, thuế). Mỗi giá trị có nguồn văn bản.",
+    "description": "34 tỉnh, thành phố và 3.321 xã, phường, đặc khu theo địa chính 2 cấp từ 1/7/2025, kèm mã đơn vị hành chính, mã bưu chính, ranh giới GeoJSON và địa chỉ trụ sở cơ quan nhà nước (UBND, trung tâm phục vụ hành chính công, công an, thuế). Tên thôn từ bảng tổng hợp còn chờ đối chiếu.",
     "url": "https://neknaut.github.io/vietnam-administrative-database/",
     "sameAs": "https://github.com/neknaut/vietnam-administrative-database",
     "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -37,9 +37,9 @@
     ]
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1846ae">
+  <link rel="icon" href="icon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -55,6 +55,11 @@
     </div>
   </header>
 
+  <nav class="wrap tools" aria-label="Công cụ">
+    <a href="#">Danh mục</a><a href="#thon">Thôn, tổ dân phố</a><a href="#lichsu">Địa danh cũ</a>
+    <a href="#bando">Bản đồ</a><a href="#chatluong">Chất lượng</a><a href="#api">API mở ↗</a>
+  </nav>
+  <div class="wrap" id="offline" hidden>Đang ngoại tuyến · Dữ liệu đã lưu có thể cũ.</div>
   <main class="wrap">
     <nav id="crumbs" class="crumbs" aria-label="Đường dẫn" hidden></nav>
     <section id="view" aria-live="polite"><p class="muted">Đang tải dữ liệu…</p></section>
