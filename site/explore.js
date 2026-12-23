@@ -9,14 +9,14 @@ async function get(path) {
 
 const pages = {
   thon: "Tìm thôn, tổ dân phố", lichsu: "Địa danh cũ", bando: "Bản đồ",
-  chatluong: "Chất lượng dữ liệu", api: "API mở"
+  chatluong: "Chất lượng dữ liệu", api: "API mở", downloads: "Tải dữ liệu toàn quốc"
 };
 
 export function explore(view, path, data, el) {
   const [key, code] = path.split("/");
   if (!Object.hasOwn(pages, key)) return false;
   document.querySelector("#crumbs").hidden = true;
-  document.title = pages[key] + " · Hành chính Việt Nam";
+  document.title = pages[key] + " · VietAdminData";
   const panel = el("section", {class:"explorer"}, el("h1", {}, pages[key]));
   view.append(panel);
   const link = (href, title) => el("a", {href}, title);
@@ -31,6 +31,27 @@ export function explore(view, path, data, el) {
   panel.append(body);
 
   async function render() {
+    if (key === "downloads") {
+      const res = await fetch("downloads/downloads.json");
+      if (!res.ok) throw Error(res.status);
+      const files = await res.json();
+      const titles = {excel:"Excel",sqlite:"SQLite",postgresql:"PostgreSQL",mysql:"MySQL / MariaDB",
+        sqlserver:"SQL Server",mongodb:"MongoDB",parquet:"Parquet",postgis:"PostGIS"};
+      const cards = el("div", {class:"download-grid"});
+      for (const [format, title] of Object.entries(titles)) {
+        const f = files[format];
+        const size = (f.bytes / 1048576).toLocaleString("vi-VN",{maximumFractionDigits:2});
+        cards.append(el("a", {class:"package",href:"downloads/"+f.file,download:f.file},
+          el("strong",{},title),el("span",{},format==="postgis" ? "Ranh giới · ODbL" :
+            format==="excel" ? "9 trang tính · CC BY 4.0" : "9 bảng · CC BY 4.0"),
+          el("b",{},"↓ ZIP · "+size+" MB")));
+      }
+      body.replaceChildren(note("Chọn Excel để xem ngay hoặc SQLite để truy vấn trên máy. Mỗi gói có giấy phép và số dòng từng bảng."),
+        cards, note("Tên thôn có source_kind = compiled_list còn chờ đối chiếu. Dân số và diện tích theo nghị quyết năm 2025."),
+        link("https://github.com/neknaut/vietnam-administrative-database/blob/main/docs/downloads.md","Cách nhập dữ liệu"),
+        " · ",link("downloads/downloads.json","Kiểm tra SHA-256")," · ",link("#chatluong","Xem độ phủ"));
+      return;
+    }
     if (key === "api") {
       const list = await get("index.json");
       const input = el("select", {"aria-label":"Chọn tài nguyên"});

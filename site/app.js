@@ -109,7 +109,7 @@ function crumbs(...items) {
 
 function home(view) {
   crumbs({ label: "Toàn quốc" });
-  document.title = "Tra cứu xã, phường và trụ sở cơ quan · Cơ sở dữ liệu hành chính Việt Nam";
+  document.title = "VietAdminData · Tra cứu xã, phường và trụ sở cơ quan · VietAdminData";
   const nCity = D.provinces.filter((p) => p.type === "Thành phố").length;
   const withData = D.communes.filter((c) => D.oByUnit.has(c.code)).length;
   view.append(
@@ -171,7 +171,7 @@ function provinceOffices(code, sec) {
 
 function province(view, p, tab) {
   crumbs({ label: "Toàn quốc", href: "#" }, { label: p.full });
-  document.title = p.full + " · Cơ sở dữ liệu hành chính Việt Nam";
+  document.title = p.full + " · VietAdminData";
   const list = D.cByProv.get(p.code) || [];
   const counts = {};
   for (const c of list) counts[c.type] = (counts[c.type] || 0) + 1;
@@ -313,7 +313,7 @@ function unitRow(c, prov) {
 
 function commune(view, p, c) {
   crumbs({ label: "Toàn quốc", href: "#" }, { label: p.full, href: `#${p.code}` }, { label: c.full });
-  document.title = `${c.full}, ${p.full} · Cơ sở dữ liệu hành chính Việt Nam`;
+  document.title = `${c.full}, ${p.full} · VietAdminData`;
   view.append(
     el("h1", {}, c.full),
     el("ul", { class: "facts" },

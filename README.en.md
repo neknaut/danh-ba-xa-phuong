@@ -1,15 +1,49 @@
-# Vietnam administrative database
+[![VietAdminData · Vietnam administrative database](site/social.png)](https://neknaut.github.io/vietnam-administrative-database/)
 
-[Tiếng Việt](README.md) · [Browse the map and directory](https://neknaut.github.io/vietnam-administrative-database/) · [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
+# VietAdminData · Vietnam administrative database
 
-[API explorer](https://neknaut.github.io/vietnam-administrative-database/#api) · [Quality dashboard](https://neknaut.github.io/vietnam-administrative-database/#chatluong) · [Map](https://neknaut.github.io/vietnam-administrative-database/#bando) · [API reference in Vietnamese](docs/open-api.md)
+[![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
+[![Boundaries: ODbL](https://img.shields.io/badge/boundaries-ODbL%201.0-lightgrey.svg)](boundaries/LICENSE)
+[![Release](https://img.shields.io/github/v/release/neknaut/vietnam-administrative-database?sort=date)](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
 
-Run `python scripts/serve.py` with Python 3.12 and open [localhost](http://127.0.0.1:8080/). GET static files under `api/v1/` without a key. Try `health.json`, `coverage.json`, `quality.json`, `versions.json`, `changelog.json`, `postal/11120.json`, `search/01.json` or `export/01.xlsx`. Commune history starts on 1 July 2025. OSM-derived neighbors are approximate and licensed under ODbL 1.0.
+[![Provinces](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fneknaut.github.io%2Fvietnam-administrative-database%2Fapi%2Fv1%2Fhealth.json&query=%24.provinces&label=Provinces&color=087f78)](https://neknaut.github.io/vietnam-administrative-database/#chatluong) [![Communes](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fneknaut.github.io%2Fvietnam-administrative-database%2Fapi%2Fv1%2Fhealth.json&query=%24.communes&label=Communes&color=087f78)](https://neknaut.github.io/vietnam-administrative-database/#chatluong) [![Offices](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fneknaut.github.io%2Fvietnam-administrative-database%2Fapi%2Fv1%2Fhealth.json&query=%24.offices&label=Offices&color=087f78)](https://neknaut.github.io/vietnam-administrative-database/#chatluong)
 
-Explore 34 provinces and cities, 3,321 communes, wards and special zones, and 4,347 government office records under Vietnam’s two-tier system. Use the static JSON API or download CSV and GeoJSON files.
+[Tiếng Việt](README.md) · [Live demo](https://neknaut.github.io/vietnam-administrative-database/) · [Try the API](https://neknaut.github.io/vietnam-administrative-database/#api) · [Downloads](https://neknaut.github.io/vietnam-administrative-database/#downloads) · [Coverage](https://neknaut.github.io/vietnam-administrative-database/#chatluong) · [Map](https://neknaut.github.io/vietnam-administrative-database/#bando)
 
-> Community project, **not an official publication**. Data may be incomplete or out of date:
-> call ahead or check the National Public Service Portal before visiting an office.
+Look up a Vietnamese address, populate a province and commune dropdown, or find a local government office. Use the free, keyless JSON API or import a nationwide extract.
+
+## Quick start
+
+Look up postal code `11120` in a browser console. The response includes Phường Ba Đình, Hà Nội, commune code `00004`. Keep codes as strings.
+
+```js
+const base = "https://neknaut.github.io/vietnam-administrative-database/api/v1/";
+const response = await fetch(base + "postal/11120.json");
+if (!response.ok) throw new Error(response.status);
+console.table((await response.json()).communes);
+```
+
+[View response](https://neknaut.github.io/vietnam-administrative-database/api/v1/postal/11120.json) · [OpenAPI 3.1](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json) · [Import guide](docs/downloads.md)
+
+## Nationwide downloads
+
+Seven extracts cover the same nine tables. PostGIS is a separate ODbL download. For a fixed version, use a tagged release. New formats will be attached starting with the next release.
+
+[Excel](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-excel.zip) | [SQLite](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlite.zip) | [PostgreSQL](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgresql.zip) | [MySQL / MariaDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mysql.zip) | [SQL Server](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlserver.zip) | [MongoDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mongodb.zip) | [Parquet](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-parquet.zip) | [PostGIS](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgis.zip)
+
+[![Download center](docs/downloads.png)](https://neknaut.github.io/vietnam-administrative-database/#downloads)
+
+<details><summary>Watch the website tour</summary>
+
+![VietAdminData demo](docs/tour.gif)
+
+</details>
+
+> Community data. Village names marked `compiled_list` await verification. Historical statistics refer to July 2025. Check the source before visiting an office.
+
+Run `python scripts/serve.py` with Python 3.12 and open [localhost](http://127.0.0.1:8080/). See [API and self-hosting](docs/open-api.md).
 
 ## Get the data
 
@@ -109,6 +143,10 @@ including the GeoJSON. Columns are described in [`datapackage.json`](datapackage
 Sources include public documents, government pages, official social accounts, press reprints and direct confirmations. Village records marked `compiled_list` await independent verification. Commune list:
 Annex I to Official Letter 1027/CTK-CSCL (General Statistics Office); province codes: Decision
 19/2025/QĐ-TTg. All others: [`data/sources.csv`](data/sources.csv).
+
+## Roadmap and contributors
+
+Priorities include verifying provisional village names, tracing commune changes and improving office coverage. [See contributors](https://github.com/neknaut/vietnam-administrative-database/graphs/contributors) or [report missing data](https://github.com/neknaut/vietnam-administrative-database/issues/new/choose).
 
 ## Contributing
 

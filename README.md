@@ -1,12 +1,6 @@
-# Cơ sở dữ liệu hành chính Việt Nam
+[![VietAdminData · Cơ sở dữ liệu hành chính Việt Nam](site/social.png)](https://neknaut.github.io/vietnam-administrative-database/)
 
-[English](README.en.md) · [Tra cứu trực tuyến](https://neknaut.github.io/vietnam-administrative-database/) · [Tải bản phát hành](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
-
-[Thử API](https://neknaut.github.io/vietnam-administrative-database/#api) · [Báo cáo chất lượng](https://neknaut.github.io/vietnam-administrative-database/#chatluong) · [Bản đồ](https://neknaut.github.io/vietnam-administrative-database/#bando) · [Tìm thôn](https://neknaut.github.io/vietnam-administrative-database/#thon) · [Hướng dẫn API và triển khai](docs/open-api.md)
-
-Chạy `python scripts/serve.py` bằng Python 3.12 rồi mở [trang tra cứu cục bộ](http://127.0.0.1:8080/). Các gói CSV, Excel và JSON theo tỉnh có trên trang của từng tỉnh.
-
-Tra cứu 34 tỉnh, thành phố, 3.321 xã, phường, đặc khu và 4.347 bản ghi cơ quan theo mô hình chính quyền địa phương hai cấp. Dữ liệu có thể dùng qua API JSON tĩnh hoặc tải về dạng CSV và GeoJSON.
+# VietAdminData · Cơ sở dữ liệu hành chính Việt Nam
 
 [![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
@@ -14,8 +8,42 @@ Tra cứu 34 tỉnh, thành phố, 3.321 xã, phường, đặc khu và 4.347 b�
 [![Boundaries: ODbL](https://img.shields.io/badge/boundaries-ODbL%201.0-lightgrey.svg)](boundaries/LICENSE)
 [![Release](https://img.shields.io/github/v/release/neknaut/vietnam-administrative-database?sort=date)](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
 
-> Dự án cộng đồng, **không phải ấn phẩm chính thức**. Dữ liệu có thể thiếu hoặc đã cũ: trước khi
-> đến làm thủ tục, hãy gọi điện hoặc kiểm tra trên Cổng dịch vụ công quốc gia.
+[![Tỉnh thành](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fneknaut.github.io%2Fvietnam-administrative-database%2Fapi%2Fv1%2Fhealth.json&query=%24.provinces&label=T%E1%BB%89nh%20th%C3%A0nh&color=087f78)](https://neknaut.github.io/vietnam-administrative-database/#chatluong) [![Cấp xã](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fneknaut.github.io%2Fvietnam-administrative-database%2Fapi%2Fv1%2Fhealth.json&query=%24.communes&label=C%E1%BA%A5p%20x%C3%A3&color=087f78)](https://neknaut.github.io/vietnam-administrative-database/#chatluong) [![Cơ quan](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fneknaut.github.io%2Fvietnam-administrative-database%2Fapi%2Fv1%2Fhealth.json&query=%24.offices&label=C%C6%A1%20quan&color=087f78)](https://neknaut.github.io/vietnam-administrative-database/#chatluong)
+
+[English](README.en.md) · [Tra cứu](https://neknaut.github.io/vietnam-administrative-database/) · [Thử API](https://neknaut.github.io/vietnam-administrative-database/#api) · [Tải dữ liệu](https://neknaut.github.io/vietnam-administrative-database/#downloads) · [Độ phủ](https://neknaut.github.io/vietnam-administrative-database/#chatluong) · [Bản đồ](https://neknaut.github.io/vietnam-administrative-database/#bando)
+
+Tra cứu địa danh, tạo danh sách chọn tỉnh và xã cho ứng dụng hoặc tìm trụ sở cơ quan. Dùng API JSON miễn phí, không cần khóa, hoặc tải dữ liệu toàn quốc để chạy trên máy.
+
+## Dùng thử trong 30 giây
+
+Dán đoạn sau vào console của trình duyệt để tra mã bưu chính `11120`. Kết quả có Phường Ba Đình, Hà Nội, mã xã `00004`. Giữ mã ở dạng chuỗi để bảo toàn số 0 đầu.
+
+```js
+const base = "https://neknaut.github.io/vietnam-administrative-database/api/v1/";
+const response = await fetch(base + "postal/11120.json");
+if (!response.ok) throw new Error(response.status);
+console.table((await response.json()).communes);
+```
+
+[Xem kết quả JSON](https://neknaut.github.io/vietnam-administrative-database/api/v1/postal/11120.json) · [OpenAPI 3.1](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json) · [Hướng dẫn nhập dữ liệu](docs/downloads.md)
+
+## Tải dữ liệu toàn quốc
+
+Bảy gói hành chính dùng chung chín bảng. Gói PostGIS chứa riêng ranh giới theo ODbL. Các liên kết sau lấy bản dựng từ `main`. Tám định dạng mới sẽ có trong Releases từ lần phát hành tiếp theo.
+
+[Excel](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-excel.zip) | [SQLite](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlite.zip) | [PostgreSQL](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgresql.zip) | [MySQL / MariaDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mysql.zip) | [SQL Server](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlserver.zip) | [MongoDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mongodb.zip) | [Parquet](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-parquet.zip) | [PostGIS](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgis.zip)
+
+[![Trang tải dữ liệu](docs/downloads.png)](https://neknaut.github.io/vietnam-administrative-database/#downloads)
+
+<details><summary>Xem nhanh các tính năng của website</summary>
+
+![Minh họa tra cứu VietAdminData](docs/tour.gif)
+
+</details>
+
+> Dự án cộng đồng. Tên thôn có nguồn `compiled_list` còn chờ xác minh. Số liệu dân số lịch sử áp dụng tại thời điểm sáp nhập. Hãy đối chiếu nguồn trước khi đến làm thủ tục.
+
+Dùng Python 3.12 chạy `python scripts/serve.py`, rồi mở [localhost](http://127.0.0.1:8080/). Xem [hướng dẫn API và tự triển khai](docs/open-api.md).
 
 ## Dữ liệu theo thời điểm
 
@@ -164,6 +192,10 @@ khác: [`data/sources.csv`](data/sources.csv).
 
 Địa giới thay đổi: danh mục gốc 1/7/2025 giữ ở `data/units/base/`, mỗi nghị quyết sau đó ghi vào
 `data/units/changes.csv` ([cách làm](data/units/README.md)).
+
+## Lộ trình và cộng đồng
+
+Ưu tiên đối chiếu tên thôn, bổ sung lịch sử xã và xác minh địa chỉ cơ quan. [Xem người đóng góp](https://github.com/neknaut/vietnam-administrative-database/graphs/contributors) hoặc [báo dữ liệu còn thiếu](https://github.com/neknaut/vietnam-administrative-database/issues/new/choose).
 
 ## Đóng góp
 
