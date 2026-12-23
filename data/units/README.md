@@ -11,6 +11,7 @@ Tỉnh, thành phố trực thuộc trung ương và xã, phường, đặc khu 
 | `changes.csv` | Nhật ký thay đổi sau 1/7/2025, mỗi dòng một cột thay đổi, có số hiệu nghị quyết |
 | `postal-codes.csv` | Mã bưu chính 5 chữ số của từng xã theo Quyết định 2334/QĐ-BKHCN, điền cột `postal_code` của `communes.csv` |
 | `islands.csv` | Đơn vị cấp xã ở hải đảo (21 đơn vị theo Công văn 10996/BNV-CQĐP ngày 21/11/2025), điền cột `is_island` của `communes.csv` |
+| `village-counts.csv` | Số thôn, tổ dân phố từng xã trước (`count_before`) và sau (`count_after`) sắp xếp theo Nghị định 185/2026/NĐ-CP. Mới có Hà Tĩnh (69 xã, phường, theo Quyết định 1508/QĐ-UBND; tổng 827 khớp tin cổng tỉnh ngày 21/12/2026) |
 | `provinces.csv` | **Danh mục tỉnh hiện hành** (sinh tự động từ base + changes) |
 | `communes.csv` | **Danh mục xã hiện hành** (sinh tự động từ base + changes) |
 

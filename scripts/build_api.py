@@ -43,7 +43,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, load_ref, read_csv
+from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, load_ref, read_csv
 
 VERSION = "v1"
 LINKS = {
@@ -144,7 +144,9 @@ def openapi(counts):
         "CommuneDetail": {"allOf": [{"$ref": "#/components/schemas/Commune"}, obj({
             "name_en": s, "full_name_en": s, "postal_code": nn, "is_island": {"type": "boolean"},
             "province": {"$ref": "#/components/schemas/Province"},
-            "office_types": {"type": "array", "items": s}})]},
+            "office_types": {"type": "array", "items": s},
+            "villages": {"type": ["object", "null"], "description": "Số thôn, tổ dân phố (null: chưa có nguồn)",
+                         "properties": {"count": n, "count_before": {"type": ["integer", "null"]}, "source_id": s}}})]},
         "Source": obj({"id": s, "title": s, "issuer": s, "doc_number": s, "url": s, "checked_date": s,
                        "verification": s}),
         "Office": obj({"id": s, "level": {"enum": ["province", "commune"]}, "type": s, "type_name": s,
@@ -237,6 +239,10 @@ def build(out_dir):
     units_by_prov = defaultdict(list)
     for _, u in sorted(units.items()):
         units_by_prov[u["province_code"]].append(u)
+    villages = {r["unit_code"]: {"count": int(r["count_after"]),
+                                 "count_before": int(r["count_before"]) if r["count_before"] else None,
+                                 "source_id": r["source_id"]}
+                for r in (read_csv(VILLAGE_COUNTS_CSV) if VILLAGE_COUNTS_CSV.exists() else [])}
     generated = max((s["checked_date"] for r in recs for s in r["sources"]), default="")
     counts = {"provinces": len(prov), "communes": len(units), "offices": len(recs)}
 
@@ -270,7 +276,7 @@ def build(out_dir):
             "name_en": u["name_en"], "full_name_en": u["full_name_en"], "postal_code": u.get("postal_code") or None,
             "is_island": u.get("is_island") == "true",
             "province": province_item(u["province_code"], prov[u["province_code"]]),
-            "office_types": sorted({r["type"] for r in mine})})
+            "office_types": sorted({r["type"] for r in mine}), "villages": villages.get(c)})
         write(root / "communes" / c / "offices.json", mine)
     for r in recs:
         write(root / "offices" / f"{r['id']}.json", r)
@@ -280,6 +286,7 @@ def build(out_dir):
 
     used = {x["id"] for r in recs for x in r["sources"]}
     used |= {p["source_id"] for p in prov.values()} | {u["source_id"] for u in units.values()}
+    used |= {v["source_id"] for v in villages.values()}
     write(root / "sources.json", [{"id": sid, **{k: s.get(k, "") for k in (
         "kind", "issuer", "doc_number", "issued_date", "title", "url", "accessed_date", "notes")}}
         for sid, s in sorted(srcs.items()) if sid in used])
@@ -299,7 +306,8 @@ def build(out_dir):
     meta = {"name": "Vietnam administrative database API", "version": VERSION, "base_url": BASE_URL,
             "generated": generated, "effective_from": "2025-07-01", "license": "CC-BY-4.0",
             "geo_license": "ODbL-1.0 (© OpenStreetMap contributors)",
-            "counts": counts | {"sources": len(used), "changes": len(changes)},
+            "counts": counts | {"sources": len(used), "changes": len(changes),
+                                "communes_with_village_count": len(villages)},
             "office_counts": {t: len(by_type.get(t, [])) for t in OFFICE_TYPES},
             "repository": "https://github.com/neknaut/vietnam-administrative-database"}
     write(root / "meta.json", meta)
