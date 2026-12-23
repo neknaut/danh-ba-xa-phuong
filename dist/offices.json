@@ -55018,6 +55018,1536 @@
   "address_full": "Thôn Lạc Tân, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22918-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22918",
+  "unit_name": "Mũi Né",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Hồ Quang Cảnh, phường Mũi Né",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0399065761",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường Hồ Quang Cảnh, phường Mũi Né, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22924-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22924",
+  "unit_name": "Phú Thủy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 224 đường Thủ Khoa Huân, phường Phú Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0929102202",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 224 đường Thủ Khoa Huân, phường Phú Thủy, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22933-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22933",
+  "unit_name": "Hàm Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thắng Hòa, phường Hàm Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0949623982",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Thắng Hòa, phường Hàm Thắng, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22945-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22945",
+  "unit_name": "Phan Thiết",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 481 đường Trần Hưng Đạo, phường Phan Thiết",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0908106401",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 481 đường Trần Hưng Đạo, phường Phan Thiết, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22954-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22954",
+  "unit_name": "Tiến Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 58 đường Trần Quý Cáp, phường Tiến Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984269284",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 58 đường Trần Quý Cáp, phường Tiến Thành, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22960-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22960",
+  "unit_name": "Bình Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 2, phường Bình Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0975725816",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Khu phố 2, phường Bình Thuận, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22963-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22963",
+  "unit_name": "Tuyên Quang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 347 đường Trần Quý Cáp, xã Tuyên Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0974605847",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 347 đường Trần Quý Cáp, xã Tuyên Quang, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22969-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22969",
+  "unit_name": "Liên Hương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 17/4, Khu phố 1, xã Liên Hương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0976047860",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường 17/4, Khu phố 1, xã Liên Hương, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22972-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22972",
+  "unit_name": "Phan Rí Cửa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Song Thanh 3, xã Phan Rí Cửa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0916626993",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Khu phố Song Thanh 3, xã Phan Rí Cửa, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22978-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22978",
+  "unit_name": "Tuy Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 1, Phong Phú, xã Tuy Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913873448",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 1, Phong Phú, xã Tuy Phong, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "22981-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "22981",
+  "unit_name": "Vĩnh Hảo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Vĩnh Sơn, xã Vĩnh Hảo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984531759",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Vĩnh Sơn, xã Vĩnh Hảo, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23005-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23005",
+  "unit_name": "Bắc Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Lý Thường Kiệt, thôn Bình Tiến, xã Bắc Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0889709676",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường Lý Thường Kiệt, thôn Bình Tiến, xã Bắc Bình, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23008-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23008",
+  "unit_name": "Phan Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ tự quản số 1, xã Phan Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0327949587",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Phan Lâm cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Tổ tự quản số 1, xã Phan Sơn, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23020-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23020",
+  "unit_name": "Hải Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 02 đường Thống Nhất, thôn Hải Xuân, xã Hải Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0949191030",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 02 đường Thống Nhất, thôn Hải Xuân, xã Hải Ninh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23023-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23023",
+  "unit_name": "Sông Lũy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 2, xã Sông Lũy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0944424302",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 2, xã Sông Lũy, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23032-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23032",
+  "unit_name": "Lương Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "535 Nguyễn Tất Thành, Khu phố Lương Nam, xã Lương Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919860829",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "535 Nguyễn Tất Thành, Khu phố Lương Nam, xã Lương Sơn, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23041-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23041",
+  "unit_name": "Hồng Thái",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thái Hòa, xã Hồng Thái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919960813",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Thái Hòa, xã Hồng Thái, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23053-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23053",
+  "unit_name": "Hòa Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hồng Chính, xã Hòa Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919958322",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Hồng Chính, xã Hòa Thắng, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23059-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23059",
+  "unit_name": "Hàm Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Lâm Hòa, xã Hàm Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989396539",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Khu phố Lâm Hòa, xã Hàm Thuận, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23065-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23065",
+  "unit_name": "La Dạ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đa Tro, xã La Dạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977878740",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Đa Tro, xã La Dạ, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23074-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23074",
+  "unit_name": "Đông Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 2, xã Đông Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0382754126",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 2, xã Đông Giang, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23086-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23086",
+  "unit_name": "Hồng Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 4, xã Hồng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0915172877",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 4, xã Hồng Sơn, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23089-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23089",
+  "unit_name": "Hàm Thuận Bắc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phú Hòa, xã Hàm Thuận Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0968646970",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Phú Hòa, xã Hàm Thuận Bắc, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23095-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23095",
+  "unit_name": "Hàm Liêm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bình Lâm, xã Hàm Liêm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0941075095",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Bình Lâm, xã Hàm Liêm, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23110-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23110",
+  "unit_name": "Hàm Thuận Nam",
+  "office_type": "hcc",
+  "name": "",
+  "address": "30 Trần Phú, xã Hàm Thuận Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913679192",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "30 Trần Phú, xã Hàm Thuận Nam, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23122-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23122",
+  "unit_name": "Hàm Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Dân Cường, xã Hàm Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989426492",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Dân Cường, xã Hàm Thạnh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23128-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23128",
+  "unit_name": "Hàm Kiệm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phú Lộc, xã Hàm Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917353270",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Hàm Cường, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Phú Lộc, xã Hàm Cường, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23134-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23134",
+  "unit_name": "Tân Lập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lập Phước, xã Tân Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0916294689",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Lập Phước, xã Tân Lập, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23143-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23143",
+  "unit_name": "Tân Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hiệp Nhơn, xã Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977761775",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Hiệp Nhơn, xã Tân Thành, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23149-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23149",
+  "unit_name": "Tánh Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 25-12, xã Tánh Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0846400422",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường 25-12, xã Tánh Linh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23152-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23152",
+  "unit_name": "Bắc Ruộng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 38, đường ĐT717, Thôn 1, Bắc Ruộng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918016587",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 38, đường ĐT717, Thôn 1, Bắc Ruộng, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23158-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23158",
+  "unit_name": "Nghị Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 128, ĐTT, thôn 1, xã Nghị Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0944353619",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 128, ĐTT, thôn 1, xã Nghị Đức, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23173-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23173",
+  "unit_name": "Đồng Kho",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 299, đường ĐT 717, thôn 2, xã Đồng Kho",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0962435184",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 299, đường ĐT 717, thôn 2, xã Đồng Kho, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23188-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23188",
+  "unit_name": "Suối Kiết",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Xóm 4, Thôn 4, xã Suối Kiết",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984935300",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Xóm 4, Thôn 4, xã Suối Kiết, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23191-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23191",
+  "unit_name": "Đức Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 546 Cách Mạng Tháng Tám, xã Đức Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913701137",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 546 Cách Mạng Tháng Tám, xã Đức Linh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23194-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23194",
+  "unit_name": "Hoài Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 2, Võ Thị Sáu, Thôn Võ Đắt, xã Hoài Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917739759",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 2, Võ Thị Sáu, Thôn Võ Đắt, xã Hoài Đức, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23200-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23200",
+  "unit_name": "Nam Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Sùng Nhơn 1, xã Nam Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0915405079",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Sùng Nhơn 1, xã Nam Thành, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23227-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23227",
+  "unit_name": "Trà Tân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường ĐT 766, Thôn 1A, xã Trà Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0907237075",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường ĐT 766, Thôn 1A, xã Trà Tân, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23230-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23230",
+  "unit_name": "Tân Minh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "245 Nguyễn Huệ, xã Tân Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0987949459",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "245 Nguyễn Huệ, xã Tân Minh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23231-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23231",
+  "unit_name": "Phước Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "02 Diên Hồng, phường Phước Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989602337",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "02 Diên Hồng, phường Phước Hội, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23235-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23235",
+  "unit_name": "La Gi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "26 Hoàng Diệu, phường La Gi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0915512112",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "26 Hoàng Diệu, phường La Gi, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23236-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23236",
+  "unit_name": "Hàm Tân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 22/4, xã Hàm Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0383193213",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường 22/4, xã Hàm Tân, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23246-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23246",
+  "unit_name": "Tân Hải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "281 Lý Thái Tổ, xã Tân Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0339399799",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "281 Lý Thái Tổ, xã Tân Hải, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23266-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23266",
+  "unit_name": "Sơn Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "649 Quốc lộ 55, xã Sơn Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0933507767",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "649 Quốc lộ 55, xã Sơn Mỹ, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23272-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "23272",
+  "unit_name": "Phú Quý",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 237 đường Hùng Vương, đặc khu Phú Quý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977251086",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 237 đường Hùng Vương, đặc khu Phú Quý, Tỉnh Lâm Đồng"
+ },
+ {
   "office_id": "24-hcc-1",
   "level": "tinh",
   "province_code": "24",
@@ -57058,6 +58588,1973 @@
   "address_full": "Buôn Tua Sria, xã Nam Ka, Tỉnh Đắk Lắk"
  },
  {
+  "office_id": "24611-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24611",
+  "unit_name": "Bắc Gia Nghĩa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Phạm Sư Mạnh, phường Bắc Gia Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0988556575",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường Phạm Sư Mạnh, phường Bắc Gia Nghĩa, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24615-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24615",
+  "unit_name": "Nam Gia Nghĩa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 115 Đường 3/2, phường Nam Gia Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0911779268",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 115 Đường 3/2, phường Nam Gia Nghĩa, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24616-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24616",
+  "unit_name": "Quảng Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quảng Hợp, xã Quảng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0947865986",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Quảng Hợp, xã Quảng Sơn, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24617-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24617",
+  "unit_name": "Đông Gia Nghĩa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bon Bu Sốp, phường Đông Gia Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914472424",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Bon Bu Sốp, phường Đông Gia Nghĩa, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24620-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24620",
+  "unit_name": "Quảng Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 8, xã Quảng Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0976081313",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 8, xã Quảng Hòa, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24631-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24631",
+  "unit_name": "Quảng Khê",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bon Ka La Dơng, xã Quảng Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0975530428",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Bon Ka La Dơng, xã Quảng Khê, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24637-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24637",
+  "unit_name": "Tà Đùng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bon Păng So, xã Tà Đùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978144329",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Bon Păng So, xã Tà Đùng, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24640-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24640",
+  "unit_name": "Cư Jút",
+  "office_type": "hcc",
+  "name": "",
+  "address": "25A Nguyễn Đình Chiểu, xã Cư Jút",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0905093345",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "25A Nguyễn Đình Chiểu, xã Cư Jút, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24646-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24646",
+  "unit_name": "Đắk Wil",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đắk Thanh, xã Đắk Wil",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983400027",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Đắk Thanh, xã Đắk Wil, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24649-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24649",
+  "unit_name": "Nam Dong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 14, xã Nam Dong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978390069",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 14, xã Nam Dong, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24664-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24664",
+  "unit_name": "Đức Lập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố 1, xã Đức Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0916284748",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Tổ dân phố 1, xã Đức Lập, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24670-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24670",
+  "unit_name": "Đắk Mil",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, xã Đắk Mil",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983930505",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 3, xã Đắk Mil, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24678-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24678",
+  "unit_name": "Đắk Sắk",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tây Sơn, xã Đắk Sắk",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0383675525",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Tây Sơn, xã Đắk Sắk, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24682-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24682",
+  "unit_name": "Thuận An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thuận Hạnh, xã Thuận An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0935739749",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Thuận Hạnh, xã Thuận An, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24688-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24688",
+  "unit_name": "Krông Nô",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 12 đường Võ Văn Kiệt, xã Krông Nô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0935787456",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 12 đường Võ Văn Kiệt, xã Krông Nô, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24697-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24697",
+  "unit_name": "Nam Đà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nam Cường, xã Nam Đà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0942254129",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Nam Cường, xã Nam Đà, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24703-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24703",
+  "unit_name": "Nâm Nung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bon Đắk Prí, xã Nâm Nung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0328427427",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Bon Đắk Prí, xã Nâm Nung, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24712-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24712",
+  "unit_name": "Quảng Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phú Xuân, xã Quảng Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0985015000",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Phú Xuân, xã Quảng Phú, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24717-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24717",
+  "unit_name": "Đức An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố 3, xã Đức An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0972721609",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Tổ dân phố 3, xã Đức An, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24718-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24718",
+  "unit_name": "Đắk Song",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bon Bu Jri, xã Đắk Song",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978524726",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Bon Bu Jri, xã Đắk Song, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24722-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24722",
+  "unit_name": "Thuận Hạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản Đầm Gió, xã Thuận Hạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982740475",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Bản Đầm Gió, xã Thuận Hạnh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24730-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24730",
+  "unit_name": "Trường Xuân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bon Jâng Plây 3, xã Trường Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978185175",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Bon Jâng Plây 3, xã Trường Xuân, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24733-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24733",
+  "unit_name": "Kiến Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Nơ Trang Lơng, Tổ dân phố 3, xã Kiến Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0905562121",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường Nơ Trang Lơng, Tổ dân phố 3, xã Kiến Đức, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24736-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24736",
+  "unit_name": "Quảng Trực",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bon Bu Dăr, xã Quảng Trực",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0973383883",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Bon Bu Dăr, xã Quảng Trực, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24739-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24739",
+  "unit_name": "Tuy Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 2, xã Tuy Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982376009",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 2, xã Tuy Đức, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24748-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24748",
+  "unit_name": "Quảng Tân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 10, xã Quảng Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0979281577",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 10, xã Quảng Tân, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24751-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24751",
+  "unit_name": "Nhân Cơ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 9, xã Nhân Cơ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914200078",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 9, xã Nhân Cơ, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24760-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24760",
+  "unit_name": "Quảng Tín",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 4, xã Đắk Sin",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0935820382",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Đắk Sin, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 4, xã Đắk Sin, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24778-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24778",
+  "unit_name": "Lâm Viên - Đà Lạt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "09 Quang Trung, phường Lâm Viên - Đà Lạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0946438989",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "09 Quang Trung, phường Lâm Viên - Đà Lạt, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24781-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24781",
+  "unit_name": "Xuân Hương - Đà Lạt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 31 Đinh Tiên Hoàng, phường Xuân Hương - Đà Lạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại trong văn bản có 12 chữ số; Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 31 Đinh Tiên Hoàng, phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24787-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24787",
+  "unit_name": "Cam Ly - Đà Lạt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "29 Thi Sách, phường Cam Ly - Đà Lạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913720007",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "29 Thi Sách, phường Cam Ly - Đà Lạt, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24805-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24805",
+  "unit_name": "Xuân Trường - Đà Lạt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 8, thôn Đa Lộc, phường Xuân Trường - Đà Lạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982433879",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Tổ 8, thôn Đa Lộc, phường Xuân Trường - Đà Lạt, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24820-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24820",
+  "unit_name": "2 Bảo Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "357 Lý Thái Tổ, phường 2 Bảo Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0848250676",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "357 Lý Thái Tổ, phường 2 Bảo Lộc, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24823-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24823",
+  "unit_name": "1 Bảo Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 02 Hồng Bàng, phường 1 Bảo Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02633732999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 02 Hồng Bàng, phường 1 Bảo Lộc, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24829-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24829",
+  "unit_name": "B'Lao",
+  "office_type": "hcc",
+  "name": "",
+  "address": "289 Trần Phú, phường B'Lao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0965773738",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "289 Trần Phú, phường B'Lao, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24841-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24841",
+  "unit_name": "3 Bảo Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "1385 Trần Phú, phường 3 Bảo Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918810506",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "1385 Trần Phú, phường 3 Bảo Lộc, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24846-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24846",
+  "unit_name": "Lang Biang - Đà Lạt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 36 Biđoup, tổ dân phố Đăng Lèn, phường Lang Biang - Đà Lạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919012912",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 36 Biđoup, tổ dân phố Đăng Lèn, phường Lang Biang - Đà Lạt, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24848-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24848",
+  "unit_name": "Lạc Dương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đa Bla, xã Lạc Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3988268",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở trường THCS-THPT Đa Nhim cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Đa Bla, xã Lạc Dương, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24853-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24853",
+  "unit_name": "Đam Rông 4",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Liêng Trang 2, xã Đam Rông 4",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0911946368",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Đạ Tông cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Liêng Trang 2, xã Đam Rông 4, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24868-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24868",
+  "unit_name": "Nam Ban Lâm Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thăng Long, xã Nam Ban Lâm Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982634343",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND thị trấn Nam Ban cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thăng Long, xã Nam Ban Lâm Hà, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24871-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24871",
+  "unit_name": "Đinh Văn Lâm Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đồng Tâm, xã Đinh Văn Lâm Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3685050",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại bộ phận Tiếp nhận và trả kết quả huyện Lâm Hà cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đồng Tâm, xã Đinh Văn Lâm Hà, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24875-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24875",
+  "unit_name": "Đam Rông 3",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phi Có, xã Đam Rông 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919259128",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Đạ Rsal cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Phi Có, xã Đam Rông 3, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24877-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24877",
+  "unit_name": "Đam Rông 2",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 1, xã Đam Rông 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0395235567",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trung tâm hành chính huyện Đam Rông cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 1, xã Đam Rông 2, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24883-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24883",
+  "unit_name": "Nam Hà Lâm Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quảng Bằng, xã Nam Hà Lâm Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3689024",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Phi Tô cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Quảng Bằng, xã Nam Hà Lâm Hà, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24886-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24886",
+  "unit_name": "Đam Rông 1",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Đam Rông 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0967311226",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Phi Liêng cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Trung Tâm, xã Đam Rông 1, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24895-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24895",
+  "unit_name": "Phú Sơn Lâm Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đa Nung, xã Phú Sơn Lâm Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3857174",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Đạ Đờn cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Đa Nung, xã Phú Sơn Lâm Hà, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24907-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24907",
+  "unit_name": "Phúc Thọ Lâm Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đoàn Kết, xã Phúc Thọ Lâm Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3697859",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Tân Thanh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Đoàn Kết, xã Phúc Thọ Lâm Hà, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24916-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24916",
+  "unit_name": "Tân Hà Lâm Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Liên Trung, xã Tân Hà Lâm Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3854016",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Tân Hà cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Liên Trung, xã Tân Hà Lâm Hà, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24931-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24931",
+  "unit_name": "Đơn Dương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "124, đường 2/4 xã Đơn Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917681179",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND huyện Đơn Dương cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "124, đường 2/4 xã Đơn Dương, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24934-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24934",
+  "unit_name": "D'Ran",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lạc Xuân 2, xã D'ran",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0387263519",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Lạc Xuân cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Lạc Xuân 2, xã D'ran, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24943-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24943",
+  "unit_name": "Ka Đô",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nam Hiệp 2, xã Ka Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0942849349",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Ka Đô cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Nam Hiệp 2, xã Ka Đô, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24955-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24955",
+  "unit_name": "Quảng Lập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pró Kinh tế, xã Quảng Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0915646756",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Quảng Lập cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Pró Kinh tế, xã Quảng Lập, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24958-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24958",
+  "unit_name": "Đức Trọng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 20 Đức Trọng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919066757",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND huyện Đức Trọng cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Quốc lộ 20 Đức Trọng, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24967-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24967",
+  "unit_name": "Hiệp Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 20, Thôn Phi Nôm, xã Hiệp Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0938040999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Hiệp Thạnh cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Quốc lộ 20, Thôn Phi Nôm, xã Hiệp Thạnh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24976-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24976",
+  "unit_name": "Tân Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tân Trung, xã Tân Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0839477776",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Tân Hội cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Tân Trung, xã Tân Hội, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24985-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24985",
+  "unit_name": "Ninh Gia",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 20, thôn Ninh Hòa, xã Ninh Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3504054",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Quốc lộ 20, thôn Ninh Hòa, xã Ninh Gia, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24988-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24988",
+  "unit_name": "Tà Năng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tà Nhiên, xã Tà Năng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0362004664",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Tà Năng cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Tà Nhiên, xã Tà Năng, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "24991-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "24991",
+  "unit_name": "Tà Hine",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tà Hine xã Tà Hine",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0988790037",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Tà Hine cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Tà Hine xã Tà Hine, Tỉnh Lâm Đồng"
+ },
+ {
   "office_id": "25-hcc-1",
   "level": "tinh",
   "province_code": "25",
@@ -57139,6 +60636,720 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Số 376, Đường Nguyễn Tất Thành, Phường Việt Trì, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "25000-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25000",
+  "unit_name": "Di Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "41 Trần Hưng Đạo, xã Di Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0947732382",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND huyện Di Linh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "41 Trần Hưng Đạo, xã Di Linh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25007-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25007",
+  "unit_name": "Đinh Trang Thượng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 6, xã Đinh Trang Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3744882",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Tân Lâm cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 6, xã Đinh Trang Thượng, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25015-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25015",
+  "unit_name": "Gia Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Xã Gia Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0946968753",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Gia Hiệp cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Xã Gia Hiệp, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25018-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25018",
+  "unit_name": "Bảo Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "27 Đồng Lạc 2, xã Bảo Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0909722129",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Đinh Lạc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "27 Đồng Lạc 2, xã Bảo Thuận, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25036-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25036",
+  "unit_name": "Hòa Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 6, xã Hòa Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0909840518",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở của UBND xã Hòa Ninh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 6, xã Hòa Ninh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25042-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25042",
+  "unit_name": "Hòa Bắc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 4, xã Hòa Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919235086",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Hòa Nam cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 4, xã Hòa Bắc, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25051-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25051",
+  "unit_name": "Sơn Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ka Sá, xã Sơn Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0335067477",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Gia Bắc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Ka Sá, xã Sơn Điền, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25054-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25054",
+  "unit_name": "Bảo Lâm 1",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 03 Nguyễn Tất Thành, xã Bảo Lâm 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918776424",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND huyện Bảo Lâm cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 03 Nguyễn Tất Thành, xã Bảo Lâm 1, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25057-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25057",
+  "unit_name": "Bảo Lâm 5",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 1, xã Bảo Lâm 5",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977926364",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Lộc Bảo cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 1, xã Bảo Lâm 5, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25063-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25063",
+  "unit_name": "Bảo Lâm 4",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, xã Bảo Lâm 4",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918840284",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Lộc Phú cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 3, xã Bảo Lâm 4, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25084-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25084",
+  "unit_name": "Bảo Lâm 2",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 1, xã Bảo Lâm 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919237379",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Lộc An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 1, xã Bảo Lâm 2, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25093-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25093",
+  "unit_name": "Bảo Lâm 3",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 8, xã Bảo Lâm 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918249392",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Lộc Nam cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 8, xã Bảo Lâm 3, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25099-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25099",
+  "unit_name": "Đạ Huoai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01, đường Trần Hưng Đạo, tổ dân phố 4, xã Đạ Huoai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917220262",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản viết \"xã Dạ Huoai\"; Văn bản ghi đặt tại trụ sở UBND huyện Đạ Huoai cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 01, đường Trần Hưng Đạo, tổ dân phố 4, xã Đạ Huoai, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25105-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25105",
+  "unit_name": "Đạ Huoai 2",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, xã Đạ Huoai 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0329286286",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Hà Lâm cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 3, xã Đạ Huoai 2, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25114-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25114",
+  "unit_name": "Đạ Huoai 3",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, xã Đạ Huoai 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0843427858",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 3, xã Đạ Huoai 3, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25126-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25126",
+  "unit_name": "Đạ Tẻh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 165, Đường 30-4, tổ dân phố 1B, xã Đạ Tẻh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913111134",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND huyện Đạ Tẻh cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 165, Đường 30-4, tổ dân phố 1B, xã Đạ Tẻh, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25135-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25135",
+  "unit_name": "Đạ Tẻh 3",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 1, xã Đạ Tẻh 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263.3880653",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Mỹ Đức cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 1, xã Đạ Tẻh 3, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25138-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25138",
+  "unit_name": "Đạ Tẻh 2",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, xã Đạ Tẻh 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0934046501",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Quảng Trị cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn 3, xã Đạ Tẻh 2, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25159-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25159",
+  "unit_name": "Cát Tiên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Phạm Văn Đồng, tổ dân phố 13, xã Cát Tiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0965789238",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND huyện Cát Tiên cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường Phạm Văn Đồng, tổ dân phố 13, xã Cát Tiên, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25162-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25162",
+  "unit_name": "Cát Tiên 3",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hòa Thịnh, xã Cát Tiên 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977439597",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Gia Viễn cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Thôn Hòa Thịnh, xã Cát Tiên 3, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "25180-hcc-1",
+  "level": "xa",
+  "province_code": "68",
+  "unit_code": "25180",
+  "unit_name": "Cát Tiên 2",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường DT721, tổ dân phố 5, xã Cát Tiên 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0974330810",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND thị trấn Phước Cát cũ; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Đường DT721, tổ dân phố 5, xã Cát Tiên 2, Tỉnh Lâm Đồng"
  },
  {
   "office_id": "25195-cong_an-1",

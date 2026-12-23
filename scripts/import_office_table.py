@@ -32,6 +32,7 @@ TABLES = [
      {"hum bua": "hua bum"}),
     ("24", "24-bac-ninh.csv", "24-bac-ninh/ca-bac-ninh-2025.csv", "bn-ca-99-2025", {}),
     ("24", "24-bac-ninh.csv", "24-bac-ninh/co-quan-cap-tinh-2025.csv", "bn-tru-so-99-2025", {}),
+    ("68", "68-lam-dong.csv", "68-lam-dong/ttpvhcc-lam-dong-2025.csv", "ld-ttpvhcc-2025", {}),
     ("80", "80-tay-ninh.csv", "80-tay-ninh/ca-tay-ninh-2025.csv", "tn-ca-96-2025", {}),
     ("25", "25-phu-tho.csv", "25-phu-tho/ttpvhcc-phu-tho-2025.csv", "pt-ttpvhcc-148-2025", {}),
     ("14", "14-son-la.csv", "14-son-la/ubnd-hcc-son-la-2025.csv", "sl-tru-so-75-2025", {}),
@@ -95,8 +96,10 @@ def run(code, out_name, raw, source_id, alias, provinces, units):
         top = r["ten_don_vi"].strip().lower() == PROVINCE_ROW
         if not top:
             key = norm_name(PREFIX_RE.sub("", re.sub(r"^công an\s+", "", r["ten_don_vi"].strip(), flags=re.I)))
-            key = key.replace("'", "’")  # danh mục viết dấu nháy cong
-            u = by_name.get(alias.get(key, key))
+            # danh mục có tỉnh viết dấu nháy cong, có tỉnh viết dấu nháy thẳng
+            u = None
+            for k in (key.replace("'", "’"), key.replace("’", "'")):
+                u = u or by_name.get(alias.get(k, k))
             if not u:
                 problems.append(f"{raw} STT {r['stt']}: không khớp '{r['ten_don_vi']}'")
                 continue

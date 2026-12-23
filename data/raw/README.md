@@ -36,3 +36,4 @@ Mỗi thư mục con `<mã tỉnh>-<tên>/` chứa bản chép **giữ nguyên c
 | `96-ca-mau/ttpvhcc-ca-mau-2025.csv` | Danh sách địa chỉ Trung tâm Phục vụ hành chính công cấp tỉnh và 64 xã, phường Cà Mau (UBND tỉnh, 6/2025) | 8 dòng còn ghi xã, huyện, thị trấn cũ nên chưa nạp |
 | `20-lang-son/ttpvhcc-lang-son-2025.csv` | Địa chỉ, số điện thoại Trung tâm Phục vụ hành chính công tỉnh và 65 xã, phường Lạng Sơn (Báo Lạng Sơn đăng 30/6/2025) | 2 dòng còn ghi thị trấn cũ nên chưa nạp |
 | `80-tay-ninh/ttpvhcc-tay-ninh-2025.csv` | Địa chỉ Trung tâm hành chính công tỉnh Tây Ninh (2 trụ sở) và 96 xã, phường (Báo Tây Ninh đăng 30/6/2025) | Gò Dầu còn ghi thị trấn cũ nên chưa nạp |
+| `68-lam-dong/ttpvhcc-lam-dong-2025.csv` | Địa chỉ, số điện thoại Trung tâm Phục vụ hành chính công 124 xã, phường, đặc khu Lâm Đồng (thông báo của UBND tỉnh, Báo Lâm Đồng đăng 4/7/2025) | Không có trung tâm cấp tỉnh trong bài |
