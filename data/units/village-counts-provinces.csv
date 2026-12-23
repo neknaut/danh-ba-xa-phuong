@@ -29,4 +29,6 @@ province_code,province_full_name,count_before,count_after,status,as_of,source_id
 79,Thành phố Hồ Chí Minh,5947,3925,done,2026-07-13,dbnd-hcm-khupho-2026
 80,Tỉnh Tây Ninh,1531,979,done,2026-07-08,tp-tayninh-ap-2026
 82,Tỉnh Đồng Tháp,1703,1293,done,2026-06-25,vov-dongthap-ap-2026
+91,Tỉnh An Giang,1828,1492,done,2026-07-24,snv-angiang-ap-2026
+92,Thành phố Cần Thơ,1896,1230,done,2026-09-29,dt-cantho-ap-2026
 96,Tỉnh Cà Mau,1393,830,plan,2026-06-04,nd-camau-ap-2026
