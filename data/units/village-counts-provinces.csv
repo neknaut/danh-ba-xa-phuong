@@ -1,4 +1,8 @@
 province_code,province_full_name,count_before,count_after,status,as_of,source_id
+19,Tỉnh Thái Nguyên,3145,1416,plan,2026-06-11,tp-thainguyen-thon-2026
+22,Thành phố Quảng Ninh,1452,624,done,2026-07-13,ddk-quangninh-thon-2026
+24,Thành phố Bắc Ninh,2858,1385,done,2026-07-08,tp-bacninh-thon-2026
+37,Tỉnh Ninh Bình,4482,1753,plan,2026-06-29,vnp-ninhbinh-thon-2026
 38,Tỉnh Thanh Hóa,4351,1933,done,2026-06-27,xdcs-thanhhoa-thon-2026
 40,Tỉnh Nghệ An,3797,2026,plan,2026-06-06,nd-nghean-thon-2026
 42,Tỉnh Hà Tĩnh,1901,827,done,2026-12-21,ht-bau-cu-thon-2026
