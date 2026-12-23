@@ -20,7 +20,6 @@ Chỉ nhận địa chỉ theo địa giới sau 1/7/2025 (xem [CONTRIBUTING.md]
 | Hà Tĩnh | Nghị quyết HĐND từng xã về sắp xếp, đặt tên thôn, tổ dân phố | Tên 827 thôn, tổ dân phố | Số lượng đã nạp (`data/units/village-counts.csv`, theo QĐ 1508/QĐ-UBND). Tên chưa có: kho văn bản trên trang xã (`/vi/get-document-json`) chỉ có văn bản của UBND xã, chưa thấy nghị quyết HĐND. Đối chiếu 23/12/2026: trang giới thiệu Kỳ Xuân, Hương Bình, Trường Lưu, Phúc Trạch (12), Vũng Áng (9), Bắc Hồng Lĩnh (10) khớp số sau sắp xếp; Kim Hoa, Mai Phụ, Hương Xuân, Hương Phố, Vũ Quang, Hồng Lộc còn ghi số trước sắp xếp |
 | Cả nước | Nghị quyết HĐND xã về sắp xếp, đặt tên thôn, tổ dân phố (từ 7/2026) | Danh sách thôn, tổ dân phố | Mỗi xã một văn bản, đăng trên trang riêng của xã; chưa có danh mục chung cấp quốc gia |
 | Vĩnh Long | Phương án tổng thể sắp xếp ấp, khóm, khu phố 2026 (UBND tỉnh, Sở Nội vụ) | Tổng ấp, khóm, khu phố trước và sau sắp xếp | Chưa nạp: cổng tỉnh, Báo Vĩnh Long chỉ có số từng phường (Cái Vồn, Nguyệt Hóa, Duyên Hải) và QĐ 5678/QĐ-UBND (264 ấp, khóm vùng dân tộc thiểu số). Số 1.496 chỉ thấy trên trang bất động sản: không dùng (đọc 23/12/2026) |
-| Hưng Yên | Phương án, báo tỉnh | Tổng thôn, tổ dân phố trước sắp xếp | Bài đã nạp chỉ ghi số sau sắp xếp (1.322) và mức giảm; `count_before` để trống, không tự cộng |
 | Thuế (nhiều tỉnh) | Trang "Địa chỉ cơ quan Thuế" trên `<tỉnh>.gdt.gov.vn` | Thuế cơ sở | 171/350 chưa có: trang còn ghi Chi cục Thuế (tổ chức cũ), địa chỉ cũ hoặc để trống. Lạng Sơn để trống cả Thuế tỉnh |
 
 ## Đã xem, không dùng được
