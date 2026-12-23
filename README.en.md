@@ -31,15 +31,23 @@ commune police and tax offices.
 
 ## API for province → commune → office dropdowns
 
-A static JSON API published with the viewer on GitHub Pages: plain `GET`, no key needed.
+A static JSON API published with the viewer on GitHub Pages: plain `GET`, no key, CORS enabled.
+Base: `https://neknaut.github.io/vietnam-administrative-database/api/v1`. Full description in
+[`openapi.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json) (also `openapi.yaml`).
 
-| Path | Returns |
+| Path (after base) | Returns |
 |---|---|
-| [`https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json) | 34 provinces |
-| `https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces/{province_code}.json` | One province: provincial offices and its communes |
-| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes/{commune_code}.json` | One commune: its province and offices, with sources |
-| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes.json` | All 3,321 communes (compact) |
-| `https://neknaut.github.io/vietnam-administrative-database/api/v1/offices/{type}.json` | All offices of one type (`ubnd`, `hcc`, `cong_an`, `thue`, ...) |
+| `/meta.json` | Version, update date, record counts |
+| `/provinces.json`, `/provinces/{code}.json` | 34 provinces; one province |
+| `/provinces/{code}/communes.json`, `/provinces/{code}/offices.json` | Communes of a province; provincial offices |
+| `/communes.json`, `/communes/{code}.json`, `/communes/{code}/offices.json` | All communes; one commune; its offices |
+| `/communes/{code}/villages.json`, `/provinces/{code}/villages.json`, `/villages.json`, `/village-types.json` | Villages and residential groups (thôn, tổ dân phố, ấp, khóm, bản...): type, name, the old units they were formed from, source. Also embedded as `villages.items` in `/communes/{code}.json` |
+| `/offices.json`, `/offices/{id}.json` | All offices; one office |
+| `/office-types.json`, `/office-types/{type}/offices.json` | Office types; all offices of one type |
+| `/sources.json`, `/changes.json`, `/search-index.json` | Sources; boundary changes since 2025-07-01; client-side search index |
+| `/export/...`, `/geo/...` | Bulk downloads (JSON, CSV); boundaries (OpenStreetMap, ODbL) |
+
+Static files take no query parameters; filter on the client.
 
 Build locally: `python scripts/build.py && python scripts/build_api.py` (writes `dist/api/v1`).
 

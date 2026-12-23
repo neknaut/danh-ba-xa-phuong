@@ -12,6 +12,9 @@ BASE_UNITS_CSV = BASE_DIR / "communes-2025-07-01.csv"
 CHANGES_CSV = UNITS_DIR / "changes.csv"
 ISLANDS_CSV = UNITS_DIR / "islands.csv"
 POSTAL_CSV = UNITS_DIR / "postal-codes.csv"
+VILLAGE_COUNTS_CSV = UNITS_DIR / "village-counts.csv"  # số thôn, tổ dân phố từng xã
+VILLAGE_PROVINCE_CSV = UNITS_DIR / "village-counts-provinces.csv"  # tổng theo tỉnh
+VILLAGES_CSV = UNITS_DIR / "villages.csv"  # tên từng thôn, tổ dân phố
 PROVINCES_CSV = UNITS_DIR / "provinces.csv"   # hiện hành = base + changes (sinh bởi apply_changes.py)
 UNITS_CSV = UNITS_DIR / "communes.csv"
 SOURCES_CSV = DATA / "sources.csv"
@@ -26,6 +29,18 @@ UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "provinc
                "name_en", "full_name_en", "is_island", "island_source_id", "postal_code", "postal_source_id",
                "source_id", "updated_by"]
 ISLAND_FIELDS = ["unit_code", "unit_full_name", "province_code", "source_id"]
+VILLAGE_COUNT_FIELDS = ["unit_code", "unit_full_name", "province_code", "count_before", "count_after", "source_id"]
+VILLAGE_PROVINCE_FIELDS = ["province_code", "province_full_name", "count_before", "count_after", "status",
+                           "as_of", "source_id"]
+VILLAGE_FIELDS = ["unit_code", "unit_full_name", "province_code", "village_type", "village_name",
+                  "formed_from", "source_id"]
+# Loại thôn, tổ dân phố theo tên gọi ghi trong văn bản của địa phương
+VILLAGE_TYPES = {"thon": "Thôn", "to_dan_pho": "Tổ dân phố", "ap": "Ấp", "khom": "Khóm", "ban": "Bản",
+                 "buon": "Buôn", "lang": "Làng", "khu_pho": "Khu phố", "khu": "Khu", "xom": "Xóm",
+                 "plei": "Plei", "soc": "Sóc", "khu_dan_cu": "Khu dân cư", "to": "Tổ",
+                 "khu_vuc": "Khu vực", "khoi": "Khối", "tieu_khu": "Tiểu khu", "bon": "Bon", "pho": "Phố",
+                 "bon_jrai": "Bôn", "ploi": "Plơi"}
+VILLAGE_STATUS = {"done": "Đã hoàn thành sắp xếp", "plan": "Theo phương án được duyệt, chưa có tin hoàn thành"}
 POSTAL_FIELDS = ["unit_code", "unit_full_name", "province_code", "postal_code", "source_id"]
 CHANGE_FIELDS = ["change_id", "effective_date", "level", "code", "field", "old_value", "new_value",
                  "source_id", "notes"]
@@ -78,9 +93,11 @@ SOURCE_KINDS = {
     "official_document": "Văn bản của cơ quan nhà nước (quyết định, thông báo...)",
     "government_page": "Trang web cơ quan nhà nước (.gov.vn)",
     "news_reprint": "Báo chí đăng lại văn bản, có ghi số hiệu văn bản gốc",
+    "news": "Tin báo chí (báo có giấy phép) ghi số liệu, địa chỉ; dùng khi chưa có văn bản hay trang nhà nước",
     "field_check": "Người đóng góp xác nhận trực tiếp (gọi điện, đến tận nơi)",
     "map": "Định vị trên bản đồ (ghi rõ bản đồ ở notes)",
     "official_social": "Trang mạng xã hội chính thức của cơ quan",
+    "compiled_list": "Bảng tổng hợp do người đóng góp gửi; dùng tạm, chưa đối chiếu văn bản nhà nước",
 }
 
 

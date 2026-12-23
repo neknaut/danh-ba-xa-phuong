@@ -193,6 +193,18 @@ class Pipeline(unittest.TestCase):
         self.expect_error([self.office(office_id="99-tram_y_te-1", level="tinh", unit_code="", unit_name="",
                                        office_type="tram_y_te")], "không dùng cho cấp")
 
+    def test_village_names_checked_against_count(self):
+        v = {"unit_code": "99001", "unit_full_name": "Phường Mẫu Một", "province_code": "99",
+             "village_type": "to_dan_pho", "village_name": "1", "formed_from": "", "source_id": "fake-src"}
+        write(self.tmp / "data/units/village-counts.csv", [{
+            "unit_code": "99001", "unit_full_name": "Phường Mẫu Một", "province_code": "99", "count_before": "3",
+            "count_after": "2", "source_id": "fake-src"}], self.c.VILLAGE_COUNT_FIELDS)
+        write(self.tmp / "data/units/villages.csv", [v], self.c.VILLAGE_FIELDS)
+        self.expect_error([self.office()], "village-counts.csv ghi 2")
+        write(self.tmp / "data/units/villages.csv", [v, v | {"village_name": "2", "village_type": "xx"}],
+              self.c.VILLAGE_FIELDS)
+        self.expect_error([self.office()], "village_type")
+
     def test_rejects_bad_links_and_unknown_source(self):
         self.expect_error([self.office(facebook="https://example.com/x")], "facebook")
         self.expect_error([self.office(source_id="khong-co")], "chưa khai báo")
@@ -200,3 +212,11 @@ class Pipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SchemaInSync(unittest.TestCase):
+    def test_office_type_enum_matches_common(self):
+        """schema/office.schema.json viết tay: danh sách office_type phải theo OFFICE_TYPES."""
+        import common
+        s = json.loads((REPO / "schema" / "office.schema.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(s["properties"]["office_type"]["enum"]), set(common.OFFICE_TYPES))

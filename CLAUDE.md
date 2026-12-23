@@ -22,9 +22,22 @@ Mọi dữ liệu nạp vào `data/` phải theo địa giới hành chính 2 c�
   dòng bị bỏ, không âm thầm sửa địa chỉ cũ thành địa chỉ mới.
 - Không tự suy ra địa chỉ mới từ địa chỉ cũ. Nguồn không ghi theo địa giới mới thì để trống.
 
+## Tìm nguồn
+
+- Được dùng Google, Bing hay công cụ tìm kiếm khác (kể cả `site:gov.vn`) để **tìm** nguồn. Dữ liệu
+  chép từ chính trang tìm được; `url` trong `data/sources.csv` trỏ tới trang đó, không trỏ tới trang
+  kết quả tìm kiếm. Không chép đoạn trích của công cụ tìm kiếm, Google Maps hay bản đồ.
+- Thứ tự ưu tiên: văn bản nhà nước > trang `.gov.vn` > báo đăng lại văn bản (`news_reprint`) >
+  tin báo chí (`news`). Tin báo chỉ dùng khi chưa có nguồn nhà nước, và phải là báo có giấy phép
+  (báo của Đảng, Nhà nước, đoàn thể, báo tỉnh...). Trang tổng hợp, blog, trang công ty không dùng.
+- **Luôn lấy bản mới nhất.** So sánh nhiều nguồn khi có thể. Nguồn lệch nhau thì giữ nguồn ưu tiên
+  cao hơn; cùng mức thì giữ nguồn mới hơn; ghi nguồn còn lại và chỗ lệch vào `notes` hoặc
+  `docs/nguon-da-biet.md`. Trang giới thiệu của xã có thể còn số liệu trước sắp xếp: so ngày đăng.
+- Không tìm được nguồn đạt thì ghi vào `docs/nguon-da-biet.md`, không nạp.
+
 ## Nguyên tắc chung
 
-Theo [CONTRIBUTING.md](CONTRIBUTING.md): chỉ chép, không đoán; chỉ nguồn nhà nước; mỗi dòng có
+Theo [CONTRIBUTING.md](CONTRIBUTING.md): chỉ chép, không đoán; ưu tiên nguồn nhà nước (xem mục Tìm nguồn); mỗi dòng có
 `source_id` khai báo trong `data/sources.csv`; không ghi thông tin cá nhân của cán bộ.
 Trước khi commit, chạy `python scripts/validate.py`, `python -m unittest discover -s tests` và
 `python scripts/build.py`.
