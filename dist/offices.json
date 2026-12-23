@@ -55232,6 +55232,45 @@
   "address_full": "01 Nam Cao, phường Phố Hiến, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "38-cong_an-1",
+  "level": "tinh",
+  "province_code": "38",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Thanh Hóa",
+  "address": "15A Hạc Thành, phường Hạc Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373 852697",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "th-ca-tru-so-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "th-ca-tru-so-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-tru-so-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "15A Hạc Thành, phường Hạc Thành, Tỉnh Thanh Hóa"
+ },
+ {
   "office_id": "38-thue-1",
   "level": "tinh",
   "province_code": "38",
