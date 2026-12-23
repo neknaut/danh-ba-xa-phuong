@@ -2,7 +2,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10507-hcc-1,xa,31,10507,Thành Đông,hcc,,"Số 48 Tự Đông, phường Thành Đông",,,02203.849.550,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10507-ubnd-1,xa,31,10507,Thành Đông,ubnd,,"48 Tự Đông, Phường Thành Đông",,,,phuongthanhdong@haiphong.gov.vn,https://thanhdong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10525-hcc-1,xa,31,10525,Hải Dương,hcc,,"Số 139 đường Bạch Đằng, phường Hải Dương",,,0906.104.228,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10525-ubnd-1,xa,31,10525,Hải Dương,ubnd,,Phường Hải Dương,,,,,https://haiduong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10532-hcc-1,xa,31,10532,Lê Thanh Nghị,hcc,,"Số 312 đường Ngô Quyền, phường Lê Thanh Nghị",,,02203.848.472,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10532-ubnd-1,xa,31,10532,Lê Thanh Nghị,ubnd,,"312 Ngô Quyền, Phường Lê Thanh Nghị",,,,,https://lethanhnghi.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10537-hcc-1,xa,31,10537,Tân Hưng,hcc,,"Số 01 Bá Liễu, phường Tân Hưng",,,0976.933.888,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
@@ -13,9 +12,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10546-ubnd-1,xa,31,10546,Chí Linh,ubnd,,"số 228 Lê Thánh Tông, phường Chí Linh",,,,phuongchilinh@haiphong.gov.vn,https://chilinh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10549-hcc-1,xa,31,10549,Chu Văn An,hcc,,"Số 168, Nguyễn Trãi 2, phường Chu Văn An",,,0989.847.884,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10552-hcc-1,xa,31,10552,Nguyễn Trãi,hcc,,Khu 3 phường Nguyễn Trãi,,,0976.799.184,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10552-ubnd-1,xa,31,10552,Nguyễn Trãi,ubnd,,Phường Nguyễn Trãi,,,,,https://nguyentrai.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10570-hcc-1,xa,31,10570,Trần Hưng Đạo,hcc,,"Số 68, đường Trần Nguyên Đán, Khu dân cư Bích Động Tân Tiến, phường Trần Hưng Đạo",,,0368.221.666,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đơn vị này 2 lần (dòng 22 và 60) cùng địa chỉ
-10570-ubnd-1,xa,31,10570,Trần Hưng Đạo,ubnd,,Phường Trần Hưng Đạo,,,,,https://tranhungdao.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10573-hcc-1,xa,31,10573,Trần Nhân Tông,hcc,,"Số 14, Phố Đại Tân, phường Trần Nhân Tông",,,0328.112.389,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10573-ubnd-1,xa,31,10573,Trần Nhân Tông,ubnd,,"Số 14 Phố Đại Tân, phường Trần Nhân Tông",,,,,https://trannhantong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10603-hcc-1,xa,31,10603,Lê Đại Hành,hcc,,"Km79+700 QL37, Khu dân cư Tư Giang, phường Lê Đại Hành",,,0918.763.689,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
@@ -23,51 +20,31 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10606-hcc-1,xa,31,10606,Nam Sách,hcc,,"Số 232A Trần Phú, xã Nam Sách",,,0974.400.118,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10606-ubnd-1,xa,31,10606,Nam Sách,ubnd,,"Số 232A - Trần Phú, Xã Nam Sách",,,,,https://namsach.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10615-hcc-1,xa,31,10615,Hợp Tiến,hcc,,"Thôn Đầu Bến, xã Hợp Tiến",,,0933.916.636,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10615-ubnd-1,xa,31,10615,Hợp Tiến,ubnd,,Xã Hợp Tiến,,,,,https://hoptien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10633-hcc-1,xa,31,10633,Trần Phú,hcc,,"Thôn Mạn Đê, xã An Phú",,,0912.912.918,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ ở xã An Phú
-10633-ubnd-1,xa,31,10633,Trần Phú,ubnd,,Xã Trần Phú,,,,,https://tranphu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10642-hcc-1,xa,31,10642,Thái Tân,hcc,,"Thôn giữa, xã Thái Tân",,,0919.399.186,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 10642-ubnd-1,xa,31,10642,Thái Tân,ubnd,,"Thôn Giữa, Xã Thái Tân",,,,,https://thaitan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10645-hcc-1,xa,31,10645,An Phú,hcc,,"Thôn Cẩm Lý, xã An Phú",,,0979.812.018,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10645-ubnd-1,xa,31,10645,An Phú,ubnd,,Xã An Phú,,,,,https://anphu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10660-hcc-1,xa,31,10660,Ái Quốc,hcc,,"Đường Pháp Loa, Khu Ninh Quan, phường Ái Quốc",,,0913.913.126,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10660-ubnd-1,xa,31,10660,Ái Quốc,ubnd,,"Phố Pháp Loa, Tổ dân phố Hiệp Hòa, phường Ái Quốc",,,,phuongaiquoc@haiphong.gov.vn,https://aiquoc.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10675-hcc-1,xa,31,10675,Kinh Môn,hcc,,"Số 285 đường Trần Hưng Đạo, phường Kinh Môn",,,090.4289.324,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10675-ubnd-1,xa,31,10675,Kinh Môn,ubnd,,Phường Kinh Môn,,,,,https://kinhmon.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10678-hcc-1,xa,31,10678,Bắc An Phụ,hcc,,"Khu dân cư Đại Uyên, phường Bắc An Phụ",,,0989.601.255,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10678-ubnd-1,xa,31,10678,Bắc An Phụ,ubnd,,Phường Bắc An Phụ,,,,,https://bacanphu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10705-hcc-1,xa,31,10705,Nam An Phụ,hcc,,"Thôn Xạ Sơn, xã Nam An Phụ",,,0984.049.414,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi đơn vị này 2 lần: dòng 113 (lấy ở đây) và dòng 86 ghi địa chỉ Số 168, Nguyễn Trãi 2, phường Chu Văn An; Văn bản ghi thêm 1 số điện thoại khác"
-10705-ubnd-1,xa,31,10705,Nam An Phụ,ubnd,,Xã Nam An Phụ,,,,,https://namanphu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10714-hcc-1,xa,31,10714,Nhị Chiểu,hcc,,"Số 3, đường Nguyễn Mạnh Hùng, phường Nhị Chiểu",,,0989.914.776,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi đơn vị này 2 lần: dòng 75 (lấy ở đây) và dòng 59 ghi Số 3, Đường Vũ Mạnh Hùng, số 22203.822.888"
-10714-ubnd-1,xa,31,10714,Nhị Chiểu,ubnd,,Phường Nhị Chiểu,,,,tranhongtuc76@haiphong.gov.vn,https://nhichieu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10726-hcc-1,xa,31,10726,Phạm Sư Mạnh,hcc,,"Số 684 Đường Trần Hưng Đạo, phường Phạm Sư Mạnh",,,02203.822.678,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10726-ubnd-1,xa,31,10726,Phạm Sư Mạnh,ubnd,,Phường Phạm Sư Mạnh,,,,,https://phamsumanh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10729-hcc-1,xa,31,10729,Trần Liễu,hcc,,"Thôn La Xá, phường Trần Liễu",,,0945.023.766,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10729-ubnd-1,xa,31,10729,Trần Liễu,ubnd,,Phường Trần Liễu,,,,,https://tranlieu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10744-hcc-1,xa,31,10744,Nguyễn Đại Năng,hcc,,"Số 1 Phố Nguyễn Du, phường Nguyễn Đại Năng",,,0962.623.345,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10744-ubnd-1,xa,31,10744,Nguyễn Đại Năng,ubnd,,Phường Nguyễn Đại Năng,,,,,https://nguyendainang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10750-hcc-1,xa,31,10750,Phú Thái,hcc,,"Số 66, đường Trần Hưng Đạo, xã Phú Thái",,,02203.724.111,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10750-ubnd-1,xa,31,10750,Phú Thái,ubnd,,Xã Phú Thái,,,,,https://phuthai.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10756-hcc-1,xa,31,10756,Lai Khê,hcc,,"Thôn Thanh Liên, xã Lai Khê",,,0867.031.275,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10756-ubnd-1,xa,31,10756,Lai Khê,ubnd,,"Thôn Lai Khê, Xã Lai Khê",,,,xalaikhe@haiphong.gov.vn,https://laikhe.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
-10792-hcc-1,xa,31,10792,An Thành,hcc,,xã An Thành,,,0965.791.020,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-10792-ubnd-1,xa,31,10792,An Thành,ubnd,,Xã An Thành,,,,,https://anthanh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10804-hcc-1,xa,31,10804,Kim Thành,hcc,,"Thôn Đồng Xá Bắc, xã Kim Thành",,,0966.799.232,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10804-ubnd-1,xa,31,10804,Kim Thành,ubnd,,Xã Kim Thành,,,,,https://kimthanh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10813-hcc-1,xa,31,10813,Thanh Hà,hcc,,"Khu 7, xã Thanh Hà",,,0915.368.995,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10813-ubnd-1,xa,31,10813,Thanh Hà,ubnd,,Xã Thanh Hà,,,02203815177,xathanhha@haiphong.gov.vn,https://thanhha.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10816-hcc-1,xa,31,10816,Hà Bắc,hcc,,"Thôn Nam, xã Hà Bắc",,,0979.415.798,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10816-ubnd-1,xa,31,10816,Hà Bắc,ubnd,,Xã Hà Bắc,,,,,https://habac.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10837-hcc-1,xa,31,10837,Nam Đồng,hcc,,"Khu Cập Nhất 1, phường Nam Đồng",,,0983.603.962,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 10837-ubnd-1,xa,31,10837,Nam Đồng,ubnd,,"Đường 390, Phường Nam Đồng",,,,phuongnamdong@haiphong.gov.vn,https://namdong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10843-hcc-1,xa,31,10843,Hà Nam,hcc,,"Thôn Mạc Thủ 1, xã Hà Nam",,,0366.251.551,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10843-ubnd-1,xa,31,10843,Hà Nam,ubnd,,Xã Hà Nam,,,,xahanam@haiphong.gov.vn,https://hanam.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10846-hcc-1,xa,31,10846,Hà Tây,hcc,,"Thôn An Liệt 2, xã Hà Tây",,,0355.034.140,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10846-ubnd-1,xa,31,10846,Hà Tây,ubnd,,Xã Hà Tây,,,,nguyenquangngoc85@haiphong.gov.vn,https://hatay.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10882-hcc-1,xa,31,10882,Hà Đông,hcc,,"Thôn Vĩnh Ninh, Xã Hà Đông",,,0972.396.943,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-10882-ubnd-1,xa,31,10882,Hà Đông,ubnd,,Xã Hà Đông,,,,levandat69.@haiphong.gov.vn,https://hadong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10888-hcc-1,xa,31,10888,Cẩm Giang,hcc,,"Khu La B, xã Cẩm Giang",,,0969.742.458,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10888-ubnd-1,xa,31,10888,Cẩm Giang,ubnd,,Xã Cẩm Giang,,,02203600005,xacamgiang@haiphong.gov.vn,https://camgiang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10891-hcc-1,xa,31,10891,Tứ Minh,hcc,,"Khu Thống Nhất, phường Tứ Minh",,,0971.392.168,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10903-hcc-1,xa,31,10903,Cẩm Giàng,hcc,,"Thôn Thu Lãng, xã Cẩm Giàng",,,0378.275.523,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10909-hcc-1,xa,31,10909,Tuệ Tĩnh,hcc,,"Thôn Nghĩa Phú, xã Tuệ Tĩnh",,,0985.770.833,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
@@ -78,56 +55,36 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10966-hcc-1,xa,31,10966,Bình Giang,hcc,,"Thôn Tân Hưng, xã Bình Giang",,,0368.801.351,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10966-ubnd-1,xa,31,10966,Bình Giang,ubnd,,"Thôn Tân Hưng, Xã Bình Giang",,,,,https://binhgiang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10972-hcc-1,xa,31,10972,Đường An,hcc,,"Thôn Mộ Trạch, xã Đường An",,,0973.540.769,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10972-ubnd-1,xa,31,10972,Đường An,ubnd,,xã Đường An,,,,,https://duongan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10993-hcc-1,xa,31,10993,Thượng Hồng,hcc,,"Thôn Cao Xá, xã Thượng Hồng",,,0388.212.984,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10993-ubnd-1,xa,31,10993,Thượng Hồng,ubnd,,Xã Thượng Hồng,,,,xathuonghong@haiphong.gov.vn,https://thuonghong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 10999-hcc-1,xa,31,10999,Gia Lộc,hcc,,"Số 348 Nguyễn Chế Nghĩa, xã Gia Lộc",,,0982.943.348,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10999-ubnd-1,xa,31,10999,Gia Lộc,ubnd,,Xã Gia Lộc,,,,ubndxagialoc@haiphong.gov.vn,https://gialoc.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11002-hcc-1,xa,31,11002,Thạch Khôi,hcc,,"Số 256, phố Thạch Khôi, phường Thạch Khôi",,,0982.008.655,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11002-ubnd-1,xa,31,11002,Thạch Khôi,ubnd,,Phường Thạch Khôi,,,,phuongthachkhoi@haiphong.gov.vn,https://thachkhoi.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11020-hcc-1,xa,31,11020,Yết Kiêu,hcc,,"Thôn Thượng Bì 2, xã Yết Kiêu",,,0984.003.826,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11020-ubnd-1,xa,31,11020,Yết Kiêu,ubnd,,"Thôn Thượng Bì 2, Xã Yết Kiêu",,,,,https://yetkieu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11050-hcc-1,xa,31,11050,Gia Phúc,hcc,,"Thôn Cát Hậu, xã Gia Phúc",,,0988.315.155,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11050-ubnd-1,xa,31,11050,Gia Phúc,ubnd,,Xã Gia Phúc,,,,,https://giaphuc.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11065-hcc-1,xa,31,11065,Trường Tân,hcc,,"Thôn Đông Trại, xã Trường Tân",,,0938.540.999,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11065-ubnd-1,xa,31,11065,Trường Tân,ubnd,,Xã Trường Tân,,,,,https://truongtan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11074-hcc-1,xa,31,11074,Tứ Kỳ,hcc,,"Đường Tây Nguyên, xã Tứ Kỳ",,,0220.3747.220,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11074-ubnd-1,xa,31,11074,Tứ Kỳ,ubnd,,"Số 2, đường Tây Nguyên, Xã Tứ Kỳ",,,02203 747224,xatuky@haiphong.gov.vn,https://tuky.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11086-hcc-1,xa,31,11086,Đại Sơn,hcc,,"Thôn Ô Mễ, xã Đại Sơn",,,02203.748.656,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11086-ubnd-1,xa,31,11086,Đại Sơn,ubnd,,Xã Đại Sơn,,,,xadaison@haiphong.gov.vn,https://daison.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11113-hcc-1,xa,31,11113,Tân Kỳ,hcc,,"Thôn Ngọc Lâm, xã Tân Kỳ",,,0376.402.638,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11113-ubnd-1,xa,31,11113,Tân Kỳ,ubnd,,Xã Tân Kỳ,,,,,https://tanky.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11131-hcc-1,xa,31,11131,Chí Minh,hcc,,"Thôn Mỹ Ân, xã Chí Minh",,,0987.542.228,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11131-ubnd-1,xa,31,11131,Chí Minh,ubnd,,Xã Chí Minh,,,,xachiminh@haiphong.gov.vn,https://chiminh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11140-hcc-1,xa,31,11140,Lạc Phượng,hcc,,"Thôn Hàm Hy, xã Lạc Phượng",,,02203.749.128,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11140-ubnd-1,xa,31,11140,Lạc Phượng,ubnd,,Xã Lạc Phượng,,,,,https://lacphuong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-11146-hcc-1,xa,31,11146,Nguyên Giáp,hcc,,Xã Nguyên Giáp,,,0912.417.727,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-11164-ubnd-1,xa,31,11164,Vĩnh Lại,ubnd,,Xã Vĩnh Lại,,,,,https://vinhlai.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11167-hcc-1,xa,31,11167,Tân An,hcc,,"Thôn Đồng Lạc, xã Tân An",,,0978.358.573,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11167-ubnd-1,xa,31,11167,Tân An,ubnd,,Xã Tân An,,,,,https://tanan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-11203-ubnd-1,xa,31,11203,Ninh Giang,ubnd,,Xã Ninh Giang,,,,,https://ninhgiang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11218-hcc-1,xa,31,11218,Hồng Châu,hcc,,"Thôn Tuy Lai, xã Hồng Châu",,,0907.280.888,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11218-ubnd-1,xa,31,11218,Hồng Châu,ubnd,,Xã Hồng Châu,,,,xahongchau@haiphong.gov.vn,https://hongchau.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11224-hcc-1,xa,31,11224,Khúc Thừa Dụ,hcc,,"Thôn Động Trạch, xã Khúc Thừa Dụ",,,0387.662.999,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11224-ubnd-1,xa,31,11224,Khúc Thừa Dụ,ubnd,,"Thôn Động Trạch, xã Khúc Thừa Dụ",,,,,https://khucthuadu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11239-hcc-1,xa,31,11239,Thanh Miện,hcc,,"134 đường Nguyễn Lương Bằng, xã Thanh Miện",,,0986.892.705,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11239-ubnd-1,xa,31,11239,Thanh Miện,ubnd,,"Số 134, đường Nguyễn Lương Bằng, xã Thanh Miện",,,,xathanhmien@haiphong.gov.vn,https://thanhmien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11242-hcc-1,xa,31,11242,Nguyễn Lương Bằng,hcc,,"Đường 392, Thôn Đoàn Phú, xã Nguyễn Lương Bằng",,,0375.555.873,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11242-ubnd-1,xa,31,11242,Nguyễn Lương Bằng,ubnd,,Xã Nguyễn Lương Bằng,,,,,https://nguyenluongbang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11254-hcc-1,xa,31,11254,Bắc Thanh Miện,hcc,,"Thôn An Lâu, xã Bắc Thanh Miện",,,0912.792.192,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11254-ubnd-1,xa,31,11254,Bắc Thanh Miện,ubnd,,Xã Bắc Thanh Miện,,,,,https://bacthanhmien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11257-hcc-1,xa,31,11257,Hải Hưng,hcc,,"Khu dân cư mới, xã Hải Hưng",,,0928.585.595,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11257-ubnd-1,xa,31,11257,Hải Hưng,ubnd,,"Khu dân cư mới, xã Hải Hưng",,,02203.515.565,,https://haihung.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11284-hcc-1,xa,31,11284,Nam Thanh Miện,hcc,,"Thôn Triều Dương, xã Nam Thanh Miện",,,02202.739.447,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11284-ubnd-1,xa,31,11284,Nam Thanh Miện,ubnd,,Xã Nam Thanh Miện,,,,dovantao80@haiphong.gov.vn,https://namthanhmien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11311-hcc-1,xa,31,11311,Hồng Bàng,hcc,,"Số 6 đường Hồng Bàng, phường Hồng Bàng",,,0902.297.929,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi cùng số điện thoại với xã Việt Khê
-11311-ubnd-1,xa,31,11311,Hồng Bàng,ubnd,,Phường Hồng Bàng,,,02253885998,phuonghongbang@haiphong.gov.vn,https://hongbang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11329-hcc-1,xa,31,11329,Ngô Quyền,hcc,,"Số 46 đường Lê Lai, phường Gia Viên",,,0822.066.888,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ ở phường Gia Viên
 11329-ubnd-1,xa,31,11329,Ngô Quyền,ubnd,,"46 Lê Lai, Phường Ngô Quyền",,,02253.666.122,phuongngoquyen@haiphong.gov.vn,https://ngoquyen.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11359-hcc-1,xa,31,11359,Gia Viên,hcc,,"Số 201 đường Lạch Tray, phường Gia Viên",,,0936.978.977,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11359-ubnd-1,xa,31,11359,Gia Viên,ubnd,,"1/126 An Đà, phường Gia Viên",,,02253.969.866,phuonggiavien@haiphong.gov.vn,https://giavien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11383-hcc-1,xa,31,11383,Lê Chân,hcc,,"Số 10A Hồ Sen, phường Lê Chân",,,0936.611.955,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11383-ubnd-1,xa,31,11383,Lê Chân,ubnd,,Phường Lê Chân,,,0225.3898.888,ublechan@haiphong.gov.vn,https://lechan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11407-hcc-1,xa,31,11407,An Biên,hcc,,"Số 387 đường Thiên Lôi, phường An Biên",,,0904.389.005,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11407-ubnd-1,xa,31,11407,An Biên,ubnd,,"387 Thiên Lôi, Phường An Biên",,,,ubndpanbien@haiphong.gov.vn,https://anbien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11411-hcc-1,xa,31,11411,Đông Hải,hcc,,"Số 433 đường Đông Hải, phường Đông Hải",,,0826.888.993,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
@@ -140,21 +97,14 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11455-hcc-1,xa,31,11455,Đồ Sơn,hcc,,"Số 242A, đường Lý Thánh Tông, phường Đồ Sơn",,,0936.692.999,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11455-ubnd-1,xa,31,11455,Đồ Sơn,ubnd,,"Số 195 Lý Thánh Tông, Phường Đồ Sơn",,,0225.3386554,,https://doson.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11473-hcc-1,xa,31,11473,Bạch Đằng,hcc,,"Số 21, 23 đường Trần Quốc Bảo, Tổ dân phố Hoàng Tôn, phường Bạch Đằng",,,0772.210975,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11473-ubnd-1,xa,31,11473,Bạch Đằng,ubnd,,Phường Bạch Đằng,,,,,https://bachdang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11488-hcc-1,xa,31,11488,Lưu Kiếm,hcc,,"Tổ dân phố Trung, phường Lưu Kiếm",,,0904.025.442,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11488-ubnd-1,xa,31,11488,Lưu Kiếm,ubnd,,Phường Lưu Kiếm,,,,,https://luukiem.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11503-hcc-1,xa,31,11503,Việt Khê,hcc,,"Thôn 2, Phù Lưu, xã Việt Khê",,,0902.297.929,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11503-ubnd-1,xa,31,11503,Việt Khê,ubnd,,"thôn Phù Lưu, Xã Việt Khê",,,,ubndxavietkhe@haiphong.gov.vn,https://vietkhe.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11506-hcc-1,xa,31,11506,Lê Ích Mộc,hcc,,"Tổ dân phố 2, phường Quảng Thanh",,,0979.666.893,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Quảng Thanh, không có trong danh mục xã hiện hành"
-11506-ubnd-1,xa,31,11506,Lê Ích Mộc,ubnd,,Phường Lê Ích Mộc,,,,,https://leichmoc.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11533-hcc-1,xa,31,11533,Hòa Bình,hcc,,"Tổ dân phố Hòa Tiến, phường Hòa Bình",,,0943.391.555,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11533-ubnd-1,xa,31,11533,Hòa Bình,ubnd,,Phường Hòa Bình,,,,,https://hoabinh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11542-hcc-1,xa,31,11542,Nam Triệu,hcc,,"Tổ dân phố Trung, phường Nam Triệu",,,0912.122.168,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11542-ubnd-1,xa,31,11542,Nam Triệu,ubnd,,Phường Nam Triệu,,,,,https://namtrieu.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11557-hcc-1,xa,31,11557,Thiên Hương,hcc,,"Tổ dân phố 5, phường Thiên Hương",,,0932.354.886,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11557-ubnd-1,xa,31,11557,Thiên Hương,ubnd,,Phường Thiên Hương,,,,,https://thienhuong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11560-hcc-1,xa,31,11560,Thủy Nguyên,hcc,,"Số 5 đường Đà Nẵng, phường Thủy Nguyên",,,0902.091768,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11560-ubnd-1,xa,31,11560,Thủy Nguyên,ubnd,,Phường Thủy Nguyên,,,02253874420,ubphuongthuynguyen@haiphong.gov.vn,https://thuynguyen.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11581-hcc-1,xa,31,11581,An Dương,hcc,,"Số 12 đường 351, phường An Dương",,,0912.162.158,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11581-ubnd-1,xa,31,11581,An Dương,ubnd,,"Số 15, Đường 351, Phường An Dương",,,,,https://anduong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11593-hcc-1,xa,31,11593,An Phong,hcc,,"số 388, đường An Phong, phường An Phong",,,0968.686.228,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
@@ -163,54 +113,34 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11617-hcc-1,xa,31,11617,An Hải,hcc,,"Số 47 Bạch Mai, phường An Hải",,,0396.096.368,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11617-ubnd-1,xa,31,11617,An Hải,ubnd,,"số 47 đường Bạch Mai, TDP Bạch Mai, phường An Hải",,,,,https://anhai.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11629-hcc-1,xa,31,11629,An Lão,hcc,,"Số 17 & 19 Nguyễn Văn Trỗi, xã An Lão",,,0914.316.793,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11629-ubnd-1,xa,31,11629,An Lão,ubnd,,Xã An Lão,,,,,https://anlao.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11635-hcc-1,xa,31,11635,An Trường,hcc,,"Thôn Ngọc Trử 2, xã An Trường",,,0776.409.115,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11635-ubnd-1,xa,31,11635,An Trường,ubnd,,Xã An Trường,,,,,https://antruong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11647-hcc-1,xa,31,11647,An Quang,hcc,,"thôn Câu Hạ A, xã An Quang",,,0384.374.914,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11647-ubnd-1,xa,31,11647,An Quang,ubnd,,Xã An Quang,,,,,https://anquang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11668-hcc-1,xa,31,11668,An Khánh,hcc,,"Thôn Tân Nam, đường 354, xã An Khánh",,,0989.409.405,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11668-ubnd-1,xa,31,11668,An Khánh,ubnd,,Xã An Khánh,,,,,https://ankhanh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11674-hcc-1,xa,31,11674,An Hưng,hcc,,"Thôn Trần Thành, xã An Hưng",,,0972.746.679,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-11674-ubnd-1,xa,31,11674,An Hưng,ubnd,,Xã An Hưng,,,,,https://anhung.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11680-hcc-1,xa,31,11680,Kiến Thụy,hcc,,"Số 8, khu dân cư Cẩm Xuân, đường Mạc Thái Tổ, xã Kiến Thụy",,,0816.165.589,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-11680-ubnd-1,xa,31,11680,Kiến Thụy,ubnd,,Xã Kiến Thụy,,,02253.563.368,ubndxkienthuy@haiphong.gov.vn,https://kienthuy.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-11689-ubnd-1,xa,31,11689,Hưng Đạo,ubnd,,Phường Hưng Đạo,,,,,https://hungdao.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11692-hcc-1,xa,31,11692,Dương Kinh,hcc,,"số 869, Phạm Văn Đồng Tổ 3, phường Dương Kinh",,,0868.662.696,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11692-ubnd-1,xa,31,11692,Dương Kinh,ubnd,,"Số 869 đường Phạm Văn Đồng, phường Dương Kinh",,,,phuongduongkinh@haiphong.gov.vn,https://duongkinh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11713-hcc-1,xa,31,11713,Nghi Dương,hcc,,"Thôn 4 Kiến Quốc, xã Nghi Dương",,,0912.342.741,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11713-ubnd-1,xa,31,11713,Nghi Dương,ubnd,,Xã Nghi Dương,,,,,https://nghiduong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11725-hcc-1,xa,31,11725,Kiến Minh,hcc,,"Thôn Vũ Vị, xã Kiến Minh",,,0946.291.396,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 11725-ubnd-1,xa,31,11725,Kiến Minh,ubnd,,"Thôn Vũ Vị, xã Kiến Minh",,,,,https://kienminh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11728-hcc-1,xa,31,11728,Kiến Hưng,hcc,,"Thôn Cao Bộ, xã Kiến Hưng",,,0904.555.739,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11737-hcc-1,xa,31,11737,Nam Đồ Sơn,hcc,,"Tổ dân phố Đức Hậu, phường Nam Đồ Sơn",,,0359.223.999,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11749-hcc-1,xa,31,11749,Kiến Hải,hcc,,"Thôn 3, xã Kiến Hải",,,0989.123.216,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-11749-ubnd-1,xa,31,11749,Kiến Hải,ubnd,,Xã Kiến Hải,,,,,https://kienhai.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11755-hcc-1,xa,31,11755,Tiên Lãng,hcc,,"Số 1, phố Cựu Đôi, xã Tiên Lãng",,,02253. 683.853,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11755-ubnd-1,xa,31,11755,Tiên Lãng,ubnd,,Xã Tiên Lãng,,,,,https://tienlang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11761-hcc-1,xa,31,11761,Quyết Thắng,hcc,,"Thôn Sinh Đan, xã Quyết Thắng",,,0795.317.645,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11761-ubnd-1,xa,31,11761,Quyết Thắng,ubnd,,Xã Quyết Thắng,,,02253.882.989,xaquyetthang@haiphong.gov.vn,https://quyetthang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11779-hcc-1,xa,31,11779,Tân Minh,hcc,,"Thôn Kinh Lương 4, xã Tân Minh",,,0833.052.018,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11779-ubnd-1,xa,31,11779,Tân Minh,ubnd,,Xã Tân Minh,,,,ubndxtanminh@haiphong.gov.vn,https://tanminh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11791-hcc-1,xa,31,11791,Tiên Minh,hcc,,"Thôn Đông Quy, xã Tiên Minh",,,0904.119.986,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11791-ubnd-1,xa,31,11791,Tiên Minh,ubnd,,Xã Tiên Minh,,,,,https://tienminh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11806-hcc-1,xa,31,11806,Chấn Hưng,hcc,,"Thôn Bạch Xa, xã Chấn Hưng",,,0359.889.666,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11806-ubnd-1,xa,31,11806,Chấn Hưng,ubnd,,"Thôn Bạch Xa Làng, Xã Chấn Hưng",,,,,https://chanhung.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11809-hcc-1,xa,31,11809,Hùng Thắng,hcc,,"Thôn Vấn Đông, xã Hùng Thắng",,,0912.809.823,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11809-ubnd-1,xa,31,11809,Hùng Thắng,ubnd,,UBND xã Hùng Thắng,,,,hungthang@haiphong.gov.vn,https://hungthang.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11824-hcc-1,xa,31,11824,Vĩnh Bảo,hcc,,"Đường 20/8, xã Vĩnh Bảo",,,0823.919.686,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11824-ubnd-1,xa,31,11824,Vĩnh Bảo,ubnd,,Xã Vĩnh Bảo,,,,,https://vinhbao.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11836-hcc-1,xa,31,11836,Vĩnh Thịnh,hcc,,Thôn 3 xã Vĩnh Thịnh,,,0931.572.579,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11836-ubnd-1,xa,31,11836,Vĩnh Thịnh,ubnd,,Xã Vĩnh Thịnh,,,,,https://vinhthinh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11842-hcc-1,xa,31,11842,Vĩnh Thuận,hcc,,"Thôn An Cầu, xã Vĩnh Thuận",,,0987.193.166,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11842-ubnd-1,xa,31,11842,Vĩnh Thuận,ubnd,,"Thôn An Cầu, Xã Vĩnh Thuận",,,02253889119,vinhthuan@haiphong.gov.vn,https://vinhthuan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11848-hcc-1,xa,31,11848,Vĩnh Hòa,hcc,,"Thôn Trúc Hiệp, xã Vĩnh Hòa",,,0969.021.235,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11848-ubnd-1,xa,31,11848,Vĩnh Hòa,ubnd,,Xã Vĩnh Hòa,,,,phamvantiep.vb@haiphong.gov.vn,https://vinhhoa.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11875-hcc-1,xa,31,11875,Vĩnh Hải,hcc,,"Thôn Thái Hòa, xã Vĩnh Hải",,,0975.676.975,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11875-ubnd-1,xa,31,11875,Vĩnh Hải,ubnd,,Xã Vĩnh Hải,,,,xavinhhai@haiphong.gov.vn,https://vinhhai.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11887-hcc-1,xa,31,11887,Vĩnh Am,hcc,,"Thôn 4, xã Vĩnh Am",,,0913.103.560,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11887-ubnd-1,xa,31,11887,Vĩnh Am,ubnd,,Xã Vĩnh Am,,,,,https://vinham.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11911-hcc-1,xa,31,11911,Nguyễn Bỉnh Khiêm,hcc,,"Thôn Dương Tiền, xã Nguyễn Bỉnh Khiêm",,,0904.679.558,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11911-ubnd-1,xa,31,11911,Nguyễn Bỉnh Khiêm,ubnd,,Xã Nguyễn Bỉnh Khiêm,,,,,https://nguyenbinhkhiem.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 11914-hcc-1,xa,31,11914,Cát Hải,hcc,,"Số 71, đường Hà Sen, đặc khu Cát Hải",,,0982.060.522,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11914-ubnd-1,xa,31,11914,Cát Hải,ubnd,,"Số 01, Đường Hà Sen, Đặc khu Cát Hải - Hải Phòng",,,0225.3888.232,ubcathai@haiphong.gov.vn,https://cathai.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11948-hcc-1,xa,31,11948,Bạch Long Vĩ,hcc,,Khu 1 đặc khu Bạch Long Vĩ,,,0944.225.228,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,

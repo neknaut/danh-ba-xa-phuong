@@ -25,7 +25,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 06760-hcc-1,xa,22,06760,Mông Dương,hcc,,"Số 556 đường 3/2, tổ 2 khu 6, phường Mông Dương",,,0983733999,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 06778-hcc-1,xa,22,06778,Quang Hanh,hcc,,"Số 696, đường Nguyễn Đức Cảnh, phường Quang Hanh",,,0905366286,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 06781-hcc-1,xa,22,06781,Cửa Ông,hcc,,"Số 558 đường Hoàng Quốc Việt, phường Cửa Ông",,,0386303616,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
-06781-ubnd-1,xa,22,06781,Cửa Ông,ubnd,,Phường Cửa Ông,,,0203.3.865171,ubnd.pco@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/cuaong,,,,,trang-xa-22-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 06793-hcc-1,xa,22,06793,Cẩm Phả,hcc,,"Số 376, đường Trần Phú, phường Cẩm Phả",,,0912622099,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 06793-ubnd-1,xa,22,06793,Cẩm Phả,ubnd,,"số 376, đường Trần Phú, phường Cẩm Phả",,,02033 862 291,ubnd.pcp@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/campha,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 06799-hcc-1,xa,22,06799,Hải Hòa,hcc,,"Thôn Khe, xã Hải Hòa",,,0912226583,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
@@ -37,9 +36,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 06832-hcc-1,xa,22,06832,Yên Tử,hcc,,"Khu Dốc Đỏ 1, phường Yên Tử",,,0982291035,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 06832-ubnd-1,xa,22,06832,Yên Tử,ubnd,,"Khu Dốc Đỏ, phường Yên Tử",,,,ubnd.pyt@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/yentu,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 06838-hcc-1,xa,22,06838,Bình Liêu,hcc,,"Khu Co Nhan, xã Bình Liêu",,,,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,Văn bản không ghi số điện thoại
-06838-ubnd-1,xa,22,06838,Bình Liêu,ubnd,,Xã Bình Liêu,,,,,https://www.quangninh.gov.vn/donvi/binhlieu,,,,,trang-xa-22-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 06841-hcc-1,xa,22,06841,Hoành Mô,hcc,,"Thôn Đồng Mô, xã Hoành Mô",,,0358666381,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
-06841-ubnd-1,xa,22,06841,Hoành Mô,ubnd,,xã Hoành Mô,,,,ubndxhoanhmo.bl@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/hoanhmo,,,,,trang-xa-22-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 06856-hcc-1,xa,22,06856,Lục Hồn,hcc,,"Thôn Nà Khau, xã Đồng Tâm",,,0836824588,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đồng Tâm, không có trong danh mục xã hiện hành"
 06856-ubnd-1,xa,22,06856,Lục Hồn,ubnd,,"Thôn Nà Khau, xã Lục Hồn",,,,ubndxaluchon@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/luchon,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 06862-hcc-1,xa,22,06862,Tiên Yên,hcc,,"Phố Đông Tiến 1, xã Tiên Yên",,,0912427680,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
@@ -64,18 +61,15 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 06979-ubnd-1,xa,22,06979,Kỳ Thượng,ubnd,,"Thôn Hồng Tiến, xã Kỳ Thượng",,,,,https://www.quangninh.gov.vn/donvi/kythuong,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 06985-hcc-1,xa,22,06985,Lương Minh,hcc,,"Thôn Đồng Giảng B, xã Lương Minh",,,0974631684,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 06994-hcc-1,xa,22,06994,Vân Đồn,hcc,,"Khu 5, Cái Rồng, đặc khu Vân Đồn",,,0378489388,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
-06994-ubnd-1,xa,22,06994,Vân Đồn,ubnd,,Đặc khu Vân Đồn,,,,ubndvd@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/vandon,,,,,trang-xa-22-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 07030-hcc-1,xa,22,07030,Hoành Bồ,hcc,,"Khu Trới 4, phường Hoành Bồ",,,0982469220,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 07054-hcc-1,xa,22,07054,Quảng La,hcc,,"Thôn 5, xã Quảng La",,,0975685225,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 07060-hcc-1,xa,22,07060,Thống Nhất,hcc,,"Thôn chợ, xã Thống Nhất",,,0984401856,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 07060-ubnd-1,xa,22,07060,Thống Nhất,ubnd,,"Thôn Chợ, xã Thống Nhất",,,,ubndthongnhat.hb@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/thongnhat,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 07069-hcc-1,xa,22,07069,Mạo Khê,hcc,,"Khu Vĩnh Thông, phường Mạo Khê",,,0979428892,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
-07069-ubnd-1,xa,22,07069,Mạo Khê,ubnd,,Phường Mạo Khê,,,,ubnd.pmk@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/maokhe,,,,,trang-xa-22-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 07081-hcc-1,xa,22,07081,Bình Khê,hcc,,"Số 231, đường 186, khu Trại Mới A, phường Bình Khê",,,0968611776,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 07090-hcc-1,xa,22,07090,An Sinh,hcc,,"Đường Lê Chân, khu Bình Sơn Tây, phường An Sinh",,,0899262575,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 07090-ubnd-1,xa,22,07090,An Sinh,ubnd,,"Khu Bình Sơn Tây, Phường An Sinh",,,,ubndansinh.dt@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/AnSinh,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 07093-hcc-1,xa,22,07093,Đông Triều,hcc,,"Số 192, đường Nguyễn Bình, phường Đông Triều",,,0902287267,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
-07093-ubnd-1,xa,22,07093,Đông Triều,ubnd,,Phường Đông Triều,,,,,https://www.quangninh.gov.vn/donvi/dongtrieu,,,,,trang-xa-22-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 07114-hcc-1,xa,22,07114,Hoàng Quế,hcc,,"Khu Hoành Mô, phường Hoàng Quế",,,0987090266,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 07114-ubnd-1,xa,22,07114,Hoàng Quế,ubnd,,"Khu Hoành Mô, Phường Hoàng Quế",,,,ubndphoangque@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/hoangque,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 07132-hcc-1,xa,22,07132,Quảng Yên,hcc,,"Số 179, phố Ngô Quyền, phường Quảng Yên",,,0344638869,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,

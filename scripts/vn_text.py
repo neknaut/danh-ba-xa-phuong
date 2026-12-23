@@ -35,3 +35,23 @@ def norm_name(s: str) -> str:
     for old, new in _TONE_STYLE.items():
         s = s.replace(old, new)
     return s
+
+
+# Phần địa chỉ chỉ nêu đơn vị hành chính hoặc tên cơ quan, không giúp tìm đến nơi
+_LEAD_RE = re.compile(r"^(?:trụ sở|văn phòng)\s*", re.I)
+_THIN_PART = re.compile(
+    r"^(?:(?:ubnd|ủy ban nhân dân|hđnd|đảng ủy|thành phố|tp|tỉnh(?!\s*lộ)|xã|phường|đặc khu)"
+    r"(?=[\s.&-]|$)|(?:p|x|tp)\.)", re.I)
+
+
+def address_lacks_detail(addr: str, places=()) -> bool:
+    """Đúng khi địa chỉ chỉ có tên xã, tỉnh hoặc tên cơ quan, chưa có số nhà, đường, thôn, tổ, khu.
+
+    places: tên xã, tỉnh (đã qua norm_name) có thể đứng trần, không kèm "xã", "tỉnh".
+    """
+    s = nfc(addr).replace("\u200d", "").lower()
+    for old, new in _TONE_STYLE.items():
+        s = s.replace(old, new)
+    parts = [_LEAD_RE.sub("", p.strip(" .")) for p in re.split(r"[,;()]|\s-\s", s)]
+    bare = set(places) | {"việt nam"}
+    return all(not p or _THIN_PART.match(p) or norm_name(p) in bare for p in parts)

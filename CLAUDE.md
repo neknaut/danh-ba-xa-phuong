@@ -8,6 +8,9 @@ Mọi dữ liệu nạp vào `data/` phải theo địa giới hành chính 2 c�
 
 - **Địa chỉ** có dạng `<số nhà, đường, thôn/tổ>, <xã/phường/đặc khu>, <tỉnh/thành phố>`.
   Tên xã, phường, đặc khu và tỉnh phải đúng danh mục trong `data/units/`.
+- **Địa chỉ phải đủ chi tiết**: có số nhà, đường, thôn, tổ, khu hoặc ấp. Nguồn chỉ ghi tên xã hay
+  tên cơ quan ("Phường X", "Trụ sở UBND xã Y") thì không nạp (`address_lacks_detail` trong
+  `scripts/vn_text.py`).
 - **Không nạp** địa chỉ còn:
   - quận, huyện, thị xã, thị trấn, hoặc thành phố trực thuộc tỉnh (ví dụ "TP Sơn La");
   - tên xã, phường hay tỉnh cũ không còn trong danh mục;

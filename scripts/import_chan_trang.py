@@ -87,8 +87,6 @@ def main():
         addr = check(code, oid, r["ten_don_vi"], src, r["dia_chi"])
         if addr:
             notes = []
-            if norm_name(addr.split(",")[0]) == norm_name(u["unit_name"]):
-                notes.append("Chân trang chỉ ghi tên xã, chưa có số nhà, thôn")
             phone = re.split(r"\s*[;,]\s*|\s+-\s+", r["dien_thoai"])[0].strip()
             rows[(code, src)].append(office(oid, "xa", code, u, "ubnd", "", addr, phone, r["email"],
                                             r["trang"], src, notes))

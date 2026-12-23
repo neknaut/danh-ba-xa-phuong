@@ -18,7 +18,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 22120-cong_an-1,xa,66,22120,Tuy An Đông,cong_an,,"Đường ĐH 31,thôn Xuân Phu, xã Tuy An Đông",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 22120-ubnd-1,xa,66,22120,Tuy An Đông,ubnd,,"Thôn Diêm Điền, xã Tuy An Đông",,,02573755328,xatuyandong@daklak.gov.vn,https://tuyandong.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 22132-cong_an-1,xa,66,22132,Tuy An Tây,cong_an,,"Thôn Phong Thái, xã Tuy An Tây",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-22132-ubnd-1,xa,66,22132,Tuy An Tây,ubnd,,xã Tuy An Tây,,,,,https://tuyantay.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 22147-cong_an-1,xa,66,22147,Ô Loan,cong_an,,"Thôn Phong Phú, Xã Ô Loan",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 22147-ubnd-1,xa,66,22147,Ô Loan,ubnd,,"Thôn Tân An, xã Ô Loan",,,,xaoloan@daklak.gov.vn,https://oloan.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 22153-cong_an-1,xa,66,22153,Tuy An Nam,cong_an,,"Thôn Phú Thạnh, xã Tuy An Nam",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
@@ -26,15 +25,12 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 22165-cong_an-1,xa,66,22165,Sơn Hòa,cong_an,,"43 Trần Hưng Đạo, xã Sơn Hòa",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 22165-ubnd-1,xa,66,22165,Sơn Hòa,ubnd,,"19 Trần Hưng Đạo, KP Trung Hoà, Xã Sơn Hoà",,,,sonhoa@daklak.gov.vn,https://sonhoa.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 22171-cong_an-1,xa,66,22171,Tây Sơn,cong_an,,"Thôn Tân Hội, xã Tây Sơn",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-22171-ubnd-1,xa,66,22171,Tây Sơn,ubnd,,Xã Tây Sơn - Đắk Lắk,,,,tayson@daklak.gov.vn,https://tayson.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 22177-cong_an-1,xa,66,22177,Vân Hòa,cong_an,,"Thôn Lương Sơn, xã Vân Hòa",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-22177-ubnd-1,xa,66,22177,Vân Hòa,ubnd,,Xã Vân Hòa - Đắk Lắk,,,,vanhoa@daklak.gov.vn,https://vanhoa.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 22192-cong_an-1,xa,66,22192,Suối Trai,cong_an,,"Thôn Kiến Thiết, xã Suối Trai",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 22192-ubnd-1,xa,66,22192,Suối Trai,ubnd,,"Thôn Kiến Thiết, Xã Suối Trai",,,,suoitrai@daklak.gov.vn,https://suoitrai.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 22207-cong_an-1,xa,66,22207,Sông Hinh,cong_an,,"48 Trần Phú, xã Sông Hinh",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 22207-ubnd-1,xa,66,22207,Sông Hinh,ubnd,,"Số 15 Trần Hưng Đạo, Xã Sông Hinh",,,02573505773,pvhtt.songhinh@daklak.gov.vn,https://songhinh.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 22222-cong_an-1,xa,66,22222,Đức Bình,cong_an,,"Thôn Đồng Phú, xã Đức Bình",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-22222-ubnd-1,xa,66,22222,Đức Bình,ubnd,,Xã Đức Bình,,,02573858139,ducbinh@daklak.gov.vn,https://ducbinh.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 22225-cong_an-1,xa,66,22225,Ea Bá,cong_an,,"Buôn Thứ, xã Ea Bá",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 22237-cong_an-1,xa,66,22237,Ea Ly,cong_an,,"Thôn Tân Yên, xã Ea Ly",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 22237-ubnd-1,xa,66,22237,Ea Ly,ubnd,,"Thôn Tân Yên, Xã Ea Ly",,,02573.622226,xaealy@daklak.gov.vn,https://ealy.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
@@ -119,16 +115,12 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24412-cong_an-1,xa,66,24412,M’Drắk,cong_an,,"78 Nguyễn Tất Thành, xã M'Đrắk",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24412-ubnd-1,xa,66,24412,M’Drắk,ubnd,,"41. Nguyễn Tất Thành, xã M’Drắk",,,,madrak@daklak.gov.vn,https://mdrak.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 24415-cong_an-1,xa,66,24415,Cư Prao,cong_an,,"Thôn 1, xã Cư Prao",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-24415-ubnd-1,xa,66,24415,Cư Prao,ubnd,,Xã Cư Prao,,,,,https://cuprao.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 24433-cong_an-1,xa,66,24433,Ea Riêng,cong_an,,"Thôn 5, xã Ea Riêng",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24433-ubnd-1,xa,66,24433,Ea Riêng,ubnd,,"Thôn 5, Xã Ea Riêng",,,,ubnd@xa.gov.vn,https://earieng.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 24436-cong_an-1,xa,66,24436,Cư M’ta,cong_an,,"Thôn 18, xã Cư M'ta",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24444-cong_an-1,xa,66,24444,Krông Á,cong_an,,"Thôn 7, xã Krông Á",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã Cư San cũ
-24444-ubnd-1,xa,66,24444,Krông Á,ubnd,,Xã Krông Á,,,,,https://kronga.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 24445-cong_an-1,xa,66,24445,Ea Trang,cong_an,,"Buôn M'Hạp, xã Ea Trang",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-24445-ubnd-1,xa,66,24445,Ea Trang,ubnd,,Xã Ea Trang,,,,vinhnt@eatrang.daklak.gov.vn,https://eatrang.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 24448-cong_an-1,xa,66,24448,Krông Bông,cong_an,,"TDP 2, xã Krông Bông",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-24448-ubnd-1,xa,66,24448,Krông Bông,ubnd,,UBND xã Krông Bông,,,0262.383.5679,krongbong@krongbong.daklak.gov.vn,https://krongbong.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 24454-cong_an-1,xa,66,24454,Dang Kang,cong_an,,"Thôn 6, xã Dang Kang",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,Văn bản ghi đặt tại thuộc xã Cưkty cũ
 24454-ubnd-1,xa,66,24454,Dang Kang,ubnd,,"Thôn 6, xã Dang Kang",,,0262.373.6509,dangkang@dangkang.daklak.gov.vn,https://dangkang.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 24472-cong_an-1,xa,66,24472,Hòa Sơn,cong_an,,"Thôn 3, xã Hòa Sơn",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,Văn bản ghi đặt tại thuộc xã Yang Reh cũ
@@ -142,7 +134,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24505-ubnd-1,xa,66,24505,Ea Knuếc,ubnd,,"km 19, thôn Tân Bình, xã Ea Knuếc",,,0262.3514.118,ubndxaeaknuec@daklak.gov.vn,https://eaknuec.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 24526-cong_an-1,xa,66,24526,Tân Tiến,cong_an,,"Thôn 3, xã Tân Tiến",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24529-cong_an-1,xa,66,24529,Vụ Bổn,cong_an,,"Thôn Phước Quý, xã Vụ Bổn",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-24529-ubnd-1,xa,66,24529,Vụ Bổn,ubnd,,Xã Vụ Bổn,,,,,https://vubon.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 24538-cong_an-1,xa,66,24538,Krông Ana,cong_an,,"62, Nguyễn Tất Thành, Tổ dân phố 1, xã Krông Ana",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24538-ubnd-1,xa,66,24538,Krông Ana,ubnd,,Xã Krông Ana - 94 Nguyễn Tất Thành,,,0262 3637026,banbientap@krongana.daklak.gov.vn,https://krongana.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-23,transcribed,
 24540-cong_an-1,xa,66,24540,Ea Ning,cong_an,,"Thôn 8, Xã Ea Ning",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
@@ -165,9 +156,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 66-thue-101,tinh,66,,,thue,Thuế cơ sở 1 tỉnh Đắk Lắk,"Số 90 Ngô Thì Nhậm, Phường Tân An",,,02623.958221,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,
 66-thue-201,tinh,66,,,thue,Thuế cơ sở 2 tỉnh Đắk Lắk,"Trụ sở số 02 Lê Lợi, xã Quảng Phú",,,02623.481.104,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,
 66-thue-301,tinh,66,,,thue,Thuế cơ sở 3 tỉnh Đắk Lắk,"số 09 Đường Âu cơ, xã Liên Sơn Lắk",,,,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
-66-thue-401,tinh,66,,,thue,Thuế cơ sở 4 tỉnh Đắk Lắk,Trụ sở phường Buôn Hồ,,,02623.675.558,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,
 66-thue-501,tinh,66,,,thue,Thuế cơ sở 5 tỉnh Đắk Lắk,"số 832 Giải Phóng, xã Ea Drăng",,,,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
-66-thue-601,tinh,66,,,thue,Thuế cơ sở 6 tỉnh Đắk Lắk,Trụ sở xã Ea Kar,,,02623.626.090,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,
-66-thue-701,tinh,66,,,thue,Thuế cơ sở 7 tỉnh Đắk Lắk,Trụ sở phường Tuy Hòa,,,02573826303,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,
 66-thue-801,tinh,66,,,thue,Thuế cơ sở 8 tỉnh Đắk Lắk,"Đường NB 2, xã Tây Hoà",,,,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 66-thue-901,tinh,66,,,thue,Thuế cơ sở 9 tỉnh Đắk Lắk,"Trụ sở Khu phố 3, Phường Đông Hòa",,,02572. 532.495,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,

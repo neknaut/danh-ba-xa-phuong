@@ -20,7 +20,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 07351-ubnd-1,xa,24,07351,Ngọc Thiện,ubnd,,"Thôn Ngọc Vân, Xã Ngọc Thiện",,,,,https://ngocthien.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 07375-cong_an-1,xa,24,07375,Lạng Giang,cong_an,,"thôn Toàn Mỹ, xã Lạng Giang",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 07381-cong_an-1,xa,24,07381,Tiên Lục,cong_an,,"thôn Sâu, xã Tiên Lục",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
-07381-ubnd-1,xa,24,07381,Tiên Lục,ubnd,,xã Tiên Lục,,,,,https://tienluc.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 07399-cong_an-1,xa,24,07399,Kép,cong_an,,"thôn Kép 11, xã Kép",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 07399-ubnd-1,xa,24,07399,Kép,ubnd,,"TDP Phúc Thịnh, phường Kép",,,,,https://kep.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 07420-cong_an-1,xa,24,07420,Mỹ Thái,cong_an,,"thôn Hồng Giang, xã Mỹ Thái",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
@@ -60,7 +59,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 07594-ubnd-1,xa,24,07594,Đèo Gia,ubnd,,"thôn Đồng Con, xã Đèo Gia",,,,deogia@bacninh.gov.vn,https://deogia.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 07603-cong_an-1,xa,24,07603,Nam Dương,cong_an,,"thôn Tân Thành, xã Nam Dương",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 07612-cong_an-1,xa,24,07612,Phượng Sơn,cong_an,,"TDP Ngọc Lương, phường Phượng Sơn",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
-07612-ubnd-1,xa,24,07612,Phượng Sơn,ubnd,,UBND Phường Phượng Sơn,,,,,https://phuongson.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 07615-cong_an-1,xa,24,07615,Sơn Động,cong_an,,"TDP 3, xã Sơn Động",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 07615-ubnd-1,xa,24,07615,Sơn Động,ubnd,,"thôn An Châu, xã Sơn Động - Tp. Bắc Ninh",,,,sondong@bacninh.gov.vn,https://sondong.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 07616-cong_an-1,xa,24,07616,Tây Yên Tử,cong_an,,"TDP Đoàn Kết, xã Tây Yên Tử",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
@@ -108,7 +106,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 09190-cong_an-1,xa,24,09190,Võ Cường,cong_an,,"đường Nguyễn Văn Cừ, phường Võ Cường",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09193-cong_an-1,xa,24,09193,Yên Phong,cong_an,,"đường Nguyễn Bỉnh Khiêm, xã Yên Phong",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09202-cong_an-1,xa,24,09202,Tam Giang,cong_an,,"thôn Yên Hậu, xã Tam Giang",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
-09202-ubnd-1,xa,24,09202,Tam Giang,ubnd,,xã Tam Giang,,,,,https://tamgiang.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 09205-cong_an-1,xa,24,09205,Yên Trung,cong_an,,"thôn Chân Lạc, xã Yên Trung",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09205-ubnd-1,xa,24,09205,Yên Trung,ubnd,,"Thôn Thân Thượng, xã Yên Trung",,,0222.3860.366,yentrung@bacninh.gov.vn,https://yentrung.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09208-cong_an-1,xa,24,09208,Tam Đa,cong_an,,"thôn Phong Xá, xã Tam Đa",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
@@ -137,7 +134,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 09343-ubnd-1,xa,24,09343,Tân Chi,ubnd,,"Thôn Hộ Vệ, xã Tân Chi",,,,pvhxh.tanchi@bacninh.gov.vn,https://tanchi.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09349-cong_an-1,xa,24,09349,Phật Tích,cong_an,,"thôn Thượng, xã Phật Tích",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
 09367-cong_an-1,xa,24,09367,Từ Sơn,cong_an,,"số 15 Lý Thái Tổ, phường Từ Sơn",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
-09367-ubnd-1,xa,24,09367,Từ Sơn,ubnd,,Phường Từ Sơn,,,,tuson@bacninh.gov.vn,https://tuson.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 09370-cong_an-1,xa,24,09370,Tam Sơn,cong_an,,"số 6, khu phố Tiêu Long, phường Tam Sơn",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
 09379-cong_an-1,xa,24,09379,Phù Khê,cong_an,,"đường Lý Thường Kiệt, phường Phù Khê",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09379-ubnd-1,xa,24,09379,Phù Khê,ubnd,,"TDP Hương Mạc, phường Phù Khê",,,,,https://phukhe.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
@@ -155,19 +151,16 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 09445-cong_an-1,xa,24,09445,Ninh Xá,cong_an,,"thôn Kim Tháp, phường Ninh Xá",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
 09445-ubnd-1,xa,24,09445,Ninh Xá,ubnd,,"Tổ dân phố Phủ , Phường Ninh Xá",,,,,https://ninhxa.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09454-cong_an-1,xa,24,09454,Gia Bình,cong_an,,"đường Nguyễn Văn Cừ, xã Gia Bình",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
-09454-ubnd-1,xa,24,09454,Gia Bình,ubnd,,UBND phường Gia Bình,,,,giabinh@bacninh.gov.vn,https://giabinh.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09466-cong_an-1,xa,24,09466,Cao Đức,cong_an,,"thôn Xuân Dương, xã Cao Đức",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09466-ubnd-1,xa,24,09466,Cao Đức,ubnd,,"thôn Kênh Phố, xã Cao Đức",,,,caoduc@bacninh.gov.vn,https://caoduc.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09469-cong_an-1,xa,24,09469,Đại Lai,cong_an,,"thôn Chi Nhị, xã Đại Lai",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09475-cong_an-1,xa,24,09475,Nhân Thắng,cong_an,,"phố Bùng, xã Nhân Thắng",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09487-cong_an-1,xa,24,09487,Đông Cứu,cong_an,,"thôn Môn Quảng, xã Đông Cứu",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
-09487-ubnd-1,xa,24,09487,Đông Cứu,ubnd,,UBND xã Đông Cứu,,,,,https://dongcuu.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09496-cong_an-1,xa,24,09496,Lương Tài,cong_an,,"số 24 Vũ Giới, xã Lương Tài",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09499-cong_an-1,xa,24,09499,Trung Kênh,cong_an,,"thôn Lai Hạ, xã Trung Kênh",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09523-cong_an-1,xa,24,09523,Trung Chính,cong_an,,"thôn Lương Xá, xã Trung Chính",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09523-ubnd-1,xa,24,09523,Trung Chính,ubnd,,"Thôn Trung Chinh, xã Trung Chính",,,,,https://trungchinh.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09529-cong_an-1,xa,24,09529,Lâm Thao,cong_an,,"thôn Lâm Thao, xã Lâm Thao",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
-09529-ubnd-1,xa,24,09529,Lâm Thao,ubnd,,UBND xã Lâm Thao,,,,,https://lamthao.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 24-cong_an-1,tinh,24,,,cong_an,Công an thành phố Bắc Ninh,"Đường Hùng Vương, phường Tân Tiến",,,02043.854.328,bbt.ca@bacninh.gov.vn,https://congan.bacninh.gov.vn,,,,,congan-bacninh-2026,2026-12-23,transcribed,Số điện thoại là tổng đài
 24-hcc-1,tinh,24,,,hcc,Trung tâm Phục vụ hành chính công thành phố Bắc Ninh,"Khu liên cơ quan, Quảng trường 3/2, phường Bắc Giang",,,,,,,,,,bn-tru-so-99-2025,2026-12-23,transcribed,Văn bản công bố khi còn là tỉnh Bắc Ninh (trước khi thành lập thành phố trực thuộc trung ương)
 24-thue-1,tinh,24,,,thue,Thuế thành phố Bắc Ninh,"số 285, đường Lê Duẩn, phường Tân Tiến",,,0204 3854 554,,https://bacninh.gdt.gov.vn,,,,,gdt-bacninh-2026,2026-12-23,transcribed,
