@@ -169,13 +169,15 @@ function province(view, p, tab) {
   const counts = {};
   for (const c of list) counts[c.type] = (counts[c.type] || 0) + 1;
   const withData = list.filter((c) => D.oByUnit.has(c.code)).length;
+  const vTotal = list.reduce((n, c) => n + (c.v || 0), 0);
 
   view.append(
     el("h1", {}, p.full),
     el("ul", { class: "facts" },
       el("li", {}, "Mã ", el("b", {}, p.code)),
       ...UNIT_TYPES.filter((k) => counts[k]).map((k) => el("li", {}, el("b", {}, counts[k]), " " + k.toLowerCase())),
-      el("li", {}, el("b", {}, withData), `/${list.length} xã có địa chỉ cơ quan`)),
+      el("li", {}, el("b", {}, withData), `/${list.length} xã có địa chỉ cơ quan`),
+      vTotal ? el("li", {}, el("b", {}, nf(vTotal)), " thôn, tổ dân phố") : null),
   );
 
   const secs = SECTIONS.map((s) => ({ ...s, offices: provinceOffices(p.code, s) }))
@@ -291,6 +293,8 @@ function commune(view, p, c) {
       el("li", {}, el("a", { href: `#${p.code}` }, p.full)),
       el("li", {}, "Mã ", el("b", {}, c.code)),
       c.postal ? el("li", {}, "Mã bưu chính ", el("b", {}, c.postal)) : null,
+      c.v ? el("li", {}, el("a", { href: `#${p.code}-${c.code}`, onclick: (e) => { e.preventDefault(); document.getElementById("s-thon").scrollIntoView({ behavior: "smooth" }); } },
+        el("b", {}, nf(c.v)), " thôn, tổ dân phố")) : null,
       c.island ? el("li", {}, "Hải đảo") : null),
   );
   const own = D.oByUnit.get(c.code) || [];
@@ -304,7 +308,9 @@ function commune(view, p, c) {
 
   view.append(el("nav", { class: "jump", "aria-label": "Chuyển nhanh" },
     ...secs.map((s) => el("a", { href: `#${p.code}-${c.code}`, class: s.list.length ? "" : "off",
-      onclick: (e) => { e.preventDefault(); document.getElementById("s-" + s.key).scrollIntoView({ behavior: "smooth" }); } }, s.label))));
+      onclick: (e) => { e.preventDefault(); document.getElementById("s-" + s.key).scrollIntoView({ behavior: "smooth" }); } }, s.label)),
+    el("a", { href: `#${p.code}-${c.code}`, class: c.v ? "" : "off",
+      onclick: (e) => { e.preventDefault(); document.getElementById("s-thon").scrollIntoView({ behavior: "smooth" }); } }, "Thôn, tổ dân phố")));
 
   for (const s of secs) {
     const box = el("section", { class: "osec", id: "s-" + s.key }, el("h2", { class: "section" }, s.title));
@@ -321,6 +327,74 @@ function commune(view, p, c) {
     }
     view.append(box);
   }
+  view.append(villageSection(c));
+}
+
+/* ---------- Thôn, tổ dân phố ---------- */
+
+// Danh sách thôn của xã tải riêng từ API tĩnh (api/v1/communes/{mã}/villages.json) khi mở trang xã.
+function villageSection(c) {
+  const box = el("section", { class: "osec", id: "s-thon" },
+    el("h2", { class: "section" }, "Thôn, tổ dân phố", c.v ? el("span", { class: "n" }, " · " + nf(c.v)) : null));
+  if (!c.v) {
+    box.append(el("div", { class: "empty" }, el("p", {}, "Chưa có danh sách thôn, tổ dân phố. ",
+      el("a", { href: ISSUE_URL, rel: "noopener" }, "Báo nguồn"))));
+    return box;
+  }
+  const body = el("div", {}, el("p", { class: "muted" }, "Đang tải danh sách…"));
+  box.append(body);
+  fetch(`api/v1/communes/${c.code}/villages.json`)
+    .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then((items) => body.replaceChildren(...villageList(items)))
+    .catch((err) => body.replaceChildren(el("p", { class: "muted" }, `Không tải được danh sách thôn (${err.message}).`)));
+  return box;
+}
+
+function villageList(items) {
+  const out = [];
+  const temp = items.some((v) => v.source && v.source.kind === "compiled_list");
+  if (temp) out.push(el("p", { class: "note warn" }, el("b", {}, "Dùng tạm. "),
+    "Danh sách lấy từ bảng tổng hợp, chưa đối chiếu văn bản nhà nước."));
+  let input = null;
+  if (items.length > 20) {
+    input = el("input", { type: "search", class: "filter", placeholder: `Lọc ${items.length} thôn, tổ dân phố…`, "aria-label": "Lọc thôn, tổ dân phố" });
+    out.push(el("div", { class: "toolbar" }, input));
+  }
+  const groups = el("div", { class: "vgroups" });
+  out.push(groups);
+  const draw = () => {
+    const q = input ? fold(input.value) : "";
+    groups.replaceChildren();
+    const byType = new Map();
+    for (const v of items) {
+      if (q && !fold(v.full_name + " " + (v.formed_from || []).join(" ")).includes(q)) continue;
+      push(byType, v.type_name, v);
+    }
+    for (const [name, list] of byType) {
+      const ul = el("ul", { class: "vlist" });
+      for (const v of list) ul.append(el("li", {},
+        el("span", { class: "vname" }, /^\d/.test(v.name) ? v.full_name : v.name),
+        v.formed_from ? el("small", { title: "Hợp thành từ" }, "← " + v.formed_from.join(", ")) : null,
+        v.unchanged ? el("small", {}, "giữ nguyên") : null));
+      groups.append(el("h3", { class: "vtype" }, name, el("span", { class: "n" }, " · " + list.length)), ul);
+    }
+    if (!byType.size) groups.append(el("p", { class: "muted" }, "Không có kết quả."));
+  };
+  if (input) input.addEventListener("input", draw);
+  draw();
+  const src = el("details", { class: "src" }, el("summary", {}, "Nguồn"));
+  const seen = new Set();
+  for (const v of items) {
+    const s = v.source || {};
+    if (!s.id || seen.has(s.id)) continue;
+    seen.add(s.id);
+    const label = [s.doc_number, s.issuer].filter(Boolean).join(", ") || s.title || s.id;
+    const u = s.url && safeUrl(s.url);
+    src.append(el("p", {}, u ? el("a", { href: u, target: "_blank", rel: "noopener nofollow" }, label) : label,
+      s.title && s.title !== label ? el("small", {}, " — " + s.title) : null));
+  }
+  out.push(src);
+  return out;
 }
 
 function officeCard(o) {

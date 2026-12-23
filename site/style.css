@@ -142,3 +142,14 @@ a.oname:hover { color: var(--accent); }
 .jump a.off { color: var(--muted); border-style: dashed; }
 .osec { scroll-margin-top: 120px; max-width: 760px; }
 .osec h2.section { margin: 22px 0 10px; }
+
+/* Thôn, tổ dân phố */
+.vtype { font-size: 15px; margin: 16px 0 8px; }
+.vtype .n, .section .n { color: var(--muted); font-weight: 400; }
+.vlist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 6px; }
+.vlist li { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; display: flex; flex-direction: column; }
+.vlist .vname { font-weight: 500; }
+.vlist small { color: var(--muted); font-size: 12px; }
+.note { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-size: 14px; }
+.note.warn { border-color: color-mix(in srgb, var(--warn) 40%, var(--line)); }
+.note.warn b { color: var(--warn); }
