@@ -1,0 +1,22 @@
+name: Báo thông tin sai hoặc đã thay đổi
+description: Một địa chỉ, số điện thoại hoặc giờ làm việc không còn đúng
+labels: [sai-dữ-liệu]
+body:
+  - type: input
+    id: unit
+    attributes:
+      label: Cơ quan (xã/phường hoặc tỉnh, loại cơ quan)
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: Thông tin đang sai
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: Thông tin đúng và căn cứ (văn bản, trang công khai của cơ quan nhà nước, hoặc bạn đã gọi điện/đến tận nơi)
+    validations:
+      required: true

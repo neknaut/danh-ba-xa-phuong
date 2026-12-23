@@ -1,0 +1,93 @@
+"""Gộp dữ liệu thành dist/ và cập nhật COVERAGE.md. Dừng nếu dữ liệu còn lỗi.
+
+    python scripts/build.py
+
+- dist/offices.json: mỗi cơ quan một bản ghi, kèm `address_full` theo địa chính 2 cấp
+  và `provenance` (nguồn, ngày đối chiếu, mức xác minh cho từng cột)
+- dist/offices.csv: bản phẳng của offices.json
+- dist/directory.json: tỉnh -> cơ quan cấp tỉnh + xã -> cơ quan cấp xã
+- COVERAGE.md: độ phủ theo tỉnh
+"""
+import json
+import sys
+from collections import defaultdict
+
+from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, write_csv, load_ref
+from validate import run
+from offices import merge
+from vn_text import nfc
+
+FLAT_FIELDS = (["office_id", "level", "province_code", "province_name", "unit_code", "unit_name",
+                "office_type"] + VALUE_FIELDS + ["address_full", "source_ids", "checked_date", "notes"])
+
+
+def address_full(o, prov, units):
+    parts = [o["address"]] if o["address"] else []
+    text = nfc(o["address"]).lower()
+    if o["level"] == "xa" and o["unit_code"] in units:
+        un = units[o["unit_code"]]["unit_full_name"]
+        if nfc(un).lower() not in text:
+            parts.append(un)
+    p = prov.get(o["province_code"], {}).get("province_full_name", "")
+    if p and nfc(p).lower() not in text:
+        parts.append(p)
+    return ", ".join(parts) if o["address"] else ""
+
+
+def main():
+    rows, errors = run()
+    if errors:
+        print("\n".join(errors))
+        sys.exit(f"Còn {len(errors)} lỗi, chạy scripts/validate.py để xem. Chưa build.")
+    prov, units, _ = load_ref()
+    offices = merge(rows, [])
+    for o in offices:
+        o["province_name"] = prov.get(o["province_code"], {}).get("province_name", "")
+        o["address_full"] = address_full(o, prov, units)
+
+    DIST.mkdir(exist_ok=True)
+    (DIST / "offices.json").write_text(json.dumps(offices, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    flat = []
+    for o in offices:
+        p = o["provenance"].values()
+        flat.append({**{k: o.get(k, "") for k in FLAT_FIELDS},
+                     "source_ids": ";".join(sorted({x["source_id"] for x in p})),
+                     "checked_date": max((x["checked_date"] for x in p), default="")})
+    write_csv(DIST / "offices.csv", flat, FLAT_FIELDS)
+
+    by_owner = defaultdict(list)
+    for o in offices:
+        by_owner[o["unit_code"] or o["province_code"]].append(o["office_id"])
+    directory = []
+    for pc, p in sorted(prov.items()):
+        directory.append({
+            **p, "offices": by_owner.get(pc, []),
+            "units": [{**u, "offices": by_owner.get(uc, [])}
+                      for uc, u in sorted(units.items()) if u["province_code"] == pc],
+        })
+    (DIST / "directory.json").write_text(json.dumps(directory, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    cov = defaultdict(lambda: defaultdict(set))
+    for o in offices:
+        cov[o["province_code"]][o["office_type"]].add(o["unit_code"] or o["province_code"])
+    n_units = defaultdict(int)
+    for u in units.values():
+        n_units[u["province_code"]] += 1
+    types = list(OFFICE_TYPES)
+    lines = ["# Độ phủ dữ liệu / Coverage", "",
+             "Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có ít nhất một cơ quan loại đó.", "",
+             "| Mã | Tỉnh/thành | Số xã | " + " | ".join(t for t in types) + " |",
+             "|---|---|---:|" + "---:|" * len(types)]
+    codes = sorted(set(prov) | set(cov))
+    for pc in codes:
+        cells = [str(len(cov[pc][t])) if cov[pc][t] else "·" for t in types]
+        lines.append(f"| {pc} | {prov.get(pc, {}).get('province_name', '')} | {n_units.get(pc, '')} | " + " | ".join(cells) + " |")
+    if not codes:
+        lines.append("| | Chưa có dữ liệu | | " + " | ".join("·" for _ in types) + " |")
+    lines += ["", "Chú thích cột: " + "; ".join(f"`{k}` = {v[0]}" for k, v in OFFICE_TYPES.items()) + "."]
+    (ROOT / "COVERAGE.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"{len(offices)} cơ quan; {len(units)} đơn vị cấp xã và {len(prov)} tỉnh trong danh mục.")
+
+
+if __name__ == "__main__":
+    main()

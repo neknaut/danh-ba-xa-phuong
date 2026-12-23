@@ -1,0 +1,139 @@
+"""Kiểm thử bằng dữ liệu GIẢ (tỉnh mã 99), không phải dữ liệu thật.
+
+    python -m unittest discover -s tests
+"""
+import csv
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+SCRIPTS = REPO / "scripts"
+sys.path.insert(0, str(SCRIPTS))
+
+FAKE_PDF_TEXT = """
+                 Phụ lục I
+   Stt   Mã số    Tên đơn vị hành chính                Tỉnh (thành phố)
+    1    99001    Phường Mẫu Một                       Tỉnh Thử Nghiệm
+    2    99002    Xã Mẫu Hai                           Tỉnh Thử Nghiệm
+    3    99003    Đặc khu Mẫu Ba Tỉnh Thử Nghiệm
+    4    99004    Xã Thành Mẫu Thành phố Kiểm Tra
+"""
+
+OFFICE_HEADER = None
+
+
+def write(path, rows, fields):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
+class Pipeline(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        shutil.copytree(SCRIPTS, self.tmp / "scripts")
+        self.env = {**os.environ, "DBCQ_ROOT": str(self.tmp)}
+        import common
+        self.c = common
+        write(self.tmp / "data/sources.csv", [{
+            "source_id": "fake-src", "kind": "official_document", "issuer": "Thử nghiệm",
+            "doc_number": "1/TB", "issued_date": "2025-06-25", "title": "Nguồn giả",
+            "url": "https://example.gov.vn/a", "accessed_date": "2026-01-01", "notes": ""}],
+            common.SOURCE_FIELDS)
+        write(self.tmp / "data/reference/provinces.csv", [
+            {"province_code": "99", "province_name": "Thử Nghiệm",
+             "province_full_name": "Tỉnh Thử Nghiệm", "source_id": "fake-src"}], common.PROVINCE_FIELDS)
+        (self.tmp / "data/offices").mkdir(parents=True)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def run_script(self, name, *args):
+        return subprocess.run([sys.executable, str(self.tmp / "scripts" / name), *args],
+                              env=self.env, capture_output=True, text=True)
+
+    def office(self, **kw):
+        row = {f: "" for f in self.c.OFFICE_FIELDS}
+        row.update({"office_id": "99001-ubnd-1", "level": "xa", "province_code": "99",
+                    "unit_code": "99001", "unit_name": "Mẫu Một", "office_type": "ubnd",
+                    "address": "Số 1 đường A, phường Mẫu Một", "source_id": "fake-src",
+                    "checked_date": "2026-01-02", "verification": "transcribed"})
+        row.update(kw)
+        return row
+
+    def import_units(self):
+        txt = self.tmp / "fake.txt"
+        txt.write_text(FAKE_PDF_TEXT, encoding="utf-8")
+        return self.run_script("import_units_pdf.py", str(txt))
+
+    def test_import_units_from_layout_text(self):
+        r = self.import_units()
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        with open(self.tmp / "data/reference/units.csv", encoding="utf-8") as f:
+            units = list(csv.DictReader(f))
+        self.assertEqual([u["unit_code"] for u in units], ["99001", "99002", "99003", "99004"])
+        self.assertEqual(units[2]["unit_type"], "Đặc khu")
+        self.assertEqual(units[2]["unit_name"], "Mẫu Ba")
+        self.assertEqual(units[0]["province_code"], "99")
+        self.assertEqual(units[3]["province_code"], "")  # tỉnh chưa có mã
+        self.assertIn("Thành phố Kiểm Tra", r.stdout)
+
+    def test_valid_data_builds(self):
+        self.import_units()
+        write(self.tmp / "data/offices/99-thu-nghiem.csv", [
+            self.office(),
+            self.office(address="", latitude="21.1", longitude="105.8", checked_date="2026-01-03"),
+            self.office(office_id="99-cong_an-1", level="tinh", unit_code="", unit_name="",
+                        office_type="cong_an", phone="024 1234 5678"),
+        ], self.c.OFFICE_FIELDS)
+        r = self.run_script("build.py")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        data = json.loads((self.tmp / "dist/offices.json").read_text(encoding="utf-8"))
+        o = next(x for x in data if x["office_id"] == "99001-ubnd-1")
+        self.assertEqual(o["latitude"], "21.1")
+        self.assertEqual(o["provenance"]["coordinates"]["checked_date"], "2026-01-03")
+        self.assertEqual(o["provenance"]["address"]["checked_date"], "2026-01-02")
+        self.assertEqual(o["address_full"], "Số 1 đường A, phường Mẫu Một, Tỉnh Thử Nghiệm")
+
+    def expect_error(self, rows, needle):
+        self.import_units()
+        write(self.tmp / "data/offices/99-thu-nghiem.csv", rows, self.c.OFFICE_FIELDS)
+        r = self.run_script("validate.py")
+        self.assertEqual(r.returncode, 1, r.stdout)
+        self.assertIn(needle, r.stdout)
+
+    def test_rejects_old_district_level(self):
+        self.expect_error([self.office(address="Số 1, phường A, quận B")], "địa chính 2 cấp")
+
+    def test_rejects_unknown_unit(self):
+        self.expect_error([self.office(unit_code="99999", office_id="99999-ubnd-1")], "không có trong danh mục")
+
+    def test_rejects_conflicting_values(self):
+        self.expect_error([self.office(phone="0241234567"), self.office(phone="0247654321")], "cột phone")
+
+    def test_stale_value_is_overridden_not_conflict(self):
+        self.import_units()
+        write(self.tmp / "data/offices/99-thu-nghiem.csv", [
+            self.office(phone="0241234567", verification="stale_suspected"),
+            self.office(phone="0247654321", checked_date="2026-02-01")], self.c.OFFICE_FIELDS)
+        self.assertEqual(self.run_script("validate.py").returncode, 0)
+
+    def test_rejects_health_station_at_province_level(self):
+        self.expect_error([self.office(office_id="99-tram_y_te-1", level="tinh", unit_code="", unit_name="",
+                                       office_type="tram_y_te")], "không dùng cho cấp")
+
+    def test_rejects_bad_links_and_unknown_source(self):
+        self.expect_error([self.office(facebook="https://example.com/x")], "facebook")
+        self.expect_error([self.office(source_id="khong-co")], "chưa khai báo")
+
+
+if __name__ == "__main__":
+    unittest.main()

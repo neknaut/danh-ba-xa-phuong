@@ -1,0 +1,95 @@
+"""Hằng số, đường dẫn và hàm dùng chung."""
+import csv
+import os
+from pathlib import Path
+
+ROOT = Path(os.environ.get("DBCQ_ROOT", Path(__file__).resolve().parent.parent))
+DATA = ROOT / "data"
+REF = DATA / "reference"
+PROVINCES_CSV = REF / "provinces.csv"
+UNITS_CSV = REF / "units.csv"
+SOURCES_CSV = DATA / "sources.csv"
+OFFICES_DIR = DATA / "offices"
+DIST = ROOT / "dist"
+
+PROVINCE_FIELDS = ["province_code", "province_name", "province_full_name", "source_id"]
+UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "province_code",
+               "postal_code", "postal_source_id", "source_id"]
+SOURCE_FIELDS = ["source_id", "kind", "issuer", "doc_number", "issued_date", "title", "url",
+                 "accessed_date", "notes"]
+
+OFFICE_FIELDS = [
+    "office_id",           # mã định danh ổn định: <mã đơn vị>-<loại>-<số thứ tự>
+    "level",               # tinh | xa
+    "province_code",
+    "unit_code",           # bắt buộc khi level=xa, để trống khi level=tinh
+    "unit_name",
+    "office_type",
+    "name",                # tên cơ quan như nguồn ghi (bắt buộc với office_type=khac)
+    "address",
+    "latitude", "longitude",
+    "phone", "email", "website", "facebook", "zalo",
+    "working_hours",
+    "reception_schedule",  # lịch tiếp công dân
+    "source_id",           # khoá sang data/sources.csv
+    "checked_date",        # ngày đối chiếu gần nhất với nguồn (YYYY-MM-DD)
+    "verification",
+    "notes",
+]
+# Các cột mang giá trị (được gộp theo office_id và giữ nguồn riêng cho từng cột)
+VALUE_FIELDS = ["name", "address", "latitude", "longitude", "phone", "email", "website",
+                "facebook", "zalo", "working_hours", "reception_schedule"]
+GROUPED = {"coordinates": ("latitude", "longitude")}
+
+LEVELS = {"tinh": "Cấp tỉnh", "xa": "Cấp xã"}
+
+OFFICE_TYPES = {
+    #  mã            tên                                              cấp áp dụng
+    "ubnd":           ("Uỷ ban nhân dân",                             {"tinh", "xa"}),
+    "hcc":            ("Trung tâm phục vụ hành chính công",           {"tinh", "xa"}),
+    "diem_tiep_nhan": ("Điểm tiếp nhận hồ sơ (ngoài trụ sở chính)",   {"tinh", "xa"}),
+    "cong_an":        ("Công an",                                     {"tinh", "xa"}),
+    "tram_y_te":      ("Trạm y tế",                                   {"xa"}),
+    "khac":           ("Cơ quan hành chính công khác (ghi rõ ở name)", {"tinh", "xa"}),
+}
+
+VERIFICATION = {
+    "transcribed": "Chép từ nguồn, chưa có người thứ hai đối chiếu",
+    "checked": "Đã đối chiếu lại với nguồn hoặc xác nhận trực tiếp",
+    "stale_suspected": "Có dấu hiệu đã thay đổi so với nguồn",
+}
+
+SOURCE_KINDS = {
+    "official_document": "Văn bản của cơ quan nhà nước (quyết định, thông báo...)",
+    "government_page": "Trang web cơ quan nhà nước (.gov.vn)",
+    "news_reprint": "Báo chí đăng lại văn bản, có ghi số hiệu văn bản gốc",
+    "field_check": "Người đóng góp xác nhận trực tiếp (gọi điện, đến tận nơi)",
+    "map": "Định vị trên bản đồ (ghi rõ bản đồ ở notes)",
+    "official_social": "Trang mạng xã hội chính thức của cơ quan",
+}
+
+
+def read_csv(path):
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def read_header(path):
+    with open(path, encoding="utf-8", newline="") as f:
+        return next(csv.reader(f), [])
+
+
+def write_csv(path, rows, fields):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def load_ref():
+    """Trả về (provinces, units, sources) dạng dict; rỗng nếu file chưa có."""
+    prov = {r["province_code"]: r for r in read_csv(PROVINCES_CSV)} if PROVINCES_CSV.exists() else {}
+    units = {r["unit_code"]: r for r in read_csv(UNITS_CSV)} if UNITS_CSV.exists() else {}
+    srcs = {r["source_id"]: r for r in read_csv(SOURCES_CSV)} if SOURCES_CSV.exists() else {}
+    return prov, units, srcs

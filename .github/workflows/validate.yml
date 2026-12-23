@@ -1,0 +1,27 @@
+name: validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kiểm thử công cụ
+        run: python -m unittest discover -s tests
+      - name: Kiểm tra dữ liệu
+        run: python scripts/validate.py
+      - name: dist/ và COVERAGE.md đã được build lại
+        run: |
+          python scripts/build.py
+          git diff --exit-code -- dist COVERAGE.md || (echo "Hãy chạy: python scripts/build.py rồi commit lại" && exit 1)
+      - name: dist/offices.json khớp JSON Schema
+        run: |
+          pip install --quiet "jsonschema>=4,<5"
+          python -c "import json,jsonschema; s=json.load(open('schema/office.schema.json')); [jsonschema.validate(o,s) for o in json.load(open('dist/offices.json'))]; print('ok')"

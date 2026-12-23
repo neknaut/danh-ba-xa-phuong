@@ -1,0 +1,147 @@
+{
+  "name": "danh-ba-co-quan-cong-vn",
+  "title": "Danh bạ cơ quan công Việt Nam theo địa chính 2 cấp",
+  "description": "UBND, trung tâm phục vụ hành chính công, công an, trạm y tế và cơ quan hành chính công khác của 34 tỉnh, thành phố và các xã, phường, đặc khu từ 1/7/2025; mỗi giá trị có nguồn văn bản nhà nước.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "sources",
+      "path": "data/sources.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "source_id",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "issuer",
+            "type": "string"
+          },
+          {
+            "name": "doc_number",
+            "type": "string"
+          },
+          {
+            "name": "issued_date",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "accessed_date",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "source_id"
+      }
+    },
+    {
+      "name": "provinces",
+      "path": "data/reference/provinces.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "province_name",
+            "type": "string"
+          },
+          {
+            "name": "province_full_name",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "province_code"
+      }
+    },
+    {
+      "name": "units",
+      "path": "data/reference/units.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "unit_code",
+            "type": "string"
+          },
+          {
+            "name": "unit_name",
+            "type": "string"
+          },
+          {
+            "name": "unit_full_name",
+            "type": "string"
+          },
+          {
+            "name": "unit_type",
+            "type": "string"
+          },
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "postal_code",
+            "type": "string"
+          },
+          {
+            "name": "postal_source_id",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "unit_code",
+        "foreignKeys": [
+          {
+            "fields": "province_code",
+            "reference": {
+              "resource": "provinces",
+              "fields": "province_code"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "offices",
+      "path": "dist/offices.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "description": "Bản gộp; bản có nguồn từng cột ở dist/offices.json (schema/office.schema.json)"
+    }
+  ]
+}

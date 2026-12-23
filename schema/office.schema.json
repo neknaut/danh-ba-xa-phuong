@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/neknaut/danh-ba-co-quan-cong-vn/schema/office.schema.json",
+  "title": "Cơ quan công (một bản ghi trong dist/offices.json)",
+  "type": "object",
+  "required": [
+    "office_id",
+    "level",
+    "province_code",
+    "unit_code",
+    "office_type",
+    "provenance"
+  ],
+  "properties": {
+    "office_id": {
+      "type": "string",
+      "pattern": "^(\\d{2}|\\d{5})-[a-z_]+-\\d+$",
+      "description": "<mã xã hoặc mã tỉnh>-<loại>-<số thứ tự>"
+    },
+    "level": {
+      "enum": [
+        "tinh",
+        "xa"
+      ],
+      "description": "tinh = cấp tỉnh, xa = cấp xã"
+    },
+    "province_code": {
+      "type": "string",
+      "pattern": "^\\d{2}$"
+    },
+    "province_name": {
+      "type": "string"
+    },
+    "unit_code": {
+      "type": "string",
+      "pattern": "^(\\d{5})?$",
+      "description": "Rỗng với cơ quan cấp tỉnh"
+    },
+    "unit_name": {
+      "type": "string"
+    },
+    "office_type": {
+      "enum": [
+        "ubnd",
+        "hcc",
+        "diem_tiep_nhan",
+        "cong_an",
+        "tram_y_te",
+        "khac"
+      ],
+      "description": "ubnd: Uỷ ban nhân dân; hcc: Trung tâm phục vụ hành chính công; diem_tiep_nhan: Điểm tiếp nhận hồ sơ (ngoài trụ sở chính); cong_an: Công an; tram_y_te: Trạm y tế; khac: Cơ quan hành chính công khác (ghi rõ ở name)"
+    },
+    "name": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "address_full": {
+      "type": "string",
+      "description": "Địa chỉ đủ 2 cấp: ..., xã/phường, tỉnh/thành phố"
+    },
+    "latitude": {
+      "type": "string",
+      "pattern": "^(-?\\d+(\\.\\d{1,6})?)?$"
+    },
+    "longitude": {
+      "type": "string",
+      "pattern": "^(-?\\d+(\\.\\d{1,6})?)?$"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Nhiều số cách nhau bằng ;"
+    },
+    "email": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "facebook": {
+      "type": "string"
+    },
+    "zalo": {
+      "type": "string"
+    },
+    "working_hours": {
+      "type": "string"
+    },
+    "reception_schedule": {
+      "type": "string",
+      "description": "Lịch tiếp công dân"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "object",
+      "description": "Nguồn cho từng cột (latitude+longitude gộp thành coordinates)",
+      "propertyNames": {
+        "enum": [
+          "coordinates",
+          "name",
+          "address",
+          "phone",
+          "email",
+          "website",
+          "facebook",
+          "zalo",
+          "working_hours",
+          "reception_schedule"
+        ]
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "checked_date",
+          "verification"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "checked_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "verification": {
+            "enum": [
+              "transcribed",
+              "checked",
+              "stale_suspected"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
