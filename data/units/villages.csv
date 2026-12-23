@@ -131,6 +131,11 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18196,Xã Sơn Kim 1,42,thon,Kim Cương 1,Kim Cương 1; một phần Khe Dầu,nq-sonkim1-12-2026
 18196,Xã Sơn Kim 1,42,thon,Vũng Tròn,giữ nguyên,nq-sonkim1-12-2026
 18196,Xã Sơn Kim 1,42,thon,Hà Trai,giữ nguyên,nq-sonkim1-12-2026
+18199,Xã Sơn Kim 2,42,thon,Quyết Thắng,,tt-sonkim2-thon-2026
+18199,Xã Sơn Kim 2,42,thon,Hạ Vàng,,tt-sonkim2-thon-2026
+18199,Xã Sơn Kim 2,42,thon,Chế Biến,,tt-sonkim2-thon-2026
+18199,Xã Sơn Kim 2,42,thon,Tiền Phong,,tt-sonkim2-thon-2026
+18199,Xã Sơn Kim 2,42,thon,Làng Chè,,tt-sonkim2-thon-2026
 18202,Xã Tứ Mỹ,42,thon,Sơn Bình,,nq-tumy-15-2026
 18202,Xã Tứ Mỹ,42,thon,Đại Châu,,nq-tumy-15-2026
 18202,Xã Tứ Mỹ,42,thon,Sơn Châu,,nq-tumy-15-2026
@@ -372,6 +377,13 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18496,Xã Hương Khê,42,thon,Phú Hà,,qd-huongkhe-thon-2026
 18496,Xã Hương Khê,42,thon,Phố Hòa,,qd-huongkhe-thon-2026
 18496,Xã Hương Khê,42,thon,Phú Lâm,,qd-huongkhe-thon-2026
+18502,Xã Hà Linh,42,thon,Phương Điền,,tt-halinh-thon-2026
+18502,Xã Hà Linh,42,thon,Hương Thanh,,tt-halinh-thon-2026
+18502,Xã Hà Linh,42,thon,Tân Kiều,,tt-halinh-thon-2026
+18502,Xã Hà Linh,42,thon,Phương Mỹ,,tt-halinh-thon-2026
+18502,Xã Hà Linh,42,thon,Hương Hà,,tt-halinh-thon-2026
+18502,Xã Hà Linh,42,thon,Hương Thu,,tt-halinh-thon-2026
+18502,Xã Hà Linh,42,thon,Hương Trung,,tt-halinh-thon-2026
 18523,Xã Hương Bình,42,thon,Hương Châu,1 - Phúc Đồng; 3 Phúc Đồng,nq-huongbinh-14-2026
 18523,Xã Hương Bình,42,thon,Minh Sơn,4 - Phúc Đồng; 5 - Phúc Đồng; một phần 6 - Phúc Đồng,nq-huongbinh-14-2026
 18523,Xã Hương Bình,42,thon,Hương Đồng,phần còn lại 6 - Phúc Đồng; 8 - Phúc Đồng,nq-huongbinh-14-2026
@@ -592,6 +604,17 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18685,Xã Cẩm Bình,42,thon,Quyết Thắng,,tb-cambinh-tvh-2026
 18685,Xã Cẩm Bình,42,thon,Cẩm Vịnh,,tb-cambinh-tvh-2026
 18685,Xã Cẩm Bình,42,thon,Thống Nhất,,tb-cambinh-tvh-2026
+18736,Xã Cẩm Hưng,42,thon,Cẩm Hà,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Thành Xuân,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Bốn Xuân,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Bắc Thịnh,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Trung Thịnh,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Đông Thịnh,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Nam Thịnh,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Hưng Thịnh,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Nam Thành,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Hưng Thắng,,tt-camhung-thon-2026
+18736,Xã Cẩm Hưng,42,thon,Hưng Trung,,tt-camhung-thon-2026
 18739,Xã Cẩm Duệ,42,thon,Mỹ Yên,Mỹ Hà; Mỹ Yên,nq-camdue-15-2026
 18739,Xã Cẩm Duệ,42,thon,Quốc Tuấn,Mỹ Phú; Mỹ Đông; Quốc Tuấn,nq-camdue-15-2026
 18739,Xã Cẩm Duệ,42,thon,Mỹ Sơn,Mỹ Sơn; một phần Mỹ Trung,nq-camdue-15-2026
