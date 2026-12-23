@@ -56514,6 +56514,8 @@
   "updated_by": "",
   "offices": [
    "96-cong_an-1",
+   "96-diem_tiep_nhan-1",
+   "96-hcc-1",
    "96-thue-1"
   ],
   "units": [
@@ -56532,7 +56534,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31825-cong_an-1"
+     "31825-cong_an-1",
+     "31825-hcc-1"
     ]
    },
    {
@@ -56550,7 +56553,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31834-cong_an-1"
+     "31834-cong_an-1",
+     "31834-hcc-1"
     ]
    },
    {
@@ -56568,7 +56572,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31840-cong_an-1"
+     "31840-cong_an-1",
+     "31840-hcc-1"
     ]
    },
    {
@@ -56586,7 +56591,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31843-cong_an-1"
+     "31843-cong_an-1",
+     "31843-hcc-1"
     ]
    },
    {
@@ -56603,7 +56609,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "31849-hcc-1"
+    ]
    },
    {
     "unit_code": "31858",
@@ -56620,7 +56628,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31858-cong_an-1"
+     "31858-cong_an-1",
+     "31858-hcc-1"
     ]
    },
    {
@@ -56638,7 +56647,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31864-cong_an-1"
+     "31864-cong_an-1",
+     "31864-hcc-1"
     ]
    },
    {
@@ -56656,7 +56666,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31867-cong_an-1"
+     "31867-cong_an-1",
+     "31867-hcc-1"
     ]
    },
    {
@@ -56674,7 +56685,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31876-cong_an-1"
+     "31876-cong_an-1",
+     "31876-hcc-1"
     ]
    },
    {
@@ -56692,7 +56704,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31882-cong_an-1"
+     "31882-cong_an-1",
+     "31882-hcc-1"
     ]
    },
    {
@@ -56710,7 +56723,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31885-cong_an-1"
+     "31885-cong_an-1",
+     "31885-hcc-1"
     ]
    },
    {
@@ -56746,7 +56760,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31894-cong_an-1"
+     "31894-cong_an-1",
+     "31894-hcc-1"
     ]
    },
    {
@@ -56764,7 +56779,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31900-cong_an-1"
+     "31900-cong_an-1",
+     "31900-hcc-1"
     ]
    },
    {
@@ -56782,7 +56798,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31906-cong_an-1"
+     "31906-cong_an-1",
+     "31906-hcc-1"
     ]
    },
    {
@@ -56800,7 +56817,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31918-cong_an-1"
+     "31918-cong_an-1",
+     "31918-hcc-1"
     ]
    },
    {
@@ -56818,7 +56836,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31927-cong_an-1"
+     "31927-cong_an-1",
+     "31927-hcc-1"
     ]
    },
    {
@@ -56836,7 +56855,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31942-cong_an-1"
+     "31942-cong_an-1",
+     "31942-hcc-1"
     ]
    },
    {
@@ -56854,7 +56874,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31951-cong_an-1"
+     "31951-cong_an-1",
+     "31951-hcc-1"
     ]
    },
    {
@@ -56872,7 +56893,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31957-cong_an-1"
+     "31957-cong_an-1",
+     "31957-hcc-1"
     ]
    },
    {
@@ -56890,7 +56912,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31972-cong_an-1"
+     "31972-cong_an-1",
+     "31972-hcc-1"
     ]
    },
    {
@@ -56908,7 +56931,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31975-cong_an-1"
+     "31975-cong_an-1",
+     "31975-hcc-1"
     ]
    },
    {
@@ -56926,7 +56950,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31985-cong_an-1"
+     "31985-cong_an-1",
+     "31985-hcc-1"
     ]
    },
    {
@@ -56944,7 +56969,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31988-cong_an-1"
+     "31988-cong_an-1",
+     "31988-hcc-1"
     ]
    },
    {
@@ -56962,7 +56988,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31993-cong_an-1"
+     "31993-cong_an-1",
+     "31993-hcc-1"
     ]
    },
    {
@@ -56980,7 +57007,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32002-cong_an-1"
+     "32002-cong_an-1",
+     "32002-hcc-1"
     ]
    },
    {
@@ -56998,7 +57026,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32014-cong_an-1"
+     "32014-cong_an-1",
+     "32014-hcc-1"
     ]
    },
    {
@@ -57016,7 +57045,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32025-cong_an-1"
+     "32025-cong_an-1",
+     "32025-hcc-1"
     ]
    },
    {
@@ -57034,7 +57064,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32041-cong_an-1"
+     "32041-cong_an-1",
+     "32041-hcc-1"
     ]
    },
    {
@@ -57052,7 +57083,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32044-cong_an-1"
+     "32044-cong_an-1",
+     "32044-hcc-1"
     ]
    },
    {
@@ -57070,7 +57102,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32047-cong_an-1"
+     "32047-cong_an-1",
+     "32047-hcc-1"
     ]
    },
    {
@@ -57088,7 +57121,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32059-cong_an-1"
+     "32059-cong_an-1",
+     "32059-hcc-1"
     ]
    },
    {
@@ -57106,7 +57140,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32062-cong_an-1"
+     "32062-cong_an-1",
+     "32062-hcc-1"
     ]
    },
    {
@@ -57142,7 +57177,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32069-cong_an-1"
+     "32069-cong_an-1",
+     "32069-hcc-1"
     ]
    },
    {
@@ -57160,7 +57196,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32071-cong_an-1"
+     "32071-cong_an-1",
+     "32071-hcc-1"
     ]
    },
    {
@@ -57178,7 +57215,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32083-cong_an-1"
+     "32083-cong_an-1",
+     "32083-hcc-1"
     ]
    },
    {
@@ -57196,7 +57234,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32092-cong_an-1"
+     "32092-cong_an-1",
+     "32092-hcc-1"
     ]
    },
    {
@@ -57214,7 +57253,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32095-cong_an-1"
+     "32095-cong_an-1",
+     "32095-hcc-1"
     ]
    },
    {
@@ -57232,7 +57272,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32098-cong_an-1"
+     "32098-cong_an-1",
+     "32098-hcc-1"
     ]
    },
    {
@@ -57250,7 +57291,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32104-cong_an-1"
+     "32104-cong_an-1",
+     "32104-hcc-1"
     ]
    },
    {
@@ -57268,7 +57310,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32110-cong_an-1"
+     "32110-cong_an-1",
+     "32110-hcc-1"
     ]
    },
    {
@@ -57304,7 +57347,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32128-cong_an-1"
+     "32128-cong_an-1",
+     "32128-hcc-1"
     ]
    },
    {
@@ -57322,7 +57366,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32134-cong_an-1"
+     "32134-cong_an-1",
+     "32134-hcc-1"
     ]
    },
    {
@@ -57340,7 +57385,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32137-cong_an-1"
+     "32137-cong_an-1",
+     "32137-hcc-1"
     ]
    },
    {
@@ -57358,7 +57404,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32140-cong_an-1"
+     "32140-cong_an-1",
+     "32140-hcc-1"
     ]
    },
    {
@@ -57376,7 +57423,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32152-cong_an-1"
+     "32152-cong_an-1",
+     "32152-hcc-1"
     ]
    },
    {
@@ -57394,7 +57442,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32155-cong_an-1"
+     "32155-cong_an-1",
+     "32155-hcc-1"
     ]
    },
    {
@@ -57412,7 +57461,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32161-cong_an-1"
+     "32161-cong_an-1",
+     "32161-hcc-1"
     ]
    },
    {
@@ -57430,7 +57480,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32167-cong_an-1"
+     "32167-cong_an-1",
+     "32167-hcc-1"
     ]
    },
    {
@@ -57448,7 +57499,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32182-cong_an-1"
+     "32182-cong_an-1",
+     "32182-hcc-1"
     ]
    },
    {
@@ -57466,7 +57518,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32185-cong_an-1"
+     "32185-cong_an-1",
+     "32185-hcc-1"
     ]
    },
    {
@@ -57484,7 +57537,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32188-cong_an-1"
+     "32188-cong_an-1",
+     "32188-hcc-1"
     ]
    },
    {
@@ -57502,7 +57556,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32191-cong_an-1"
+     "32191-cong_an-1",
+     "32191-hcc-1"
     ]
    },
    {
@@ -57538,7 +57593,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32206-cong_an-1"
+     "32206-cong_an-1",
+     "32206-hcc-1"
     ]
    },
    {
@@ -57628,7 +57684,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32236-cong_an-1"
+     "32236-cong_an-1",
+     "32236-hcc-1"
     ]
    },
    {
@@ -57646,7 +57703,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32244-cong_an-1"
+     "32244-cong_an-1",
+     "32244-hcc-1"
     ]
    },
    {
@@ -57664,7 +57722,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32248-cong_an-1"
+     "32248-cong_an-1",
+     "32248-hcc-1"
     ]
    }
   ]

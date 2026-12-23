@@ -28,7 +28,7 @@ every value.
 | Boundaries, area, GeoJSON | Not yet: the 2025 rearrangement resolutions give no per-commune area and leave it to the Government, whose 34 area resolutions were not yet found as of 23 Dec 2026; the ministry's maps state no reuse terms |
 | Browse site (province → commune → offices) | Ready in `site/`, deploys to GitHub Pages once enabled |
 | Island units (`is_island`) | 21 (13 special zones, 8 communes), per Ministry of Home Affairs letter 10996/BNV-CQĐP |
-| Offices | Partial, in 25 of 34 provinces. Commune level: police 1,042/3,321 (Hanoi, Ho Chi Minh City, Thanh Hoa, Khanh Hoa, Bac Ninh, Tay Ninh, Dak Lak, Dong Nai, Lang Son, Ca Mau), People's Committees 356, public service centers 904 (Hanoi, Hai Phong, Da Nang, Can Tho, Nghe An, Dong Nai, Lai Chau, Son La, Phu Tho). Province level: provincial tax offices 20/34, People's Committees 2, public service centers 7, provincial police 2. Local tax units (Thuế cơ sở) not yet |
+| Offices | Partial, in 25 of 34 provinces. Commune level: police 1,042/3,321 (Hanoi, Ho Chi Minh City, Thanh Hoa, Khanh Hoa, Bac Ninh, Tay Ninh, Dak Lak, Dong Nai, Lang Son, Ca Mau), People's Committees 356, public service centers 961 (Hanoi, Hai Phong, Da Nang, Can Tho, Nghe An, Ca Mau, Dong Nai, Lai Chau, Son La, Phu Tho). Province level: provincial tax offices 20/34, People's Committees 2, public service centers 8, provincial police 2. Local tax units (Thuế cơ sở) not yet |
 
 English names are generated ASCII transliterations plus unit type, not official names.
 An empty value means "no source yet", never "none". Nothing is guessed.

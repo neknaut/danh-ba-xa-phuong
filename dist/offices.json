@@ -73013,6 +73013,40 @@
   "address_full": "Số 01, đường Hòa Bình, Phường Bạc Liêu, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31825-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31825",
+  "unit_name": "Bạc Liêu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 12, Trần phú, phường Bạc Liêu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918167976",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Số 12, Trần phú, phường Bạc Liêu, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31834-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73045,6 +73079,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Ấp Công Điền, Phường Vĩnh Trạch, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31834-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31834",
+  "unit_name": "Vĩnh Trạch",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tỉnh lộ 38, phường Vĩnh Trạch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919957672",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Tỉnh lộ 38, phường Vĩnh Trạch, Tỉnh Cà Mau"
  },
  {
   "office_id": "31840-cong_an-1",
@@ -73081,6 +73149,40 @@
   "address_full": "Ấp Giồng Nhãn, Phường Hiệp Thành, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31840-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31840",
+  "unit_name": "Hiệp Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Giồng Nhãn, phường Hiệp Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0946707133",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Đường Giồng Nhãn, phường Hiệp Thành, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31843-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73113,6 +73215,74 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Ấp Nội Ô, xã Hồng Dân, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31843-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31843",
+  "unit_name": "Hồng Dân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Nội ô, xã Hồng Dân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917795966",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Nội ô, xã Hồng Dân, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31849-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31849",
+  "unit_name": "Ninh Quới",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Ninh Thạnh, xã Ninh Quới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0947196500",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Ninh Thạnh, xã Ninh Quới, Tỉnh Cà Mau"
  },
  {
   "office_id": "31858-cong_an-1",
@@ -73149,6 +73319,40 @@
   "address_full": "Ấp Cầu Đỏ, xã Vĩnh Lộc, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31858-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31858",
+  "unit_name": "Vĩnh Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Cầu đỏ, xã Vĩnh Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919811225",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Cầu đỏ, xã Vĩnh Lộc, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31864-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73175,6 +73379,35 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Ninh Thạnh Tây, xã Ninh Thạnh Lợi, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31864-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31864",
+  "unit_name": "Ninh Thạnh Lợi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Ninh Thạnh Tây, xã Ninh Thạnh Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73217,6 +73450,40 @@
   "address_full": "Ấp Hành Chính, xã Phước Long, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31867-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31867",
+  "unit_name": "Phước Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hành chính, xã Phước Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0944625749",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Hành chính, xã Phước Long, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31876-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73243,6 +73510,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Phước Tân, xã Vĩnh Phước, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31876-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31876",
+  "unit_name": "Vĩnh Phước",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phước Tân, xã Vĩnh Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0916016224",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73285,6 +73586,40 @@
   "address_full": "Ấp Vĩnh Hòa, xã Vĩnh Thanh, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31882-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31882",
+  "unit_name": "Vĩnh Thanh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vĩnh Hòa, xã Vĩnh Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0838113900",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Vĩnh Hòa, xã Vĩnh Thanh, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31885-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73311,6 +73646,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 1A, xã Phong Hiệp, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31885-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31885",
+  "unit_name": "Phong Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 1A, xã Phong Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0944066078",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73387,6 +73756,40 @@
   "address_full": "Ấp Trung Hưng, xã Châu Thới, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31894-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31894",
+  "unit_name": "Châu Thới",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tam Hưng, xã Châu Thới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0854881345",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Tam Hưng, xã Châu Thới, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31900-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73421,6 +73824,40 @@
   "address_full": "Đường Hoa Lư, xã Vĩnh Lợi, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31900-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31900",
+  "unit_name": "Vĩnh Lợi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Xẻo Chích, xã Vĩnh Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0949221807",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Xẻo Chích, xã Vĩnh Lợi, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31906-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73447,6 +73884,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Gia Hội, xã Hưng Hội, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31906-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31906",
+  "unit_name": "Hưng Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Gia Hội, xã Hưng Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0853377988",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73489,6 +73960,40 @@
   "address_full": "Ấp 18, xã Vĩnh Mỹ, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31918-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31918",
+  "unit_name": "Vĩnh Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 18, xã Vĩnh Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0945208926",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 18, xã Vĩnh Mỹ, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31927-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73515,6 +74020,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Vĩnh Mẫu, xã Vĩnh Hậu, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31927-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31927",
+  "unit_name": "Vĩnh Hậu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vĩnh Mẫu, xã Vĩnh Hậu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919990702",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73557,6 +74096,40 @@
   "address_full": "Số 007, QL1A, Khóm 1, Phường Giá Rai, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31942-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31942",
+  "unit_name": "Giá Rai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 1, phường Giá Rai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0814585616",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Khóm 1, phường Giá Rai, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31951-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73591,6 +74164,40 @@
   "address_full": "Khóm 2, Phường Láng Tròn, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31951-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31951",
+  "unit_name": "Láng Tròn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 2, phường Láng Tròn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918570720",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Khóm 2, phường Láng Tròn, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31957-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73617,6 +74224,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Khúc Tréo A, xã Phong Thạnh, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31957-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31957",
+  "unit_name": "Phong Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Khúc Tréo A, xã Phong Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0916200400",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73659,6 +74300,40 @@
   "address_full": "Ấp 4, xã Gành Hào, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31972-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31972",
+  "unit_name": "Gành Hào",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 4, xã Gành Hào",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0943676822",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 4, xã Gành Hào, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31975-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73685,6 +74360,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Bửu 2, xã Đông Hải, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31975-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31975",
+  "unit_name": "Đông Hải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bửu 2, xã Đông Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0915886996",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73727,6 +74436,40 @@
   "address_full": "Ấp Gò Cát, xã Long Điền, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31985-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31985",
+  "unit_name": "Long Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Gò Cát, xã Long Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913994383",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Gò Cát, xã Long Điền, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31988-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73753,6 +74496,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Ba Mến A, xã An Trạch, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "31988-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31988",
+  "unit_name": "An Trạch",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Ba Mến A, xã An Trạch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0946576975",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73795,6 +74572,40 @@
   "address_full": "Ấp Lung Chim, xã Định Thành, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31993-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31993",
+  "unit_name": "Định Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lung Chim, xã Định Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0912177113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Lung Chim, xã Định Thành, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32002-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73827,6 +74638,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Số 09, đường số 02, Phường An Xuyên, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32002-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32002",
+  "unit_name": "An Xuyên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 07, Đường số 2, Khu Dân cư Phường 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3832281",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ theo tên phường cũ (đánh số)",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Số 07, Đường số 2, Khu Dân cư Phường 2, Tỉnh Cà Mau"
  },
  {
   "office_id": "32014-cong_an-1",
@@ -73863,6 +74708,40 @@
   "address_full": "Đường Nguyễn Tất Thành, Phường Lý Văn Lâm, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32014-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32014",
+  "unit_name": "Lý Văn Lâm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01, đường Nguyễn Tất Thành, Phường 8",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02903818123",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ theo tên phường cũ (đánh số)",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Số 01, đường Nguyễn Tất Thành, Phường 8, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32025-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73895,6 +74774,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Số 17 Khu đô thị Happy Home, Khóm 2, Phường Tân Thành, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32025-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32025",
+  "unit_name": "Tân Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường số 17, Khu Đô thị Happy Home, Khóm 2, phường Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3696587",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Đường số 17, Khu Đô thị Happy Home, Khóm 2, phường Tân Thành, Tỉnh Cà Mau"
  },
  {
   "office_id": "32041-cong_an-1",
@@ -73931,6 +74844,40 @@
   "address_full": "Ấp Cái Nai, Phường Hoà Thành, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32041-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32041",
+  "unit_name": "Hòa Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bùng Binh 1, xã Hòa Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3675009",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Hòa Tân, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Bùng Binh 1, xã Hòa Tân, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32044-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -73957,6 +74904,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Khóm 3, xã Nguyễn Phích, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32044-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32044",
+  "unit_name": "Nguyễn Phích",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 3, xã Nguyễn Phích",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0947490790",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -73999,6 +74980,40 @@
   "address_full": "Ấp 5, xã U Minh, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32047-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32047",
+  "unit_name": "U Minh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 5 xã U Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3980279",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 5 xã U Minh, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32059-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74033,6 +75048,40 @@
   "address_full": "Ấp 1, xã Khánh An, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32059-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32059",
+  "unit_name": "Khánh An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 01, Xã Khánh An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3868222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 01, Xã Khánh An, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32062-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74065,6 +75114,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Ấp 3, xã Khánh Lâm, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32062-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32062",
+  "unit_name": "Khánh Lâm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 03, xã Khánh Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3865794",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 03, xã Khánh Lâm, Tỉnh Cà Mau"
  },
  {
   "office_id": "32065-cong_an-1",
@@ -74135,6 +75218,40 @@
   "address_full": "Kinh 6, xã Biển Bạch, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32069-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32069",
+  "unit_name": "Biển Bạch",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Kinh 6, xã Tân Bằng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919624077",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Kinh 6, xã Tân Bằng, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32071-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74167,6 +75284,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Ấp 2, xã Trí Phải, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32071-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32071",
+  "unit_name": "Trí Phải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 2 xã Trí Phải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918812388",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 2 xã Trí Phải, Tỉnh Cà Mau"
  },
  {
   "office_id": "32083-cong_an-1",
@@ -74203,6 +75354,40 @@
   "address_full": "Ấp 5, xã Tân Lộc, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32083-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32083",
+  "unit_name": "Tân Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 5, xã Tân Lộc Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917702276",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Tân Lộc Bắc, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 5, xã Tân Lộc Bắc, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32092-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74235,6 +75420,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Ấp Tắc Thủ, xã Hồ Thị Kỷ, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32092-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32092",
+  "unit_name": "Hồ Thị Kỷ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tắc Thủ xã Hồ Thị Kỷ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3868387",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Tắc Thủ xã Hồ Thị Kỷ, Tỉnh Cà Mau"
  },
  {
   "office_id": "32095-cong_an-1",
@@ -74271,6 +75490,40 @@
   "address_full": "Khóm 1, xã Trần Văn Thời, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32095-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32095",
+  "unit_name": "Trần Văn Thời",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 9, xã Trần Văn Thời",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3895775",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Khóm 9, xã Trần Văn Thời, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32098-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74303,6 +75556,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Khóm 7, xã Sông Đốc, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32098-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32098",
+  "unit_name": "Sông Đốc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 9, xã Sông Đốc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913315109",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Khóm 9, xã Sông Đốc, Tỉnh Cà Mau"
  },
  {
   "office_id": "32104-cong_an-1",
@@ -74339,6 +75626,40 @@
   "address_full": "Ấp Đá Bạc, xã Đá Bạc, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32104-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32104",
+  "unit_name": "Đá Bạc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Đá Bạc A, xã Đá Bạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3897313",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Đá Bạc A, xã Đá Bạc, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32110-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74365,6 +75686,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 19/5, xã Khánh Bình, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32110-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32110",
+  "unit_name": "Khánh Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 19/5, xã Khánh Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0828575957",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -74441,6 +75796,40 @@
   "address_full": "Khóm 2, xã Cái Nước, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32128-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32128",
+  "unit_name": "Cái Nước",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 2, xã Cái Nước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918811821",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Khóm 2, xã Cái Nước, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32134-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74475,6 +75864,40 @@
   "address_full": "Ấp Lộ Xe, xã Lương Thế Trân, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32134-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32134",
+  "unit_name": "Lương Thế Trân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lộ Xe, Xã Lương Thế Trân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918607345",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Lộ Xe, Xã Lương Thế Trân, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32137-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74501,6 +75924,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Phong Lưu, xã Tân Hưng, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32137-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32137",
+  "unit_name": "Tân Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phong Lưu, xã Tân Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3770456",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -74543,6 +76000,40 @@
   "address_full": "Ấp Lý Ấn, xã Hưng Mỹ, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32140-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32140",
+  "unit_name": "Hưng Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lý Ấn, xã Hưng Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918380650",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Lý Ấn, xã Hưng Mỹ, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32152-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74575,6 +76066,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Khóm 1, xã Đầm Dơi, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32152-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32152",
+  "unit_name": "Đầm Dơi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Trần Văn Hy khóm 1 xã Đầm Dơi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917702429",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Đường Trần Văn Hy khóm 1 xã Đầm Dơi, Tỉnh Cà Mau"
  },
  {
   "office_id": "32155-cong_an-1",
@@ -74611,6 +76136,40 @@
   "address_full": "Ấp Mương Điều B, xã Tạ An Khương, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32155-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32155",
+  "unit_name": "Tạ An Khương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Điền B, xã Tạ An Khương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3859749",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Tân Điền B, xã Tạ An Khương, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32161-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74637,6 +76196,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Chà Là, xã Trần Phán, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32161-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32161",
+  "unit_name": "Trần Phán",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chà Là, xã Trần Phán",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0946802763",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -74679,6 +76272,40 @@
   "address_full": "Ấp Lưu Hoa Thanh, xã Tân Thuận, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32167-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32167",
+  "unit_name": "Tân Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lưu Hoa Thanh, xã Tân Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918053178",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Lưu Hoa Thanh, xã Tân Thuận, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32182-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74705,6 +76332,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Cái Keo, xã Quách Phẩm, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32182-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32182",
+  "unit_name": "Quách Phẩm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Cái Keo, xã Quách Phẩm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3850222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -74747,6 +76408,40 @@
   "address_full": "Ấp Cái Ngay, xã Thanh Tùng, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32185-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32185",
+  "unit_name": "Thanh Tùng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thanh Tùng, xã Thanh Tùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0942917113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Thanh Tùng, xã Thanh Tùng, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32188-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -74773,6 +76468,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Vàm Đầm, xã Tân Tiến, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32188-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32188",
+  "unit_name": "Tân Tiến",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vàm Đầm, xã Tân Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918396041",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -74813,6 +76542,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Số 212 Đường Nguyễn Tất Thành, Khóm 6, xã Năm Căn, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32191-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32191",
+  "unit_name": "Năm Căn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 243, đường Hùng Vương, Khóm 1, xã Năm Căn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918991043",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Số 243, đường Hùng Vương, Khóm 1, xã Năm Căn, Tỉnh Cà Mau"
  },
  {
   "office_id": "32201-cong_an-1",
@@ -74875,6 +76638,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Kinh 17, xã Tam Giang, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32206-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32206",
+  "unit_name": "Tam Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Kinh 17, xã Tam Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3875013",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -75053,6 +76850,40 @@
   "address_full": "Ấp Tân Tiến, xã Tân Ân, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32236-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32236",
+  "unit_name": "Tân Ân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Tiến, xã Tân Ân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3900444",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Tân Tiến, xã Tân Ân, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32244-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -75087,6 +76918,40 @@
   "address_full": "Khóm 8, xã Phan Ngọc Hiển, Tỉnh Cà Mau"
  },
  {
+  "office_id": "32244-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32244",
+  "unit_name": "Phan Ngọc Hiển",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 02, Đường 13 tháng 12, xã Phan Ngọc Hiển",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3719026",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Số 02, Đường 13 tháng 12, xã Phan Ngọc Hiển, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32248-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -75113,6 +76978,40 @@
    },
    "phone": {
     "source_id": "cm-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Kinh Đào, xã Đất Mũi, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32248-hcc-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32248",
+  "unit_name": "Đất Mũi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Kinh Đào, xã Đất Mũi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.3870.546",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -75963,6 +77862,84 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Số 47, Bùi Thị Trường, phường Tân Thành, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "96-diem_tiep_nhan-1",
+  "level": "tinh",
+  "province_code": "96",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "diem_tiep_nhan",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Cà Mau - Điểm tiếp nhận 2",
+  "address": "Đường Nguyễn Văn Linh, khóm 10, phường Bạc Liêu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.2220066",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi chung số điện thoại với trụ sở chính",
+  "provenance": {
+   "name": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Đường Nguyễn Văn Linh, khóm 10, phường Bạc Liêu, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "96-hcc-1",
+  "level": "tinh",
+  "province_code": "96",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Cà Mau",
+  "address": "Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290.2220066",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đây là điểm tiếp nhận 1 (trụ sở chính); Văn bản ghi thêm 2 số điện thoại khác",
+  "provenance": {
+   "name": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "cm-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5, Tỉnh Cà Mau"
  },
  {
   "office_id": "96-thue-1",
