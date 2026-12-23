@@ -28,7 +28,7 @@ every value.
 | Boundaries, area, GeoJSON | Not yet: commune areas not yet published; the ministry's maps state no reuse terms |
 | Browse site (province → commune → offices) | Ready in `site/`, deploys to GitHub Pages once enabled |
 | Island units (`is_island`) | 21 (13 special zones, 8 communes), per Ministry of Home Affairs letter 10996/BNV-CQĐP |
-| Offices | Hanoi: 85/126 People's Committees, 126/126 commune/ward police. Ho Chi Minh City: 168/168 police. Other provinces not yet |
+| Offices | Partial, 4 of 34: Hanoi (People's Committees 85/126, police 126/126), Ho Chi Minh City (police 168/168), Da Nang (People's Committees and service centers 94/94), Dong Nai (service centers 92/95) |
 
 English names are generated ASCII transliterations plus unit type, not official names.
 An empty value means "no source yet", never "none". Nothing is guessed.
