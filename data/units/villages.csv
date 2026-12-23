@@ -86,6 +86,37 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18133,Xã Hương Sơn,42,thon,Hữu Bằng,,qd-huongson-thon-2026
 18133,Xã Hương Sơn,42,thon,Sơn Ninh,,qd-huongson-thon-2026
 18133,Xã Hương Sơn,42,thon,Ninh Xá,,qd-huongson-thon-2026
+18163,Xã Sơn Tiến,42,thon,Văn Giang,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Thịnh Xá,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Bình Hòa,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Cao Thắng,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Côn Sơn,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Dũng Tiến,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,An Hạ,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,An Lễ,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Khe Cò,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Mỹ Hòa,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Tây Nam,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Thịnh Tiến,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Thiên Nhẫn,,qd-sontien-thon-2026
+18163,Xã Sơn Tiến,42,thon,Quyết Tiến,,qd-sontien-thon-2026
+18184,Xã Sơn Giang,42,thon,Diệm Hồng,Đồng Sơn; Quang Thủy; Xuân Mai,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Diệm Long,Hữu Trạch; Đồng Tiến; Yên Long,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Diệm Tân,Đồng Phúc; Tân Thủy; Tân Sơn,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Bảo Thượng,Bảo Thượng; Sông Con; một phần Bảo Trung,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Đông Hà,Hà Sơn; Đông Phố; một phần Bảo Trung,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Hương Giang,1; 2,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Hà Giang,3; 4,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Cao Thắng,5; 6,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Đồng Khánh,7; 8; Lâm Đồng,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Tiến Lâm,Lâm Trung; Lâm Bình; Lâm Phúc,nq-songiang-11-2026
+18184,Xã Sơn Giang,42,thon,Thượng Lâm,Lâm Thọ; Lâm Khê; Lâm Giang,nq-songiang-11-2026
+18196,Xã Sơn Kim 1,42,thon,Trưng,Khe 5; Trưng,nq-sonkim1-12-2026
+18196,Xã Sơn Kim 1,42,thon,Khe Sú,Công Thương; An Sú,nq-sonkim1-12-2026
+18196,Xã Sơn Kim 1,42,thon,Kim Cương 2,Kim Cương 2; một phần Khe Dầu,nq-sonkim1-12-2026
+18196,Xã Sơn Kim 1,42,thon,Kim Cương 1,Kim Cương 1; một phần Khe Dầu,nq-sonkim1-12-2026
+18196,Xã Sơn Kim 1,42,thon,Vũng Tròn,giữ nguyên,nq-sonkim1-12-2026
+18196,Xã Sơn Kim 1,42,thon,Hà Trai,giữ nguyên,nq-sonkim1-12-2026
 18202,Xã Tứ Mỹ,42,thon,Sơn Bình,,nq-tumy-15-2026
 18202,Xã Tứ Mỹ,42,thon,Đại Châu,,nq-tumy-15-2026
 18202,Xã Tứ Mỹ,42,thon,Sơn Châu,,nq-tumy-15-2026
