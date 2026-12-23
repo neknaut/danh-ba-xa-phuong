@@ -34,3 +34,5 @@ Mỗi thư mục con `<mã tỉnh>-<tên>/` chứa bản chép **giữ nguyên c
 | `40-nghe-an/ttpvhcc-nghe-an-2025.csv` | Địa chỉ và số điện thoại Trung tâm Phục vụ hành chính công tỉnh và 130 xã, phường Nghệ An (kèm Thông báo 513 ngày 28/6/2025) | Chỉ lấy số ở cột điện thoại đầu; phần "trụ sở UBND xã cũ" chuyển vào ghi chú |
 | `31-hai-phong/ttpvhcc-hai-phong-2025.csv` | Danh sách địa chỉ Trung tâm Phục vụ hành chính công thành phố và cấp xã Hải Phòng (UBND thành phố, 6/2025) | Văn bản lặp 3 đơn vị và thiếu Vĩnh Lại, Ninh Giang, Hưng Đạo |
 | `96-ca-mau/ttpvhcc-ca-mau-2025.csv` | Danh sách địa chỉ Trung tâm Phục vụ hành chính công cấp tỉnh và 64 xã, phường Cà Mau (UBND tỉnh, 6/2025) | 8 dòng còn ghi xã, huyện, thị trấn cũ nên chưa nạp |
+| `20-lang-son/ttpvhcc-lang-son-2025.csv` | Địa chỉ, số điện thoại Trung tâm Phục vụ hành chính công tỉnh và 65 xã, phường Lạng Sơn (Báo Lạng Sơn đăng 30/6/2025) | 2 dòng còn ghi thị trấn cũ nên chưa nạp |
+| `80-tay-ninh/ttpvhcc-tay-ninh-2025.csv` | Địa chỉ Trung tâm hành chính công tỉnh Tây Ninh (2 trụ sở) và 96 xã, phường (Báo Tây Ninh đăng 30/6/2025) | Gò Dầu còn ghi thị trấn cũ nên chưa nạp |

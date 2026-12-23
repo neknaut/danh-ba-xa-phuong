@@ -13876,6 +13876,40 @@
   "address_full": "Số 167, đường Chu Văn An, Phường Đông Kinh, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "05977-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "05977",
+  "unit_name": "Đông Kinh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 02 đường Lê Lợi, phường Đông Kinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0836991916",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Số 02 đường Lê Lợi, phường Đông Kinh, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "05977-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -13932,6 +13966,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Đường Quang Trung, Phường Lương Văn Tri, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "05983-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "05983",
+  "unit_name": "Lương Văn Tri",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 10, đường Hoàng Văn Thụ, Lương Văn Tri",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989655789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Số 10, đường Hoàng Văn Thụ, Lương Văn Tri, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "05983-ubnd-1",
@@ -13992,6 +14060,40 @@
   "address_full": "Thôn Hoàng Tân, Phường Tam Thanh, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "05986-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "05986",
+  "unit_name": "Tam Thanh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 759, đường Trần Đăng Ninh, phường Tam Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0985588358",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Số 759, đường Trần Đăng Ninh, phường Tam Thanh, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "05986-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14048,6 +14150,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Khuổi Bây B, Xã Đoàn Kết, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06001-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06001",
+  "unit_name": "Đoàn Kết",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà SLản, xã Đoàn Kết",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986390682",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Nà SLản, xã Đoàn Kết, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06001-ubnd-1",
@@ -14108,6 +14244,40 @@
   "address_full": "Thôn Long Thịnh, Xã Quốc Khánh, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06004-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06004",
+  "unit_name": "Quốc Khánh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thống Nhất, xã Quốc Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983276600",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Thống Nhất, xã Quốc Khánh, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06004-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14164,6 +14334,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Áng Mò, Xã Tân Tiến, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06019-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06019",
+  "unit_name": "Tân Tiến",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Áng Mò, xã Tân Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0378271368",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Áng Mò, xã Tân Tiến, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06019-ubnd-1",
@@ -14224,6 +14428,40 @@
   "address_full": "Thôn 4, Xã Kháng Chiến, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06037-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06037",
+  "unit_name": "Kháng Chiến",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pác Pàu, xã Kháng Chiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0972713078",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Pác Pàu, xã Kháng Chiến, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06037-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14280,6 +14518,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Số 193, đường Hoàng Văn Thụ, Khu 1, Xã Thất Khê, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06040-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06040",
+  "unit_name": "Thất Khê",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu I, xã Thất Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0976500343",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Khu I, xã Thất Khê, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06040-ubnd-1",
@@ -14340,6 +14612,40 @@
   "address_full": "Thôn Đoỏng Nà, Xã Tràng Định, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06046-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06046",
+  "unit_name": "Tràng Định",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đoỏng Nà, xã Tràng Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989621474",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Đoỏng Nà, xã Tràng Định, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06046-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14396,6 +14702,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bình Độ, Xã Quốc Việt, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06058-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06058",
+  "unit_name": "Quốc Việt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà Nạ, xã Quốc Việt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0375235585",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Nà Nạ, xã Quốc Việt, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06058-ubnd-1",
@@ -14456,6 +14796,40 @@
   "address_full": "Thôn Nà Pàn, Xã Hoa Thám, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06073-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06073",
+  "unit_name": "Hoa Thám",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà Pàn, xã Hoa Thám",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0942829668",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Nà Pàn, xã Hoa Thám, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06073-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14512,6 +14886,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Khuổi Lùng, Xã Quý Hòa, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06076-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06076",
+  "unit_name": "Quý Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khuổi Lùng, xã Quý Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0942 249 863",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Khuổi Lùng, xã Quý Hòa, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06076-ubnd-1",
@@ -14572,6 +14980,40 @@
   "address_full": "Thôn Kim Liên, Xã Hồng Phong, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06079-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06079",
+  "unit_name": "Hồng Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Văn Mịch xã Hồng Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983336612",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Văn Mịch xã Hồng Phong, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06079-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14628,6 +15070,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Ba Biển, Xã Thiện Hòa, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06085-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06085",
+  "unit_name": "Thiện Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ba Biển, xã Thiện Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986901296",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Ba Biển, xã Thiện Hòa, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06085-ubnd-1",
@@ -14688,6 +15164,40 @@
   "address_full": "Thôn Pác Khuông, Xã Thiện Thuật, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06091-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06091",
+  "unit_name": "Thiện Thuật",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pác Khuông, xã Thiện Thuật",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0399367868",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Pác Khuông, xã Thiện Thuật, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06091-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14744,6 +15254,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Nà Mèo, Xã Thiện Long, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06103-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06103",
+  "unit_name": "Thiện Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tà Chu, xã Thiện Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0967896116",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Tà Chu, xã Thiện Long, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06103-ubnd-1",
@@ -14804,6 +15348,40 @@
   "address_full": "Khối Phố Trần Hưng Đạo, Xã Bình Gia, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06112-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06112",
+  "unit_name": "Bình Gia",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khối phố 2, xã Bình Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0967783638",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Khối phố 2, xã Bình Gia, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06112-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14860,6 +15438,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bản Huấn, Xã Tân Văn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06115-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06115",
+  "unit_name": "Tân Văn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Huấn, xã Tân Văn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0936280808",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Bản Huấn, xã Tân Văn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06115-ubnd-1",
@@ -14920,6 +15532,40 @@
   "address_full": "Số 88, Đường 13/10, Khu 1, Xã Na Sầm, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06124-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06124",
+  "unit_name": "Na Sầm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu 3, xã Na Sầm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0973055198",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Khu 3, xã Na Sầm, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06124-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -14976,6 +15622,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Pác Cú, Xã Thụy Hùng, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06148-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06148",
+  "unit_name": "Thụy Hùng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pác Cú, xã Thụy Hùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0972909110",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Pác Cú, xã Thụy Hùng, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06148-ubnd-1",
@@ -15036,6 +15716,40 @@
   "address_full": "Thôn Bản Kìa, Xã Hội Hoan, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06151-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06151",
+  "unit_name": "Hội Hoan",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Háng Van, xã Hội Hoan",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0343259888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Háng Van, xã Hội Hoan, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06151-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -15092,6 +15806,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Thống Nhất, Xã Văn Lãng, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06154-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06154",
+  "unit_name": "Văn Lãng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Tà Coóc, xã Văn Lãng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0845118866",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Tà Coóc, xã Văn Lãng, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06154-ubnd-1",
@@ -15152,6 +15900,40 @@
   "address_full": "175 Trục Chính, Xã Hoàng Văn Thụ, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06172-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06172",
+  "unit_name": "Hoàng Văn Thụ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tà Lài, xã Hoàng Văn Thụ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0967613686",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Tà Lài, xã Hoàng Văn Thụ, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06172-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -15208,6 +15990,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Số 7, đường Trần Hưng Đạo, Khu Dây Thép, Xã Đồng Đăng, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06184-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06184",
+  "unit_name": "Đồng Đăng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 22, đường Hoàng Văn Thụ, khu Nam Quan, xã Đồng Đăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0949045728",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Số 22, đường Hoàng Văn Thụ, khu Nam Quan, xã Đồng Đăng, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06184-ubnd-1",
@@ -15268,6 +16084,40 @@
   "address_full": "Số 135, Đường 03/2, Phường Kì Lừa, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06187-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06187",
+  "unit_name": "Kỳ Lừa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khối 6 phường Kỳ Lừa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0979871526",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Khối 6 phường Kỳ Lừa, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06187-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -15324,6 +16174,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bản Vàng, Xã Cao Lâu, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06196-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06196",
+  "unit_name": "Ba Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Vàng, xã Ba Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0838659888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Bản Vàng, xã Ba Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06196-ubnd-1",
@@ -15384,6 +16268,40 @@
   "address_full": "Thôn Bản Lòa, Xã Cao Lộc, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06211-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06211",
+  "unit_name": "Cao Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Héc, xã Cao Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919503702",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Bản Héc, xã Cao Lộc, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06211-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -15440,6 +16358,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bản Luận, Xã Công Sơn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06220-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06220",
+  "unit_name": "Công Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tồng Riền, xã Công Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0911266838",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Tồng Riền, xã Công Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06220-ubnd-1",
@@ -15558,6 +16510,40 @@
   "address_full": "Phố Điềm He 1, Xã Điềm He, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06280-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06280",
+  "unit_name": "Điềm He",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phú Nhuận, xã Điềm He",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0834852362",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Phú Nhuận, xã Điềm He, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06280-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -15614,6 +16600,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Nà Khàn, Xã Khánh Khê, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06286-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06286",
+  "unit_name": "Khánh Khê",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đoàn Kết xã Khánh Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986915402",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Đoàn Kết xã Khánh Khê, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06286-ubnd-1",
@@ -15674,6 +16694,40 @@
   "address_full": "Chợ Bãi 1, Xã Yên Phúc, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06298-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06298",
+  "unit_name": "Yên Phúc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Dạ, xã Yên Phúc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0368986868",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Bản Dạ, xã Yên Phúc, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06298-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -15730,6 +16784,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bản Châu, Xã Tri Lễ, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06313-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06313",
+  "unit_name": "Tri Lễ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Châu, xã Tri Lễ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0388618883",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Bản Châu, xã Tri Lễ, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06313-ubnd-1",
@@ -15790,6 +16878,40 @@
   "address_full": "Thôn Tồng Han, Xã Tân Đoàn, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06316-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06316",
+  "unit_name": "Tân Đoàn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Còn Riềng, xã Tân Đoàn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0985984323",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Còn Riềng, xã Tân Đoàn, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06316-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -15846,6 +16968,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Số 504 Trần Đăng Ninh, Xã Bắc Sơn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06325-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06325",
+  "unit_name": "Bắc Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hoàng Văn Thụ, xã Bắc Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0942106555",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Hoàng Văn Thụ, xã Bắc Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06325-ubnd-1",
@@ -15906,6 +17062,40 @@
   "address_full": "Thôn Ngọc Lâu, Xã Tân Tri, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06337-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06337",
+  "unit_name": "Tân Tri",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khau Ràng, xã Tân Tri",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02035837490",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Khau Ràng, xã Tân Tri, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06337-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -15962,6 +17152,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Táng Nàng, Xã Hưng Vũ, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06349-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06349",
+  "unit_name": "Hưng Vũ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mỏ Nhài, xã Hưng Vũ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0946099008",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Mỏ Nhài, xã Hưng Vũ, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06349-ubnd-1",
@@ -16022,6 +17246,40 @@
   "address_full": "Thôn Vũ Lâm, Xã Vũ Lễ, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06364-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06364",
+  "unit_name": "Vũ Lễ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hồng Minh, xã Vũ Lễ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0912780962",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Hồng Minh, xã Vũ Lễ, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06364-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -16080,6 +17338,40 @@
   "address_full": "Thôn Liên Sơn, Xã Vũ Lăng, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06367-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06367",
+  "unit_name": "Vũ Lăng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tràng Sơn, xã Vũ Lăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0902169189",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Tràng Sơn, xã Vũ Lăng, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06367-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -16136,6 +17428,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Gia Hòa 1, Xã Nhất Hòa, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06376-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06376",
+  "unit_name": "Nhất Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Gia Hòa 1, xã Nhất Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914508039",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Gia Hòa 1, xã Nhất Hòa, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06376-ubnd-1",
@@ -16254,6 +17580,40 @@
   "address_full": "Thôn Đồng Bụt, Xã Yên Bình, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06391-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06391",
+  "unit_name": "Yên Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Vĩnh Yên, xã Yên Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986980688",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Vĩnh Yên, xã Yên Bình, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06391-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -16310,6 +17670,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Đoàn Kết, Xã Hữu Liên, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06400-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06400",
+  "unit_name": "Hữu Liên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Gò Mãm, xã Hữu Liên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0853989888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Gò Mãm, xã Hữu Liên, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06400-ubnd-1",
@@ -16370,6 +17764,40 @@
   "address_full": "Thôn Nhị Liên, Xã Vân Nham, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06415-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06415",
+  "unit_name": "Vân Nham",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nhị Liên, xã Vân Nham",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0855193589",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Nhị Liên, xã Vân Nham, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06415-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -16426,6 +17854,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Đằng, Xã Cai Kinh, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06427-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06427",
+  "unit_name": "Cai Kinh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đồng Ngầu, xã Cai Kinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0916319396",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Đồng Ngầu, xã Cai Kinh, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06427-ubnd-1",
@@ -16486,6 +17948,40 @@
   "address_full": "Thôn Đoàn Kết, Xã Thiện Tân, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06436-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06436",
+  "unit_name": "Thiện Tân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lân Luông, xã Thiện Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917987866",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Lân Luông, xã Thiện Tân, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06436-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -16542,6 +18038,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bắc Lệ, Xã Tân Thành, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06445-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06445",
+  "unit_name": "Tân Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đồng Liên, xã Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0382951748",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Đồng Liên, xã Tân Thành, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06445-ubnd-1",
@@ -16602,6 +18132,40 @@
   "address_full": "Thôn Suối Ngang I, Xã Tuấn Sơn, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06457-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06457",
+  "unit_name": "Tuấn Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Keo, xã Tuấn Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978975447",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Keo, xã Tuấn Sơn, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06457-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -16658,6 +18222,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Khu Hữu Nghị, Xã Chi Lăng, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06463-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06463",
+  "unit_name": "Chi Lăng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 02 Đường Khu Ga, xã Chi Lăng mới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0388651251",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Chi Lăng mới, không có trong danh mục xã hiện hành; Văn bản ghi đặt tại thị trấn Đồng Mỏ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Số 02 Đường Khu Ga, xã Chi Lăng mới, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06463-ubnd-1",
@@ -16718,6 +18316,40 @@
   "address_full": "Thôn Nam Nội, Xã Bằng Mạc, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06475-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06475",
+  "unit_name": "Bằng Mạc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Giang, xã Bằng Mạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0394919198",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Làng Giang, xã Bằng Mạc, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06475-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -16774,6 +18406,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Nà Lầm, Xã Chiến Thắng, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06481-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06481",
+  "unit_name": "Chiến Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Thành, xã Chiến Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0987722888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Làng Thành, xã Chiến Thắng, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06481-ubnd-1",
@@ -16834,6 +18500,40 @@
   "address_full": "Thôn Lạng Giai A, Xã Nhân Lý, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06496-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06496",
+  "unit_name": "Nhân Lý",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lạng Giai A, xã Nhân Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0975094486",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Lạng Giai A, xã Nhân Lý, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06496-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -16890,6 +18590,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Phố Cũ, Xã Vạn Linh, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06505-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06505",
+  "unit_name": "Vạn Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phố Mới, xã Vạn Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0396989346",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Phố Mới, xã Vạn Linh, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06505-ubnd-1",
@@ -16950,6 +18684,40 @@
   "address_full": "Thôn Làng Hăng, Xã Quan Sơn, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06517-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06517",
+  "unit_name": "Quan Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Hăng, xã Quan Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02053701555",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Làng Hăng, xã Quan Sơn, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06517-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -17006,6 +18774,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Khu 4, Xã Na Dương, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06526-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06526",
+  "unit_name": "Na Dương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu Phố 2, xã Na Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0912609293",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Khu Phố 2, xã Na Dương, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06526-ubnd-1",
@@ -17066,6 +18868,40 @@
   "address_full": "Khu Hòa Bình, Xã Lộc Bình, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06529-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06529",
+  "unit_name": "Lộc Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu Bản Kho, xã Lộc Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986488005",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Khu Bản Kho, xã Lộc Bình, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06529-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -17122,6 +18958,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Chi Ma, Xã Mẫu Sơn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06541-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06541",
+  "unit_name": "Mẫu Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Long đầu, xã Mẫu Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0823229868",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Long đầu, xã Mẫu Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06541-ubnd-1",
@@ -17182,6 +19052,40 @@
   "address_full": "Thôn Bó Luồng, Xã Khuất Xá, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06565-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06565",
+  "unit_name": "Khuất Xá",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Chu A, xã Khuất Xá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0388762479",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Bản Chu A, xã Khuất Xá, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06565-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -17238,6 +19142,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thông Khuôn Săm, Xã Thống Nhất, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06577-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06577",
+  "unit_name": "Thống Nhất",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khòn Nà, xã Thống Nhất",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0386538404",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Khòn Nà, xã Thống Nhất, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06577-ubnd-1",
@@ -17298,6 +19236,40 @@
   "address_full": "Thôn Nà U, Xã Lợi Bác, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06601-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06601",
+  "unit_name": "Lợi Bác",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà U, xã Lợi Bác",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0945822972",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Nà U, xã Lợi Bác, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06601-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -17354,6 +19326,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Pò Chang, Xã Xuân Dương, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06607-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06607",
+  "unit_name": "Xuân Dương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Háng Van, xã Xuân Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986730428",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Háng Van, xã Xuân Dương, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06607-ubnd-1",
@@ -17414,6 +19420,40 @@
   "address_full": "Thôn Phật Chỉ, Xã Đình Lập, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06613-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06613",
+  "unit_name": "Đình Lập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu 3, xã Đình Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986277467",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Khu 3, xã Đình Lập, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06613-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -17470,6 +19510,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Khu Thống Nhất, Xã Thái Bình, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06616-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06616",
+  "unit_name": "Thái Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu Đoàn Kết, xã Thái Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977770834",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Khu Đoàn Kết, xã Thái Bình, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06616-ubnd-1",
@@ -17530,6 +19604,40 @@
   "address_full": "Thôn Bản Phục, Xã Kiên Mộc, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06625-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06625",
+  "unit_name": "Kiên Mộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Phục, xã Kiên Mộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984634176",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Bản Phục, xã Kiên Mộc, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06625-ubnd-1",
   "level": "xa",
   "province_code": "20",
@@ -17586,6 +19694,40 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Thống Nhất, Xã Châu Sơn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06637-hcc-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06637",
+  "unit_name": "Châu Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thống Nhất, xã Châu Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0985435486",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Thống Nhất, xã Châu Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06637-ubnd-1",
@@ -43347,6 +45489,45 @@
   "address_full": "Số 11 – 13 đường Cách Mạng Tháng Tám, phường Phan Đình Phùng, Tỉnh Thái Nguyên"
  },
  {
+  "office_id": "20-hcc-1",
+  "level": "tinh",
+  "province_code": "20",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Lạng Sơn",
+  "address": "Phố Dã Tượng, phường Lương Văn Tri",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02053800007",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ls-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Phố Dã Tượng, phường Lương Văn Tri, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "20194-hcc-1",
   "level": "xa",
   "province_code": "48",
@@ -57280,6 +59461,40 @@
   "address_full": "số 2 Trần Quốc Toàn, khu phố 15, phường Tân Ninh, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25459-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25459",
+  "unit_name": "Tân Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 82, đường Phạm Tung, phường Tân Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763811346",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 82, đường Phạm Tung, phường Tân Ninh, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25480-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57307,6 +59522,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường lộ 10, khu phố Thạnh Trung, phường Bình Minh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25480-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25480",
+  "unit_name": "Bình Minh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 601, đường Bời Lời, khu phố Ninh Thọ, phường Bình Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763822293",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 601, đường Bời Lời, khu phố Ninh Thọ, phường Bình Minh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25486-cong_an-1",
@@ -57338,6 +59587,40 @@
   "address_full": "số 42 Nguyễn Duy Trinh, xã Tân Biên, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25486-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25486",
+  "unit_name": "Tân Biên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 7, xã Tân Biên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0963292979",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu phố 7, xã Tân Biên, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25489-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57365,6 +59648,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "tổ 3, ấp Tân Tiến, xã Tân Lập, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25489-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25489",
+  "unit_name": "Tân Lập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 14, ấp Tân Hòa, xã Tân Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0276.3742.139",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Tổ 14, ấp Tân Hòa, xã Tân Lập, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25498-cong_an-1",
@@ -57396,6 +59713,40 @@
   "address_full": "đường ĐT 795, tổ 6, ấp Thạnh Lợi, xã Thạnh Bình, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25498-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25498",
+  "unit_name": "Thạnh Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thạnh Lợi, xã Thạnh Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763874323",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 2 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Thạnh Lợi, xã Thạnh Bình, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25510-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57423,6 +59774,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường ĐT 781B, ấp Gò Đá, xã Trà Vong, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25510-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25510",
+  "unit_name": "Trà Vong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thanh Hòa, xã Trà Vong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763874330",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Thanh Hòa, xã Trà Vong, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25516-cong_an-1",
@@ -57454,6 +59839,40 @@
   "address_full": "138 Lê Duẩn, ấp 4, xã Tân Châu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25516-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25516",
+  "unit_name": "Tân Châu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 3, xã Tân Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0963.334.698",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu phố 3, xã Tân Châu, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25522-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57481,6 +59900,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "tổ 19, ấp Đông Tiến, xã Tân Đông, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25522-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25522",
+  "unit_name": "Tân Đông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Đông Tiến, xã Tân Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0385703718",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Đông Tiến, xã Tân Đông, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25525-cong_an-1",
@@ -57512,6 +59965,40 @@
   "address_full": "đường ĐT 785, tổ 2, ấp Hội An, xã Tân Hội, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25525-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25525",
+  "unit_name": "Tân Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hội An, xã Tân Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0931796600",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Hội An, xã Tân Hội, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25531-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57539,6 +60026,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường ĐT 794, tổ 8, ấp 2, xã Tân Hòa, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25531-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25531",
+  "unit_name": "Tân Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ĐT 794, ấp 2, xã Tân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763.750.404",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ĐT 794, ấp 2, xã Tân Hòa, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25534-cong_an-1",
@@ -57570,6 +60091,40 @@
   "address_full": "tổ 11, ấp 4, xã Tân Thành, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25534-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25534",
+  "unit_name": "Tân Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 4, xã Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986303364",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp 4, xã Tân Thành, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25549-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57597,6 +60152,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "tổ 7, ấp Tân Hòa, xã Tân Phú, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25549-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25549",
+  "unit_name": "Tân Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Tây, xã Tân Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0385837570",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Tân Tây, xã Tân Phú, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25552-cong_an-1",
@@ -57628,6 +60217,40 @@
   "address_full": "số 316 Nguyễn Chí Thanh, ấp 2, xã Dương Minh Châu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25552-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25552",
+  "unit_name": "Dương Minh Châu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 257, Nguyễn Chí Thanh, xã Dương Minh Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0276.3877257",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 257, Nguyễn Chí Thanh, xã Dương Minh Châu, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25567-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57655,6 +60278,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường ĐT 871, khu phố Ninh Thuận, phường Ninh Thạnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25567-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25567",
+  "unit_name": "Ninh Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 1350, Đường DT781, phường Ninh Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0276.3777899",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 1350, Đường DT781, phường Ninh Thạnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25573-cong_an-1",
@@ -57686,6 +60343,40 @@
   "address_full": "đường DH1, tổ 21, ấp Khởi Hà, xã Cầu Khởi, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25573-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25573",
+  "unit_name": "Cầu Khởi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường ĐH1, ấp Khởi Hà, xã Cầu Khởi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918057770",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường ĐH1, ấp Khởi Hà, xã Cầu Khởi, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25579-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57713,6 +60404,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "số 498, ấp Lộc Tân, xã Lộc Ninh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25579-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25579",
+  "unit_name": "Lộc Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lộc Tân, xã Lộc Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0276.3724108",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Lộc Tân, xã Lộc Ninh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25585-cong_an-1",
@@ -57744,6 +60469,40 @@
   "address_full": "đường ĐT 781, khu phố 3, xã Châu Thành, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25585-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25585",
+  "unit_name": "Châu Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 935, đường Hoàng Lê Kha, xã Châu Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0276.3790222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 935, đường Hoàng Lê Kha, xã Châu Thành, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25588-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57771,6 +60530,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Sân Lễ, xã Hảo Đước, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25588-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25588",
+  "unit_name": "Hảo Đước",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 1, ấp Sân Lễ, xã Hảo Đước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0276.3782139",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Tổ 1, ấp Sân Lễ, xã Hảo Đước, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25591-cong_an-1",
@@ -57802,6 +60595,40 @@
   "address_full": "đường ĐT 788, tổ 1, ấp Phước Hòa, xã Phước Vinh, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25591-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25591",
+  "unit_name": "Phước Vinh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 788, ấp Phước Hòa, xã Phước Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0276.3786614",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường 788, ấp Phước Hòa, xã Phước Vinh, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25606-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57829,6 +60656,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Hiệp Phước, xã Hòa Hội, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25606-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25606",
+  "unit_name": "Hòa Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hiệp Phước, xã Hòa Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763.784103",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Hiệp Phước, xã Hòa Hội, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25621-cong_an-1",
@@ -57860,6 +60721,40 @@
   "address_full": "đường ĐT 781, ấp Thành Tây, xã Ninh Điền, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25621-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25621",
+  "unit_name": "Ninh Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tỉnh lộ 781, ấp Thành Tây, xã Ninh Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763.783217",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Tỉnh lộ 781, ấp Thành Tây, xã Ninh Điền, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25630-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57887,6 +60782,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "số 131 Trần Phú, khu phố Long Tân, phường Long Hoa, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25630-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25630",
+  "unit_name": "Long Hoa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 4 Phạm Văn Đồng, khu phố 4, phường Long Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0909.476.612",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 4 Phạm Văn Đồng, khu phố 4, phường Long Hoa, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25633-cong_an-1",
@@ -57918,6 +60847,40 @@
   "address_full": "số 18, hẻm 10, đường Số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25633-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25633",
+  "unit_name": "Thanh Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 18, hẻm 10, đường số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918.585875",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 18, hẻm 10, đường số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25645-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -57945,6 +60908,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "số 606 Quốc lộ 22B, khu phố Long Yên, phường Hòa Thành, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25645-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25645",
+  "unit_name": "Hòa Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 430 khu phố Long Chí, phường Long Thành Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0276.3843774",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở phường Long Thành Trung, không có trong danh mục xã hiện hành; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 430 khu phố Long Chí, phường Long Thành Trung, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25654-cong_an-1",
@@ -58005,6 +61002,40 @@
   "address_full": "Quốc lộ 22B, ấp Trà Võ, xã Thạnh Đức, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25657-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25657",
+  "unit_name": "Thạnh Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Trà Võ, xã Thạnh Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913010008",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Trà Võ, xã Thạnh Đức, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25663-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -58032,6 +61063,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "Quốc lộ 22B, ấp Giữa, xã Phước Thạnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25663-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25663",
+  "unit_name": "Phước Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914.014082",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Hiệp Thạnh, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25666-cong_an-1",
@@ -58063,6 +61128,40 @@
   "address_full": "ấp 7, xã Truông Mít, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25666-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25666",
+  "unit_name": "Truông Mít",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 7, xã Bàu Đồn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0974.333440",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Bàu Đồn, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp 7, xã Bàu Đồn, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25672-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -58090,6 +61189,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường Hương lộ 1, ấp Suối Cao A, xã Phước Đông, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25672-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25672",
+  "unit_name": "Gia Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Suối Cao A, xã Phước Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0943416534",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Phước Đông, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu phố Suối Cao A, xã Phước Đông, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25681-cong_an-1",
@@ -58121,6 +61254,40 @@
   "address_full": "số 4 Nguyễn Trung Trực, khu phố 2, xã Bến Cầu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25681-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25681",
+  "unit_name": "Bến Cầu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Nguyễn Trung Trực, xã Bến Cầu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763 761774",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường Nguyễn Trung Trực, xã Bến Cầu, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25684-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -58148,6 +61315,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường ĐT 786, ấp Long Hòa, xã Long Chữ, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25684-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25684",
+  "unit_name": "Long Chữ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Long Hòa, xã Long Chữ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0979671092",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Long Hòa, xã Long Chữ, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25702-cong_an-1",
@@ -58179,6 +61380,40 @@
   "address_full": "ấp Long Hòa, xã Long Thuận, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25702-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25702",
+  "unit_name": "Long Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Long Hòa, xã Long Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763760339",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Long Hòa, xã Long Thuận, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25708-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -58206,6 +61441,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "6 Lãnh Binh Tòng, khu phố Lộc An, phường Trảng Bàng, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25708-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25708",
+  "unit_name": "Trảng Bàng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 3 đường Gia Long, khu phố Lộc An, phường Trảng Bàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918.353608",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 3 đường Gia Long, khu phố Lộc An, phường Trảng Bàng, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25711-cong_an-1",
@@ -58237,6 +61506,40 @@
   "address_full": "đường 789 ấp Sóc Lào, xã Hưng Thuận, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25711-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25711",
+  "unit_name": "Hưng Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 789, ấp Sóc Lào, xã Hưng Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0937.511.203",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường 789, ấp Sóc Lào, xã Hưng Thuận, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25729-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -58266,6 +61569,40 @@
   "address_full": "đường Hương lộ 8, ấp Phước Thành, xã Phước Chỉ, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25729-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25729",
+  "unit_name": "Phước Chỉ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Hòa, xã Phước Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0976535363",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Phước Bình, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Bình Hòa, xã Phước Bình, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25732-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -58293,6 +61630,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "Quốc lộ 22, khu phố An Bình, phường An Tịnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25732-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25732",
+  "unit_name": "An Tịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "QL22, khu phố An Bình, phường An Tịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989745292",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "QL22, khu phố An Bình, phường An Tịnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25747-cong_an-1",
@@ -67139,6 +70510,40 @@
   "address_full": "556 Quốc lộ 1, phường Long An, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27694-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27694",
+  "unit_name": "Long An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 76 đường Hùng Vương, phường Long An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.831.725",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Trung tâm Hành chính công thành phố Tân An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 76 đường Hùng Vương, phường Long An, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27712-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67166,6 +70571,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "999 ấp Bình Trung 1, phường Tân An, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27712-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27712",
+  "unit_name": "Tân An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Nguyễn Thông, Ấp 2, phường Tân An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.829.202",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Bình Tâm cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường Nguyễn Thông, Ấp 2, phường Tân An, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27715-cong_an-1",
@@ -67197,6 +70636,40 @@
   "address_full": "63 Nguyễn Huỳnh Đức, khu phố Tường Khánh, phường Khánh Hậu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27715-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27715",
+  "unit_name": "Khánh Hậu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 337 đường Nguyễn Huỳnh Đức, phường Khánh Hậu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.511.338",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND phường Khánh Hậu cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 337 đường Nguyễn Huỳnh Đức, phường Khánh Hậu, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27721-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67224,6 +70697,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "khu phố Rọc Chanh A, xã Tân Hưng, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27721-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27721",
+  "unit_name": "Tân Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 1 Tôn Đức Thắng, xã Tân Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.861.325",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 1 Tôn Đức Thắng, xã Tân Hưng, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27727-cong_an-1",
@@ -67255,6 +70762,40 @@
   "address_full": "ấp Kinh Mới, xã Hưng Điền, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27727-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27727",
+  "unit_name": "Hưng Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Kinh Mới, xã Hưng Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.860.399",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Kinh Mới, xã Hưng Điền, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27736-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67282,6 +70823,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường Tân Hưng - Tân Thạnh, ấp Lò Gò, xã Vĩnh Thạnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27736-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27736",
+  "unit_name": "Vĩnh Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Gò Gòn, xã Vĩnh Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.670.118",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Gò Gòn, xã Vĩnh Thạnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27748-cong_an-1",
@@ -67313,6 +70888,40 @@
   "address_full": "ấp Cà Dăm, xã Vĩnh Châu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27748-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27748",
+  "unit_name": "Vĩnh Châu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vĩnh Ân, xã Vĩnh Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.987.450",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Vĩnh Ân, xã Vĩnh Châu, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27757-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67340,6 +70949,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "46 Long Khốt, khu phố Măng Đa, xã Vĩnh Hưng, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27757-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27757",
+  "unit_name": "Vĩnh Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 30/4 khu phố Măng Đa, xã Vĩnh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.848.510",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường 30/4 khu phố Măng Đa, xã Vĩnh Hưng, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27763-cong_an-1",
@@ -67371,6 +71014,40 @@
   "address_full": "ấp Gò Châu Mai, xã Khánh Hưng, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27763-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27763",
+  "unit_name": "Khánh Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Gò Châu Mai, xã Khánh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.978.196",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Gò Châu Mai, xã Khánh Hưng, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27775-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67398,6 +71075,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Rạch Mây, xã Tuyên Bình, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27775-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27775",
+  "unit_name": "Tuyên Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 1, xã Vĩnh Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02726.292.888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Vĩnh Bình, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp 1, xã Vĩnh Bình, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27787-cong_an-1",
@@ -67429,6 +71140,40 @@
   "address_full": "18 đường 30-4, khu phố 4, phường Kiến Tường, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27787-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27787",
+  "unit_name": "Kiến Tường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 10, phường Kiến Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.840.195",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở cũ TTHCC thị xã Kiến Tường",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu phố 10, phường Kiến Tường, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27793-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67456,6 +71201,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Ông Nhan Tây, xã Bình Hiệp, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27793-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27793",
+  "unit_name": "Bình Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Ông Nhan Tây, xã Bình Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.951.085",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở UBND xã Bình Hiệp",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Ông Nhan Tây, xã Bình Hiệp, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27811-cong_an-1",
@@ -67487,6 +71266,40 @@
   "address_full": "ấp 1 xã Bình Hòa, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27811-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27811",
+  "unit_name": "Bình Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Nam, xã Bình Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0945.484.539",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Bình Nam, xã Bình Hòa, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27817-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67514,6 +71327,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Sồ Đô, xã Tuyên Thạnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27817-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27817",
+  "unit_name": "Tuyên Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Sồ Đô, xã Tuyên Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.957.710",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trung tâm Văn hóa, thể thao và học tập cộng đồng xã Thạnh Hưng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Sồ Đô, xã Tuyên Thạnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27823-cong_an-1",
@@ -67545,6 +71392,40 @@
   "address_full": "đường Thủ Hoa Khuân, ấp Cả Đá, xã Mộc Hóa, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27823-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27823",
+  "unit_name": "Mộc Hóa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Phong Thạnh 2, xã Mộc Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914.496.359",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Bình Phong Thạnh 2, xã Mộc Hóa, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27826-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67572,6 +71453,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "số 99, quốc lộ 52, khu phố 1, xã Tân Thạnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27826-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27826",
+  "unit_name": "Tân Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 1, xã Tân Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.844.160",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu phố 1, xã Tân Thạnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27838-cong_an-1",
@@ -67603,6 +71518,40 @@
   "address_full": "ấp Gò Nôi, xã Nhơn Hòa Lập, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27838-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27838",
+  "unit_name": "Nhơn Hòa Lập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Kênh Nhà Thờ, xã Nhơn Hòa Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.948.127",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Kênh Nhà Thờ, xã Nhơn Hòa Lập, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27841-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67630,6 +71579,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Ngọc Ân, xã Hậu Thạnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27841-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27841",
+  "unit_name": "Hậu Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Nguyễn Rớt, xã Hậu Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.846.124",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Nguyễn Rớt, xã Hậu Thạnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27856-cong_an-1",
@@ -67661,6 +71644,40 @@
   "address_full": "ấp Tân Long, xã Nhơn Ninh, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27856-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27856",
+  "unit_name": "Nhơn Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bằng Lăng, xã Nhơn Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.767.777",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Bằng Lăng, xã Nhơn Ninh, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27865-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67688,6 +71705,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Cái Vòm, xã Thạnh Hóa, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27865-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27865",
+  "unit_name": "Thạnh Hóa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tuyên Nhơn, xã Thạnh Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.858.144",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Tuyên Nhơn, xã Thạnh Hóa, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27868-cong_an-1",
@@ -67719,6 +71770,40 @@
   "address_full": "ấp Thuận Hiệp, xã Bình Thành, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27868-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27868",
+  "unit_name": "Bình Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thuận Hiệp, xã Bình Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0911.256.881",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Thuận Hiệp, xã Bình Thành, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27877-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67746,6 +71831,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Vườn Xoài, xã Thạnh Phước, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27877-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27877",
+  "unit_name": "Thạnh Phước",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thạnh Lập, xã Thạnh Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.859.072",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Thạnh Lập, xã Thạnh Phước, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27889-cong_an-1",
@@ -67777,6 +71896,40 @@
   "address_full": "ấp 1, xã Tân Tây, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27889-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27889",
+  "unit_name": "Tân Tây",
+  "office_type": "hcc",
+  "name": "",
+  "address": "QL 62, Ấp Cá Ràng, xã Tân Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.916.319",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "QL 62, Ấp Cá Ràng, xã Tân Tây, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27898-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67804,6 +71957,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Thành Nam, xã Đông Thành, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27898-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27898",
+  "unit_name": "Đông Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 1, xã Đông Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.898.788",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại TTHCC huyện Đức Huệ trước đây",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu phố 1, xã Đông Thành, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27907-cong_an-1",
@@ -67835,6 +72022,40 @@
   "address_full": "ấp 2, xã Mỹ Quý, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27907-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27907",
+  "unit_name": "Mỹ Quý",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 2, xã Đức Huệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.654.099",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi cùng địa chỉ với xã Đức Huệ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp 2, xã Đức Huệ, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27925-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67862,6 +72083,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp 2, xã Đức Huệ, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27925-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27925",
+  "unit_name": "Đức Huệ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 2, xã Đức Huệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "091.518.7881",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại UBND xã Bình Hòa Nam trước đây",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp 2, xã Đức Huệ, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27931-cong_an-1",
@@ -67893,6 +72148,40 @@
   "address_full": "340 Ô 3, khu A, xã Hậu Nghĩa, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27931-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27931",
+  "unit_name": "Hậu Nghĩa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 29/4 Khu B, xã Hậu Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.851.288",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại TTHCC huyện Đức Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường 29/4 Khu B, xã Hậu Nghĩa, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27937-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67920,6 +72209,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "Tỉnh lộ 825 ấp Tiền 2, xã Đức Hòa, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27937-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27937",
+  "unit_name": "Đức Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường ĐT824, Khu phố 3, xã Đức Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.850.131",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại thị trấn Đức Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường ĐT824, Khu phố 3, xã Đức Hòa, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27943-cong_an-1",
@@ -67951,6 +72274,40 @@
   "address_full": "Đường tỉnh 825, ấp An Hiệp, xã An Ninh, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27943-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27943",
+  "unit_name": "An Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường tỉnh 825, Ấp An Hiệp, xã An Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.853.210",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại xã An Ninh Đông cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường tỉnh 825, Ấp An Hiệp, xã An Ninh, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27952-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -67972,6 +72329,40 @@
   "provenance": {
    "address": {
     "source_id": "tn-ca-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu vực 2, xã Hiệp Hòa, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27952-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27952",
+  "unit_name": "Hiệp Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu vực 2, xã Hiệp Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.854.023",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại thị trấn Hiệp Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -68009,6 +72400,40 @@
   "address_full": "ấp Tràm Lạc, xã Đức Lập, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27964-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27964",
+  "unit_name": "Đức Lập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tràm Lạc, xã Đức Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.849.989",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại xã Mỹ Hạnh Bắc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Tràm Lạc, xã Đức Lập, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27976-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68036,6 +72461,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp 3, xã Mỹ Hạnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27976-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27976",
+  "unit_name": "Mỹ Hạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 19, đường Giồng Lớn, ấp Mới 1, xã Mỹ Hạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.849.135",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại xã Mỹ Hạnh Nam cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 19, đường Giồng Lớn, ấp Mới 1, xã Mỹ Hạnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27979-cong_an-1",
@@ -68067,6 +72526,40 @@
   "address_full": "Quốc lộ N2, ấp Bình Thủy, xã Hòa Khánh, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27979-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27979",
+  "unit_name": "Hòa Khánh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ N2, ấp Thuận Hòa 2, xã Hòa Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.851.032",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại xã Hòa Khánh Nam cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Quốc lộ N2, ấp Thuận Hòa 2, xã Hòa Khánh, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27991-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68094,6 +72587,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "1 Võ Công Tồn, ấp Bến Lức 2, xã Bến Lức, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27991-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27991",
+  "unit_name": "Bến Lức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01, Lê Văn Vịnh, xã Bến Lức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.871.204",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 01, Lê Văn Vịnh, xã Bến Lức, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27994-cong_an-1",
@@ -68125,6 +72652,40 @@
   "address_full": "đường tỉnh 830, ấp 4 Lương Bình, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27994-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27994",
+  "unit_name": "Thạnh Lợi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường số 1, Khu dân cư xã Thạnh Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.630.456",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường số 1, Khu dân cư xã Thạnh Lợi, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28003-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68152,6 +72713,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp 9, xã Lương Hòa, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28003-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28003",
+  "unit_name": "Lương Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 6B, xã Lương Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.873.064",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp 6B, xã Lương Hòa, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28015-cong_an-1",
@@ -68183,6 +72778,40 @@
   "address_full": "ấp 3, xã Bình Đức, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28015-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28015",
+  "unit_name": "Bình Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 7, đường Kênh mới, xã Bình Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.871.278",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 7, đường Kênh mới, xã Bình Đức, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28018-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68210,6 +72839,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Chánh, xã Mỹ Yên, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28018-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28018",
+  "unit_name": "Mỹ Yên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu 1, Ấp Chợ-Phước Lợi, xã Mỹ Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.870.404",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu 1, Ấp Chợ-Phước Lợi, xã Mỹ Yên, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28036-cong_an-1",
@@ -68241,6 +72904,40 @@
   "address_full": "68 Võ Hồng Cúc, khu phố Thủ Khoa Thừa 3, xã Thủ Thừa, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28036-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28036",
+  "unit_name": "Thủ Thừa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "khu phố 11, xã Thủ Thừa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.611.533",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "khu phố 11, xã Thủ Thừa, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28051-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68268,6 +72965,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Vàm Kinh, xã Mỹ Thạnh, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28051-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28051",
+  "unit_name": "Mỹ Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "đường tỉnh 817, ấp 4, xã Mỹ Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0853 864 472",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "đường tỉnh 817, ấp 4, xã Mỹ Thạnh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28066-cong_an-1",
@@ -68299,6 +73030,40 @@
   "address_full": "Quốc lộ 62, ấp 3, xã Mỹ An, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28066-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28066",
+  "unit_name": "Mỹ An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ấp 3, xã Mỹ An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723 802204",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Khu dân cư vượt lũ xã Mỹ Phú",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ấp 3, xã Mỹ An, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28072-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68326,6 +73091,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "xã Tân Long, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28072-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28072",
+  "unit_name": "Tân Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "đường tỉnh 817, ấp Long Thạnh, xã Tân Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0916620757",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "đường tỉnh 817, ấp Long Thạnh, xã Tân Long, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28075-cong_an-1",
@@ -68357,6 +73156,40 @@
   "address_full": "đường tỉnh 833, ấp Bình Điện, xã Tân Trụ, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28075-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28075",
+  "unit_name": "Tân Trụ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Trương Gia Mô, Ấp Bình Hòa, xã Tân Trụ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.725.999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường Trương Gia Mô, Ấp Bình Hòa, xã Tân Trụ, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28087-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68384,6 +73217,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp Bình Thây, xã Nhựt Tảo, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28087-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28087",
+  "unit_name": "Nhựt Tảo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lạc Tấn, xã Nhựt Tảo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.767.999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Lạc Tấn, xã Nhựt Tảo, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28093-cong_an-1",
@@ -68415,6 +73282,40 @@
   "address_full": "ấp 1 xã Vàm Cỏ, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28093-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28093",
+  "unit_name": "Vàm Cỏ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 1, xã Vàm Cỏ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.717.999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp 1, xã Vàm Cỏ, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28108-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68442,6 +73343,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "Quốc lộ 50, Khu 1B, xã Cần Đước, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28108-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28108",
+  "unit_name": "Cần Đước",
+  "office_type": "hcc",
+  "name": "",
+  "address": "đường Trần Phú, xã Cần Đước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.885.655",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "đường Trần Phú, xã Cần Đước, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28114-cong_an-1",
@@ -68473,6 +73408,40 @@
   "address_full": "đường tỉnh lộ 826, ấp Long Thanh, xã Rạch Kiến, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28114-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28114",
+  "unit_name": "Rạch Kiến",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ĐT 835, ấp 8, xã Rạch Kiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.880.209",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ĐT 835, ấp 8, xã Rạch Kiến, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28126-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68500,6 +73469,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "ấp 8, xã Long Cang, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28126-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28126",
+  "unit_name": "Long Cang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ĐT 830, ấp 1, xã Long Cang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.681.456",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ĐT 830, ấp 1, xã Long Cang, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28132-cong_an-1",
@@ -68531,6 +73534,40 @@
   "address_full": "đường HL17, ấp 5, xã Mỹ Lệ, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28132-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28132",
+  "unit_name": "Mỹ Lệ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ĐT 830, ấp 3, xã Mỹ Lệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.680.690",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ĐT 830, ấp 3, xã Mỹ Lệ, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28138-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68558,6 +73595,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "quốc lộ 50, ấp Nhà Thờ, xã Tân Lân, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28138-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28138",
+  "unit_name": "Tân Lân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 50, ấp Nhà Thờ, xã Tân Lân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.881.031",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Quốc lộ 50, ấp Nhà Thờ, xã Tân Lân, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28144-cong_an-1",
@@ -68589,6 +73660,40 @@
   "address_full": "ấp Cầu Ngang, xã Long Hựu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28144-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28144",
+  "unit_name": "Long Hựu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ĐT 826B, ấp Cầu Ngang, xã Long Hựu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.884.012",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ĐT 826B, ấp Cầu Ngang, xã Long Hựu, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28159-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68616,6 +73721,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "246 Nguyễn Thái Bình, ấp Hòa Thuận 1, xã Cần Giuộc, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28159-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28159",
+  "unit_name": "Cần Giuộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 50, khu phố Hòa Thuận 1, xã Cần Giuộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.212.714",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Quốc lộ 50, khu phố Hòa Thuận 1, xã Cần Giuộc, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28165-cong_an-1",
@@ -68647,6 +73786,40 @@
   "address_full": "168 đường 835B, ấp Phước Lý, xã Phước Lý, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28165-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28165",
+  "unit_name": "Phước Lý",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ĐT835B, ấp Long Thạnh, xã Phước Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.892.019",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ĐT835B, ấp Long Thạnh, xã Phước Lý, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28177-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68674,6 +73847,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường ĐH20, ấp Phước Thuận, xã Mỹ Lộc, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28177-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28177",
+  "unit_name": "Mỹ Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ĐT 835, ấp Lộc Tiền, xã Mỹ Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.737.921",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ĐT 835, ấp Lộc Tiền, xã Mỹ Lộc, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28201-cong_an-1",
@@ -68705,6 +73912,40 @@
   "address_full": "đường tỉnh 826C, ấp 2, xã Phước Vĩnh Tây, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28201-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28201",
+  "unit_name": "Phước Vĩnh Tây",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tây Phú, xã Phước Vĩnh Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.876.034",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Tây Phú, xã Phước Vĩnh Tây, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28207-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68732,6 +73973,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường tỉnh 830, ấp Tân Chánh, xã Tân Tập, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28207-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28207",
+  "unit_name": "Tân Tập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "ĐT 830, ấp Tân Đông, xã Tân Tập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.876026",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "ĐT 830, ấp Tân Đông, xã Tân Tập, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28210-cong_an-1",
@@ -68763,6 +74038,40 @@
   "address_full": "2 Trần Văn Giàu, khu phố 2, xã Tầm Vu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28210-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28210",
+  "unit_name": "Tầm Vu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "307A Đỗ Tường Tự, khu phố 2, xã Tầm Vu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.877.060",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại TTHCC huyện Châu Thành cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "307A Đỗ Tường Tự, khu phố 2, xã Tầm Vu, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28222-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68790,6 +74099,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường Lộ Dừa, ấp Vĩnh Bình, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28222-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28222",
+  "unit_name": "Vĩnh Công",
+  "office_type": "hcc",
+  "name": "",
+  "address": "đường tỉnh 827, ấp 8, xã Vĩnh Công",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.877.097",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại UBND xã Vĩnh Công cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "đường tỉnh 827, ấp 8, xã Vĩnh Công, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28225-cong_an-1",
@@ -68821,6 +74164,40 @@
   "address_full": "đường 827A ấp Thanh Tân, xã Thuận Mỹ, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28225-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28225",
+  "unit_name": "Thuận Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 827, ấp Bình Trị 1, xã Thuận Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.879.016",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại UBND xã Thuận Mỹ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường 827, ấp Bình Trị 1, xã Thuận Mỹ, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28243-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -68848,6 +74225,40 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường TL 827c, ấp Mỹ Xuân, xã An Lục Long, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28243-hcc-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28243",
+  "unit_name": "An Lục Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 827C, ấp Long Thành, xã An Lục Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.877.013",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại UBND xã Long Trì cũ",
+  "provenance": {
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường 827C, ấp Long Thành, xã An Lục Long, Tỉnh Tây Ninh"
  },
  {
   "office_id": "31-diem_tiep_nhan-1",
@@ -77530,6 +82941,84 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "63 Vũ Tông Phan, phường Bình Trưng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "80-hcc-1",
+  "level": "tinh",
+  "province_code": "80",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Tây Ninh - Trụ sở 1",
+  "address": "Tầng 2, Khối nhà cơ quan 4, Khu trung tâm chính trị hành chính tỉnh, Số 2, đường Song Hành, phường Long An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723.979.299",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại phường 6, thành phố Tân An, tỉnh Long An cũ",
+  "provenance": {
+   "name": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Tầng 2, Khối nhà cơ quan 4, Khu trung tâm chính trị hành chính tỉnh, Số 2, đường Song Hành, phường Long An, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "80-hcc-2",
+  "level": "tinh",
+  "province_code": "80",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Tây Ninh - Trụ sở 2",
+  "address": "Số 83, đường Phạm Tung, phường Tân Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02763.922.009",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại phường 03, thành phố Tây Ninh, tỉnh Tây Ninh cũ",
+  "provenance": {
+   "name": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 83, đường Phạm Tung, phường Tân Ninh, Tỉnh Tây Ninh"
  },
  {
   "office_id": "82-thue-1",

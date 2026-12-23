@@ -1,97 +1,194 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 25459-cong_an-1,xa,80,25459,Tân Ninh,cong_an,,"số 2 Trần Quốc Toàn, khu phố 15, phường Tân Ninh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25459-hcc-1,xa,80,25459,Tân Ninh,hcc,,"Số 82, đường Phạm Tung, phường Tân Ninh",,,02763811346,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25480-cong_an-1,xa,80,25480,Bình Minh,cong_an,,"đường lộ 10, khu phố Thạnh Trung, phường Bình Minh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25480-hcc-1,xa,80,25480,Bình Minh,hcc,,"Số 601, đường Bời Lời, khu phố Ninh Thọ, phường Bình Minh",,,02763822293,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 25486-cong_an-1,xa,80,25486,Tân Biên,cong_an,,"số 42 Nguyễn Duy Trinh, xã Tân Biên",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25486-hcc-1,xa,80,25486,Tân Biên,hcc,,"Khu phố 7, xã Tân Biên",,,0963292979,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25489-cong_an-1,xa,80,25489,Tân Lập,cong_an,,"tổ 3, ấp Tân Tiến, xã Tân Lập",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25489-hcc-1,xa,80,25489,Tân Lập,hcc,,"Tổ 14, ấp Tân Hòa, xã Tân Lập",,,0276.3742.139,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 25498-cong_an-1,xa,80,25498,Thạnh Bình,cong_an,,"đường ĐT 795, tổ 6, ấp Thạnh Lợi, xã Thạnh Bình",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25498-hcc-1,xa,80,25498,Thạnh Bình,hcc,,"Ấp Thạnh Lợi, xã Thạnh Bình",,,02763874323,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 2 số điện thoại khác
 25510-cong_an-1,xa,80,25510,Trà Vong,cong_an,,"đường ĐT 781B, ấp Gò Đá, xã Trà Vong",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25510-hcc-1,xa,80,25510,Trà Vong,hcc,,"Ấp Thanh Hòa, xã Trà Vong",,,02763874330,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 25516-cong_an-1,xa,80,25516,Tân Châu,cong_an,,"138 Lê Duẩn, ấp 4, xã Tân Châu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25516-hcc-1,xa,80,25516,Tân Châu,hcc,,"Khu phố 3, xã Tân Châu",,,0963.334.698,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25522-cong_an-1,xa,80,25522,Tân Đông,cong_an,,"tổ 19, ấp Đông Tiến, xã Tân Đông",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25522-hcc-1,xa,80,25522,Tân Đông,hcc,,"Ấp Đông Tiến, xã Tân Đông",,,0385703718,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25525-cong_an-1,xa,80,25525,Tân Hội,cong_an,,"đường ĐT 785, tổ 2, ấp Hội An, xã Tân Hội",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25525-hcc-1,xa,80,25525,Tân Hội,hcc,,"Ấp Hội An, xã Tân Hội",,,0931796600,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25531-cong_an-1,xa,80,25531,Tân Hòa,cong_an,,"đường ĐT 794, tổ 8, ấp 2, xã Tân Hòa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25531-hcc-1,xa,80,25531,Tân Hòa,hcc,,"ĐT 794, ấp 2, xã Tân Hòa",,,02763.750.404,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25534-cong_an-1,xa,80,25534,Tân Thành,cong_an,,"tổ 11, ấp 4, xã Tân Thành",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25534-hcc-1,xa,80,25534,Tân Thành,hcc,,"Ấp 4, xã Tân Thành",,,0986303364,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25549-cong_an-1,xa,80,25549,Tân Phú,cong_an,,"tổ 7, ấp Tân Hòa, xã Tân Phú",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25549-hcc-1,xa,80,25549,Tân Phú,hcc,,"Ấp Tân Tây, xã Tân Phú",,,0385837570,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25552-cong_an-1,xa,80,25552,Dương Minh Châu,cong_an,,"số 316 Nguyễn Chí Thanh, ấp 2, xã Dương Minh Châu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25552-hcc-1,xa,80,25552,Dương Minh Châu,hcc,,"Số 257, Nguyễn Chí Thanh, xã Dương Minh Châu",,,0276.3877257,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 25567-cong_an-1,xa,80,25567,Ninh Thạnh,cong_an,,"đường ĐT 871, khu phố Ninh Thuận, phường Ninh Thạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25567-hcc-1,xa,80,25567,Ninh Thạnh,hcc,,"Số 1350, Đường DT781, phường Ninh Thạnh",,,0276.3777899,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 25573-cong_an-1,xa,80,25573,Cầu Khởi,cong_an,,"đường DH1, tổ 21, ấp Khởi Hà, xã Cầu Khởi",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25573-hcc-1,xa,80,25573,Cầu Khởi,hcc,,"Đường ĐH1, ấp Khởi Hà, xã Cầu Khởi",,,0918057770,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25579-cong_an-1,xa,80,25579,Lộc Ninh,cong_an,,"số 498, ấp Lộc Tân, xã Lộc Ninh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25579-hcc-1,xa,80,25579,Lộc Ninh,hcc,,"Ấp Lộc Tân, xã Lộc Ninh",,,0276.3724108,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 25585-cong_an-1,xa,80,25585,Châu Thành,cong_an,,"đường ĐT 781, khu phố 3, xã Châu Thành",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25585-hcc-1,xa,80,25585,Châu Thành,hcc,,"Số 935, đường Hoàng Lê Kha, xã Châu Thành",,,0276.3790222,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25588-cong_an-1,xa,80,25588,Hảo Đước,cong_an,,"ấp Sân Lễ, xã Hảo Đước",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25588-hcc-1,xa,80,25588,Hảo Đước,hcc,,"Tổ 1, ấp Sân Lễ, xã Hảo Đước",,,0276.3782139,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25591-cong_an-1,xa,80,25591,Phước Vinh,cong_an,,"đường ĐT 788, tổ 1, ấp Phước Hòa, xã Phước Vinh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25591-hcc-1,xa,80,25591,Phước Vinh,hcc,,"Đường 788, ấp Phước Hòa, xã Phước Vinh",,,0276.3786614,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25606-cong_an-1,xa,80,25606,Hòa Hội,cong_an,,"ấp Hiệp Phước, xã Hòa Hội",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25606-hcc-1,xa,80,25606,Hòa Hội,hcc,,"Ấp Hiệp Phước, xã Hòa Hội",,,02763.784103,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25621-cong_an-1,xa,80,25621,Ninh Điền,cong_an,,"đường ĐT 781, ấp Thành Tây, xã Ninh Điền",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25621-hcc-1,xa,80,25621,Ninh Điền,hcc,,"Tỉnh lộ 781, ấp Thành Tây, xã Ninh Điền",,,02763.783217,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25630-cong_an-1,xa,80,25630,Long Hoa,cong_an,,"số 131 Trần Phú, khu phố Long Tân, phường Long Hoa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25630-hcc-1,xa,80,25630,Long Hoa,hcc,,"Số 4 Phạm Văn Đồng, khu phố 4, phường Long Hoa",,,0909.476.612,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25633-cong_an-1,xa,80,25633,Thanh Điền,cong_an,,"số 18, hẻm 10, đường Số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25633-hcc-1,xa,80,25633,Thanh Điền,hcc,,"Số 18, hẻm 10, đường số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền",,,0918.585875,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25645-cong_an-1,xa,80,25645,Hòa Thành,cong_an,,"số 606 Quốc lộ 22B, khu phố Long Yên, phường Hòa Thành",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25645-hcc-1,xa,80,25645,Hòa Thành,hcc,,"Số 430 khu phố Long Chí, phường Long Thành Trung",,,0276.3843774,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Long Thành Trung, không có trong danh mục xã hiện hành; Văn bản ghi thêm 1 số điện thoại khác"
 25654-cong_an-1,xa,80,25654,Gò Dầu,cong_an,,"đường Nguyễn Hữu Thọ, khu phố Nội ô A, phường Gò Dầu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
 25657-cong_an-1,xa,80,25657,Thạnh Đức,cong_an,,"Quốc lộ 22B, ấp Trà Võ, xã Thạnh Đức",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25657-hcc-1,xa,80,25657,Thạnh Đức,hcc,,"Ấp Trà Võ, xã Thạnh Đức",,,0913010008,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25663-cong_an-1,xa,80,25663,Phước Thạnh,cong_an,,"Quốc lộ 22B, ấp Giữa, xã Phước Thạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25663-hcc-1,xa,80,25663,Phước Thạnh,hcc,,"Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh",,,0914.014082,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Hiệp Thạnh, không có trong danh mục xã hiện hành"
 25666-cong_an-1,xa,80,25666,Truông Mít,cong_an,,"ấp 7, xã Truông Mít",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25666-hcc-1,xa,80,25666,Truông Mít,hcc,,"Ấp 7, xã Bàu Đồn",,,0974.333440,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Bàu Đồn, không có trong danh mục xã hiện hành"
 25672-cong_an-1,xa,80,25672,Gia Lộc,cong_an,,"đường Hương lộ 1, ấp Suối Cao A, xã Phước Đông",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ theo tên xã cũ (Phước Đông)
+25672-hcc-1,xa,80,25672,Gia Lộc,hcc,,"Khu phố Suối Cao A, xã Phước Đông",,,0943416534,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Phước Đông, không có trong danh mục xã hiện hành"
 25681-cong_an-1,xa,80,25681,Bến Cầu,cong_an,,"số 4 Nguyễn Trung Trực, khu phố 2, xã Bến Cầu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25681-hcc-1,xa,80,25681,Bến Cầu,hcc,,"Đường Nguyễn Trung Trực, xã Bến Cầu",,,02763 761774,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25684-cong_an-1,xa,80,25684,Long Chữ,cong_an,,"đường ĐT 786, ấp Long Hòa, xã Long Chữ",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25684-hcc-1,xa,80,25684,Long Chữ,hcc,,"Ấp Long Hòa, xã Long Chữ",,,0979671092,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25702-cong_an-1,xa,80,25702,Long Thuận,cong_an,,"ấp Long Hòa, xã Long Thuận",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25702-hcc-1,xa,80,25702,Long Thuận,hcc,,"Ấp Long Hòa, xã Long Thuận",,,02763760339,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25708-cong_an-1,xa,80,25708,Trảng Bàng,cong_an,,"6 Lãnh Binh Tòng, khu phố Lộc An, phường Trảng Bàng",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25708-hcc-1,xa,80,25708,Trảng Bàng,hcc,,"Số 3 đường Gia Long, khu phố Lộc An, phường Trảng Bàng",,,0918.353608,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25711-cong_an-1,xa,80,25711,Hưng Thuận,cong_an,,"đường 789 ấp Sóc Lào, xã Hưng Thuận",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25711-hcc-1,xa,80,25711,Hưng Thuận,hcc,,"Đường 789, ấp Sóc Lào, xã Hưng Thuận",,,0937.511.203,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25729-cong_an-1,xa,80,25729,Phước Chỉ,cong_an,,"đường Hương lộ 8, ấp Phước Thành, xã Phước Chỉ",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25729-hcc-1,xa,80,25729,Phước Chỉ,hcc,,"Ấp Bình Hòa, xã Phước Bình",,,0976535363,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Phước Bình, không có trong danh mục xã hiện hành"
 25732-cong_an-1,xa,80,25732,An Tịnh,cong_an,,"Quốc lộ 22, khu phố An Bình, phường An Tịnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+25732-hcc-1,xa,80,25732,An Tịnh,hcc,,"QL22, khu phố An Bình, phường An Tịnh",,,0989745292,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27694-cong_an-1,xa,80,27694,Long An,cong_an,,"556 Quốc lộ 1, phường Long An",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27694-hcc-1,xa,80,27694,Long An,hcc,,"Số 76 đường Hùng Vương, phường Long An",,,02723.831.725,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Trung tâm Hành chính công thành phố Tân An cũ
 27712-cong_an-1,xa,80,27712,Tân An,cong_an,,"999 ấp Bình Trung 1, phường Tân An",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27712-hcc-1,xa,80,27712,Tân An,hcc,,"Đường Nguyễn Thông, Ấp 2, phường Tân An",,,02723.829.202,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Bình Tâm cũ
 27715-cong_an-1,xa,80,27715,Khánh Hậu,cong_an,,"63 Nguyễn Huỳnh Đức, khu phố Tường Khánh, phường Khánh Hậu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27715-hcc-1,xa,80,27715,Khánh Hậu,hcc,,"Số 337 đường Nguyễn Huỳnh Đức, phường Khánh Hậu",,,02723.511.338,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND phường Khánh Hậu cũ
 27721-cong_an-1,xa,80,27721,Tân Hưng,cong_an,,"khu phố Rọc Chanh A, xã Tân Hưng",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27721-hcc-1,xa,80,27721,Tân Hưng,hcc,,"Số 1 Tôn Đức Thắng, xã Tân Hưng",,,02723.861.325,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27727-cong_an-1,xa,80,27727,Hưng Điền,cong_an,,"ấp Kinh Mới, xã Hưng Điền",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27727-hcc-1,xa,80,27727,Hưng Điền,hcc,,"Ấp Kinh Mới, xã Hưng Điền",,,02723.860.399,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27736-cong_an-1,xa,80,27736,Vĩnh Thạnh,cong_an,,"đường Tân Hưng - Tân Thạnh, ấp Lò Gò, xã Vĩnh Thạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27736-hcc-1,xa,80,27736,Vĩnh Thạnh,hcc,,"Ấp Gò Gòn, xã Vĩnh Thạnh",,,02723.670.118,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27748-cong_an-1,xa,80,27748,Vĩnh Châu,cong_an,,"ấp Cà Dăm, xã Vĩnh Châu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27748-hcc-1,xa,80,27748,Vĩnh Châu,hcc,,"Ấp Vĩnh Ân, xã Vĩnh Châu",,,02723.987.450,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27757-cong_an-1,xa,80,27757,Vĩnh Hưng,cong_an,,"46 Long Khốt, khu phố Măng Đa, xã Vĩnh Hưng",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27757-hcc-1,xa,80,27757,Vĩnh Hưng,hcc,,"Đường 30/4 khu phố Măng Đa, xã Vĩnh Hưng",,,02723.848.510,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27763-cong_an-1,xa,80,27763,Khánh Hưng,cong_an,,"ấp Gò Châu Mai, xã Khánh Hưng",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27763-hcc-1,xa,80,27763,Khánh Hưng,hcc,,"Ấp Gò Châu Mai, xã Khánh Hưng",,,02723.978.196,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27775-cong_an-1,xa,80,27775,Tuyên Bình,cong_an,,"ấp Rạch Mây, xã Tuyên Bình",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27775-hcc-1,xa,80,27775,Tuyên Bình,hcc,,"Ấp 1, xã Vĩnh Bình",,,02726.292.888,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Vĩnh Bình, không có trong danh mục xã hiện hành"
 27787-cong_an-1,xa,80,27787,Kiến Tường,cong_an,,"18 đường 30-4, khu phố 4, phường Kiến Tường",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27787-hcc-1,xa,80,27787,Kiến Tường,hcc,,"Khu phố 10, phường Kiến Tường",,,02723.840.195,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở cũ TTHCC thị xã Kiến Tường
 27793-cong_an-1,xa,80,27793,Bình Hiệp,cong_an,,"ấp Ông Nhan Tây, xã Bình Hiệp",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27793-hcc-1,xa,80,27793,Bình Hiệp,hcc,,"Ấp Ông Nhan Tây, xã Bình Hiệp",,,02723.951.085,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Bình Hiệp
 27811-cong_an-1,xa,80,27811,Bình Hòa,cong_an,,ấp 1 xã Bình Hòa,,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27811-hcc-1,xa,80,27811,Bình Hòa,hcc,,"Ấp Bình Nam, xã Bình Hòa",,,0945.484.539,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27817-cong_an-1,xa,80,27817,Tuyên Thạnh,cong_an,,"ấp Sồ Đô, xã Tuyên Thạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27817-hcc-1,xa,80,27817,Tuyên Thạnh,hcc,,"Ấp Sồ Đô, xã Tuyên Thạnh",,,02723.957.710,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trung tâm Văn hóa, thể thao và học tập cộng đồng xã Thạnh Hưng cũ"
 27823-cong_an-1,xa,80,27823,Mộc Hóa,cong_an,,"đường Thủ Hoa Khuân, ấp Cả Đá, xã Mộc Hóa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27823-hcc-1,xa,80,27823,Mộc Hóa,hcc,,"Ấp Bình Phong Thạnh 2, xã Mộc Hóa",,,0914.496.359,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27826-cong_an-1,xa,80,27826,Tân Thạnh,cong_an,,"số 99, quốc lộ 52, khu phố 1, xã Tân Thạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27826-hcc-1,xa,80,27826,Tân Thạnh,hcc,,"Khu phố 1, xã Tân Thạnh",,,02723.844.160,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27838-cong_an-1,xa,80,27838,Nhơn Hòa Lập,cong_an,,"ấp Gò Nôi, xã Nhơn Hòa Lập",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27838-hcc-1,xa,80,27838,Nhơn Hòa Lập,hcc,,"Ấp Kênh Nhà Thờ, xã Nhơn Hòa Lập",,,02723.948.127,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27841-cong_an-1,xa,80,27841,Hậu Thạnh,cong_an,,"ấp Ngọc Ân, xã Hậu Thạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27841-hcc-1,xa,80,27841,Hậu Thạnh,hcc,,"Ấp Nguyễn Rớt, xã Hậu Thạnh",,,02723.846.124,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27856-cong_an-1,xa,80,27856,Nhơn Ninh,cong_an,,"ấp Tân Long, xã Nhơn Ninh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27856-hcc-1,xa,80,27856,Nhơn Ninh,hcc,,"Ấp Bằng Lăng, xã Nhơn Ninh",,,02723.767.777,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27865-cong_an-1,xa,80,27865,Thạnh Hóa,cong_an,,"ấp Cái Vòm, xã Thạnh Hóa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27865-hcc-1,xa,80,27865,Thạnh Hóa,hcc,,"Ấp Tuyên Nhơn, xã Thạnh Hóa",,,02723.858.144,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27868-cong_an-1,xa,80,27868,Bình Thành,cong_an,,"ấp Thuận Hiệp, xã Bình Thành",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27868-hcc-1,xa,80,27868,Bình Thành,hcc,,"Ấp Thuận Hiệp, xã Bình Thành",,,0911.256.881,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27877-cong_an-1,xa,80,27877,Thạnh Phước,cong_an,,"ấp Vườn Xoài, xã Thạnh Phước",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27877-hcc-1,xa,80,27877,Thạnh Phước,hcc,,"Ấp Thạnh Lập, xã Thạnh Phước",,,02723.859.072,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27889-cong_an-1,xa,80,27889,Tân Tây,cong_an,,"ấp 1, xã Tân Tây",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27889-hcc-1,xa,80,27889,Tân Tây,hcc,,"QL 62, Ấp Cá Ràng, xã Tân Tây",,,02723.916.319,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27898-cong_an-1,xa,80,27898,Đông Thành,cong_an,,"ấp Thành Nam, xã Đông Thành",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27898-hcc-1,xa,80,27898,Đông Thành,hcc,,"Khu phố 1, xã Đông Thành",,,02723.898.788,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại TTHCC huyện Đức Huệ trước đây
 27907-cong_an-1,xa,80,27907,Mỹ Quý,cong_an,,"ấp 2, xã Mỹ Quý",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27907-hcc-1,xa,80,27907,Mỹ Quý,hcc,,"Ấp 2, xã Đức Huệ",,,02723.654.099,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi cùng địa chỉ với xã Đức Huệ
 27925-cong_an-1,xa,80,27925,Đức Huệ,cong_an,,"ấp 2, xã Đức Huệ",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27925-hcc-1,xa,80,27925,Đức Huệ,hcc,,"Ấp 2, xã Đức Huệ",,,091.518.7881,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND xã Bình Hòa Nam trước đây
 27931-cong_an-1,xa,80,27931,Hậu Nghĩa,cong_an,,"340 Ô 3, khu A, xã Hậu Nghĩa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27931-hcc-1,xa,80,27931,Hậu Nghĩa,hcc,,"Đường 29/4 Khu B, xã Hậu Nghĩa",,,02723.851.288,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại TTHCC huyện Đức Hòa cũ
 27937-cong_an-1,xa,80,27937,Đức Hòa,cong_an,,"Tỉnh lộ 825 ấp Tiền 2, xã Đức Hòa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27937-hcc-1,xa,80,27937,Đức Hòa,hcc,,"Đường ĐT824, Khu phố 3, xã Đức Hòa",,,02723.850.131,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại thị trấn Đức Hòa cũ
 27943-cong_an-1,xa,80,27943,An Ninh,cong_an,,"Đường tỉnh 825, ấp An Hiệp, xã An Ninh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27943-hcc-1,xa,80,27943,An Ninh,hcc,,"Đường tỉnh 825, Ấp An Hiệp, xã An Ninh",,,02723.853.210,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã An Ninh Đông cũ
 27952-cong_an-1,xa,80,27952,Hiệp Hòa,cong_an,,"Khu vực 2, xã Hiệp Hòa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27952-hcc-1,xa,80,27952,Hiệp Hòa,hcc,,"Khu vực 2, xã Hiệp Hòa",,,02723.854.023,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại thị trấn Hiệp Hòa cũ
 27964-cong_an-1,xa,80,27964,Đức Lập,cong_an,,"ấp Tràm Lạc, xã Đức Lập",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27964-hcc-1,xa,80,27964,Đức Lập,hcc,,"Ấp Tràm Lạc, xã Đức Lập",,,02723.849.989,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã Mỹ Hạnh Bắc cũ
 27976-cong_an-1,xa,80,27976,Mỹ Hạnh,cong_an,,"ấp 3, xã Mỹ Hạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27976-hcc-1,xa,80,27976,Mỹ Hạnh,hcc,,"Số 19, đường Giồng Lớn, ấp Mới 1, xã Mỹ Hạnh",,,02723.849.135,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã Mỹ Hạnh Nam cũ
 27979-cong_an-1,xa,80,27979,Hòa Khánh,cong_an,,"Quốc lộ N2, ấp Bình Thủy, xã Hòa Khánh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27979-hcc-1,xa,80,27979,Hòa Khánh,hcc,,"Quốc lộ N2, ấp Thuận Hòa 2, xã Hòa Khánh",,,02723.851.032,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã Hòa Khánh Nam cũ
 27991-cong_an-1,xa,80,27991,Bến Lức,cong_an,,"1 Võ Công Tồn, ấp Bến Lức 2, xã Bến Lức",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27991-hcc-1,xa,80,27991,Bến Lức,hcc,,"Số 01, Lê Văn Vịnh, xã Bến Lức",,,02723.871.204,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27994-cong_an-1,xa,80,27994,Thạnh Lợi,cong_an,,"đường tỉnh 830, ấp 4 Lương Bình",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+27994-hcc-1,xa,80,27994,Thạnh Lợi,hcc,,"Đường số 1, Khu dân cư xã Thạnh Lợi",,,02723.630.456,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28003-cong_an-1,xa,80,28003,Lương Hòa,cong_an,,"ấp 9, xã Lương Hòa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28003-hcc-1,xa,80,28003,Lương Hòa,hcc,,"Ấp 6B, xã Lương Hòa",,,02723.873.064,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28015-cong_an-1,xa,80,28015,Bình Đức,cong_an,,"ấp 3, xã Bình Đức",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28015-hcc-1,xa,80,28015,Bình Đức,hcc,,"Số 7, đường Kênh mới, xã Bình Đức",,,02723.871.278,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28018-cong_an-1,xa,80,28018,Mỹ Yên,cong_an,,"ấp Chánh, xã Mỹ Yên",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28018-hcc-1,xa,80,28018,Mỹ Yên,hcc,,"Khu 1, Ấp Chợ-Phước Lợi, xã Mỹ Yên",,,02723.870.404,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28036-cong_an-1,xa,80,28036,Thủ Thừa,cong_an,,"68 Võ Hồng Cúc, khu phố Thủ Khoa Thừa 3, xã Thủ Thừa",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28036-hcc-1,xa,80,28036,Thủ Thừa,hcc,,"khu phố 11, xã Thủ Thừa",,,02723.611.533,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 28051-cong_an-1,xa,80,28051,Mỹ Thạnh,cong_an,,"ấp Vàm Kinh, xã Mỹ Thạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28051-hcc-1,xa,80,28051,Mỹ Thạnh,hcc,,"đường tỉnh 817, ấp 4, xã Mỹ Thạnh",,,0853 864 472,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28066-cong_an-1,xa,80,28066,Mỹ An,cong_an,,"Quốc lộ 62, ấp 3, xã Mỹ An",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28066-hcc-1,xa,80,28066,Mỹ An,hcc,,"ấp 3, xã Mỹ An",,,02723 802204,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Khu dân cư vượt lũ xã Mỹ Phú
 28072-cong_an-1,xa,80,28072,Tân Long,cong_an,,xã Tân Long,,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại ấp 2, xã Long Thuận cũ"
+28072-hcc-1,xa,80,28072,Tân Long,hcc,,"đường tỉnh 817, ấp Long Thạnh, xã Tân Long",,,0916620757,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28075-cong_an-1,xa,80,28075,Tân Trụ,cong_an,,"đường tỉnh 833, ấp Bình Điện, xã Tân Trụ",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28075-hcc-1,xa,80,28075,Tân Trụ,hcc,,"Đường Trương Gia Mô, Ấp Bình Hòa, xã Tân Trụ",,,02723.725.999,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28087-cong_an-1,xa,80,28087,Nhựt Tảo,cong_an,,"ấp Bình Thây, xã Nhựt Tảo",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28087-hcc-1,xa,80,28087,Nhựt Tảo,hcc,,"Ấp Lạc Tấn, xã Nhựt Tảo",,,02723.767.999,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28093-cong_an-1,xa,80,28093,Vàm Cỏ,cong_an,,ấp 1 xã Vàm Cỏ,,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28093-hcc-1,xa,80,28093,Vàm Cỏ,hcc,,"Ấp 1, xã Vàm Cỏ",,,02723.717.999,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28108-cong_an-1,xa,80,28108,Cần Đước,cong_an,,"Quốc lộ 50, Khu 1B, xã Cần Đước",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28108-hcc-1,xa,80,28108,Cần Đước,hcc,,"đường Trần Phú, xã Cần Đước",,,02723.885.655,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28114-cong_an-1,xa,80,28114,Rạch Kiến,cong_an,,"đường tỉnh lộ 826, ấp Long Thanh, xã Rạch Kiến",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28114-hcc-1,xa,80,28114,Rạch Kiến,hcc,,"ĐT 835, ấp 8, xã Rạch Kiến",,,02723.880.209,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28126-cong_an-1,xa,80,28126,Long Cang,cong_an,,"ấp 8, xã Long Cang",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28126-hcc-1,xa,80,28126,Long Cang,hcc,,"ĐT 830, ấp 1, xã Long Cang",,,02723.681.456,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28132-cong_an-1,xa,80,28132,Mỹ Lệ,cong_an,,"đường HL17, ấp 5, xã Mỹ Lệ",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28132-hcc-1,xa,80,28132,Mỹ Lệ,hcc,,"ĐT 830, ấp 3, xã Mỹ Lệ",,,02723.680.690,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28138-cong_an-1,xa,80,28138,Tân Lân,cong_an,,"quốc lộ 50, ấp Nhà Thờ, xã Tân Lân",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28138-hcc-1,xa,80,28138,Tân Lân,hcc,,"Quốc lộ 50, ấp Nhà Thờ, xã Tân Lân",,,02723.881.031,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28144-cong_an-1,xa,80,28144,Long Hựu,cong_an,,"ấp Cầu Ngang, xã Long Hựu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28144-hcc-1,xa,80,28144,Long Hựu,hcc,,"ĐT 826B, ấp Cầu Ngang, xã Long Hựu",,,02723.884.012,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28159-cong_an-1,xa,80,28159,Cần Giuộc,cong_an,,"246 Nguyễn Thái Bình, ấp Hòa Thuận 1, xã Cần Giuộc",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28159-hcc-1,xa,80,28159,Cần Giuộc,hcc,,"Quốc lộ 50, khu phố Hòa Thuận 1, xã Cần Giuộc",,,02723.212.714,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28165-cong_an-1,xa,80,28165,Phước Lý,cong_an,,"168 đường 835B, ấp Phước Lý, xã Phước Lý",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28165-hcc-1,xa,80,28165,Phước Lý,hcc,,"ĐT835B, ấp Long Thạnh, xã Phước Lý",,,02723.892.019,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28177-cong_an-1,xa,80,28177,Mỹ Lộc,cong_an,,"đường ĐH20, ấp Phước Thuận, xã Mỹ Lộc",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28177-hcc-1,xa,80,28177,Mỹ Lộc,hcc,,"ĐT 835, ấp Lộc Tiền, xã Mỹ Lộc",,,02723.737.921,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28201-cong_an-1,xa,80,28201,Phước Vĩnh Tây,cong_an,,"đường tỉnh 826C, ấp 2, xã Phước Vĩnh Tây",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28201-hcc-1,xa,80,28201,Phước Vĩnh Tây,hcc,,"Ấp Tây Phú, xã Phước Vĩnh Tây",,,02723.876.034,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28207-cong_an-1,xa,80,28207,Tân Tập,cong_an,,"đường tỉnh 830, ấp Tân Chánh, xã Tân Tập",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,Văn bản ghi tên đơn vị là Tân Lập nhưng địa chỉ ở xã Tân Tập; danh sách đã có Tân Lập ở dòng khác và không có dòng nào khác cho Tân Tập
+28207-hcc-1,xa,80,28207,Tân Tập,hcc,,"ĐT 830, ấp Tân Đông, xã Tân Tập",,,02723.876026,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 28210-cong_an-1,xa,80,28210,Tầm Vu,cong_an,,"2 Trần Văn Giàu, khu phố 2, xã Tầm Vu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28210-hcc-1,xa,80,28210,Tầm Vu,hcc,,"307A Đỗ Tường Tự, khu phố 2, xã Tầm Vu",,,02723.877.060,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại TTHCC huyện Châu Thành cũ
 28222-cong_an-1,xa,80,28222,Vĩnh Công,cong_an,,"đường Lộ Dừa, ấp Vĩnh Bình",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28222-hcc-1,xa,80,28222,Vĩnh Công,hcc,,"đường tỉnh 827, ấp 8, xã Vĩnh Công",,,02723.877.097,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND xã Vĩnh Công cũ
 28225-cong_an-1,xa,80,28225,Thuận Mỹ,cong_an,,"đường 827A ấp Thanh Tân, xã Thuận Mỹ",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28225-hcc-1,xa,80,28225,Thuận Mỹ,hcc,,"Đường 827, ấp Bình Trị 1, xã Thuận Mỹ",,,02723.879.016,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND xã Thuận Mỹ cũ
 28243-cong_an-1,xa,80,28243,An Lục Long,cong_an,,"đường TL 827c, ấp Mỹ Xuân, xã An Lục Long",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
+28243-hcc-1,xa,80,28243,An Lục Long,hcc,,"Đường 827C, ấp Long Thành, xã An Lục Long",,,02723.877.013,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND xã Long Trì cũ
+80-hcc-1,tinh,80,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Tây Ninh - Trụ sở 1,"Tầng 2, Khối nhà cơ quan 4, Khu trung tâm chính trị hành chính tỉnh, Số 2, đường Song Hành, phường Long An",,,02723.979.299,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại phường 6, thành phố Tân An, tỉnh Long An cũ"
+80-hcc-2,tinh,80,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Tây Ninh - Trụ sở 2,"Số 83, đường Phạm Tung, phường Tân Ninh",,,02763.922.009,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại phường 03, thành phố Tây Ninh, tỉnh Tây Ninh cũ"

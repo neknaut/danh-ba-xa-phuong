@@ -49,6 +49,8 @@ TABLES = [
     ("40", "40-nghe-an.csv", "40-nghe-an/ttpvhcc-nghe-an-2025.csv", "na-ttpvhcc-513-2025", {}),
     ("31", "31-hai-phong.csv", "31-hai-phong/ttpvhcc-hai-phong-2025.csv", "hp-ttpvhcc-2025", {}),
     ("96", "96-ca-mau.csv", "96-ca-mau/ttpvhcc-ca-mau-2025.csv", "cm-ttpvhcc-2025", {}),
+    ("20", "20-lang-son.csv", "20-lang-son/ttpvhcc-lang-son-2025.csv", "ls-ttpvhcc-2025", {}),
+    ("80", "80-tay-ninh.csv", "80-tay-ninh/ttpvhcc-tay-ninh-2025.csv", "tn-ttpvhcc-2025", {}),
     ("92", "92-can-tho.csv", "92-can-tho/ttpvhcc-can-tho-2025.csv", "ct-ttpvhcc-2025", {}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
