@@ -21,11 +21,31 @@ Mỗi feature mang `unit_code` (hoặc `province_code`) theo mã chính thức c
 được với `data/units/communes.csv`. Hình đã làm gọn khoảng 22 m; diện tích tính trên hình gốc,
 theo ellipsoid WGS84.
 
-## Nguồn và cách tạo
+## Tạo lại trên máy của bạn
 
-Tạo một lần từ file Việt Nam của Geofabrik `vietnam-261222.osm.pbf` (dữ liệu OSM ngày
-22/12/2026, xem `metadata.json`). Công cụ tách file đã gỡ khỏi repo sau khi nạp dữ liệu; mã
-nằm trong lịch sử git (commit 2b038f4, `scripts/build_boundaries.py`) nếu cần tạo lại.
+Bản hiện có tạo từ `vietnam-261222.osm.pbf` của Geofabrik (dữ liệu OSM ngày 22/12/2026, xem
+`metadata.json`). Khi OSM cập nhật, tạo lại như sau. Cần Python 3.9 trở lên; file Việt Nam
+nặng vài trăm MB nên không để trong repo.
+
+1. Tải `vietnam-latest.osm.pbf` từ trang Geofabrik, mục Asia → Vietnam:
+   https://download.geofabrik.de/asia/vietnam.html
+2. Mở terminal ở thư mục repo, cài thư viện:
+
+   ```bash
+   python -m pip install "osmium>=4,<5" "shapely>=2,<3" "pyproj>=3.6,<4"
+   ```
+
+3. Chạy (thay đường dẫn tới file vừa tải):
+
+   ```bash
+   python scripts/build_boundaries.py ~/Downloads/vietnam-latest.osm.pbf
+   ```
+
+   Script chạy vài phút, ghi đè các tệp trong `boundaries/` (trừ `LICENSE` và `README.md`)
+   và in tỷ lệ khớp. Xem `match-report.md` để biết đơn vị nào OSM chưa có, rồi cập nhật dòng
+   "Ranh giới" trong mục Hiện có gì của README.
+
+Tuỳ chọn: `--tolerance 0` giữ nguyên hình (tệp lớn hơn nhiều), `--out <thư mục>` ghi ra chỗ khác.
 
 ## Cách ghép mã
 

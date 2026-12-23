@@ -198,7 +198,7 @@ communes = pd.read_csv("data/units/communes.csv", dtype=str)
 communes.groupby(["province_code", "unit_type"]).size()
 ```
 
-GeoJSON ranh giới (OpenStreetMap, ODbL) nằm ở [boundaries/](boundaries/README.md), cùng cách tạo lại. Toạ độ cơ quan, khi có, nằm ở
+GeoJSON ranh giới (OpenStreetMap, ODbL) nằm ở [boundaries/](boundaries/README.md): `provinces.geojson`, mỗi tỉnh một tệp xã trong `communes/`, diện tích và khung bao trong `index.csv`. Tạo lại bằng `scripts/build_boundaries.py`, xem cách làm trong [boundaries/README.md](boundaries/README.md). Toạ độ cơ quan, khi có, nằm ở
 `latitude`, `longitude` trong `dist/offices.json`.
 
 ## Nguồn dữ liệu
@@ -233,6 +233,7 @@ hiệu lực và số hiệu nghị quyết. `scripts/apply_changes.py` áp các
 - [Thêm cơ quan còn thiếu](../../issues/new?template=them-co-quan.yml)
 - [Báo nguồn mới](../../issues/new?template=them-nguon.yml)
 - Tự sửa và gửi pull request: xem [CONTRIBUTING.md](CONTRIBUTING.md)
+- Khi tham gia, theo [Quy tắc ứng xử](CODE_OF_CONDUCT.md). Lỗi bảo mật: báo riêng, xem [SECURITY.md](SECURITY.md)
 
 Mỗi pull request được kiểm tra tự động: đúng cấu trúc, mọi dòng có nguồn, địa chỉ theo địa
 chính 2 cấp, không mâu thuẫn giữa các nguồn.
@@ -253,6 +254,9 @@ python scripts/build.py
 
 Nội dung gốc là văn bản hành chính của cơ quan nhà nước, không thuộc đối tượng bảo hộ quyền
 tác giả theo Điều 15 Luật Sở hữu trí tuệ.
+
+Trích dẫn: xem [CITATION.cff](CITATION.cff) (GitHub hiện nút "Cite this repository"). Mỗi bản
+phát hành có tag ngày, ví dụ `v2026.12.23`, để dùng cố định một phiên bản.
 
 ## Miễn trừ trách nhiệm
 

@@ -52,7 +52,7 @@ offices = json.load(open("dist/offices.json", encoding="utf-8"))
 python scripts/lookup.py "Ba Đình"
 ```
 
-GeoJSON boundaries (OpenStreetMap, ODbL) go in [boundaries/](boundaries/README.md); office coordinates, where known, are in `latitude`/`longitude`.
+GeoJSON boundaries (OpenStreetMap, ODbL) are in [boundaries/](boundaries/README.md): `provinces.geojson`, one commune file per province in `communes/`, area and bounding box in `index.csv`; rebuild with `scripts/build_boundaries.py`; office coordinates, where known, are in `latitude`/`longitude`.
 
 ## Sources and updates
 
@@ -66,9 +66,13 @@ their resolution numbers and applied by `scripts/apply_changes.py`.
 
 Open an issue (wrong info, missing office, new source) or send a pull request; see
 [CONTRIBUTING.en.md](CONTRIBUTING.en.md). CI checks structure, sources and two-tier addresses.
+Please follow the [code of conduct](CODE_OF_CONDUCT.md); report security issues privately, see
+[SECURITY.md](SECURITY.md).
 
 ## License
 
 License: code [MIT](LICENSE), data [CC BY 4.0](LICENSE-DATA.md), boundaries in `boundaries/` © OpenStreetMap contributors under [ODbL 1.0](boundaries/LICENSE). Source content consists of
 government administrative documents, excluded from copyright under Article 15 of Vietnam's
 Law on Intellectual Property. Not affiliated with any government body.
+
+To cite, see [CITATION.cff](CITATION.cff). Releases are tagged by date (e.g. `v2026.12.23`).

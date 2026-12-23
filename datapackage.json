@@ -1,7 +1,7 @@
 {
   "name": "vietnam-administrative-database",
   "title": "Cơ sở dữ liệu hành chính Việt Nam (Vietnam administrative database)",
-  "description": "Đơn vị hành chính (34 tỉnh, thành phố; 3.321 xã, phường, đặc khu) và cơ quan nhà nước (UBND, trung tâm phục vụ hành chính công, công an, trạm y tế...) theo địa chính 2 cấp từ 1/7/2025; mỗi giá trị có nguồn văn bản nhà nước.",
+  "description": "Đơn vị hành chính (34 tỉnh, thành phố; 3.321 xã, phường, đặc khu) và cơ quan nhà nước (UBND, trung tâm phục vụ hành chính công, công an, trạm y tế...) theo địa chính 2 cấp từ 1/7/2025; mỗi giá trị có nguồn văn bản nhà nước. Ranh giới tỉnh, xã từ OpenStreetMap ở boundaries/ theo giấy phép ODbL 1.0, tách riêng.",
   "homepage": "https://github.com/neknaut/vietnam-administrative-database",
   "licenses": [
     {
@@ -281,6 +281,163 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Bản gộp phẳng; bản có nguồn từng cột ở dist/offices.json (schema/office.schema.json)"
+    },
+    {
+      "name": "boundaries-index",
+      "path": "boundaries/index.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "description": "Mỗi tỉnh, xã một dòng: quan hệ OSM, diện tích (km², tính từ hình OSM, không phải số chính thức), khung bao.",
+      "licenses": [
+        {
+          "name": "ODbL-1.0",
+          "path": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "title": "Open Data Commons Open Database License 1.0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "© OpenStreetMap contributors",
+          "path": "https://www.openstreetmap.org/copyright"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "level",
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "osm_relation_id",
+            "type": "string"
+          },
+          {
+            "name": "osm_name",
+            "type": "string"
+          },
+          {
+            "name": "osm_admin_level",
+            "type": "string"
+          },
+          {
+            "name": "area_km2",
+            "type": "number"
+          },
+          {
+            "name": "min_lon",
+            "type": "number"
+          },
+          {
+            "name": "min_lat",
+            "type": "number"
+          },
+          {
+            "name": "max_lon",
+            "type": "number"
+          },
+          {
+            "name": "max_lat",
+            "type": "number"
+          },
+          {
+            "name": "match",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "level",
+          "code"
+        ]
+      }
+    },
+    {
+      "name": "boundaries-provinces",
+      "path": "boundaries/provinces.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "description": "Ranh giới 34 tỉnh, thành phố.",
+      "licenses": [
+        {
+          "name": "ODbL-1.0",
+          "path": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "title": "Open Data Commons Open Database License 1.0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "© OpenStreetMap contributors",
+          "path": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "name": "boundaries-communes",
+      "path": [
+        "boundaries/communes/01-ha-noi.geojson",
+        "boundaries/communes/04-cao-bang.geojson",
+        "boundaries/communes/08-tuyen-quang.geojson",
+        "boundaries/communes/11-dien-bien.geojson",
+        "boundaries/communes/12-lai-chau.geojson",
+        "boundaries/communes/14-son-la.geojson",
+        "boundaries/communes/15-lao-cai.geojson",
+        "boundaries/communes/19-thai-nguyen.geojson",
+        "boundaries/communes/20-lang-son.geojson",
+        "boundaries/communes/22-quang-ninh.geojson",
+        "boundaries/communes/24-bac-ninh.geojson",
+        "boundaries/communes/25-phu-tho.geojson",
+        "boundaries/communes/31-hai-phong.geojson",
+        "boundaries/communes/33-hung-yen.geojson",
+        "boundaries/communes/37-ninh-binh.geojson",
+        "boundaries/communes/38-thanh-hoa.geojson",
+        "boundaries/communes/40-nghe-an.geojson",
+        "boundaries/communes/42-ha-tinh.geojson",
+        "boundaries/communes/44-quang-tri.geojson",
+        "boundaries/communes/46-hue.geojson",
+        "boundaries/communes/48-da-nang.geojson",
+        "boundaries/communes/51-quang-ngai.geojson",
+        "boundaries/communes/52-gia-lai.geojson",
+        "boundaries/communes/56-khanh-hoa.geojson",
+        "boundaries/communes/66-dak-lak.geojson",
+        "boundaries/communes/68-lam-dong.geojson",
+        "boundaries/communes/75-dong-nai.geojson",
+        "boundaries/communes/79-ho-chi-minh.geojson",
+        "boundaries/communes/80-tay-ninh.geojson",
+        "boundaries/communes/82-dong-thap.geojson",
+        "boundaries/communes/86-vinh-long.geojson",
+        "boundaries/communes/91-an-giang.geojson",
+        "boundaries/communes/92-can-tho.geojson",
+        "boundaries/communes/96-ca-mau.geojson"
+      ],
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "description": "Ranh giới xã, phường, đặc khu, mỗi tỉnh một tệp.",
+      "licenses": [
+        {
+          "name": "ODbL-1.0",
+          "path": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "title": "Open Data Commons Open Database License 1.0"
+        }
+      ],
+      "sources": [
+        {
+          "title": "© OpenStreetMap contributors",
+          "path": "https://www.openstreetmap.org/copyright"
+        }
+      ]
     }
   ]
 }

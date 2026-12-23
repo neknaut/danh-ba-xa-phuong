@@ -34,6 +34,7 @@ Cảm ơn bạn! Có ba cách đóng góp, từ dễ đến khó:
 | `data/raw/` | Có: bản chép nguyên văn văn bản |
 | `data/units/provinces.csv`, `communes.csv`, `dist/`, `COVERAGE.md`, `docs/lich-su-thay-doi.md` | **Không**: sinh tự động bởi script |
 | `data/units/base/` | Không: danh mục gốc 1/7/2025 |
+| `boundaries/` (trừ `LICENSE`, `README.md`) | **Không**: sinh bởi `scripts/build_boundaries.py` từ file OSM, xem [boundaries/README.md](boundaries/README.md). Ranh giới sai thì sửa trên OpenStreetMap rồi tạo lại |
 | `site/` | Có: mã trang xem. Chạy `node --test tests/js/*.test.mjs` trước khi gửi |
 
 ## Sửa trên web
