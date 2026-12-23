@@ -13,7 +13,8 @@ GitHub and open a pull request; or work locally with the tools.
    Never copy third-party datasets or aggregator sites.
 3. Every row cites a source: register it once in `data/sources.csv`, reference it with `source_id`,
    and set `checked_date`.
-4. Two-tier addresses only: no district (quận, huyện, thị xã, thị trấn).
+4. Post-1 July 2025 divisions only: no district (quận, huyện, thị xã, thị trấn), no
+   province-level city, no old commune names. Never rewrite an old address into the new form.
 5. No personal data: office lines, hotlines and duty numbers only.
 6. Keep pull requests small: one province and one source when possible.
 
@@ -37,6 +38,10 @@ python -m unittest discover -s tests
 python scripts/build.py
 git add data/ dist/ COVERAGE.md && git commit -m "..." && git push origin my-change
 ```
+
+To transcribe a whole list, copy it verbatim into `data/raw/<code>-<name>/`, register the source,
+add a line to `TABLES` in `scripts/import_office_table.py` and run it; rows with old addresses
+are skipped and printed.
 
 To add data from a second source to an existing office, add another row with the same
 `office_id` and only the new columns filled; `build.py` merges rows and keeps per-field sources.

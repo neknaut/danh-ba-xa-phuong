@@ -1,21 +1,27 @@
 # Nguồn đã biết, chưa chép
 
-Văn bản và trang công khai đã tìm thấy. Người đóng góp có thể bắt đầu từ đây.
-Khi chép xong một nguồn, khai báo nó trong `data/sources.csv` và xoá khỏi danh sách này.
+Đầu mối cho người đóng góp. Chép xong một nguồn thì khai trong `data/sources.csv` và xoá dòng ở đây.
+Chỉ nhận địa chỉ theo địa giới sau 1/7/2025 (xem [CONTRIBUTING.md](../CONTRIBUTING.md#quy-tắc)).
 
-Thứ tự ưu tiên: (1) văn bản, trang `.gov.vn` của UBND tỉnh, sở, công an tỉnh, trung tâm
-phục vụ hành chính công; (2) báo chí đăng lại, có ghi số hiệu văn bản gốc.
+## Đầu mối cụ thể
 
-| Tỉnh | Văn bản / trang | Nội dung | Ghi chú |
+| Tỉnh | Văn bản | Nội dung | Ghi chú |
 |---|---|---|---|
-| Cả nước | Văn bản của Bộ Khoa học và Công nghệ về mã bưu chính | Mã bưu chính từng xã | Cần cho cột `postal_code` |
-| Cả nước | Các nghị quyết điều chỉnh địa giới sau 1/7/2025 chưa có trong `data/units/changes.csv` | Thay đổi tỉnh, xã | Đã ghi 4 nghị quyết; có thể còn nghị quyết khác |
-| Cả nước | Bản đồ ranh giới hành chính chính thức có giấy phép cho phép dùng lại | Ranh giới, diện tích | Chưa tìm được nguồn tải được và cho phép phân phối lại |
-| Hà Nội | Thông báo 729/TB-UBND ngày 25/6/2025 | Trụ sở UBND 126 phường, xã | Còn thiếu STT 86–126 |
-| Hà Nội | Danh sách điểm phục vụ hành chính công 126 xã, phường từ 1/7/2025 | Địa chỉ | Năm 2026 Hà Nội chuyển các điểm này về Trung tâm Phục vụ HCC thành phố; cần nguồn mới nhất |
-| Nghệ An | Thông báo 513/TB-UBND ngày 27/6/2025 của UBND tỉnh, đăng trên hcc.nghean.gov.vn (mục Văn bản) | Địa chỉ và đường dây nóng Trung tâm Phục vụ HCC tỉnh và các xã, phường | File PDF đính kèm |
-| TP.HCM | Công an TP.HCM công bố ngày 30/6/2025 | Trụ sở công an 167 xã, phường, 1 đặc khu | Báo SGGP 1/7/2025 đăng dạng ảnh |
-| TP.HCM | 38 tổ địa bàn của Trung tâm Phục vụ HCC TP.HCM (7/2025) | Địa chỉ | Báo Tuổi Trẻ 24/7/2025 đăng dạng ảnh |
-| Bắc Ninh | Thông báo của Công an tỉnh Bắc Ninh (7/2025) | Trụ sở, điện thoại trực ban công an các xã, phường | Báo đăng dạng ảnh ngày 10/7/2025 |
-| Đà Nẵng | Thông báo của UBND TP Đà Nẵng (6/2025) | Trụ sở UBND 94 xã, phường và trung tâm HCC | Cần tìm văn bản gốc |
-| Đồng Nai | Danh sách 95 trung tâm hành chính công cấp xã (7/2025) | Địa chỉ | Cần tìm văn bản gốc |
+| Cả nước | Nghị quyết điều chỉnh địa giới sau 1/7/2025 chưa có trong `data/units/changes.csv` | Thay đổi tỉnh, xã | Đã ghi 4 nghị quyết năm 2026 |
+| Hà Nội | Thông báo 729/TB-UBND ngày 25/6/2025 | Trụ sở UBND 126 xã, phường | Còn thiếu STT 86–126 |
+| Thanh Hóa | Công văn 1179/VP-HCKSTTHC ngày 24/6/2025 của Văn phòng UBND tỉnh | Địa chỉ, đường dây nóng trung tâm phục vụ hành chính công 166 xã | Chưa tìm được bản đính kèm |
+| Hà Tĩnh | Thông báo 354/TB-UBND năm 2025, phụ lục | Trụ sở Đảng ủy, UBND 69 xã, phường | Chưa tải được phụ lục |
+| Cao Bằng | Công văn 1826/UBND-KT ngày 20/6/2025 (Báo Cao Bằng đưa tin) | Trụ sở làm việc các xã, phường mới | Cần xem địa chỉ có theo địa giới mới không |
+| Tuyên Quang | Văn bản của tỉnh về các xã thuộc tỉnh Hà Giang cũ | Trung tâm phục vụ hành chính công | Thông báo 78/TB-UBND chỉ có 51 xã của Tuyên Quang cũ |
+| Thuế (nhiều tỉnh) | Trang "Địa chỉ cơ quan Thuế" trên `<tỉnh>.gdt.gov.vn` | Thuế cơ sở | 171/350 chưa có: trang còn ghi Chi cục Thuế (tổ chức cũ), địa chỉ cũ hoặc để trống. Lạng Sơn để trống cả Thuế tỉnh |
+
+## Đã xem, không dùng được
+
+Ghi lại để khỏi tìm lại. Nếu có bản mới ghi theo địa giới mới thì dùng được.
+
+| Tỉnh | Nguồn | Lý do |
+|---|---|---|
+| TP Hồ Chí Minh | Danh sách trụ sở 168 phường, xã (tphcm.chinhphu.vn, 26/6/2025) | Địa chỉ ghi phường, quận cũ (ví dụ "TP. Thủ Đức") |
+| Ninh Bình | Trụ sở 129 xã, phường mới (trang Hội LHPN tỉnh) | Chỉ ghi "Trụ sở xã X (cũ)", không có địa chỉ |
+| Gia Lai | Báo Tuổi Trẻ 3/7/2025 | Trụ sở cấp xã chỉ ghi tên trụ sở cũ |
+| Nhiều tỉnh | Danh bạ công an trên trang công ty luật | Không phải nguồn nhà nước; địa chỉ theo quận, huyện cũ |
