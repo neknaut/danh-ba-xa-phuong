@@ -1,4 +1,4 @@
-"""Tạo data/reference/units.csv (và provinces.csv nếu có) từ danh mục chính thức của Cục Thống kê.
+"""Tạo data/units/base/communes-2025-07-01.csv từ danh mục chính thức của Cục Thống kê.
 
 Nguồn: "Phụ lục I - Danh mục và mã số các đơn vị hành chính cấp xã", kèm Công văn
 1027/CTK-CSCL ngày 25/6/2025, theo Quyết định 19/2025/QĐ-TTg. Tải từ:
@@ -9,16 +9,16 @@ Cách dùng:
     python scripts/import_units_pdf.py danh-sach.txt      # nếu đã tự chuyển PDF sang text
 
 Cần lệnh `pdftotext` (gói poppler-utils) khi đọc PDF.
-Mã tỉnh không có trong phụ lục này: nếu data/reference/provinces.csv đã có (34 dòng
-theo Quyết định 19/2025/QĐ-TTg), script gán mã tỉnh theo tên; nếu chưa, cột
-province_code để trống và script in danh sách tên tỉnh cần điền.
+Mã tỉnh không có trong phụ lục này: script gán mã tỉnh theo tên, dựa vào
+data/units/base/provinces-2025-07-01.csv (Quyết định 19/2025/QĐ-TTg).
+Sau đó chạy scripts/apply_changes.py để có danh mục hiện hành.
 """
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-from common import UNITS_CSV, UNIT_FIELDS, PROVINCES_CSV, read_csv, write_csv
+from common import BASE_UNITS_CSV as UNITS_CSV, BASE_UNIT_FIELDS as UNIT_FIELDS, BASE_PROVINCES_CSV as PROVINCES_CSV, read_csv, write_csv
 from vn_text import nfc, norm_name
 
 SOURCE_ID = "nso-1027-2025"
@@ -91,7 +91,7 @@ def main(path: str):
     out = [{
         "unit_code": r["unit_code"], "unit_name": r["unit_name"], "unit_full_name": r["unit_full_name"],
         "unit_type": r["unit_type"], "province_code": prov_by_name.get(norm_name(r["province_full_name"]), ""),
-        "postal_code": "", "postal_source_id": "", "source_id": SOURCE_ID,
+        "source_id": SOURCE_ID,
     } for r in sorted(rows, key=lambda r: r["unit_code"])]
     write_csv(UNITS_CSV, out, UNIT_FIELDS)
     print(f"Đã ghi {len(out)} đơn vị vào {UNITS_CSV}. Số thứ tự lớn nhất trong nguồn: {max((r['stt'] for r in rows), default=0)}.")

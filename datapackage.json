@@ -1,7 +1,8 @@
 {
-  "name": "danh-ba-co-quan-cong-vn",
-  "title": "Danh bạ cơ quan công Việt Nam theo địa chính 2 cấp",
-  "description": "UBND, trung tâm phục vụ hành chính công, công an, trạm y tế và cơ quan hành chính công khác của 34 tỉnh, thành phố và các xã, phường, đặc khu từ 1/7/2025; mỗi giá trị có nguồn văn bản nhà nước.",
+  "name": "vietnam-administrative-database",
+  "title": "Cơ sở dữ liệu hành chính Việt Nam (Vietnam administrative database)",
+  "description": "Đơn vị hành chính (34 tỉnh, thành phố; 3.321 xã, phường, đặc khu) và cơ quan nhà nước (UBND, trung tâm phục vụ hành chính công, công an, trạm y tế...) theo địa chính 2 cấp từ 1/7/2025; mỗi giá trị có nguồn văn bản nhà nước.",
+  "homepage": "https://github.com/neknaut/vietnam-administrative-database",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -59,7 +60,7 @@
     },
     {
       "name": "provinces",
-      "path": "data/reference/provinces.csv",
+      "path": "data/units/provinces.csv",
       "format": "csv",
       "encoding": "utf-8",
       "schema": {
@@ -77,16 +78,41 @@
             "type": "string"
           },
           {
+            "name": "province_type",
+            "type": "string"
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "full_name_en",
+            "type": "string"
+          },
+          {
             "name": "source_id",
+            "type": "string"
+          },
+          {
+            "name": "updated_by",
             "type": "string"
           }
         ],
-        "primaryKey": "province_code"
+        "primaryKey": "province_code",
+        "foreignKeys": [
+          {
+            "fields": "source_id",
+            "reference": {
+              "resource": "sources",
+              "fields": "source_id"
+            }
+          }
+        ]
       }
     },
     {
-      "name": "units",
-      "path": "data/reference/units.csv",
+      "name": "communes",
+      "path": "data/units/communes.csv",
       "format": "csv",
       "encoding": "utf-8",
       "schema": {
@@ -112,6 +138,14 @@
             "type": "string"
           },
           {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "full_name_en",
+            "type": "string"
+          },
+          {
             "name": "postal_code",
             "type": "string"
           },
@@ -121,6 +155,10 @@
           },
           {
             "name": "source_id",
+            "type": "string"
+          },
+          {
+            "name": "updated_by",
             "type": "string"
           }
         ],
@@ -132,6 +170,68 @@
               "resource": "provinces",
               "fields": "province_code"
             }
+          },
+          {
+            "fields": "source_id",
+            "reference": {
+              "resource": "sources",
+              "fields": "source_id"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "changes",
+      "path": "data/units/changes.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "change_id",
+            "type": "string"
+          },
+          {
+            "name": "effective_date",
+            "type": "string"
+          },
+          {
+            "name": "level",
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "old_value",
+            "type": "string"
+          },
+          {
+            "name": "new_value",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "fields": "source_id",
+            "reference": {
+              "resource": "sources",
+              "fields": "source_id"
+            }
           }
         ]
       }
@@ -141,7 +241,7 @@
       "path": "dist/offices.csv",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "Bản gộp; bản có nguồn từng cột ở dist/offices.json (schema/office.schema.json)"
+      "description": "Bản gộp phẳng; bản có nguồn từng cột ở dist/offices.json (schema/office.schema.json)"
     }
   ]
 }

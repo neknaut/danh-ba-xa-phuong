@@ -1,93 +1,235 @@
-# Danh bạ cơ quan công Việt Nam (địa chính 2 cấp)
+# vietnam-administrative-database
 
-[English](README.en.md)
+**Cơ sở dữ liệu hành chính Việt Nam** · *Vietnam administrative database*
 
-Từ 1/7/2025 Việt Nam còn **34 tỉnh, thành phố** và khoảng **3.321 xã, phường, đặc khu**,
-bỏ cấp huyện. Địa chỉ, số điện thoại, giờ làm việc của UBND, trung tâm phục vụ hành chính
-công, công an, trạm y tế ở các đơn vị mới đang nằm rải rác trong thông báo, file PDF và ảnh
-chụp của từng tỉnh. Dự án gom chúng về **một bộ dữ liệu mở, theo mã số nhà nước, ghi nguồn
-cho từng ô**, tự thu thập từ văn bản và trang công khai của cơ quan nhà nước.
+Đơn vị hành chính và cơ quan nhà nước theo địa chính 2 cấp (từ 1/7/2025), có nguồn văn bản cho từng giá trị.
+*Administrative units and government offices under Vietnam's two-tier system, with a cited source for every value.*
 
-> **Trạng thái:** đủ danh mục 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu kèm mã số
-> chính thức. Cơ quan: mới có trụ sở UBND 85/126 phường, xã của Hà Nội.
-> Độ phủ từng tỉnh, từng loại cơ quan: [COVERAGE.md](COVERAGE.md).
+[![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
+![Tỉnh: 34](https://img.shields.io/badge/t%E1%BB%89nh-34-success)
+![Xã: 3.321](https://img.shields.io/badge/x%C3%A3%2C%20ph%C6%B0%E1%BB%9Dng-3.321-success)
 
-## Phạm vi
+[English](README.en.md) · [Đóng góp](CONTRIBUTING.md) · [Độ phủ](COVERAGE.md) · [Lịch sử thay đổi địa giới](docs/lich-su-thay-doi.md) · [Nguồn đã biết](docs/nguon-da-biet.md)
 
-Chỉ các đơn vị theo địa chính mới và cơ quan công của chúng:
+> **Lưu ý:** đây là dự án cộng đồng, **không phải ấn phẩm chính thức** của cơ quan nhà nước.
+> Dữ liệu có thể chưa đầy đủ hoặc đã cũ. Trước khi đến làm thủ tục, hãy gọi điện hoặc kiểm tra
+> trên Cổng dịch vụ công quốc gia.
 
-| Cấp | Cơ quan (`office_type`) |
+## Mục lục
+
+- [Vì sao có dự án này](#vì-sao-có-dự-án-này)
+- [Hiện có gì](#hiện-có-gì)
+- [Cấu trúc thư mục](#cấu-trúc-thư-mục)
+- [Mô tả dữ liệu](#mô-tả-dữ-liệu)
+- [Cách dùng](#cách-dùng)
+- [Nguồn dữ liệu](#nguồn-dữ-liệu)
+- [Cập nhật khi địa giới thay đổi](#cập-nhật-khi-địa-giới-thay-đổi)
+- [Đóng góp](#đóng-góp)
+- [Giấy phép](#giấy-phép)
+
+## Vì sao có dự án này
+
+Từ 1/7/2025 Việt Nam bỏ cấp huyện, còn 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu.
+Địa chỉ, số điện thoại, giờ làm việc của UBND, trung tâm phục vụ hành chính công, công an,
+trạm y tế ở các đơn vị mới đang nằm rải rác trong thông báo, file PDF và ảnh chụp của từng
+tỉnh. Dự án gom về một chỗ, theo mã số nhà nước, để người dân và lập trình viên tra cứu, dùng lại.
+
+## Hiện có gì
+
+Cập nhật 23/12/2026.
+
+| Phần | Tình trạng |
 |---|---|
-| Tỉnh, thành phố | `ubnd` UBND · `hcc` Trung tâm phục vụ hành chính công · `diem_tiep_nhan` điểm tiếp nhận hồ sơ · `cong_an` Công an tỉnh/thành phố · `khac` cơ quan hành chính công khác |
-| Xã, phường, đặc khu | `ubnd` · `hcc` · `diem_tiep_nhan` (trụ sở cũ còn nhận hồ sơ) · `cong_an` · `tram_y_te` Trạm y tế · `khac` |
+| Tỉnh, thành phố: mã, tên, loại, tên tiếng Anh | ✅ 34/34 (26 tỉnh, 8 thành phố) |
+| Xã, phường, đặc khu: mã, tên, loại, tỉnh, tên tiếng Anh | ✅ 3.321/3.321 (2.599 xã, 709 phường, 13 đặc khu) |
+| Nhật ký thay đổi địa giới sau 1/7/2025 | 🟡 4 nghị quyết năm 2026 đã ghi; có thể còn thiếu |
+| Mã bưu chính | ⬜ Chưa có |
+| Ranh giới, diện tích, GeoJSON | ⬜ Chưa có |
+| Cơ quan nhà nước | 🟡 85 trụ sở UBND phường, xã ở Hà Nội; tỉnh khác chưa có |
 
-Địa chỉ ghi theo địa chính 2 cấp: `<số nhà, đường, thôn/tổ>, <xã/phường>, <tỉnh/thành phố>`.
-Công cụ kiểm tra từ chối địa chỉ còn "quận", "huyện", "thị xã", "thị trấn".
+Chi tiết theo tỉnh và loại cơ quan: [COVERAGE.md](COVERAGE.md).
+Ô trống nghĩa là **chưa có nguồn**, không phải "không có". Dự án không điền giá trị đoán.
 
-## Dữ liệu
+## Cấu trúc thư mục
 
-| File | Nội dung |
-|---|---|
-| `data/reference/provinces.csv` | 34 tỉnh, thành phố (6 thành phố, 28 tỉnh), mã theo Quyết định 19/2025/QĐ-TTg |
-| `data/reference/units.csv` | 3.321 xã, phường, đặc khu (2.621 xã, 687 phường, 13 đặc khu): mã, tên, loại, mã tỉnh; cột mã bưu chính chưa có dữ liệu |
-| `data/sources.csv` | Sổ nguồn: mỗi văn bản/trang một dòng, có số hiệu, ngày, đường dẫn |
-| `data/offices/<mã tỉnh>-<tên>.csv` | Cơ quan của từng tỉnh |
-| `data/raw/` | Bản chép nguyên văn văn bản nguồn |
-| `dist/offices.json`, `dist/offices.csv` | Toàn bộ cơ quan đã gộp, có `address_full` và nguồn từng cột |
-| `dist/directory.json` | Tỉnh → cơ quan cấp tỉnh, xã → cơ quan cấp xã |
-| `schema/office.schema.json` | JSON Schema của một bản ghi trong `dist/offices.json` |
-| `datapackage.json` | Mô tả theo chuẩn [Frictionless Data](https://specs.frictionlessdata.io/) |
+```
+data/
+├── sources.csv              Sổ nguồn: mỗi văn bản/trang một dòng
+├── units/
+│   ├── base/                Danh mục gốc ngày 1/7/2025
+│   ├── changes.csv          Nhật ký thay đổi sau 1/7/2025
+│   ├── provinces.csv        Danh mục tỉnh hiện hành      (sinh tự động)
+│   └── communes.csv         Danh mục xã hiện hành        (sinh tự động)
+├── offices/
+│   └── 01-ha-noi.csv        Cơ quan của từng tỉnh, mỗi tỉnh một file
+└── raw/                     Bản chép nguyên văn văn bản nguồn
+dist/                        Bản gộp để dùng               (sinh tự động)
+├── offices.json             Cơ quan, kèm nguồn từng cột
+├── offices.csv              Bản phẳng
+└── directory.json           Tỉnh → cơ quan tỉnh, xã → cơ quan xã
+schema/office.schema.json    JSON Schema cho dist/offices.json
+datapackage.json             Mô tả theo chuẩn Frictionless Data
+scripts/                     Công cụ, Python 3.9+, không cần thư viện ngoài
+tests/                       Kiểm thử bằng dữ liệu giả
+docs/                        Lịch sử thay đổi, nguồn đã biết
+```
 
-### Các cột của một cơ quan (`data/offices/*.csv`)
+## Mô tả dữ liệu
+
+### `data/units/provinces.csv`
+
+| Cột | Ví dụ | Ý nghĩa |
+|---|---|---|
+| `province_code` | `01` | Mã tỉnh, 2 chữ số (Quyết định 19/2025/QĐ-TTg) |
+| `province_name` | `Hà Nội` | Tên |
+| `province_full_name` | `Thành phố Hà Nội` | Tên đầy đủ |
+| `province_type` | `Thành phố` | `Tỉnh` hoặc `Thành phố` |
+| `name_en`, `full_name_en` | `Ha Noi`, `Ha Noi City` | Phiên âm bỏ dấu, không phải tên chính thức |
+| `source_id` | `qd-19-2025` | Nguồn của giá trị hiện hành |
+| `updated_by` | `2026-09-20-bac-ninh` | Thay đổi gần nhất trong `changes.csv` |
+
+### `data/units/communes.csv`
+
+| Cột | Ví dụ | Ý nghĩa |
+|---|---|---|
+| `unit_code` | `00004` | Mã xã, 5 chữ số (Cục Thống kê) |
+| `unit_name`, `unit_full_name` | `Ba Đình`, `Phường Ba Đình` | Tên, tên đầy đủ |
+| `unit_type` | `Phường` | `Xã`, `Phường` hoặc `Đặc khu` |
+| `province_code` | `01` | Tỉnh |
+| `name_en`, `full_name_en` | `Ba Dinh`, `Ba Dinh Ward` | Phiên âm bỏ dấu |
+| `postal_code`, `postal_source_id` | | Mã bưu chính (chưa có) |
+| `source_id`, `updated_by` | `nso-1027-2025` | Nguồn, thay đổi gần nhất |
+
+### `data/offices/<mã tỉnh>-<tên>.csv`
 
 | Cột | Ý nghĩa |
 |---|---|
 | `office_id` | `<mã xã hoặc mã tỉnh>-<loại>-<số>`, ví dụ `00004-ubnd-1`, `01-cong_an-1` |
-| `level` | `tinh` hoặc `xa` |
-| `province_code`, `unit_code`, `unit_name` | Mã tỉnh; mã và tên xã (để trống với cơ quan cấp tỉnh) |
-| `office_type` | Xem bảng phạm vi |
+| `level` | `tinh` (cấp tỉnh) hoặc `xa` (cấp xã) |
+| `province_code`, `unit_code`, `unit_name` | Mã tỉnh; mã, tên xã (để trống với cơ quan cấp tỉnh) |
+| `office_type` | `ubnd` UBND · `hcc` Trung tâm phục vụ hành chính công · `diem_tiep_nhan` điểm tiếp nhận hồ sơ · `cong_an` Công an · `tram_y_te` Trạm y tế (chỉ cấp xã) · `khac` cơ quan hành chính khác |
 | `name` | Tên cơ quan như nguồn ghi |
-| `address` | Địa chỉ như nguồn ghi |
-| `latitude`, `longitude` | Toạ độ WGS84, tối đa 6 chữ số thập phân |
+| `address` | Địa chỉ theo địa chính 2 cấp, không còn quận, huyện, thị xã, thị trấn |
+| `latitude`, `longitude` | Toạ độ WGS84 |
 | `phone`, `email` | Nhiều giá trị cách nhau bằng `;` |
-| `website`, `facebook`, `zalo` | Trang chính thức (https) |
-| `working_hours` | Giờ làm việc |
-| `reception_schedule` | Lịch tiếp công dân |
-| `source_id` | Khoá sang `data/sources.csv` |
-| `checked_date` | Ngày đối chiếu gần nhất |
-| `verification` | `transcribed` (mới chép), `checked` (đã đối chiếu), `stale_suspected` (nghi đã đổi) |
+| `website`, `facebook`, `zalo` | Trang chính thức, https |
+| `working_hours`, `reception_schedule` | Giờ làm việc, lịch tiếp công dân |
+| `source_id`, `checked_date`, `verification` | Nguồn, ngày đối chiếu, mức xác minh (`transcribed`, `checked`, `stale_suspected`) |
 | `notes` | Ghi chú |
 
-**Nguồn cho từng ô:** một cơ quan có thể có nhiều dòng cùng `office_id`, mỗi dòng từ một
-nguồn (ví dụ địa chỉ từ thông báo của tỉnh, số điện thoại từ trang của xã). `build.py` gộp
-lại và ghi nguồn, ngày đối chiếu của từng cột vào `provenance`. Hai nguồn mâu thuẫn là lỗi,
-trừ khi một dòng được đánh dấu `stale_suspected`.
+Một cơ quan có thể có nhiều dòng cùng `office_id`, mỗi dòng từ một nguồn. `scripts/build.py`
+gộp lại; mỗi cột giữ nguồn riêng trong `provenance`:
 
-Ô trống nghĩa là **chưa có nguồn**, không phải "không có". Dự án không điền giá trị đoán.
-
-## Dùng
-
-```bash
-python scripts/build.py                 # kiểm tra và tạo dist/
-python scripts/lookup.py "Ba Đình"      # tra cơ quan của một phường
-python scripts/lookup.py "Hà Nội" --tinh
+```json
+{
+  "office_id": "00004-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00004",
+  "unit_name": "Ba Đình",
+  "office_type": "ubnd",
+  "address": "Số 2, phố Trúc Bạch, phường Ba Đình",
+  "address_full": "Số 2, phố Trúc Bạch, phường Ba Đình, Thành phố Hà Nội",
+  "provenance": {
+    "address": {"source_id": "hn-729-2025", "checked_date": "2026-12-23", "verification": "transcribed"}
+  }
+}
 ```
 
-Thông tin hành chính thay đổi thường xuyên. Trước khi đến làm thủ tục, hãy gọi điện hoặc
-kiểm tra trên Cổng dịch vụ công quốc gia.
+## Cách dùng
+
+**Dòng lệnh**
+
+```bash
+python scripts/lookup.py "Ba Đình"           # cơ quan của một phường, xã
+python scripts/lookup.py "Hà Nội" --tinh     # cơ quan cấp tỉnh
+```
+
+**Python, đọc CSV**
+
+```python
+import csv
+with open("data/units/communes.csv", encoding="utf-8") as f:
+    communes = list(csv.DictReader(f))
+ha_noi = [c for c in communes if c["province_code"] == "01"]
+print(len(ha_noi))  # 126
+```
+
+**JavaScript, đọc JSON**
+
+```js
+const offices = await (await fetch(
+  "https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/dist/offices.json"
+)).json();
+const ubnd = offices.filter(o => o.office_type === "ubnd" && o.province_code === "01");
+```
+
+**pandas**
+
+```python
+import pandas as pd
+communes = pd.read_csv("data/units/communes.csv", dtype=str)
+communes.groupby(["province_code", "unit_type"]).size()
+```
+
+GeoJSON ranh giới chưa có (xem [Hiện có gì](#hiện-có-gì)). Toạ độ cơ quan, khi có, nằm ở
+`latitude`, `longitude` trong `dist/offices.json`.
+
+## Nguồn dữ liệu
+
+- Chỉ dùng văn bản và trang công khai của cơ quan nhà nước, trang mạng xã hội chính thức của
+  cơ quan, báo chí đăng lại có ghi số hiệu văn bản gốc, hoặc xác nhận trực tiếp của người đóng góp.
+  Không chép từ bộ dữ liệu, trang tổng hợp của bên thứ ba.
+- Mỗi nguồn khai báo một lần trong [`data/sources.csv`](data/sources.csv): loại nguồn, cơ quan
+  ban hành, số hiệu, ngày ban hành, tiêu đề, đường dẫn, ngày truy cập, cách đã đối chiếu.
+- Mỗi dòng dữ liệu trỏ tới nguồn bằng `source_id`.
+
+Nguồn chính hiện dùng:
+
+| Dữ liệu | Nguồn |
+|---|---|
+| Mã, tên 3.321 xã, phường, đặc khu | Phụ lục I kèm Công văn 1027/CTK-CSCL ngày 25/6/2025 của Cục Thống kê |
+| Mã 34 tỉnh, thành phố | Quyết định 19/2025/QĐ-TTg |
+| Thay đổi năm 2026 | Nghị quyết 237/NQ-UBTVQH16, 36/2026/QH16, 39/2026/QH16, 388/NQ-UBTVQH16 |
+| Trụ sở UBND Hà Nội | Thông báo 729/TB-UBND ngày 25/6/2025 của UBND TP Hà Nội |
+
+## Cập nhật khi địa giới thay đổi
+
+`data/units/base/` giữ nguyên danh mục ngày 1/7/2025. Mỗi nghị quyết điều chỉnh sau đó được
+ghi vào [`data/units/changes.csv`](data/units/changes.csv), mỗi cột thay đổi một dòng, có ngày
+hiệu lực và số hiệu nghị quyết. `scripts/apply_changes.py` áp các thay đổi đã đến ngày hiệu lực
+để sinh danh mục hiện hành và [lịch sử thay đổi](docs/lich-su-thay-doi.md). Chi tiết:
+[data/units/README.md](data/units/README.md).
 
 ## Đóng góp
 
-[Báo nguồn mới](../../issues/new?template=them-nguon.yml) ·
-[Báo thông tin sai](../../issues/new?template=bao-sai.yml) ·
-[Hướng dẫn nhập dữ liệu](CONTRIBUTING.md) · [Nguồn đã biết, chưa chép](docs/nguon-da-biet.md)
+- [Báo thông tin sai](../../issues/new?template=bao-sai.yml)
+- [Thêm cơ quan còn thiếu](../../issues/new?template=them-co-quan.yml)
+- [Báo nguồn mới](../../issues/new?template=them-nguon.yml)
+- Tự sửa và gửi pull request: xem [CONTRIBUTING.md](CONTRIBUTING.md)
 
-Chỉ cần Python 3.9+, không cài thêm thư viện.
+Mỗi pull request được kiểm tra tự động: đúng cấu trúc, mọi dòng có nguồn, địa chỉ theo địa
+chính 2 cấp, không mâu thuẫn giữa các nguồn.
+
+```bash
+python scripts/validate.py
+python -m unittest discover -s tests
+python scripts/build.py
+```
 
 ## Giấy phép
 
-- Mã nguồn: [MIT](LICENSE)
-- Dữ liệu: [CC BY 4.0](LICENSE-DATA.md)
+- Mã nguồn (`scripts/`, `tests/`): [MIT](LICENSE)
+- Dữ liệu (`data/`, `dist/`): [CC BY 4.0](LICENSE-DATA.md). Khi dùng lại, ghi:
+  *Dữ liệu: vietnam-administrative-database, CC BY 4.0*
 
 Nội dung gốc là văn bản hành chính của cơ quan nhà nước, không thuộc đối tượng bảo hộ quyền
-tác giả theo Điều 15 Luật Sở hữu trí tuệ. Dự án không liên kết với cơ quan nhà nước nào.
+tác giả theo Điều 15 Luật Sở hữu trí tuệ.
+
+## Miễn trừ trách nhiệm
+
+Dự án do cộng đồng duy trì, không liên kết và không đại diện cho cơ quan nhà nước nào. Dữ liệu
+được cung cấp "nguyên trạng", không bảo đảm đầy đủ hay chính xác. Văn bản gốc của cơ quan nhà
+nước luôn có giá trị cao hơn dữ liệu ở đây.

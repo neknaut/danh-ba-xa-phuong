@@ -49,11 +49,11 @@ class Pipeline(unittest.TestCase):
             "doc_number": "1/TB", "issued_date": "2025-06-25", "title": "Nguồn giả",
             "url": "https://example.gov.vn/a", "accessed_date": "2026-01-01", "notes": ""}],
             common.SOURCE_FIELDS)
-        write(self.tmp / "data/reference/provinces.csv", [
+        write(self.tmp / "data/units/base/provinces-2025-07-01.csv", [
             {"province_code": "99", "province_name": "Thử Nghiệm",
              "province_full_name": "Tỉnh Thử Nghiệm", "source_id": "fake-src"},
             {"province_code": "98", "province_name": "Thử Nghiệm Hai",
-             "province_full_name": "Thành phố Thử Nghiệm Hai", "source_id": "fake-src"}], common.PROVINCE_FIELDS)
+             "province_full_name": "Thành phố Thử Nghiệm Hai", "source_id": "fake-src"}], common.BASE_PROVINCE_FIELDS)
         (self.tmp / "data/offices").mkdir(parents=True)
 
     def tearDown(self):
@@ -72,15 +72,20 @@ class Pipeline(unittest.TestCase):
         row.update(kw)
         return row
 
-    def import_units(self):
+    def import_units(self, changes=None):
         txt = self.tmp / "fake.txt"
         txt.write_text(FAKE_PDF_TEXT, encoding="utf-8")
-        return self.run_script("import_units_pdf.py", str(txt))
+        r = self.run_script("import_units_pdf.py", str(txt))
+        if changes is not None:
+            write(self.tmp / "data/units/changes.csv", changes, self.c.CHANGE_FIELDS)
+        a = self.run_script("apply_changes.py")
+        self.assertEqual(a.returncode, 0, a.stdout + a.stderr)
+        return r
 
     def test_import_units_from_layout_text(self):
         r = self.import_units()
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-        with open(self.tmp / "data/reference/units.csv", encoding="utf-8") as f:
+        with open(self.tmp / "data/units/communes.csv", encoding="utf-8") as f:
             units = list(csv.DictReader(f))
         self.assertEqual([u["unit_code"] for u in units], ["99001", "99002", "99003", "99004", "99005"])
         self.assertEqual(units[4]["unit_name"], "Tỉnh Lộ")
@@ -90,6 +95,32 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(units[0]["province_code"], "99")
         self.assertEqual(units[3]["province_code"], "")  # tỉnh chưa có mã
         self.assertIn("Thành phố Kiểm Tra", r.stdout)
+
+    def test_changes_are_applied_with_english_names(self):
+        ch = lambda **k: {**{f: "" for f in self.c.CHANGE_FIELDS}, "change_id": "c1", "effective_date": "2026-01-01",
+                          "level": "xa", "code": "99002", "source_id": "fake-src", **k}
+        self.import_units([ch(field="unit_type", old_value="Xã", new_value="Phường"),
+                           ch(field="unit_full_name", old_value="Xã Mẫu Hai", new_value="Phường Mẫu Hai"),
+                           ch(change_id="c2", effective_date="2099-01-01", field="unit_name",
+                              old_value="Mẫu Hai", new_value="Tương Lai")])
+        with open(self.tmp / "data/units/communes.csv", encoding="utf-8") as f:
+            u = {r["unit_code"]: r for r in csv.DictReader(f)}
+        self.assertEqual(u["99002"]["unit_type"], "Phường")
+        self.assertEqual(u["99002"]["unit_name"], "Mẫu Hai")  # thay đổi tương lai chưa áp
+        self.assertEqual(u["99002"]["full_name_en"], "Mau Hai Ward")
+        self.assertEqual(u["99002"]["updated_by"], "c1")
+
+    def test_change_with_wrong_old_value_fails(self):
+        txt = self.tmp / "fake.txt"
+        txt.write_text(FAKE_PDF_TEXT, encoding="utf-8")
+        self.run_script("import_units_pdf.py", str(txt))
+        write(self.tmp / "data/units/changes.csv", [{**{f: "" for f in self.c.CHANGE_FIELDS},
+              "change_id": "c1", "effective_date": "2026-01-01", "level": "xa", "code": "99002",
+              "field": "unit_type", "old_value": "Phường", "new_value": "Xã", "source_id": "fake-src"}],
+              self.c.CHANGE_FIELDS)
+        r = self.run_script("apply_changes.py")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("giá trị cũ", r.stdout)
 
     def test_valid_data_builds(self):
         self.import_units()

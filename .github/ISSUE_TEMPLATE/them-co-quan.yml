@@ -1,0 +1,40 @@
+name: Thêm cơ quan còn thiếu
+description: Bổ sung UBND, trung tâm hành chính công, công an, trạm y tế... của một tỉnh hoặc xã
+labels: [thêm-dữ-liệu]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Tỉnh/thành phố và xã/phường (để trống xã nếu là cơ quan cấp tỉnh)
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Loại cơ quan
+      options:
+        - UBND (ubnd)
+        - Trung tâm phục vụ hành chính công (hcc)
+        - Điểm tiếp nhận hồ sơ (diem_tiep_nhan)
+        - Công an (cong_an)
+        - Trạm y tế xã (tram_y_te)
+        - Cơ quan hành chính khác (khac)
+    validations:
+      required: true
+  - type: textarea
+    id: info
+    attributes:
+      label: Thông tin (chỉ ghi những gì nguồn có)
+      placeholder: |
+        Tên:
+        Địa chỉ (theo địa chính 2 cấp):
+        Điện thoại / email / website / Facebook / Zalo:
+        Giờ làm việc / lịch tiếp công dân:
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Nguồn (số hiệu văn bản và đường dẫn, hoặc "tôi đã gọi điện ngày ...")
+    validations:
+      required: true

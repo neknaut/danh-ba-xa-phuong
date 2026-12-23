@@ -1,35 +1,69 @@
-# Vietnam public offices directory (two-tier administrative map)
+# vietnam-administrative-database
 
-[Tiếng Việt](README.md)
+**Vietnam administrative database** · *Cơ sở dữ liệu hành chính Việt Nam*
 
-Since 1 July 2025 Vietnam has **34 provinces/centrally-run cities** and about **3,321
-communes, wards and special zones**, with the district level abolished. Addresses, phone
-numbers and opening hours of each unit's People's Committee (UBND), public administrative
-service center, police and commune health station are scattered across provincial notices,
-PDFs and images. This project collects them, **from government documents and pages only**,
-into one open dataset keyed by official codes, with a source for every value.
+Administrative units and government offices under Vietnam's two-tier system (from 1 July 2025), with a cited source for every value.
 
-> **Status:** all 34 provinces/cities and 3,321 communes, wards and special zones with official
-> codes. Offices: 85 of 126 Hanoi ward/commune People's Committee addresses so far.
-> Coverage: [COVERAGE.md](COVERAGE.md).
+[![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
 
-Office types: `ubnd`, `hcc` (public administrative service center), `diem_tiep_nhan`
-(secondary intake point), `cong_an` (police), `tram_y_te` (commune health station, commune
-level only), `khac` (other public administrative body). Levels: `tinh` (province), `xa` (commune).
+[Tiếng Việt](README.md) · [Contributing](CONTRIBUTING.en.md) · [Coverage](COVERAGE.md) · [Change log](docs/lich-su-thay-doi.md)
 
-Addresses follow the two-tier format `<street>, <commune/ward>, <province>`; the validator
-rejects addresses that still name a district ("quận", "huyện", "thị xã", "thị trấn").
+> **Disclaimer:** community-maintained, **not an official government publication**. Data may be
+> incomplete or outdated; the original government documents always prevail.
 
-Several rows may share one `office_id`, each from a different source; `scripts/build.py`
-merges them and records source and check date per field in `provenance`. Conflicting
-sources are an error unless one row is marked `stale_suspected`. Empty means "no source
-yet", never "none". Nothing is guessed.
+Since 1 July 2025 Vietnam has no district level: 34 provinces/centrally-run cities and 3,321
+communes, wards and special zones. This project collects, **from government documents and
+pages only**, the units and their public offices (People's Committee, public administrative
+service center, police, commune health station), keyed by official codes, with a source for
+every value.
+
+| Part | Status |
+|---|---|
+| 34 provinces/cities: code, name, type, English name | Complete (26 provinces, 8 cities) |
+| 3,321 communes/wards/special zones | Complete (2,599 communes, 709 wards, 13 special zones) |
+| Change log after 1 July 2025 with resolution numbers | 4 resolutions from 2026 |
+| Postal codes | Not yet |
+| Boundaries, area, GeoJSON | Not yet |
+| Offices | 85 Hanoi ward/commune People's Committees so far |
+
+English names are generated ASCII transliterations plus unit type, not official names.
+An empty value means "no source yet", never "none". Nothing is guessed.
+
+Layout: `data/units/` (base list of 1 July 2025, `changes.csv`, generated current
+`provinces.csv` and `communes.csv`), `data/offices/<province>.csv` (one file per province),
+`data/sources.csv` (source registry), `dist/` (merged outputs with per-field provenance),
+`schema/`, `scripts/` (Python 3.9+, stdlib only), `tests/`.
+
+## Usage
+
+```python
+import csv, json
+communes = list(csv.DictReader(open("data/units/communes.csv", encoding="utf-8")))
+offices = json.load(open("dist/offices.json", encoding="utf-8"))
+```
 
 ```bash
-python scripts/build.py
 python scripts/lookup.py "Ba Đình"
-python -m unittest discover -s tests
 ```
+
+No GeoJSON boundaries yet; office coordinates, where known, are in `latitude`/`longitude`.
+
+## Sources and updates
+
+Every source is registered once in `data/sources.csv` (issuer, document number, date, URL,
+access date, cross-checks) and every row points to it via `source_id`. The base unit list is
+the National Statistics Office appendix to Official Letter 1027/CTK-CSCL (25 June 2025) and
+Decision 19/2025/QĐ-TTg; later boundary changes are recorded in `data/units/changes.csv` with
+their resolution numbers and applied by `scripts/apply_changes.py`.
+
+## Contributing
+
+Open an issue (wrong info, missing office, new source) or send a pull request; see
+[CONTRIBUTING.en.md](CONTRIBUTING.en.md). CI checks structure, sources and two-tier addresses.
+
+## License
 
 License: code [MIT](LICENSE), data [CC BY 4.0](LICENSE-DATA.md). Source content consists of
 government administrative documents, excluded from copyright under Article 15 of Vietnam's

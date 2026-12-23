@@ -2,7 +2,7 @@
 
 Bản chép nguyên văn: data/raw/01-ha-noi/729-TB-UBND-2025.csv (giữ nguyên chính tả văn bản).
 Chỉ lấy trụ sở UBND (dòng "ubnd", và dòng "chung" = trụ sở chung Đảng ủy - UBND).
-Cần data/reference/units.csv (xem data/reference/README.md) để gán mã xã.
+Cần data/units/communes.csv (xem data/units/README.md) để gán mã xã.
 
     python scripts/import_hanoi_729.py
 """
@@ -19,7 +19,7 @@ def main():
     _, units, _ = load_ref()
     by_name = {norm_name(u["unit_name"]): u for u in units.values() if u["province_code"] == "01"}
     if not by_name:
-        sys.exit("Chưa có danh mục xã của Hà Nội (mã 01) trong data/reference/units.csv.")
+        sys.exit("Chưa có danh mục xã của Hà Nội (mã 01) trong data/units/communes.csv.")
     out, missing = [], []
     for r in read_csv(SRC):
         if r["tru_so"] not in ("ubnd", "chung"):

@@ -75,11 +75,11 @@ def check_row(fname, line, r, prov, units, srcs, errors):
     if r["province_code"] != fprov:
         e(f"province_code '{r['province_code']}' khác mã tỉnh của tên file ({fprov})")
     if prov and r["province_code"] not in prov:
-        e(f"province_code '{r['province_code']}' không có trong data/reference/provinces.csv")
+        e(f"province_code '{r['province_code']}' không có trong data/units/provinces.csv")
     if r["level"] == "xa":
         u = units.get(r["unit_code"])
         if not units:
-            e("chưa có data/reference/units.csv; xem data/reference/README.md")
+            e("chưa có data/units/communes.csv; xem data/units/README.md")
         elif not u:
             e(f"unit_code '{r['unit_code']}' không có trong danh mục")
         else:

@@ -4,7 +4,7 @@
     python scripts/lookup.py 00004
     python scripts/lookup.py "Hà Nội" --tinh
 
-Đọc dist/offices.json và data/reference/. Chạy scripts/build.py trước.
+Đọc dist/offices.json và data/units/. Chạy scripts/build.py trước.
 """
 import json
 import sys

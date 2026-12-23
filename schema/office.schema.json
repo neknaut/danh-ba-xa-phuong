@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/neknaut/danh-ba-co-quan-cong-vn/schema/office.schema.json",
+  "$id": "https://github.com/neknaut/vietnam-administrative-database/schema/office.schema.json",
   "title": "Cơ quan công (một bản ghi trong dist/offices.json)",
   "type": "object",
   "required": [

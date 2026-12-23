@@ -8,7 +8,7 @@ Tóm tắt tiếng Việt: https://creativecommons.org/licenses/by/4.0/deed.vi
 
 Bạn được sao chép, phân phối, chỉnh sửa, dùng cho mục đích thương mại, miễn ghi nguồn, ví dụ:
 
-> Dữ liệu: Danh bạ cơ quan công Việt Nam (danh-ba-co-quan-cong-vn), CC BY 4.0
+> Dữ liệu: vietnam-administrative-database (Cơ sở dữ liệu hành chính Việt Nam), CC BY 4.0
 
 ## Nguồn gốc nội dung
 

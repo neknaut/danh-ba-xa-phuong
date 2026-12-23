@@ -20,7 +20,7 @@ def slug(s):
 def main(code, types):
     prov, units, _ = load_ref()
     if code not in prov:
-        sys.exit(f"Không có tỉnh mã {code} trong data/reference/provinces.csv")
+        sys.exit(f"Không có tỉnh mã {code} trong data/units/provinces.csv")
     blank = {f: "" for f in OFFICE_FIELDS}
     rows = []
     for t in types:

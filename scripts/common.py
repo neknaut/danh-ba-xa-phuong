@@ -5,16 +5,25 @@ from pathlib import Path
 
 ROOT = Path(os.environ.get("DBCQ_ROOT", Path(__file__).resolve().parent.parent))
 DATA = ROOT / "data"
-REF = DATA / "reference"
-PROVINCES_CSV = REF / "provinces.csv"
-UNITS_CSV = REF / "units.csv"
+UNITS_DIR = DATA / "units"
+BASE_DIR = UNITS_DIR / "base"
+BASE_PROVINCES_CSV = BASE_DIR / "provinces-2025-07-01.csv"
+BASE_UNITS_CSV = BASE_DIR / "communes-2025-07-01.csv"
+CHANGES_CSV = UNITS_DIR / "changes.csv"
+PROVINCES_CSV = UNITS_DIR / "provinces.csv"   # hiện hành = base + changes (sinh bởi apply_changes.py)
+UNITS_CSV = UNITS_DIR / "communes.csv"
 SOURCES_CSV = DATA / "sources.csv"
 OFFICES_DIR = DATA / "offices"
 DIST = ROOT / "dist"
 
-PROVINCE_FIELDS = ["province_code", "province_name", "province_full_name", "source_id"]
+BASE_PROVINCE_FIELDS = ["province_code", "province_name", "province_full_name", "source_id"]
+BASE_UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "province_code", "source_id"]
+PROVINCE_FIELDS = ["province_code", "province_name", "province_full_name", "province_type",
+                   "name_en", "full_name_en", "source_id", "updated_by"]
 UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "province_code",
-               "postal_code", "postal_source_id", "source_id"]
+               "name_en", "full_name_en", "postal_code", "postal_source_id", "source_id", "updated_by"]
+CHANGE_FIELDS = ["change_id", "effective_date", "level", "code", "field", "old_value", "new_value",
+                 "source_id", "notes"]
 SOURCE_FIELDS = ["source_id", "kind", "issuer", "doc_number", "issued_date", "title", "url",
                  "accessed_date", "notes"]
 

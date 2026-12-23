@@ -1,0 +1,47 @@
+change_id,effective_date,level,code,field,old_value,new_value,source_id,notes
+2026-04-30-dong-nai,2026-04-30,xa,26248,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,26248,unit_full_name,Xã Trảng Bom,Phường Trảng Bom,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,26368,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,26368,unit_full_name,Xã Long Thành,Phường Long Thành,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,26170,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,26170,unit_full_name,Xã Trị An,Phường Trị An,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,26485,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,26485,unit_full_name,Xã Nhơn Trạch,Phường Nhơn Trạch,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,25357,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,25357,unit_full_name,Xã Tân Khai,Phường Tân Khai,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,26425,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,26425,unit_full_name,Xã Xuân Lộc,Phường Xuân Lộc,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,26116,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,26116,unit_full_name,Xã Tân Phú,Phường Tân Phú,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,25270,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,25270,unit_full_name,Xã Lộc Ninh,Phường Lộc Ninh,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,26326,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,26326,unit_full_name,Xã Dầu Giây,Phường Dầu Giây,nq-237-2026,
+2026-04-30-dong-nai,2026-04-30,xa,25363,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-04-30-dong-nai,2026-04-30,xa,25363,unit_full_name,Xã Đồng Phú,Phường Đồng Phú,nq-237-2026,
+2026-09-01-quang-ninh,2026-09-01,tinh,22,province_full_name,Tỉnh Quảng Ninh,Thành phố Quảng Ninh,nq-36-2026-qh16,"Thành lập thành phố trực thuộc trung ương trên cơ sở toàn bộ diện tích, dân số tỉnh Quảng Ninh"
+2026-09-20-bac-ninh,2026-09-20,tinh,24,province_full_name,Tỉnh Bắc Ninh,Thành phố Bắc Ninh,nq-39-2026-qh16,"Thành lập thành phố trực thuộc trung ương trên cơ sở toàn bộ diện tích, dân số tỉnh Bắc Ninh"
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09193,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09193,unit_full_name,Xã Yên Phong,Phường Yên Phong,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09319,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09319,unit_full_name,Xã Tiên Du,Phường Tiên Du,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09313,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09313,unit_full_name,Xã Chi Lăng,Phường Chi Lăng,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09292,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09292,unit_full_name,Xã Phù Lãng,Phường Phù Lãng,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09496,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09496,unit_full_name,Xã Lương Tài,Phường Lương Tài,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09454,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09454,unit_full_name,Xã Gia Bình,Phường Gia Bình,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09475,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,09475,unit_full_name,Xã Nhân Thắng,Phường Nhân Thắng,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07840,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07840,unit_full_name,Xã Hiệp Hòa,Phường Hiệp Hòa,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07294,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07294,unit_full_name,Xã Bố Hạ,Phường Bố Hạ,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07375,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07375,unit_full_name,Xã Lạng Giang,Phường Lạng Giang,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07399,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07399,unit_full_name,Xã Kép,Phường Kép,nq-388-2026,
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07444,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã
+2026-09-20-bac-ninh-phuong,2026-09-20,xa,07444,unit_full_name,Xã Lục Nam,Phường Lục Nam,nq-388-2026,
