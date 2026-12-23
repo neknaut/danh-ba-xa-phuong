@@ -46,6 +46,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 21250-hcc-1,xa,51,21250,Nghĩa Giang,hcc,,"Thôn An Bình, xã Nghĩa Giang",,,0255 3919455,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21250-ubnd-1,xa,51,21250,Nghĩa Giang,ubnd,,Xã Nghĩa Giang,,,,,https://nghiagiang.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 21289-hcc-1,xa,51,21289,Sơn Hà,hcc,,"Số 08 đường Tương Dương, xã Sơn Hà",,,0983 595468,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
+21289-ubnd-1,xa,51,21289,Sơn Hà,ubnd,,"Số 536 đường 17 tháng 3, xã Sơn Hà",,,,,https://sonha.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,
 21292-hcc-1,xa,51,21292,Sơn Hạ,hcc,,"Thôn Trường Khay, xã Sơn Hạ",,,0946 228521,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21307-hcc-1,xa,51,21307,Sơn Linh,hcc,,"Thôn Gò Đồn, xã Sơn Linh",,,0918 263923,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21307-ubnd-1,xa,51,21307,Sơn Linh,ubnd,,Xã Sơn Linh,,,,,https://sonlinh.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
@@ -87,6 +88,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 21478-hcc-1,xa,51,21478,Sa Huỳnh,hcc,,"Tổ dân phố Tân Diêm, phường Sa Huỳnh",,,0917 843879,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21478-ubnd-1,xa,51,21478,Sa Huỳnh,ubnd,,Phường Sa Huỳnh,,,,,https://sahuynh.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 21484-hcc-1,xa,51,21484,Ba Tơ,hcc,,"Đường 32 tháng 2, xã Ba Tơ",,,0255 3863257,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
+21484-ubnd-1,xa,51,21484,Ba Tơ,ubnd,,Xã Ba Tơ,,,02553856504,bato@quangngai.gov.vn,https://bato.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 21490-hcc-1,xa,51,21490,Ba Vinh,hcc,,"Thôn Nước Y, xã Ba Vinh",,,0255 3863959,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21490-ubnd-1,xa,51,21490,Ba Vinh,ubnd,,Xã Ba Vinh,,,02553863423,bavinh@quangngai.gov.vn,https://bavinh.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 21496-hcc-1,xa,51,21496,Ba Động,hcc,,"Thôn Trường An 1, xã Ba Động",,,0977 611826,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,

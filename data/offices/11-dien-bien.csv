@@ -1,6 +1,21 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+03158-ubnd-1,xa,11,03158,Sín Thầu,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Sín Thầu,,,,,https://sinthau.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03164-ubnd-1,xa,11,03164,Quảng Lâm,ubnd,,Xã Quảng Lâm,,,,,https://quanglam.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+03166-ubnd-1,xa,11,03166,Mường Chà,ubnd,,"Bản Mới 2, xã Mường Chà",,,,banbientap.xmc@dienbien.gov.vn,https://muongcha.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03169-ubnd-1,xa,11,03169,Nà Hỳ,ubnd,,xã Nà Hỳ,,,,,https://nahy.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+03181-ubnd-1,xa,11,03181,Mường Tùng,ubnd,,xã Mường Tùng,,,,,https://muongtung.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+03193-ubnd-1,xa,11,03193,Pa Ham,ubnd,,xã Pa Ham,,,,,https://paham.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+03199-ubnd-1,xa,11,03199,Si Pa Phìn,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Si Pa Phìn,,,,,https://sipaphin.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03202-ubnd-1,xa,11,03202,Mường Pồn,ubnd,,"Bản Huổi Vang, xã Mường Pồn",,,,,https://muongpon.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03203-ubnd-1,xa,11,03203,Na Son,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Na Son,,,,,https://nason.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03208-ubnd-1,xa,11,03208,Xa Dung,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Xa Dung - Bản Phì Nhừ B xã Xa Dung,,,,,https://xadung.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03241-ubnd-1,xa,11,03241,Sính Phình,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Sính Phình,,,,,https://sinhphinh.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03253-ubnd-1,xa,11,03253,Tuần Giáo,ubnd,,"Khối Tân Giang, Xã Tuần Giáo",,,,ubndtuangiao@dienbien.gov.vn,https://tuangiao.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03260-ubnd-1,xa,11,03260,Pú Nhung,ubnd,,Trụ sở Đảng ủy - HĐND & UBND xã Pú Nhung,,,,ubndxapunhung@dienbien.gov.vn,https://punhung.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03283-ubnd-1,xa,11,03283,Chiềng Sinh,ubnd,,UBND xã Chiềng Sinh - Bản Nà Sáy 1 xã Chiềng Sinh tỉnh Điện Biên,,,,,https://chiengsinh.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03295-ubnd-1,xa,11,03295,Quài Tở,ubnd,,"Bản Lé Xôm, xã Quài Tở",,,0215. 386.8123,ubndquaito@dienbien.gov.vn,https://quaito.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03325-ubnd-1,xa,11,03325,Mường Phăng,ubnd,,"Bản Bản bua, xã Mường Phăng",,,,,https://muongphang.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03352-ubnd-1,xa,11,03352,Thanh An,ubnd,,"Thôn Hoàng Công Chất, xã Thanh An",,,0215.3.726.666,,https://thanhan.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03358-ubnd-1,xa,11,03358,Núa Ngam,ubnd,,Xã Núa Ngam,,,0215 3900 696,,https://nuangam.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 03368-ubnd-1,xa,11,03368,Mường Nhà,ubnd,,"Bản Xẻ, xã Mường Nhà",,,,,https://muongnha.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03370-ubnd-1,xa,11,03370,Pu Nhi,ubnd,,Trụ sở Đảng ủy - HĐND & UBND xã Pu Nhi,,,,,https://punhi.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,

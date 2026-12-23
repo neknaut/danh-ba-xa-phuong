@@ -1,12 +1,47 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 01273-ubnd-1,xa,04,01273,Thục Phán,ubnd,,"Số 032 Đàm Quang Trung, phường Thục Phán",,,0206.3852293,ubndthucphan@caobang.gov.vn,https://thucphan.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01279-ubnd-1,xa,04,01279,Nùng Trí Cao,ubnd,,"Tổ dân phố Gia Binh, phường Nùng Trí Cao",,,,ubndnungtricao@caobang.gov.vn,https://nungtricao.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01288-ubnd-1,xa,04,01288,Tân Giang,ubnd,,"Tổ Tân Bình 2, phường Tân Giang",,,,,https://tangiang.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
 01290-ubnd-1,xa,04,01290,Bảo Lâm,ubnd,,Xã Bảo Lâm,,,0206.3885.019,ubndbaolam@caobang.gov.vn,https://baolam.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01294-ubnd-1,xa,04,01294,Lý Bôn,ubnd,,"Xóm Nà Pồng, Xã Lý Bôn",,,,,https://lybon.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01304-ubnd-1,xa,04,01304,Quảng Lâm,ubnd,,"Xóm Tổng Dùn, Xã Quảng Lâm",,,,,https://quanglam.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01318-ubnd-1,xa,04,01318,Yên Thổ,ubnd,,"Xóm Bản Chang, Xã Yên Thổ",,,,,https://yentho.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
 01321-ubnd-1,xa,04,01321,Bảo Lạc,ubnd,,xã Bảo Lạc,,,0206.3870.212,ubndbaolac@caobang.gov.vn,https://baolac.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01324-ubnd-1,xa,04,01324,Cốc Pàng,ubnd,,"xóm Cốc Pàng, xã Cốc Pàng",,,,xacocpang@caobang.gov.vn,https://cocpang.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01327-ubnd-1,xa,04,01327,Cô Ba,ubnd,,"Xóm Phiêng Sáng, Xã Cô Ba",,,,,https://coba.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01354-ubnd-1,xa,04,01354,Huy Giáp,ubnd,,Xã Huy Giáp,,,,,https://huygiap.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01360-ubnd-1,xa,04,01360,Sơn Lộ,ubnd,,"Xóm Pù Mô, xã Sơn Lộ",,,,,https://sonlo.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01363-ubnd-1,xa,04,01363,Thông Nông,ubnd,,"Tổ dân phố 2, xã Thông Nông",,,02063.875.298,ubndthongnong@caobang.gov.vn,https://thongnong.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01392-ubnd-1,xa,04,01392,Trường Hà,ubnd,,Xã Trường Hà,,,0206.3862301,ubndhaquang@caobang.gov.vn,https://truongha.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01414-ubnd-1,xa,04,01414,Tổng Cọt,ubnd,,"xóm Cọt Nưa, xã Tổng Cọt",,,,,https://tongcot.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01447-ubnd-1,xa,04,01447,Trà Lĩnh,ubnd,,Xã Trà Lĩnh,,,02063880649,,https://tralinh.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01456-ubnd-1,xa,04,01456,Quang Hán,ubnd,,"Xóm Vững Bền, xã Quang Hán",,,0206 3880 150,UBNDxaquanghan@caobang.gov.vn,https://quanghan.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01465-ubnd-1,xa,04,01465,Quang Trung,ubnd,,Xã Quang Trung,,,02063.880.826,,https://quangtrung.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 01477-ubnd-1,xa,04,01477,Trùng Khánh,ubnd,,"Xóm Co Sầu 3, Xã Trùng Khánh",,,02063.826.202,ubndtrungkhanh@caobang.gov.vn,https://trungkhanh.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01489-ubnd-1,xa,04,01489,Đình Phong,ubnd,,"Xóm Hoàng Lục, xã Đình Phong",,,,,https://dinhphong.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01501-ubnd-1,xa,04,01501,Đàm Thủy,ubnd,,"Xóm Đồng Tâm - Bản Rạ, xã Đàm Thủy",,,,ubnddamthuy@caobang.gov.vn,https://damthuy.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01525-ubnd-1,xa,04,01525,Đoài Dương,ubnd,,"xóm phố Thông Huề, xã Đoài Dương",,,,,https://doaiduong.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01537-ubnd-1,xa,04,01537,Lý Quốc,ubnd,,"Xóm Bằng Ca, xã Lý Quốc",,,02063600355,ubndxalyquoc.hl@caobang.gov.vn,https://lyquoc.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
 01558-ubnd-1,xa,04,01558,Hạ Lang,ubnd,,"xóm Thanh Nhật, xã Hạ Lang",,,,ubndhalang@caobang.gov.vn,https://halang.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01561-ubnd-1,xa,04,01561,Vinh Quý,ubnd,,"Xóm Nhương Hoan, xã Vinh Quý tỉnh Cao Bằng",,,,ubndxavinhquy@caobang.gov.vn,https://vinhquy.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
 01576-ubnd-1,xa,04,01576,Quảng Uyên,ubnd,,"Xóm Hồng Thái Mới, xã Quảng Uyên",,,0206.3820.168,,https://quanguyen.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01618-ubnd-1,xa,04,01618,Hạnh Phúc,ubnd,,"Xóm Hoàng Hải, xã Hạnh Phúc",,,02063820288,,https://hanhphuc.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01636-ubnd-1,xa,04,01636,Bế Văn Đàn,ubnd,,"Phố Cách Linh, xã Bế Văn Đàn",,,02063 848 509,,https://bevandan.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01648-ubnd-1,xa,04,01648,Phục Hòa,ubnd,,Xã Phục Hòa,,,0206 3 506 366,ubndphuchoa@caobang.gov.vn,https://phuchoa.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 01654-ubnd-1,xa,04,01654,Hòa An,ubnd,,Xã Hòa An,,,0206. 3860146,ubndhoaan@caobang.gov.vn,https://hoaan.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01660-ubnd-1,xa,04,01660,Nam Tuấn,ubnd,,"Xóm Gia Tự 1 , Xã Nam Tuấn",,,,ubndnamtuan@caobang.gov.vn,https://namtuan.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01699-ubnd-1,xa,04,01699,Nguyễn Huệ,ubnd,,Xã Nguyễn Huệ,,,,khanhhv.bdt@caobang.gov.vn,https://nguyenhue.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01708-ubnd-1,xa,04,01708,Bạch Đằng,ubnd,,Xã Bạch Đằng,,,,,https://bachdang.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 01726-ubnd-1,xa,04,01726,Nguyên Bình,ubnd,,"Xóm Tân Bình , Xã Nguyên Bình",,,0206.3 872 104,ubndnguyenbinh@caobang.gov.vn,https://nguyenbinh.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01729-ubnd-1,xa,04,01729,Tĩnh Túc,ubnd,,Xã Tĩnh Túc,,,,,https://tinhtuc.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01738-ubnd-1,xa,04,01738,Ca Thành,ubnd,,"Xóm Khuổi Mỵ, Xã Ca Thành",,,,,https://cathanh.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01747-ubnd-1,xa,04,01747,Minh Tâm,ubnd,,"xóm Gia Bằng, xã Minh Tâm",,,,,https://minhtam.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01774-ubnd-1,xa,04,01774,Tam Kim,ubnd,,"xóm Phai Khắt, xã Tam Kim",,,,,https://tamkim.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01786-ubnd-1,xa,04,01786,Đông Khê,ubnd,,Xã Đông Khê,,,0206.3840.081,tuyennt.tan@caobang.gov.vn,https://dongkhe.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01789-ubnd-1,xa,04,01789,Canh Tân,ubnd,,Xã Canh Tân,,,,,https://canhtan.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01792-ubnd-1,xa,04,01792,Kim Đồng,ubnd,,"Xóm Nà Vai, xã Kim Đồng",,,,,https://kimdong.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,
+01795-ubnd-1,xa,04,01795,Minh Khai,ubnd,,Xã Minh Khai,,,,,https://minhkhai.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+01822-ubnd-1,xa,04,01822,Đức Long,ubnd,,Xã Đức Long,,,,,https://duclong.caobang.gov.vn,,,,,trang-xa-04-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 04-cong_an-1,tinh,04,,,cong_an,Công an tỉnh Cao Bằng,"Đường Tân An, Phường Tân Giang",,,069.2406.112,congan@caobang.gov.vn,https://congan.caobang.gov.vn,,,,,congan-caobang-2026,2026-12-23,transcribed,
 04-thue-1,tinh,04,,,thue,Thuế tỉnh Cao Bằng,"Km5, Phường Thục Phán",,,,,https://caobang.gdt.gov.vn,,,,,gdt-dc-caobang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 04-thue-101,tinh,04,,,thue,Thuế cơ sở 1 tỉnh Cao Bằng,"Số nhà 106, đường Hoàng Văn Thụ, Phường Thục Phán",,,,,https://caobang.gdt.gov.vn,,,,,gdt-dc-caobang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

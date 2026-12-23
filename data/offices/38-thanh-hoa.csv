@@ -185,6 +185,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 15715-cong_an-1,xa,38,15715,Tân Ninh,cong_an,,"Đường Bà Triệu, xã Tân Ninh",,,02373.890.009,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 15715-ubnd-1,xa,38,15715,Tân Ninh,ubnd,,"UBND Xã Tân Ninh (Thôn Hòa Yên, Xã Tân Ninh, Tỉnh Thanh Hóa)",,,,hald.tanninh@thanhhoa.gov.vn,https://tanninh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15724-cong_an-1,xa,38,15724,Đồng Tiến,cong_an,,"Thôn Long Vân, xã Đồng Tiến",,,02373.890.189,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15724-ubnd-1,xa,38,15724,Đồng Tiến,ubnd,,UBND Xã Đồng Tiến,,,,,https://xadongtien.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15754-cong_an-1,xa,38,15754,Thọ Ngọc,cong_an,,"Thôn 2 (xã Xuân Thọ cũ), xã Thọ Ngọc",,,02373.890.569,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 15754-ubnd-1,xa,38,15754,Thọ Ngọc,ubnd,,UBND Xã Thọ Ngọc,,,,hunglh.thongoc@thanhhoa.gov.vn,https://thongoc.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15763-cong_an-1,xa,38,15763,Thọ Phú,cong_an,,"Thôn Hà Lũng Hạ, xã Thọ Phú",,,02373.680.680,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
@@ -201,6 +202,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 15835-cong_an-1,xa,38,15835,Thiệu Trung,cong_an,,"Thôn 4, xã Thiệu Trung",,,02373.880.827,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 15835-ubnd-1,xa,38,15835,Thiệu Trung,ubnd,,UBND Xã Thiệu Trung,,,,thieutrung@thanhhoa.gov.vn,https://thieutrung.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15853-cong_an-1,xa,38,15853,Đông Tiến,cong_an,,"Phố Dinh Xá, phường Đông Tiến",,,02373.680.007,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15853-ubnd-1,xa,38,15853,Đông Tiến,ubnd,,"Phố Liên Minh, phường Đông Tiến",,,,vanthu.dongtien@thanhhoa.gov.vn,https://dongtien.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15865-cong_an-1,xa,38,15865,Hoằng Hóa,cong_an,,"Số 26 Phúc Sơn, xã Hoằng Hóa",,,02373.690.279,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 15865-ubnd-1,xa,38,15865,Hoằng Hóa,ubnd,,Đạo Sơn Xã Hoằng Hóa,,,,hoanghoa@thanhhoa.gov.vn,https://hoanghoa.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15880-cong_an-1,xa,38,15880,Hoằng Giang,cong_an,,"Thôn Trinh Phúc, xã Hoằng Giang",,,02373.890.989,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
@@ -320,6 +322,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 16645-cong_an-1,xa,38,16645,Hải Bình,cong_an,,"Tổ dân phố Thắng Hải, phường Hải Bình",,,02373.880.187,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 16645-ubnd-1,xa,38,16645,Hải Bình,ubnd,,UBND PHƯỜNG HẢI BÌNH,,,,,https://haibinh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16654-cong_an-1,xa,38,16654,Nghi Sơn,cong_an,,"Phố Hà Tây, phường Nghi Sơn",,,02373.881.118,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16654-ubnd-1,xa,38,16654,Nghi Sơn,ubnd,,UBND PHƯỜNG NGHI SƠN,,,,,https://phuongnghison.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 38-cong_an-1,tinh,38,,,cong_an,Công an tỉnh Thanh Hóa,"15A Hạc Thành, phường Hạc Thành",,,02373 852697,,,,,,,th-ca-tru-so-2025,2026-12-23,transcribed,
 38-thue-1,tinh,38,,,thue,Thuế tỉnh Thanh Hóa,"Số 02A14, Đại lộ Lê Lợi, Phường Hạc Thành",,,0237.666.1037,,https://thanhhoa.gdt.gov.vn,,,,,gdt-thanhhoa-2026,2026-12-23,transcribed,Số điện thoại của Bộ phận một cửa và Văn phòng; trang ghi thêm số của Phòng Kiểm tra
 38-thue-1001,tinh,38,,,thue,Thuế cơ sở 10 tỉnh Thanh Hóa,"Số 705, phố Lê Lai, xã Ngọc Lặc",,,,,https://thanhhoa.gdt.gov.vn,,,,,gdt-dc-thanhhoa-2026,2026-12-23,transcribed,

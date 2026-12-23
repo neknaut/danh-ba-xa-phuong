@@ -1,5 +1,6 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 28249-ubnd-1,xa,82,28249,Đạo Thạnh,ubnd,,"555A đường Lý Thường Kiệt, phường Đạo Thạnh",,,02733.872791,phuongdaothanh@dongthap.gov.vn,https://daothanh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
+28261-ubnd-1,xa,82,28261,Mỹ Tho,ubnd,,"Số 36, Đường Hùng Vương, Phường Mỹ Tho",,,02733.872.197,phuongmytho@dongthap.gov.vn,https://mytho.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28270-ubnd-1,xa,82,28270,Thới Sơn,ubnd,,Phường Thới Sơn,,,,phuongthoison@dongthap.gov.vn,https://thoison.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 28273-ubnd-1,xa,82,28273,Mỹ Phong,ubnd,,"số 12, Âu Dương Lân, phường Mỹ Phong tỉnh Đồng Tháp",,,0273 3950047,phuongmyphong@dongthap.gov.vn,https://myphong.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28285-ubnd-1,xa,82,28285,Trung An,ubnd,,"196 đường Phạm Hùng, Phường Trung An",,,02733.869420,phuongtrungan@dongthap.gov.vn,https://trungan.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
@@ -10,6 +11,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 28327-ubnd-1,xa,82,28327,Tân Phước 2,ubnd,,xã Tân Phước 2,,,,portal@dongthap.gov.vn,https://tanphuoc2.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 28336-ubnd-1,xa,82,28336,Hưng Thạnh,ubnd,,xã Hưng Thạnh,,,,portal@dongthap.gov.vn,https://hungthanh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 28345-ubnd-1,xa,82,28345,Tân Phước 3,ubnd,,"Ấp Tân Lập, xã Tân Phước 3",,,,xatanphuoc3@dongthap.gov.vn,https://tanphuoc3.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
+28360-ubnd-1,xa,82,28360,Cái Bè,ubnd,,xã Cái Bè,,,,xacaibe@dongthap.gov.vn,https://caibe.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 28366-ubnd-1,xa,82,28366,Hậu Mỹ,ubnd,,"ấp Hậu Phú 1, xã Hậu Mỹ",,,,xahaumy@dongthap.gov.vn,https://haumy.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28378-ubnd-1,xa,82,28378,Mỹ Thiện,ubnd,,xã Mỹ Thiện,,,,portal@dongthap.gov.vn,https://mythien.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 28393-ubnd-1,xa,82,28393,Hội Cư,ubnd,,"Đội 7, ấp Hậu Hoa, xã Hội Cư",,,,hoicu.bbt@dongthap.gov.vn,https://hoicu.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
@@ -27,11 +29,13 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 28501-ubnd-1,xa,82,28501,Hiệp Đức,ubnd,,"Ấp Hiệp Nhơn, xã Hiệp Đức",,,,hiepduc.bbt@dongthap.gov.vn,https://hiepduc.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28504-ubnd-1,xa,82,28504,Long Tiên,ubnd,,"Ấp 1, xã Long Tiên",,,,xalongtien@dongthap.gov.vn,https://longtien.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28516-ubnd-1,xa,82,28516,Ngũ Hiệp,ubnd,,xã Ngũ Hiệp,,,,xanguhiep@dongthap.gov.vn,https://nguhiep.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+28519-ubnd-1,xa,82,28519,Châu Thành,ubnd,,"ấp Cá, xã Châu Thành",,,02733 831 225,xachauthanh@dongthap.gov.vn,https://chauthanh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28525-ubnd-1,xa,82,28525,Tân Hương,ubnd,,xã Tân Hương,,,,portal@dongthap.gov.vn,https://tanhuong.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 28537-ubnd-1,xa,82,28537,Long Hưng,ubnd,,"Ấp Tam Hiệp, xã Long Hưng",,,,Xalonghung@dongthap.gov.vn,https://longhung.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28543-ubnd-1,xa,82,28543,Long Định,ubnd,,"Ấp Trung A, xã Long Định",,,,xalongdinh@dongthap.gov.vn,https://longdinh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28564-ubnd-1,xa,82,28564,Bình Trưng,ubnd,,"ấp Bình Trung, xã Bình Trưng",,,,Xabinhtrung@dongthap.gov.vn,https://binhtrung.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28582-ubnd-1,xa,82,28582,Kim Sơn,ubnd,,"TL.864, Ấp Tây Hòa, xã Kim Sơn",,,,xakimson@dongthap.gov.vn,https://kimson.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
+28594-ubnd-1,xa,82,28594,Chợ Gạo,ubnd,,"Đường 3/2, Ấp Tân Long, xã Chợ Gạo",,,,xachogao@dongthap.gov.vn,https://chogao.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28603-ubnd-1,xa,82,28603,Mỹ Tịnh An,ubnd,,"ấp An Thị, xã Mỹ Tịnh An",,,,xamytinhan@dongthap.gov.vn,https://mytinhan.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28615-ubnd-1,xa,82,28615,Lương Hòa Lạc,ubnd,,"ấp Đăng Phong, xã Lương Hòa Lạc",,,,xaluonghoalac@dongthap.gov.vn,https://luonghoalac.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 28627-ubnd-1,xa,82,28627,Tân Thuận Bình,ubnd,,"Ấp Tân Phú, xã Tân Thuận Bình",,,02733.835.436,xatanthuanbinh@dongthap.gov.vn,https://tanthuanbinh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
@@ -55,6 +59,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 29905-ubnd-1,xa,82,29905,Sa Đéc,ubnd,,"Số 530A, đường Nguyễn Sinh Sắc, phường Sa Đéc",,,02773.863249,phuongsadec@dongthap.gov.vn,https://sadec.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 29926-ubnd-1,xa,82,29926,Tân Hồng,ubnd,,xã Tân Hồng,,,,tanhong@dongthap.gov.vn,https://tanhong.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 29929-ubnd-1,xa,82,29929,Tân Hộ Cơ,ubnd,,xã Tân Hộ Cơ,,,,tanhoco.hth@dongthap.gov.vn,https://tanhoco.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+29938-ubnd-1,xa,82,29938,Tân Thành,ubnd,,xã Tân Thành,,,,xatanthanh@dongthap.gov.vn,https://tanthanh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 29954-ubnd-1,xa,82,29954,An Bình,ubnd,,"Khóm An Thạnh A, phường An Bình",,,,,https://anbinh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 29955-ubnd-1,xa,82,29955,Hồng Ngự,ubnd,,"Số 100, đường Trương Định, khu phố 1, phường Hồng Ngự",,,02773.666.786,phuonghongngu@dongthap.gov.vn,https://hongngu.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 29971-ubnd-1,xa,82,29971,Thường Phước,ubnd,,xã Thường Phước,,,,,https://thuongphuoc.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
@@ -62,6 +67,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 29983-ubnd-1,xa,82,29983,Long Khánh,ubnd,,xã Long Khánh,,,,portal@dongthap.gov.vn,https://longkhanh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 29992-ubnd-1,xa,82,29992,Long Phú Thuận,ubnd,,"ấp Long Hòa, xã Long Phú Thuận",,,,xalongphuthuan@dongthap.gov.vn,https://longphuthuan.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 30010-ubnd-1,xa,82,30010,Tam Nông,ubnd,,xã Tam Nông,,,,tamnong@dongthap.gov.vn,https://tamnong.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+30019-ubnd-1,xa,82,30019,An Hòa,ubnd,,"QL30, ấp 2, xã An Hòa",,,,xaanhoa@dongthap.gov.vn,https://anhoa.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 30025-ubnd-1,xa,82,30025,Phú Cường,ubnd,,xã Phú Cường,,,,xaphucuong@dongthap.gov.vn,https://phucuong.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 30028-ubnd-1,xa,82,30028,An Long,ubnd,,"Quốc lộ 30, ấp 2, xã An Long",,,,xaanlong@dongthap.gov.vn,https://anlong.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 30034-ubnd-1,xa,82,30034,Phú Thọ,ubnd,,xã Phú Thọ,,,02773.979.239,xpt.htn@dongthap.gov.vn,https://phutho.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
@@ -69,6 +75,9 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 30043-ubnd-1,xa,82,30043,Phương Thịnh,ubnd,,"Ấp 3, xã Phương Thịnh",,,,xaphuongthinh@dongthap.gov.vn,https://phuongthinh.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 30046-ubnd-1,xa,82,30046,Trường Xuân,ubnd,,"Ấp 6B, xã Trường Xuân",,,,,https://truongxuan.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 30055-ubnd-1,xa,82,30055,Mỹ Quí,ubnd,,xã Mỹ Quí,,,,myqui.htm@dongthap.gov.vn,https://myqui.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+30061-ubnd-1,xa,82,30061,Đốc Binh Kiều,ubnd,,xã Đốc Binh Kiều,,,,ubndxadocbinhkieu.htm@dongthap.gov.vn,https://docbinhkieu.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+30076-ubnd-1,xa,82,30076,Mỹ Thọ,ubnd,,Xã Mỹ Thọ tỉnh Đồng Tháp,,,02773.822.127,xamytho@dongthap.gov.vn,https://xamytho.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
+30085-ubnd-1,xa,82,30085,Ba Sao,ubnd,,xã Ba Sao,,,,Xabasao.hcl@dongthap.gov.vn,https://basao.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 30088-ubnd-1,xa,82,30088,Phong Mỹ,ubnd,,xã Phong Mỹ,,,,,https://phongmy.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 30112-ubnd-1,xa,82,30112,Mỹ Hiệp,ubnd,,"QL 30, Ấp 1, xã Mỹ Hiệp",,,,,https://myhiep.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
 30118-ubnd-1,xa,82,30118,Bình Hàng Trung,ubnd,,"Tổ 3, Ấp 4, xã Bình Hàng Trung",,,,xabinhhangtrung@dongthap.gov.vn,https://binhhangtrung.dongthap.gov.vn,,,,,trang-xa-82-2026,2026-12-23,transcribed,
