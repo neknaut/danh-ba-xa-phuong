@@ -1,0 +1,20 @@
+Ranh giới trong thư mục boundaries/ / Boundaries in boundaries/
+
+Dữ liệu trong thư mục này lấy từ OpenStreetMap.
+© OpenStreetMap contributors
+
+Thư mục này là một cơ sở dữ liệu phát hành theo Open Data Commons Open Database
+License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Ghi công OpenStreetMap: https://www.openstreetmap.org/copyright
+
+Khi dùng lại, phải ghi "© OpenStreetMap contributors" và giữ giấy phép ODbL cho phần
+ranh giới (kể cả bản đã chỉnh sửa hoặc ghép với dữ liệu khác).
+
+Giấy phép này chỉ áp dụng cho boundaries/. Dữ liệu ở data/ và dist/ vẫn theo CC BY 4.0
+(LICENSE-DATA.md); mã nguồn ở scripts/ theo MIT (LICENSE).
+
+---
+
+The data in this directory is derived from OpenStreetMap, © OpenStreetMap contributors,
+and is made available under the Open Data Commons Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/ . This license covers boundaries/ only.
