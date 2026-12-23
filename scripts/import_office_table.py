@@ -7,6 +7,11 @@ trung tâm ở cùng trụ sở UBND. Số điện thoại (nếu có) là số 
 ghi nhiều số (cách nhau bằng ;) thì lấy số đầu. ten_don_vi là "cấp tỉnh" cho cơ quan cấp tỉnh.
 ghi_chu là ghi chú của người chép về chỗ văn bản viết khác danh mục.
 
+Cột thêm (không bắt buộc): email, website, gio_lam_viec (giờ làm việc như văn bản ghi),
+ten_co_quan (tên cơ quan như văn bản ghi, dùng cho dòng cấp tỉnh), loai_hcc ("hcc" mặc định,
+hoặc "diem_tiep_nhan" khi dòng là điểm tiếp nhận hồ sơ ngoài trụ sở chính). Mỗi đơn vị có thể
+có nhiều điểm tiếp nhận; office_id đánh số theo thứ tự trong bảng.
+
 Danh sách bảng và nguồn ở TABLES bên dưới. Chạy lại bao nhiêu lần cũng được: mỗi bảng chỉ
 thay các dòng có source_id của nó.
 
@@ -16,7 +21,7 @@ thay các dòng có source_id của nó.
 import re
 import sys
 from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_rows, load_ref
-from offices import PHONE_RE, OLD_LEVEL_RE
+from offices import PHONE_RE, OLD_LEVEL_RE, EMAIL_RE
 from vn_text import norm_name
 
 CHECKED = "2026-12-23"
@@ -41,6 +46,9 @@ TABLES = [
      {"bắc ái đông": "bác ái đông", "khánh": "khánh vĩnh"}),
     ("38", "38-thanh-hoa.csv", "38-thanh-hoa/ca-tinh-thanh-hoa-2025.csv", "th-ca-tru-so-2025", {}),
     ("38", "38-thanh-hoa.csv", "38-thanh-hoa/ca-thanh-hoa-166-2025.csv", "th-ca-166-2025", {}),
+    ("40", "40-nghe-an.csv", "40-nghe-an/ttpvhcc-nghe-an-2025.csv", "na-ttpvhcc-513-2025", {}),
+    ("31", "31-hai-phong.csv", "31-hai-phong/ttpvhcc-hai-phong-2025.csv", "hp-ttpvhcc-2025", {}),
+    ("92", "92-can-tho.csv", "92-can-tho/ttpvhcc-can-tho-2025.csv", "ct-ttpvhcc-2025", {}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
@@ -78,6 +86,7 @@ def run(code, out_name, raw, source_id, alias, provinces, units):
     prov = provinces[code]
     by_name = {norm_name(u["unit_name"]): u for u in units.values() if u["province_code"] == code}
     rows, problems, skipped = [], [], []
+    seq = {}
     pname = prov["province_name"]
     for r in read_csv(ROOT / "data" / "raw" / raw):
         top = r["ten_don_vi"].strip().lower() == PROVINCE_ROW
@@ -96,7 +105,13 @@ def run(code, out_name, raw, source_id, alias, provinces, units):
             phone = ""
         if len(phones) > 1:
             notes.append(f"Văn bản ghi thêm {len(phones) - 1} số điện thoại khác")
+        email = r.get("email", "").strip()
+        if email and not EMAIL_RE.match(email):
+            notes.append("Thư điện tử trong văn bản viết sai mẫu, chưa ghi")
+            email = ""
         base = {f: "" for f in OFFICE_FIELDS} | {
+            "email": email, "website": r.get("website", "").strip(),
+            "working_hours": r.get("gio_lam_viec", "").strip(),
             "level": "tinh" if top else "xa", "province_code": code,
             "unit_code": "" if top else u["unit_code"], "unit_name": "" if top else u["unit_name"],
             "phone": phone, "source_id": source_id, "checked_date": CHECKED, "verification": "transcribed",
@@ -105,7 +120,8 @@ def run(code, out_name, raw, source_id, alias, provinces, units):
         hcc = r.get("trung_tam_hcc", "").strip()
         hcc = ubnd if hcc == SAME else clean(hcc, pname)
         ca = clean(r.get("cong_an", ""), pname)
-        for typ, addr in (("ubnd", ubnd), ("hcc", hcc), ("cong_an", ca)):
+        hcc_type = r.get("loai_hcc", "").strip() or "hcc"
+        for typ, addr in (("ubnd", ubnd), (hcc_type, hcc), ("cong_an", ca)):
             if not addr:
                 continue
             addr, extra = main_site(addr)
@@ -122,8 +138,11 @@ def run(code, out_name, raw, source_id, alias, provinces, units):
                 skipped.append(f"STT {r['stt']} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
             owner = code if top else u["unit_code"]
-            name = f"{TYPE_NAMES[typ]} {prov['province_full_name'][0].lower() + prov['province_full_name'][1:]}" if top else ""
-            rows.append(base | {"office_id": f"{owner}-{typ}-1", "office_type": typ, "name": name,
+            name = r.get("ten_co_quan", "").strip()
+            if top and not name:
+                name = f"{TYPE_NAMES[typ]} {prov['province_full_name'][0].lower() + prov['province_full_name'][1:]}"
+            seq[(owner, typ)] = seq.get((owner, typ), 0) + 1
+            rows.append(base | {"office_id": f"{owner}-{typ}-{seq[(owner, typ)]}", "office_type": typ, "name": name,
                                 "address": addr.strip(" ,."), "notes": row_notes})
     if problems:
         sys.exit("\n".join(problems))

@@ -16,11 +16,11 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 22 | Quảng Ninh | 54 | · | · | · | · | · | · | · |
 | 24 | Bắc Ninh | 99 | 1 | 1 | · | 99 | · | · | · |
 | 25 | Phú Thọ | 148 | · | 145 | · | · | · | 1 | · |
-| 31 | Hải Phòng | 114 | · | · | · | · | · | 1 | · |
+| 31 | Hải Phòng | 114 | · | 112 | 1 | · | · | 1 | · |
 | 33 | Hưng Yên | 104 | · | · | · | · | · | 1 | · |
 | 37 | Ninh Bình | 129 | · | · | · | · | · | · | · |
 | 38 | Thanh Hóa | 166 | · | · | · | 166 | · | 1 | · |
-| 40 | Nghệ An | 130 | · | · | · | · | · | 1 | · |
+| 40 | Nghệ An | 130 | · | 128 | · | · | · | 1 | · |
 | 42 | Hà Tĩnh | 69 | · | · | · | · | · | 1 | · |
 | 44 | Quảng Trị | 78 | · | · | · | · | · | · | · |
 | 46 | Huế | 40 | · | · | · | · | · | · | · |
@@ -36,7 +36,7 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 82 | Đồng Tháp | 102 | · | · | · | · | · | 1 | · |
 | 86 | Vĩnh Long | 124 | · | · | · | · | · | 1 | · |
 | 91 | An Giang | 102 | · | · | · | · | · | 1 | · |
-| 92 | Cần Thơ | 103 | · | · | · | · | · | 1 | · |
+| 92 | Cần Thơ | 103 | · | 104 | 1 | · | · | 1 | · |
 | 96 | Cà Mau | 64 | · | · | · | 64 | · | 1 | · |
 
 Chú thích cột: `ubnd` = Uỷ ban nhân dân; `hcc` = Trung tâm phục vụ hành chính công; `diem_tiep_nhan` = Điểm tiếp nhận hồ sơ (ngoài trụ sở chính); `cong_an` = Công an; `tram_y_te` = Trạm y tế; `thue` = Cơ quan thuế (Thuế tỉnh, thành phố); `khac` = Cơ quan hành chính công khác (ghi rõ ở name).
