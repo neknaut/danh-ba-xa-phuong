@@ -5,6 +5,12 @@
 Administrative units and government offices under Vietnam's two-tier system (from 1 July 2025).
 Every value cites its source document.
 
+**Browse online:** <https://neknaut.github.io/vietnam-administrative-database/>
+
+Vietnam's 34 provinces and 3,321 communes and wards after the 2025 merger, with official codes,
+postal codes, GeoJSON boundaries and addresses of People's Committees, public service centers,
+commune police and tax offices.
+
 > Community project, **not an official publication**. Data may be incomplete or out of date:
 > call ahead or check the National Public Service Portal before visiting an office.
 

@@ -5,6 +5,13 @@
 Đơn vị hành chính và cơ quan nhà nước theo địa chính 2 cấp (từ 1/7/2025). Giá trị nào cũng có
 nguồn văn bản.
 
+**Tra cứu trực tuyến:** <https://neknaut.github.io/vietnam-administrative-database/>
+
+Danh sách 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu **sau sáp nhập**; mã đơn vị hành chính;
+mã bưu chính; địa chỉ UBND xã, trung tâm phục vụ hành chính công, công an xã, Thuế tỉnh, Thuế cơ
+sở; ranh giới GeoJSON. *(danh sach xa phuong sau sap nhap, 34 tinh thanh, ma buu chinh, dia chi
+UBND xa, trung tam hanh chinh cong)*
+
 [![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)

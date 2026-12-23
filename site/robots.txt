@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neknaut.github.io/vietnam-administrative-database/sitemap.xml
