@@ -3,7 +3,7 @@ import re
 from collections import defaultdict
 from datetime import date
 
-from common import (NAMED_TYPES, OFFICES_DIR, OFFICE_FIELDS, VALUE_FIELDS, GROUPED, LEVELS, OFFICE_TYPES,
+from common import (OFFICES_DIR, OFFICE_FIELDS, VALUE_FIELDS, GROUPED, LEVELS, OFFICE_TYPES,
                     VERIFICATION, SOURCE_FIELDS, SOURCE_KINDS, SOURCES_CSV, read_csv, read_header)
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -93,8 +93,8 @@ def check_row(fname, line, r, prov, units, srcs, errors):
     owner = r["unit_code"] if r["level"] == "xa" else r["province_code"]
     if not m or m.group(1) != owner or m.group(2) != r["office_type"]:
         e(f"office_id phải có dạng {owner}-{r['office_type']}-<số>, đang là '{r['office_id']}'")
-    if r["office_type"] in NAMED_TYPES and not r["name"]:
-        e(f"office_type={r['office_type']} cần ghi tên cơ quan ở cột name")
+    if r["office_type"] == "khac" and not r["name"]:
+        e("office_type=khac cần ghi tên cơ quan ở cột name")
     if r["source_id"] not in srcs:
         e(f"source_id '{r['source_id']}' chưa khai báo trong data/sources.csv")
     if r["verification"] not in VERIFICATION:

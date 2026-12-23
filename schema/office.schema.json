@@ -45,15 +45,11 @@
         "hcc",
         "diem_tiep_nhan",
         "cong_an",
-        "tram_y_te",
         "thue",
-        "benh_vien",
-        "trung_tam_y_te",
-        "truong_thpt",
-        "truong_hoc",
+        "tram_y_te",
         "khac"
       ],
-      "description": "ubnd: Uỷ ban nhân dân; hcc: Trung tâm phục vụ hành chính công; diem_tiep_nhan: Điểm tiếp nhận hồ sơ (ngoài trụ sở chính); cong_an: Công an; tram_y_te: Trạm y tế; thue: Cơ quan thuế (Thuế tỉnh, thành phố; Thuế cơ sở); benh_vien: Bệnh viện công lập; trung_tam_y_te: Trung tâm y tế (khu vực); truong_thpt: Trường trung học phổ thông công lập; truong_hoc: Trường mầm non, tiểu học, THCS công lập; khac: Cơ quan hành chính công khác (ghi rõ ở name)"
+      "description": "ubnd: Uỷ ban nhân dân; hcc: Trung tâm phục vụ hành chính công; diem_tiep_nhan: Điểm tiếp nhận hồ sơ (ngoài trụ sở chính); cong_an: Công an; thue: Cơ quan thuế (Thuế tỉnh, thành phố; Thuế cơ sở); tram_y_te: Trạm y tế; khac: Cơ quan hành chính công khác (ghi rõ ở name)"
     },
     "name": {
       "type": "string"

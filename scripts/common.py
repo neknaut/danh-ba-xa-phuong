@@ -80,15 +80,8 @@ OFFICE_TYPES = {
     "cong_an":        ("Công an",                                     {"tinh", "xa"}),
     "tram_y_te":      ("Trạm y tế",                                   {"xa"}),
     "thue":           ("Cơ quan thuế (Thuế tỉnh, thành phố; Thuế cơ sở)", {"tinh"}),
-    "benh_vien":      ("Bệnh viện công lập",                          {"tinh"}),
-    "trung_tam_y_te": ("Trung tâm y tế (khu vực)",                    {"tinh"}),
-    "truong_thpt":    ("Trường trung học phổ thông công lập",         {"tinh"}),
-    "truong_hoc":     ("Trường mầm non, tiểu học, THCS công lập",     {"xa"}),
     "khac":           ("Cơ quan hành chính công khác (ghi rõ ở name)", {"tinh", "xa"}),
 }
-
-# Loại có nhiều cơ sở trên một đơn vị: bắt buộc ghi tên ở cột name
-NAMED_TYPES = {"khac", "benh_vien", "trung_tam_y_te", "truong_thpt", "truong_hoc"}
 
 VERIFICATION = {
     "transcribed": "Chép từ nguồn, chưa có người thứ hai đối chiếu",

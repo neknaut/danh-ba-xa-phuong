@@ -6411,7 +6411,6 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
-   "12-benh_vien-1",
    "12-cong_an-1",
    "12-ubnd-1"
   ],
@@ -30218,13 +30217,8 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
-   "42-benh_vien-1",
-   "42-benh_vien-2",
-   "42-benh_vien-4",
-   "42-benh_vien-5",
    "42-cong_an-1",
    "42-thue-1",
-   "42-trung_tam_y_te-1",
    "42-ubnd-1"
   ],
   "units": [
