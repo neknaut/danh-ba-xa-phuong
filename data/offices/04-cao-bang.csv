@@ -1,0 +1,6 @@
+office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+04-thue-1,tinh,04,,,thue,Thuế tỉnh Cao Bằng,"Km5, Phường Thục Phán",,,,,https://caobang.gdt.gov.vn,,,,,gdt-dc-caobang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+04-thue-101,tinh,04,,,thue,Thuế cơ sở 1 tỉnh Cao Bằng,"Số nhà 106, đường Hoàng Văn Thụ, Phường Thục Phán",,,,,https://caobang.gdt.gov.vn,,,,,gdt-dc-caobang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+04-thue-201,tinh,04,,,thue,Thuế cơ sở 2 tỉnh Cao Bằng,"Phố Hoằng Bó, xã Hoà An",,,,,https://caobang.gdt.gov.vn,,,,,gdt-dc-caobang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+04-thue-301,tinh,04,,,thue,Thuế cơ sở 3 tỉnh Cao Bằng,"Tổ dân phố 8, xã Trùng Khánh",,,,,https://caobang.gdt.gov.vn,,,,,gdt-dc-caobang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+04-thue-401,tinh,04,,,thue,Thuế cơ sở 4 tỉnh Cao Bằng,"Khu 3, xã Bảo Lâm",,,,,https://caobang.gdt.gov.vn,,,,,gdt-dc-caobang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

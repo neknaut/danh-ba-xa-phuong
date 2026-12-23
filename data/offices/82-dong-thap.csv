@@ -1,2 +1,7 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 82-thue-1,tinh,82,,,thue,Thuế tỉnh Đồng Tháp,"Số 900, đường Lý Thường Kiệt, phường Đạo Thạnh",,,,,https://dongthap.gdt.gov.vn,,,,,gdt-dongthap-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+82-thue-501,tinh,82,,,thue,Thuế cơ sở 5 tỉnh Đồng Tháp,"Số 111, Lý Thường Kiệt, phường Cao Lãnh",,,02773 851451,,https://dongthap.gdt.gov.vn,,,,,gdt-dc-dongthap-2026,2026-12-23,transcribed,
+82-thue-601,tinh,82,,,thue,Thuế cơ sở 6 tỉnh Đồng Tháp,"Số 122 đường Nguyễn Sinh Sắc, khu phố Hòa Khánh, phường Sa Đéc",,,02773868551,,https://dongthap.gdt.gov.vn,,,,,gdt-dc-dongthap-2026,2026-12-23,transcribed,
+82-thue-701,tinh,82,,,thue,Thuế cơ sở 7 tỉnh Đồng Tháp,"Số 45, Quốc lộ 30, phường An Bình",,,0277.3563.311,,https://dongthap.gdt.gov.vn,,,,,gdt-dc-dongthap-2026,2026-12-23,transcribed,
+82-thue-801,tinh,82,,,thue,Thuế cơ sở 8 tỉnh Đồng Tháp,"Số 65, đường 30/4, ấp Mỹ An 3, xã Tháp Mười",,,02773.824.245,,https://dongthap.gdt.gov.vn,,,,,gdt-dc-dongthap-2026,2026-12-23,transcribed,
+82-thue-901,tinh,82,,,thue,Thuế cơ sở 9 tỉnh Đồng Tháp,"Quốc lộ 80, Ấp Bình Lợi, xã Lấp Vò",,,0277.3845.127,,https://dongthap.gdt.gov.vn,,,,,gdt-dc-dongthap-2026,2026-12-23,transcribed,

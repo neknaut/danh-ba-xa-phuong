@@ -64,7 +64,7 @@ OFFICE_TYPES = {
     "diem_tiep_nhan": ("Điểm tiếp nhận hồ sơ (ngoài trụ sở chính)",   {"tinh", "xa"}),
     "cong_an":        ("Công an",                                     {"tinh", "xa"}),
     "tram_y_te":      ("Trạm y tế",                                   {"xa"}),
-    "thue":           ("Cơ quan thuế (Thuế tỉnh, thành phố)",          {"tinh"}),
+    "thue":           ("Cơ quan thuế (Thuế tỉnh, thành phố; Thuế cơ sở)", {"tinh"}),
     "khac":           ("Cơ quan hành chính công khác (ghi rõ ở name)", {"tinh", "xa"}),
 }
 

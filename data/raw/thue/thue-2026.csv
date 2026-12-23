@@ -1,0 +1,320 @@
+province_code,trang,cap,ten,dia_chi,dien_thoai,fax
+01,hanoi,tinh,Thuế Thành phố Hà Nội,Số 187 Giảng Võ – Phường Ô Chợ Dừa - Hà Nội,02438515469; 02438516033,
+01,hanoi,co_so,Đội Thuế huyện Gia Lâm,Số 55 đường Cổ Bi xã Cổ Bi - Gia Lâm - Hà Nội,0243.676.3107,
+01,hanoi,co_so,Đội Thuế huyện Hoài Đức,"Số 7, ngõ 125 thị trấn Trạm Trôi, huyện Hoài Đức, TP Hà Nội",02433663961,
+01,hanoi,co_so,Đội Thuế huyện Phúc Thọ,"Số 69, Tổ dân phố số 6, Thị trấn Phúc Thọ, huyện Phúc Thọ, Hà Nội",02433.643.032;,
+01,hanoi,co_so,Đội Thuế huyện Thanh Trì,"Xã Tứ Hiệp, huyện Thanh Trì, TP Hà Nội",02436811998,
+01,hanoi,co_so,Đội Thuế huyện Đan Phượng,"Số 2, Khu Trung tâm Văn hóa Thể thao, Phố Tây Sơn, Thị trấn Phùng, Huyện Đan Phượng, TP Hà Nội",02433886508,
+01,hanoi,co_so,Đội Thuế huyện Đông Anh,"Tổ 3 thị trấn Đông Anh, huyện Đông Anh, TP Hà Nội",024.3883.9918; 024.3883.1872,
+01,hanoi,co_so,Đội Thuế khu vực Sóc Sơn - Mê Linh,"Tổ 3, Thị trấn Sóc Sơn, Sóc Sơn, Hà Nội",0243.595.3904,
+01,hanoi,co_so,Đội Thuế khu vực Thanh Oai - Chương Mỹ,"Số 1A, tổ 1, thị trấn Kim Bài, huyện Thanh Oai, Tp Hà Nội",02433.874.354,
+01,hanoi,co_so,Đội Thuế khu vực Thường Tín - Phú Xuyên,"Đội thuế liên huyện Thường Tín- Phú Xuyên, Thị trấn thường Tín, huyện Thường Tín, TP.Hà Nội",02433 764 446,
+01,hanoi,co_so,Đội Thuế khu vực Thạch Thất - Quốc Oai,Số 208 - Đường 419 - Thị trấn Liên Quan - TP. Hà Nội,024.33.842.262,
+01,hanoi,co_so,Đội Thuế khu vực Ứng Hòa - Mỹ Đức,"Số 99 phố Lê Lợi, thị trấn Vân Đình, huyện Ứng Hòa, TP Hà Nội",02433883717,
+01,hanoi,co_so,Đội Thuế quận Ba Đình,"Số 9 phố Nguyên Hồng, phường Thành Công, quận Ba Đình, TP Hà Nội",024.37349122,
+01,hanoi,co_so,Đội Thuế quận Bắc Từ Liêm,"Số 16 phố Phúc Lý, Phường Minh Khai, Quận Bắc Từ Liêm, Thành phố Hà Nội",02432.242.080,
+01,hanoi,co_so,Đội Thuế quận Hai Bà Trưng,"Số 14 Đoàn Trần Nghiệp, Phường Nguyễn Du, Quận Hai Bà Trưng, Thành phố Hà Nội",02439784701,
+01,hanoi,co_so,Đội Thuế quận Hoàng Mai,"Số 6 ngõ 4 phố Bùi Huy Bích, phường Thịnh Liệt, quận Hoàng Mai, Thành phố Hà Nội.",024.36340998,
+01,hanoi,co_so,Đội Thuế quận Hà Đông,"Số 158 Tô Hiệu, Phường Hà Cầu, Quận Hà Đông, Hà Nội",(0243)3.119077 máy lẻ 102,
+01,hanoi,co_so,Đội Thuế quận Long Biên,"C.5/CCK03 Phố Ngô Huy Quỳnh, phường Việt Hưng, quận Long Biên, TP Hà Nội",02432127882,
+01,hanoi,co_so,Đội Thuế quận Nam Từ Liêm,"Số 4, Nguyễn Cơ Thạch, phường Cầu Diễn, quận Nam Từ Liêm, TP. Hà Nội",0243 763 0627,
+01,hanoi,co_so,Đội Thuế quận Thanh Xuân,"Ngõ 8 Đường Hoàng Đạo Thuý, Khu đô thị Trung hoà Nhân Chính, Phường Nhân Chính, Quận Thanh Xuân, TP Hà Nội","0243,5575489",
+01,hanoi,co_so,Đội Thuế quận Tây Hồ,"Ngõ 699 Lạc Long Quân, Phường Phú Thượng, Quận Tây Hồ, Thành phố Hà Nội, Việt Nam",02437160764,
+01,hanoi,co_so,Đội Thuế quận Đống Đa,"Số 185 Đặng Tiến Đông, phường Trung Liệt, quận Đống Đa",02438510040,
+01,hanoi,co_so,Đội Thuế thị xã Sơn Tây,"Số 11, Phó Đức Chính, phường Ngô Quyền, thị xã Sơn Tây, thành phố Hà Nội",02433833803,
+01,hanoi,co_so,Đội thuế huyện Ba Vì,"Số 1, đường Quảng Oai, xã Vật Lại, huyện Ba Vì, TP Hà Nội",0813288910; 024.338.63576,
+04,caobang,tinh,Thuế tỉnh Cao Bằng,Km5 - Phường Thục Phán - tỉnh Cao Bằng,026.3.852.244,026.3.850.861
+04,caobang,co_so,Thuế cơ sở 1,Số nhà 106 - đường Hoàng Văn Thụ - Phường Thục Phán - tỉnh Cao Bằng,026.3.853.366,026.3.853.366
+04,caobang,co_so,Thuế cơ sở 2,Phố Hoằng Bó- xã Hoà An - tỉnh Cao Bằng,026.3.860.145,026.3.860.147
+04,caobang,co_so,Thuế cơ sở 3,"Tổ dân phố 8, xã Trùng Khánh, tỉnh Cao Bằng",026.3.826.128,026.3.826.128
+04,caobang,co_so,Thuế cơ sở 4,Khu 3 - xã Bảo Lâm,026.3.885.223,026.3.885.212
+08,tuyenquang,tinh,Các Đội Thuế cấp huyện,,,
+08,tuyenquang,tinh,Thuế tỉnh Tuyên Quang,"Số 252, đường Chiến Thắng Sông Lô,Phường Minh Xuân, tỉnh Tuyên Quang",(0207)3817317,(0207)3822713
+11,dienbien,tinh,Thuế tỉnh Điện Biên,"Đường 7/5, tổ dân phố 7 tháng 5 phường Điện Biên Phủ, tỉnh Điện Biên.",02153.837.266,
+11,dienbien,co_so,Thuế cơ sở 1 tỉnh Điện Biên,"Phường Điện Biên Phủ, tỉnh Điện Biên",02153.810.514,02153.810.514
+11,dienbien,co_so,Thuế cơ sở 2 tỉnh Điện Biên,"Phường Mường Thanh, tỉnh Điện Biên",02153.925.698,02153.925.698
+11,dienbien,co_so,Thuế cơ sở 3 tỉnh Điện Biên,"Xã Tuần Giáo, tỉnh Điện Biên",02153.862.343,
+11,dienbien,co_so,Thuế cơ sở 4 tỉnh Điện Biên,"Xã Na Sang, tỉnh Điện Biên.",02153.842.605 - 02153.852.325,
+11,dienbien,co_so,Thuế cở sở 5 tỉnh ĐIện Biên,"Xã Mường Nhé, tỉnh Điện Biên",02153.740.201,
+12,laichau,tinh,Các chi cục,,,
+12,laichau,co_so,Cục thuế tỉnh Lai Châu,,,
+14,sonla,tinh,Thuế tỉnh Sơn La,Đường Hoàng Quốc VIệt - Phường Chiềng Cơi - tỉnh Sơn La,0212 3852 229,0212 3857 204
+15,laocai,tinh,Thuế tỉnh Lào Cai,"Trụ sở: Đường Nguyễn Tất Thành, phường Yên Bái, tỉnh Lào Cai.",02163 852561,02163 852561
+15,laocai,co_so,Thuế cơ sở 1,"số 184, đường Hoàng Liên, phường Lào Cai, tỉnh Lào Cai",02143845295,
+15,laocai,co_so,Thuế cơ sở 2,"Đường Võ Nguyễn Giáp, xã Bát Xát, tỉnh Lào Cai",02143.883.032,
+15,laocai,co_so,Thuế cơ sở 3,"số 105 đường Xuân Viên, phường Sapa, tỉnh Lào Cai",02134 871 208,
+15,laocai,co_so,Thuế cơ sở 4,"số 030, đường Thanh Niên, xã Bắc Hà, tỉnh Lào Cai",02143880615,
+15,laocai,co_so,Thuế cơ sở 5,"số 101, Khuất Quang Chiến, Bảo Thắng, Lào Cai",02143877822,
+15,laocai,co_so,Thuế cơ sở 6,"Tổ dân phố Yên Ninh 5, phường Yên Bái, tỉnh Lào Cai",02163.862642,
+15,laocai,co_so,Thuế cơ sở 7,"Xã Trấn Yên, tỉnh Lào Cai",02163.825.172,
+15,laocai,co_so,Thuế cơ sở 8,"Số 121, đường Điện Biên, tổ 2, phường Nghĩa Lộ, tỉnh Lào Cai",02163876567,
+19,thainguyen,tinh,Thuế tỉnh Thái Nguyên,Số 11-13 Đường CM Tháng 8 Phường Phan Đình Phùng TP Thái Nguyên,02803855205,02803855205
+19,thainguyen,co_so,Chi cục thuế Phú Bình,Tổ 2 - Thị trấn Hương Sơn - Huyện Phú Bình - Tỉnh Thái Nguyên,02803.867.277,02803.867.277
+19,thainguyen,co_so,Chi cục thuế Phú Lương,Tiểu khu An Thái - Thị trấn Đu - Huyện Phú Lương - Tỉnh Thái Nguyên,02803.874.222,02803.874.222
+19,thainguyen,co_so,Chi cục thuế Phổ Yên,Tiểu khu 6- Thị trấn Ba Hàng - Huyện Phổ Yên - Tỉnh Thái Nguyên,02803.764.872,02803.764.872
+19,thainguyen,co_so,Chi cục thuế Sông Công,Số 345A - Đường CM Tháng 10 - Phường Bách Quang - Thị xã Sông công - Tỉnh Thái Nguyên,02803.861.763,02803.861.763
+19,thainguyen,co_so,Chi cục thuế Thành phố Thái Nguyên,Quảng Trường 19/8 - Phường Trưng Vương - TP Thái Nguyên,02803.855.489,02803.855.489
+19,thainguyen,co_so,Chi cục thuế Võ Nhai,Phố Thái Long - Thị trấn Đình Cả - Huyện Võ Nhai - Tỉnh Thái Nguyên,02803827.436,02803827.436
+19,thainguyen,co_so,Chi cục thuế Đại Từ,Phố Đình - Thị trấn Đại Từ - Huyện Đại Từ - Tingr Thái Nguyên,02803.824.282,02803.824.282
+19,thainguyen,co_so,Chi cục thuế Định Hóa,Phố Tân Lập - Thị trấn Chợ Chu - Huyện Định Hóa - Tỉnh Thái Nguyên,02803.878.316,02803.878.316
+19,thainguyen,co_so,Chi cục thuế Đồng Hỷ,Thị trấn Chùa Hang - Huyện Đồng Hỷ - Tỉnh Thái Nguyên,02803.820.148,02803.820.148
+22,quangninh,tinh,Thuế tỉnh Quảng Ninh,Đường 25/4 - Phường Hồng Gai Tỉnh Quảng Ninh,02033.811.148; Email: thue.qni@gdt.gov.vn,02033.825.074
+22,quangninh,co_so,Chi Cục Thuế Thị Xã Quảng Yên,Phố Ngô Quyền - TX Quảng Yên,0203.682.726; Email: cctuq.qni@gdt.gov.vn,0203.875.418
+22,quangninh,co_so,Thuế cơ sở 1 tỉnh Quảng Ninh,"Số 1, phố Đông Hồ, phường Hạ Long, tỉnh Quảng Ninh",0203.825.282; Email: ccthlo.qni@gdt.gov.vn,0203.655.641
+22,quangninh,co_so,Thuế cơ sở 2 tỉnh Quảng Ninh,"Số 74 Đại lộ Hòa Bình, Phường Móng Cái 1, tỉnh Quảng Ninh",0203.884.502; Email: cctmca.qni@gdt.gov.vn,0203.881.119
+22,quangninh,co_so,Thuế cơ sở 3 tỉnh Quảng Ninh (Phường Cẩm Phả),"Khu Hòa Lạc, phường Cẩm Phả, tỉnh Quảng Ninh",0203.862.474; Email: cctcvc.qni@gdt.gov.vn,0203.721.031
+22,quangninh,co_so,Thuế cơ sở 3 tỉnh Quảng Ninh (Đặc khu Cô Tô),"Khu 4, đặc khu Cô Tô, tỉnh Quảng Ninh",0203.889 221; Email: cctcvc.qni@gdt.gov.vn,0203.889 221
+22,quangninh,co_so,Thuế cơ sở 3 tỉnh Quảng Ninh (Đặc khu Vân Đồn),"Số nhà 193, khu 5, Đặc Khu Vân Đồn, tỉnh Quảng Ninh",0203.796.106; Email: cctcvc.qni@gdt.gov.vn,0203.993.044
+22,quangninh,co_so,Thuế cơ sở 4 tỉnh Quảng Ninh (Phường Uông Bí),"Tổ 16, Khu Bí Giàng, Phường Uông Bí, tỉnh Quảng Ninh",0203.851.575; Email: cctuq.qni@gdt.gov.vn,0203.854.367
+22,quangninh,co_so,Thuế cơ sở 5 tỉnh Quảng Ninh,Khu Yên Lâm 3 - phường Đông Triều - tỉnh Quảng Ninh,0203.870.570: Email: cctdtr.qni@gdt.gov.vn,0203.870.027
+22,quangninh,co_so,Thuế cơ sở 6 tỉnh Quảng Ninh (Xã Ba Chẽ),Khu 3A - xã Ba Chẽ - Tỉnh Quảng Ninh,0203.888.231; Email: ccttbb.qni@gdt.gov.vn,0203.888.231
+22,quangninh,co_so,Thuế cơ sở 6 tỉnh Quảng Ninh (Xã Bình Liêu),Khu Co Nhan - xã Bình Liêu - Tỉnh Quảng Ninh đ,0203.878.240; Email: ccttbb.qni@gdt.gov.vn,0203.878.614
+22,quangninh,co_so,Thuế cơ sở 6 tỉnh Quảng Ninh (Xã Tiên Yên),"Đường mới, phố Lý Thường Kiệt, xã Tiên Yên, tỉnh Quảng Ninh đ",0203.876.690; Email: ccttbb.qni@gdt.gov.vn,0203.741.047
+22,quangninh,co_so,Thuế cơ sở 7 tỉnh Quảng Ninh (Xã Quảng Hà),Khu Phan Đình Phùng - Xã Quảng Hà - Tỉnh Quảng Ninh,0203.762.612; Email: ccthd.qni@gdt.gov.vn,0203.879.194
+22,quangninh,co_so,Thuế cơ sở 7 tỉnh Quảng Ninh (Xã Đầm Hà),Phố Lê Lương - xã Đầm Hà - Tỉnh Quảng Ninh,0203.880.046; Email: ccthd.qni@gdt.gov.vn,0203.766.723
+24,bacninh,tinh,Thuế thành phố Bắc Ninh,"số 285, Đường Lê Duẩn, phường Tân Tiến, thành phố Bắc Ninh",0204 3854 554,
+24,bacninh,co_so,Thuế cơ sở 1 thành phố Bắc Ninh,"Số 280 đường Hoàng Văn Thụ, phường Bắc Giang, thành phố Bắc Ninh",02043.854.854,
+24,bacninh,co_so,Thuế cơ sở 10 thành phố Bắc Ninh,"Số 153 đường Lê Văn Thịnh, phường Gia Bình, thành phố Bắc Ninh",0222.3556.820,
+24,bacninh,co_so,Thuế cơ sở 2 thành phố Bắc Ninh,"Số 4, đường Dương Quốc Cơ, phường Việt Yên, thành phố Bắc Ninh",02043.574.538,
+24,bacninh,co_so,Thuế cơ sở 3 thành phố Bắc Ninh,"Tổ dân phố Phố Bùi, xã Tân Yên, thành phố Bắc Ninh",0204.3878.233,
+24,bacninh,co_so,Thuế cơ sở 4 thành phố Bắc Ninh,"Số 185 Thanh Xuân, phường Lục Nam, tỉnh Bắc Ninh",0201.3884.228,
+24,bacninh,co_so,Thuế cơ sở 5 thành phố Bắc Ninh,"Số 1036 Lê Hồng Phong, phường Chũ, thành phố Bắc Ninh",02043.882.281,
+24,bacninh,co_so,Thuế cơ sở 6 thành phố Bắc Ninh,"Khu phố Duệ Đông, phường Tiên Du, thành phố Bắc Ninh",02223.838.331,
+24,bacninh,co_so,Thuế cơ sở 7 thành phố Bắc Ninh,"Số 185, Đường Lý Anh Tông, phường Võ Cường, thành phố Bắc Ninh",02223.821.291,
+24,bacninh,co_so,Thuế cơ sở 8 thành phố Bắc Ninh,"Đường Lý Thái Tổ, phường Từ Sơn, thành phố Bắc Ninh",02223.832.471,
+24,bacninh,co_so,Thuế cơ sở 9 thành phố Bắc Ninh,"Đường Hai Bà Trưng, phường Thuận Thành, thành phố Bắc Ninh",02223.771.723,
+25,phutho,tinh,Thuế tỉnh Phú Thọ,"Số 376, đường Nguyễn Tất Thành, phường Việt Trì, tỉnh Phú Thọ",0210 220 6789,
+25,phutho,co_so,Thuế cơ sở 1 tỉnh Phú Thọ,"Đường Vũ Thế Lang, Phường Việt Trì, tỉnh Phú Thọ",0210 3850905,
+25,phutho,co_so,Thuế cơ sở 10 tỉnh Phú Thọ,"KM 10, Xã Tam Đảo, Tỉnh Phú Thọ",,
+25,phutho,co_so,Thuế cơ sở 11 tỉnh Phú Thọ,"Tổ dân phố Long Cương, Xã Lập Thạch, Tỉnh Phú Thọ.",,
+25,phutho,co_so,Thuế cơ sở 12 tỉnh Phú Thọ,"Đường M.Colani, phường Hòa Bình, tỉnh Phú Thọ",,
+25,phutho,co_so,Thuế cơ sở 13 tỉnh Phú Thọ,"Khu Tân Thịnh, xã Tân Lạc, tỉnh Phú Thọ",,
+25,phutho,co_so,Thuế cơ sở 14 tỉnh Phú Thọ,"Số 02, đường Phạm Văn Đồng, tiểu khu 13, xã Lương Sơn, tỉnh Phú Thọ",,
+25,phutho,co_so,Thuế cơ sở 15 tỉnh Phú Thọ,"Xã Kim Bôi, tỉnh Phú Thọ",,
+25,phutho,co_so,Thuế cơ sở 16 tỉnh Phú Thọ,"Khu Phố Hàng Trạm, xã Yên Thủy, tỉnh Phú Thọ",,
+25,phutho,co_so,Thuế cơ sở 2 tỉnh Phú Thọ,"KDC Phú Cường, Phường Phong Châu, Tỉnh Phú Thọ",02103.820.098,
+25,phutho,co_so,Thuế cơ sở 3 tỉnh Phú Thọ,"Khu 2, xã Đoan Hùng, tỉnh Phú Thọ",02103.880.259,
+25,phutho,co_so,Thuế cơ sở 4 tỉnh Phú Thọ,"Khu 7, Xã Tam Nông, tỉnh Phú Thọ",Trụ sở chính: 0210 3879109. -----Bộ phận một cửa tại huyện Thanh Thủy: Công chức-0855063555,
+25,phutho,co_so,Thuế cơ sở 5 tỉnh Phú Thọ,"Khu Bình Dân, Xã Thanh Sơn, tỉnh Phú Thọ",Trụ sở chính: 0210 3873268; 02103 873710.-----Bộ phận một cửa tại huyện Tân Sơn: 0210 3615023.,
+25,phutho,co_so,Thuế cơ sở 6 tỉnh Phú Thọ,"Số 216, đường Đông Phú, Xã Cẩm Khê, tỉnh Phú Thọ",Trụ sở chính: 0210 3889179 - Bộ phận một cửa tại huyện Yên Lập: 0210 3870156,
+25,phutho,co_so,Thuế cơ sở 7 tỉnh Phú Thọ,"Đường Nguyễn Tất Thành, phường Phúc Yên, Tỉnh Phú Thọ",,
+25,phutho,co_so,Thuế cơ sở 8 tỉnh Phú Thọ,"Số 42 Nguyễn Trãi, phường Vĩnh Phúc, tỉnh Phú Thọ",,
+25,phutho,co_so,Thuế cơ sở 9 tỉnh Phú Thọ,"Số 110, Lê Xoay, Xã Vĩnh Tường, Tỉnh Phú Thọ",,
+31,haiphong,tinh,Các Thuế cơ sở,,,
+31,haiphong,tinh,Thuế thành phố Hải Phòng,"Số 89 đường Bùi Viện, phường An Biên , thành phố Hải Phòng",0225.3551183,
+33,hungyen,tinh,Thuế tỉnh Hưng Yên,"Số 01 Nam Cao, phường Phố Hiến, tỉnh Hưng Yên",(0221).3 863.364,
+33,hungyen,co_so,Chi cục Thuế Tp Hưng Yên,Số 678 Nguyễn Văn Linh - P.Hiến Nam - Tp.Hưng Yên - tỉnh Hưng Yên,0221.3862.351,
+33,hungyen,co_so,Chi cục Thuế huyện Khoái Châu,Đường Công Nghiệp mới - xã An Vĩ - huyện Khoái Châu - tỉnh Hưng Yên,02213.910.328,
+33,hungyen,co_so,Chi cục Thuế huyện Kim Động,Thôn Lương Hội - TT Lương Bằng - huyện Kim Động - tỉnh Hưng Yên,02213.811.404,
+33,hungyen,co_so,Chi cục Thuế huyện Mỹ Hào,"TT Bần Yên Nhân, huyện Mỹ Hào - tỉnh Hưng Yên",02213.942.896,
+33,hungyen,co_so,Chi cục Thuế huyện Phù Cừ,K195 - Phố Cao - TT Trần Cao - huyện Phù Cừ - tỉnh Hưng Yên,02213.854.852,
+33,hungyen,co_so,Chi cục Thuế huyện Tiên Lữ,Đường Nội Thị 2 - TT Vương - huyện Tiên Lữ - tỉnh Hưng Yên,02213.873.218,
+33,hungyen,co_so,Chi cục Thuế huyện Văn Giang,TT Văn Giang - huyện Văn Giang - tỉnh Hưng Yên,0223.931.528,
+33,hungyen,co_so,Chi cục Thuế huyện Văn Lâm,Xã Đình Dù - huyện Văn Lâm - tỉnh Hưng Yên,02213.785.319,
+33,hungyen,co_so,Chi cục Thuế huyện Yên Mỹ,Ngã 5 Cầu Treo - TT Yên Mỹ - huyện Yên Mỹ - tỉnh Hưng Yên,02213.964.609,
+33,hungyen,co_so,Chi cục Thuế huyện Ân Thi,Số 9 Bùi Thị Cúc - TT Ân Thi - huyện Ân Thi - tỉnh Hưng Yên,02213.830.269,
+37,ninhbinh,tinh,Thuế tỉnh Ninh Bình,,,
+37,ninhbinh,co_so,Thuế cơ sở 1 - Thuế tỉnh Ninh Bình,"Đường Lê Thái Tổ, phố Trung Thành, phường Ninh Khánh, T.p Ninh Bình",0303.871.118,
+37,ninhbinh,co_so,Thuế cơ sở 10 - Thuế tỉnh Ninh Bình,"Số 37 Biên Hoà, phường Phủ Lý, tỉnh Ninh Bình",,
+37,ninhbinh,co_so,Thuế cơ sở 11 - Thuế tỉnh Ninh Bình,Đường Lê Hoàn - xã Tân Thanh - Tỉnh Ninh Bình,,
+37,ninhbinh,co_so,Thuế cơ sở 12 - Thuế tỉnh Ninh Bình,"Tổ dân phố số 1, phường Duy Tiên , tỉnh Ninh Bình",,
+37,ninhbinh,co_so,Thuế cơ sở 2 - Thuế tỉnh Ninh Bình,"Phường Tam Điệp, tỉnh Ninh Bình",0303.776.899,
+37,ninhbinh,co_so,Thuế cơ sở 3 - Thuế tỉnh Ninh Bình,"xã Phát Diệm, tỉnh Ninh Bình",0303.862.017,
+37,ninhbinh,co_so,Thuế cơ sở 4 - Thuế tỉnh Ninh Bình,"xã Nho Quan, tỉnh Ninh Bình",0303.866.050,
+37,ninhbinh,co_so,Thuế cơ sở 5 - Thuế tỉnh Ninh Bình,"Số 48 Trần Khắc Chung, phường Nam Định, tỉnh Ninh Bình",,
+37,ninhbinh,co_so,Thuế cơ sở 6 - Thuế tỉnh Ninh Bình,"Xã Nam Trực, Tỉnh Ninh Bình",,
+37,ninhbinh,co_so,Thuế cơ sở 7 - Thuế tỉnh Ninh Bình,"Đường Trần Quang Khải, tổ 8, xã Ý Yên, tỉnh Ninh Bình",02283823048,
+37,ninhbinh,co_so,Thuế cơ sở 8 - Thuế tỉnh Ninh Bình,"Tổ 3, Xã Xuân Trường, tỉnh Ninh Bình",02283 886 282,
+37,ninhbinh,co_so,Thuế cơ sở 9 - Thuế tỉnh Ninh Bình,"Số 213, TDP số 3, xã Hải Hậu, tỉnh Ninh Bình",,
+38,thanhhoa,tinh,Thuế tỉnh Thanh Hóa,"Số 02A14, Đại lộ Lê Lợi, phường Hạc Thành, tỉnh Thanh Hóa",037.666.1080,0376.661.082
+38,thanhhoa,co_so,Thuế cơ sở 1,"Số 09, Phan Chu Trinh, phường Hạc Thành, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 10,"Số 705, phố Lê Lai, xã Ngọc Lặc, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 11,"Khu 5, xã Hồi Xuân, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 12,"Số 239, khu phố 1, xã Như Thanh, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 13,"Số 866, Quang Trung, phường Tĩnh Gia, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 2,"Đường Phạm Tiến Năng, xã Lưu Vệ, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 3,"Số 15, đường ĐH_HH35, phố Trung Sơn, xã Hoằng Hóa, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 4,"Số 25, đường Nguyễn Trãi, phường Bỉm Sơn, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 5,"Đường Lê Văn Tân, khu 3, xã Vĩnh Lộc, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 6,"Khu 4, xã Yên Định, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 7,"Số 37, đường Tô Vĩnh Diện, xã Triệu Sơn, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 8,"Khu 5, xã Thọ Xuân, tỉnh Thanh Hóa.",,
+38,thanhhoa,co_so,Thuế cơ sở 9,"Tổ dân phố Đại Đồng, xã Cẩm Thủy, tỉnh Thanh Hóa.",,
+40,nghean,tinh,Các Thuế cơ sở thuộc Thuế tỉnh Nghệ An,,,
+40,nghean,tinh,Thuế tỉnh Nghệ An,"Số 366 Lê Nin, phường Trường Vinh, tỉnh Nghệ An",02383.837.183,
+42,hatinh,tinh,Thuế tỉnh Hà Tĩnh,"Số 179 đường Xuân Diệu, phường Thành Sen, tỉnh Hà Tĩnh",02393.857.816,02393.851. 803
+42,hatinh,co_so,Chi cục Thuế huyện Nghi Xuân,"tổ dân phố 1, thị trấn Tiên Điền, huyện Nghi Xuân, tỉnh Hà Tĩnh",02393.585.926,
+42,hatinh,co_so,Chi cục Thuế khu vực Hương Khê - Vũ Quang,"số 48, đường Trần Phú, thị trấn Hương Khê, huyện Hương Khê, tỉnh Hà Tĩnh",02393.871.223,
+42,hatinh,co_so,Chi cục Thuế khu vực Hương Sơn - Đức Thọ,"thôn 3, xã Sơn Giang, huyện Hương Sơn, tỉnh Hà Tĩnh",02393.516.599,
+42,hatinh,co_so,Chi cục Thuế khu vực Kỳ Anh,"số 47, đường Lê Đại Hành, tổ dân phố Châu Phố, phường Hưng Trí, thị xã Kỳ Anh, tỉnh Hà Tĩnh",02393.865.247,
+42,hatinh,co_so,Chi cục Thuế khu vực Thạch Hà - Lộc Hà,"tổ dân phố 5, thị trấn Thạch Hà, huyện Thạch Hà, tỉnh Hà Tĩnh",02393.845.430,
+42,hatinh,co_so,Chi cục Thuế khu vực thành phố Hà Tĩnh - Cẩm Xuyên,"số 17, đường La Sơn Phu Tử, phường Nguyễn Du, thành phố Hà Tĩnh, tỉnh Hà Tĩnh",02393.896.678,
+42,hatinh,co_so,Chi cục Thuế khu vực thị xã Hồng Lĩnh - Can Lộc,"tổ dân phố 7, phường Nam Hồng, thị xã Hồng Lĩnh, tỉnh Hà Tĩnh",02393.837.831,
+44,quangtri,tinh,Thuế tỉnh Quảng Trị,"Số 147 đường Phạm Văn Đồng, phường Đồng Hới, tỉnh Quảng Trị",0232.3845275,0232.3845275
+44,quangtri,co_so,Thuế cơ sở 1 tỉnh Quảng Trị,"Đường 23/8, phường Đồng Hới, tỉnh Quảng Trị",0232.3821575,
+44,quangtri,co_so,Thuế cơ sở 2 tỉnh Quảng Trị,"Số 02 đường Phạm Văn Đồng, phường Nam Đông Hà, tỉnh Quảng Trị",02333852465(Văn Phòng),02333852465
+44,quangtri,co_so,Thuế cơ sở 3 tỉnh Quảng Trị,"30 Lý Thường Kiệt, phường Quảng Trị, Tình Quảng Trị",,
+44,quangtri,co_so,Thuế cơ sở 4 tỉnh Quảng Trị,"xã Vĩnh Linh, tỉnh Quảng Trị",,
+44,quangtri,co_so,Thuế cơ sở 5 tỉnh Quảng Trị,"Thôn Phan Xá, xã Lệ Thủy, tỉnh Quảng Trị",0232.3882647,
+44,quangtri,co_so,Thuế cơ sở 6 tỉnh Quảng Trị,"Số 04 đường Lê Duẫn, xã Hoàn Lão, tỉnh Quảng Trị",0232.3862388,
+44,quangtri,co_so,Thuế cơ sở 7 tỉnh Quảng Trị,"Số 379 đường Quang Trung, phường Ba Đồn, tỉnh Quảng Trị",,
+44,quangtri,co_so,Thuế cơ sở 8 tỉnh Quảng Trị,"Số 7, đường Lê Lợi, xã Đồng Lê, tỉnh Quảng Trị",0232.3684146,
+44,quangtri,co_so,Thuế cơ sở 9 tỉnh Quảng Trị,"Số 257 Lê Duẫn, xã Khe Sanh, tỉnh Quảng Trị",0233.3880559,
+46,thuathienhue,tinh,Thuế thành phố Huế,64 Đường Tố Hữu - Phường Vỹ Dạ - Thành phố Huế,0234.3829000; 0234.3824936;,0234.3822738
+46,thuathienhue,co_so,Thuế cơ sở 1 thành phố Huế,"số 02 Lê Đức Anh, phường Vỹ Dạ, Thành phố Huế",0234.3823854,
+46,thuathienhue,co_so,Thuế cơ sở 4 thành phố Huế,"158 Lý Thánh Tông, xã Phú Lộc, thành phố Huế",0234.3871282 - 0234.3875338,
+46,thuathienhue,co_so,Thuế cơ sở 5 thành phố Huế,"191 đường Hồ Chí Minh, xã A Lưới 2, thành phố Huế",0234.3977774,
+46,thuathienhue,co_so,Thuế‍ cơ‍ sở‍ 2‍ thành phố Huế,"Phường‍ Hương‍ Trà, Thành phố Huế",0234.3554247 - 0234.3557846 - 0234.3551236,
+46,thuathienhue,co_so,Thuế‍ cơ‍ sở‍ 3‍ thành phố Huế,"599 Nguyễn Tất Thành, phường Thanh Thuỷ, thành phố Huế",02343.862097- 0234.3861240 - 0234.3850175,
+48,danang,co_so,Cục Thuế TP Đà Nẵng,,,
+48,danang,co_so,Thuế cơ sở 1,"273 - 275 Hải Phòng, Phường Thanh Khê, thành phố Đà Nẵng",0236.3.533.042,
+48,danang,co_so,Thuế cơ sở 10,"Xã Trà My, thành phố Đà Nẵng",02353.882.235,
+48,danang,co_so,Thuế cơ sở 2,"08 Trần Phú, Phường Hải Châu, thành phố Đà Nẵng",0236.3.561789,
+48,danang,co_so,Thuế cơ sở 3,"32 Triệu Việt Vương, Phường An Hải, thành phố Đà Nẵng",0236.3.945368 ; 0236.3.946160,
+48,danang,co_so,Thuế cơ sở 4,"08 Nguyễn Nhàn, Phường Cẩm Lệ, thành Phố Đà Nẵng",0236.3.674.198,
+48,danang,co_so,Thuế cơ sở 5,"161 đường Hồ Chí Minh, Xã Đông Giang, thành phố Đà Nẵng",0235.3.898.236,
+48,danang,co_so,Thuế cơ sở 6,"Thôn Liên Thuận, Xã Đại Lộc, thành phố Đà Nẵng",0235.3.865.270,
+48,danang,co_so,Thuế cơ sở 7,"162 Lê Quý Đôn, Phường Điện Bàn, thành phố Đà Nẵng",02353.867.411,
+48,danang,co_so,Thuế cơ sở 8,"296 Tiểu La, Xã Thăng Bình, thành phố Đà Nẵng",02353.874.463,
+48,danang,co_so,Thuế cơ sở 9,"64 Hùng Vương, Phường Bàn Thạch, thành phố Đà Nẵng",0235.3.810.173,
+51,quangngai,tinh,Thuế tỉnh Quảng Ngãi,"507 Quang Trung, phường Cẩm Thành, tỉnh Quảng Ngãi",0255.3818.919; 0255.3822.614,0255.3822.422
+51,quangngai,co_so,Thuế cơ sở 1,"Quốc lộ 1A, xã Bình Sơn, tỉnh Quảng Ngãi",02553.516.006,
+51,quangngai,co_so,Thuế cơ sở 10,"Đường N5, thôn 7, xã Bờ Y, tỉnh Quảng Ngãi",02603.881.365,
+51,quangngai,co_so,Thuế cơ sở 11,"Thôn Đăk Xanh, xã Đăk Pék, tỉnh Quảng Ngãi",02603.833.117,
+51,quangngai,co_so,Thuế cơ sở 2,"54 Phạm Văn Đồng, phường Cẩm Thành, tỉnh Quảng Ngãi",02553.821.071,
+51,quangngai,co_so,Thuế cơ sở 3,"Đường Phạm Hữu Nhật, phường Đức Phổ, tỉnh Quảng Ngãi",02553.859.567,
+51,quangngai,co_so,Thuế cơ sở 4,"520 đường 17/3, xã Sơn Hà, tỉnh Quảng Ngãi",02553.864.250,
+51,quangngai,co_so,Thuế cơ sở 5,"Thôn Đông An Vĩnh, Đặc khu Lý Sơn, tỉnh Quảng Ngãi",02553.867.227,
+51,quangngai,co_so,Thuế cơ sở 6,"Thôn 1, xã Kon Braih, tỉnh Quảng Ngãi",02603.824.123,
+51,quangngai,co_so,Thuế cơ sở 7,"Đường bao khu dân cư phía Bắc, phường Kon Tum, tỉnh Quảng Ngãi",02603.862.040,
+51,quangngai,co_so,Thuế cơ sở 8,"70 Hùng Vương, xã Sa Thầy, tỉnh Quảng Ngãi",02603.821.115,
+51,quangngai,co_so,Thuế cơ sở 9,"233A Hùng Vương, xã Đăk Tô, tỉnh Quảng Ngãi",02603.835.914,
+52,gialai,tinh,Thuế tỉnh Gia Lai,"Lô số CC-02 Khu Đô thị - Du lịch – Văn hóa – Thể thao hồ Phú Hòa, phường Quy Nhơn Nam, tỉnh Gia Lai",0256.3821971,
+52,gialai,co_so,Thuế cơ sở 1 tỉnh Gia Lai,"đường Điện Biên Phủ, phường Quy Nhơn Đông, tỉnh Gia Lai",0256.3827024 (Tổ NVDTPC),
+52,gialai,co_so,Thuế cơ sở 10 tỉnh Gia Lai,"807 Hùng Vương, xã Chư Sê, tỉnh Gia Lai",0269.3506009,
+52,gialai,co_so,Thuế cơ sở 11 tỉnh Gia Lai,"68A Nguyễn Huệ, phường Ayun Pa, tỉnh Gia Lai",0269.3852224,
+52,gialai,co_so,Thuế cơ sở 2 tỉnh Gia Lai,"544 Trần Phú, phường Bình Định, tỉnh Gia Lai",0256.3635134 (Tổ Hành chính tổng hợp),
+52,gialai,co_so,Thuế cơ sở 3 tỉnh Gia Lai,"Đường Quang Trung nối dài, xã Phù Cát, tỉnh Gia Lai",0356891961,
+52,gialai,co_so,Thuế cơ sở 4 tỉnh Gia Lai,"04 Nguyễn Tất Thành, phường Bồng Sơn, tỉnh Gia Lai",0256.3761127,
+52,gialai,co_so,Thuế cơ sở 5 tỉnh Gia Lai,"163 Trần Quang Diệu, xã Tây Sơn, tỉnh Gia Lai",0911009888 (Trưởng TCS),
+52,gialai,co_so,Thuế cơ sở 6 tỉnh Gia Lai,"222 Bùi Thị Xuân, phường An Khê, tỉnh Gia Lai",0269 3833531,
+52,gialai,co_so,Thuế cơ sở 7 tỉnh Gia Lai,"532 Nguyễn Huệ, xã Đăk Đoa, tỉnh Gia Lai",0269.3505077,
+52,gialai,co_so,Thuế cơ sở 8 tỉnh Gia Lai,"57 - 59 Lý Thái Tổ, phường Diên Hồng, tỉnh Gia Lai",02693827788,
+52,gialai,co_so,Thuế cơ sở 9 tỉnh Gia Lai,"94 Quang Trung, xã Đức Cơ, tỉnh Gia Lai",0269.3846109,
+56,khanhhoa,tinh,Chi Cục Thuế khu vực XIII,"Số 17 đường 19/5 Khu đô thị Vĩnh Điềm Trung, xã Vĩnh Hiệp, Thành phố Nha Trang, tỉnh Khánh Hòa.","Liên hệ hướng dẫn, giải đáp chính sách sách thuế: 0258 3822028 hoặc 3815073 ; Liên hệ công tác hành chính 0258 3824335 hoặc 3824332 hoặc 3824372",0258 3821918
+56,khanhhoa,co_so,CHI CỤC THUẾ KHU VỰC BẮC KHÁNH HÒA,"Số 234 đường Nguyễn Thị Ngọc Oanh, phường Ninh Hiệp, thị xã Ninh Hòa, tỉnh Khánh Hòa",0258 3844455,0258 3633248
+56,khanhhoa,co_so,CHI CỤC THUẾ KHU VỰC NAM KHÁNH HÒA,"07 Phạm Hùng, thành phố Cam Ranh, tỉnh Khánh Hòa",0258 3862681 - 3862682,0258 3854234
+56,khanhhoa,co_so,CHI CỤC THUẾ KHU VỰC TÂY KHÁNH HÒA,"10 Lý Thái Tổ, thị trấn Diên Khánh, huyện Diên Khánh, tỉnh Khánh Hòa",0258 3773982,0258 3851110
+56,khanhhoa,co_so,CHI CỤC THUẾ THÀNH PHỐ NHA TRANG,"Số 15 đường 19/5 Khu đô thị Vĩnh Điềm Trung, xã Vĩnh Hiệp, thành phố Nha Trang, tỉnh Khánh Hòa",0258 3562768,0258 3562768
+66,daklak,tinh,Thuế tỉnh Đắk Lắk,"Số 12 Lý Thái Tổ, Phường Tân An, tỉnh Đắk Lắk",02623.856.634,02623.852.861
+66,daklak,co_so,Thuế cơ sở 1 tỉnh Đắk Lắk,"Số 90 Ngô Thì Nhậm, Phường Tân An, tỉnh Đắk Lắk",02623.958221; 02623.958.113,
+66,daklak,co_so,Thuế cơ sở 2 tỉnh Đắk Lắk,"Trụ sở số 02 Lê Lợi, xã Quảng Phú, tỉnh Đắk Lắk",02623.481.104,02623.835.263
+66,daklak,co_so,Thuế cơ sở 3 tỉnh Đắk Lắk,"số 09 Đường Âu cơ, xã Liên Sơn Lắk, tỉnh Đắk Lắk",0262586870,
+66,daklak,co_so,Thuế cơ sở 4 tỉnh Đắk Lắk,"Trụ sở phường Buôn Hồ, tỉnh Đắk Lắk",02623.675.558,02623.675.558
+66,daklak,co_so,Thuế cơ sở 5 tỉnh Đắk Lắk,"số 832 Giải Phóng, xã Ea Drăng, tỉnh Đắk Lắk",02623 3777128 (Tổ NV DT PC),
+66,daklak,co_so,Thuế cơ sở 6 tỉnh Đắk Lắk,"Trụ sở xã Ea Kar, tỉnh Đắk Lắk",02623.626.090,
+66,daklak,co_so,Thuế cơ sở 7 tỉnh Đắk Lắk,"Trụ sở phường Tuy Hòa, tỉnh Đắk Lắk",02573826303; 02573827303,
+66,daklak,co_so,Thuế cơ sở 8 tỉnh Đắk Lắk,"Đường NB 2, xã Tây Hoà, tỉnh Đắk Lắk",0257-3578645 (Tổ NV-DT-PC) 0257-3578969 (Tổ QL-HT DN),
+66,daklak,co_so,Thuế cơ sở 9 tỉnh Đắk Lắk,"Trụ sở Khu phố 3, Phường Đông Hòa, tỉnh Đắk Lắk",02572. 532.495,
+68,lamdong,tinh,Thuế Tỉnh Lâm Đồng,"Số 01 Đường Trần Phú, Phường Xuân Hương - Đà Lạt, tỉnh Lâm Đồng",0263.3822090 - 0263.3532716; Đường dây nóng: Phòng Kiểm tra nội bộ: 02633.510407,0263.3822199 - 0263.3533363
+68,lamdong,co_so,Chi cục Thuế Huyện Di Linh,717 Hùng Vương -Thị Trấn Di Linh - Huyện Di Linh,063.3870.322 – 063.3870.210,063.3767987
+68,lamdong,co_so,Chi cục Thuế Khu vực Lâm Hà - Đam Rông,"Thị trấn Đinh Văn, Huyện Lâm Hà",0633.850605,
+68,lamdong,co_so,Chi cục Thuế Khu vực Đạ Huoai - Đạ Tẻh - Cát Tiên,"Thị trấn Đạ Tẻh, Huyện Đạ Tẻh",0633.880338,
+68,lamdong,co_so,Chi cục Thuế Khu vực Đà Lạt - Lạt Dương,"Số 06 Đường Nam kỳ Khởi nghĩa, Phường 1, Thành phố Đà Lạt",063.3824812,
+68,lamdong,co_so,Chi cục Thuế Khu vực Bảo Lộc- Bảo Lâm,"Số 2 Đường Đề Thám, Thành phố Bảo Lộc",063.3864130,
+68,lamdong,co_so,Chi cục Thuế Khu vực Đức Trọng - Đơn Dương,Quốc lộ 20- thị trấn Liên Nghĩa - huyện Đức Trọng,063 3843 110,063.3841254
+75,dongnai,tinh,Thuế Tỉnh Đồng Nai,"Số 1888/1, đường Nguyễn Ái Quốc, khu phố 4, phường Trấn Biên, Đồng Nai",0251.3846718,
+75,dongnai,co_so,Thuế cơ sở 1 tỉnh Đồng Nai,ấp Tam Hiệp - Xã Xuân Hiệp - Đồng Nai,0251 3871 110,
+75,dongnai,co_so,Thuế cơ sở 10 tỉnh Đồng Nai,"1192 Phú Riềng Đỏ, Phường Bình Phước, tỉnh Đồng Nai",02713. 860 312,
+75,dongnai,co_so,Thuế cơ sở 2 tỉnh Đồng Nai,"Số 38, Cách Mạng Tháng 8, Phường Xuân An, Đồng Nai",0251 3877228,
+75,dongnai,co_so,Thuế cơ sở 3 tỉnh Đồng Nai,"244 Cách Mạng Tháng 8, Phường Trấn Biên, Tỉnh Đồng Nai",02513 942 539 - 02513 846 686,
+75,dongnai,co_so,Thuế cơ sở 4 tỉnh Đồng Nai,"Hiệp Tâm 1, Xã Định Quán, Đồng Nai",0251 3851782,
+75,dongnai,co_so,Thuế cơ sở 5 tỉnh Đồng Nai,"Đường Nguyễn Hữu Cảnh, Khu Phước Hải - Xã Long Thành - Đồng Nai.",0251 3547670,
+75,dongnai,co_so,Thuế cơ sở 6 tỉnh Đồng Nai,"KP3, Đường Nguyễn Hữu Cảnh, Xã Trảng Bom, Đồng Nai",02513. 921279,
+75,dongnai,co_so,Thuế cơ sở 7 tỉnh Đồng Nai,"Khu phố 1, Xã Tân Khai, tỉnh Đồng Nai",02713 632105 - 02713 632106,
+75,dongnai,co_so,Thuế cơ sở 8 tỉnh Đồng Nai,"Đường Võ Nguyên Giáp, KP.5, Phường Phước Bình, tỉnh Đồng Nai",02713 709 688,
+75,dongnai,co_so,Thuế cơ sở 9 tỉnh Đồng Nai,"270, Quốc lộ 13, xã Lộc Ninh, tỉnh Đồng Nai",02713 566 888,
+79,tphcm,tinh,Thuế thành phố Hồ Chí Minh,"Số 63 Vũ Tông Phan, phường An Phú, thành phố Thủ Đức, Thành phố Hồ Chí Minh",(028) 37 702288,(028) 37 702288
+79,tphcm,co_so,Chi cục Thuế Huyện Bình Chánh,"Số 3 Đường số 4, Khu trung tâm hành chính huyện, thị trấn Tân Túc - Huyện Bình Chánh",Bộ phận một cửa: (028) 37523872 Tiếp nhận thông tin đường dây nóng: (028) 37524923,0837523924
+79,tphcm,co_so,Chi cục Thuế Huyện Cần Giờ,Đường Đào Cử - Thị trấn Cần Thạnh - Huyện Cần Giờ,(028) 38740302,0838740587
+79,tphcm,co_so,Chi cục Thuế Huyện Củ Chi,77A Khu phố 7 - Thi trấn Củ Chi - Huyện Củ Chi,(028) 37925097,0838920417
+79,tphcm,co_so,Chi cục Thuế Khu vực Quận 12 - Huyện Hóc Môn,282A - Nguyễn Ảnh Thủ - P.Hiệp Thành - Quận 12,(028) 38917431,0837155734
+79,tphcm,co_so,Chi cục Thuế Khu vực Quận 12 - Huyện Hóc Môn (Bộ phận một cửa tại Huyện Hóc Môn),90 Bà Triệu - Thị trấn Hóc Môn - Huyện Hóc Môn,(028) 62511497,0862511495
+79,tphcm,co_so,Chi cục Thuế Khu vực Quận 7 - Huyện Nhà Bè,"1333 Huỳnh Tấn Phát, Phường Bình Thuận, Quận 7, Thành phố Hồ Chí Minh",(028) 37720473,0838720242
+79,tphcm,co_so,Chi cục Thuế Khu vực Quận 7 - Huyện Nhà Bè (Bộ phận một cửa tại Huyện Nhà Bè),"296A ấp 1, Nguyễn Bình - xã Phú Xuân - Huyện Nhà Bè",(028) 37827921,0837827722
+79,tphcm,co_so,Chi cục Thuế Quận 1,Số 08 Nguyễn Văn Thủ-Quận 1,(028) 39106241,0838465625
+79,tphcm,co_so,Chi cục Thuế Quận 10,3/1 Thành Thái - Phường 14 -Quận 10,(028) 38662801,
+79,tphcm,co_so,Chi cục Thuế Quận 11,274 Bình Thới- Phường 10 -Quận 11,(028) 39630825,0839635385
+79,tphcm,co_so,Chi cục Thuế Quận 2,Số 1398 Đường Đồng Văn Cống-Khu Hành Chính-Phường Thạnh Mỹ Lợi- Quận 2,(028) 37423431,0837423440
+79,tphcm,co_so,Chi cục Thuế Quận 3,152-154 Võ Văn Tần-Phường 6 - Quận 3,(028) 39349001,0839349636
+79,tphcm,co_so,Chi cục Thuế Quận 4,Số 37/13 Đoàn Như Hài - Phường 12 - Quận 4,(028) 39349192,0838268310
+79,tphcm,co_so,Chi cục Thuế Quận 5,262-264 Trần Phú - Phường 8 - Quận 5,(028) 39235611,0839242684
+79,tphcm,co_so,Chi cục Thuế Quận 6,683 Hồng Bàng - Phường 6 - Quận 6,(028) 39697716,0839697715
+79,tphcm,co_so,Chi cục Thuế Quận 8,1079 Phạm Thế Hiển - Phường 5 - Quận 8,(028) 38506081,0839816460
+79,tphcm,co_so,Chi cục Thuế Quận 9,25B Lê Văn Duyệt - Phường Hiệp Phú - Quận 9,(028) 37308337,
+79,tphcm,co_so,Chi cục Thuế Quận Bình Thạnh,368 Bạch Đằng - Phường 14 - Quận Bình Thạnh,(028) 35510304,0838412370
+79,tphcm,co_so,Chi cục Thuế Quận Bình Tân,528 Kinh Dương Vương - Phường An Lạc A - Quận Bình Tân,(028) 37526842,0838776150
+79,tphcm,co_so,Chi cục Thuế Quận Gò Vấp,"354 Nguyễn Văn Lượng, Phường 16, Gò Vấp, Thành phố Hồ Chí Minh",(028) 39894436,0838944090
+79,tphcm,co_so,Chi cục Thuế Quận Tân Bình,450 Trường Chinh - Phường 13 - Quận Tân Bình,(028) 38102090,0838120100
+79,tphcm,co_so,Chi cục Thuế Quận Tân Phú,"14 Nguyễn Văn Săng, Tân Sơn Nhì, Tân Phú, Thành phố Hồ Chí Minh",(028) 38124031,0838122141
+79,tphcm,co_so,Chi cục Thuế Thành Phố Thủ Đức,"số 1398 đường Đồng Văn Cống, Khu hành chính, phường Thạnh Mỹ Lợi, TP Thủ Đức, TP.HCM",(028) 374.234.46,0838962825
+79,tphcm,co_so,Chi cục thuế quận Phú Nhuận,145/5 Nguyễn Văn Trỗi - P11-Quận Phú Nhuận,(028) 39971163,0839972743
+80,tayninh,tinh,Thuế tỉnh Tây Ninh,"Số 10 Quốc lộ 1, phường Long An, tỉnh Tây Ninh",0272 3823 662; 0272 3839 180,
+80,tayninh,co_so,Thuế cơ sở 1 tỉnh Tây Ninh,"Số 25 Nguyễn An Ninh, phường Long An, tỉnh Tây Ninh",0272 3523 707,
+80,tayninh,co_so,Thuế cơ sở 10 tỉnh Tây Ninh,"Số 32A, đường Nguyễn Văn Linh, khu phố 3, xã Tân Biên, tỉnh Tây Ninh",0276 3874 228,
+80,tayninh,co_so,Thuế cơ sở 2 tỉnh Tây Ninh,"Số 38 Nguyễn Hữu Thọ, ấp Bến Lức 3, xã Bến Lức, tỉnh Tây Ninh",0272 3637 545,
+80,tayninh,co_so,Thuế cơ sở 3 tỉnh Tây Ninh,"Số 240 Nguyễn Thái Bình, xã Cần Giuộc, tỉnh Tây Ninh",0272 3874 941,
+80,tayninh,co_so,Thuế cơ sở 4 tỉnh Tây Ninh,"Số 181 tỉnh lộ 823, xã Hậu Nghĩa, tỉnh Tây Ninh",0272 3829 146,
+80,tayninh,co_so,Thuế cơ sở 5 tỉnh Tây Ninh,"Số 56 Quốc lộ 62, xã Tân Thạnh, tỉnh Tây Ninh",0272 3844 465,
+80,tayninh,co_so,Thuế cơ sở 6 tỉnh Tây Ninh,"Địa chỉ: 26 đường 30/4, Phường Kiến Tường, tỉnh Tây Ninh",0272 3841 344,
+80,tayninh,co_so,Thuế cơ sở 7 tỉnh Tây Ninh,"Số 274, Quốc lộ 22B, khu phố Nội Ô A, phường Gò Dầu, tỉnh Tây Ninh",0276 3853 308,
+80,tayninh,co_so,Thuế cơ sở 8 tỉnh Tây Ninh,"Số 226, đường 30/4, phường Tân Ninh, tỉnh Tây Ninh",0276 3812 570,
+80,tayninh,co_so,Thuế cơ sở 9 tỉnh Tây Ninh,"Số 104, đường Hai Bà Trưng, khu phố 3, phường Long Hoa, tỉnh Tây Ninh",0276 3838 552,
+82,dongthap,tinh,Thuế tỉnh Đồng Tháp,"Số 900, đường Lý Thường Kiệt, phường Đạo Thạnh, tỉnh Đồng Tháp",0273 3874 808,
+82,dongthap,co_so,Chi cục Thuế Khu Vực 6,"Đường Nguyễn Huệ, Khóm 5, Thị trấn Tràm chim - Tam Nông",,
+82,dongthap,co_so,Chi cục Thuế huyện Cao Lãnh,,,
+82,dongthap,co_so,Thuế cơ sở 1,,,
+82,dongthap,co_so,Thuế cơ sở 2,,,
+82,dongthap,co_so,Thuế cơ sở 3,,,
+82,dongthap,co_so,Thuế cơ sở 4,,,
+82,dongthap,co_so,Thuế cơ sở 5,"Số 111, Lý Thường Kiệt, phường Cao Lãnh, tỉnh Đồng Tháp",02773 851451,
+82,dongthap,co_so,Thuế cơ sở 6,"Số 122 đường Nguyễn Sinh Sắc, khu phố Hòa Khánh, phường Sa Đéc, tỉnh Đồng Tháp",02773868551,
+82,dongthap,co_so,Thuế cơ sở 7,"Số 45, Quốc lộ 30, phường An Bình, tỉnh Đồng Tháp",0277.3563.311,
+82,dongthap,co_so,Thuế cơ sở 8,"Số 65, đường 30/4, ấp Mỹ An 3, xã Tháp Mười, tỉnh Đồng Tháp",02773.824.245,
+82,dongthap,co_so,Thuế cơ sở 9,"Quốc lộ 80, Ấp Bình Lợi, xã Lấp Vò, tỉnh Đồng Tháp",0277.3845.127,
+86,vinhlong,tinh,Thuế tỉnh Vĩnh Long,"Số 6G, Tổ 37A, Khóm 5, phuờng Long Châu, tỉnh Vĩnh Long",0270.3828084,
+86,vinhlong,co_so,Thuế Cơ sở 1 tỉnh Vĩnh Long,"Số 33/1, Đường 3 tháng 2, Phường Long Châu, Tỉnh Vĩnh Long",02703.822261,
+86,vinhlong,co_so,Thuế Cơ sở 10 tỉnh Vĩnh Long,"Đường Huỳnh Tấn Phát, Xã Bình Đại, Tỉnh Vĩnh Long",0275.3891567,
+86,vinhlong,co_so,Thuế Cơ sở 11 tỉnh Vĩnh Long,"Số 395/18B, Ấp 2, Xã Chợ Lách, Tỉnh Vĩnh Long",0275.3871202,
+86,vinhlong,co_so,Thuế Cơ sở 12 tỉnh Vĩnh Long,"Ấp Phú Quới, Xã Mỏ Cày, Tỉnh Vĩnh Long",0275.3843235,
+86,vinhlong,co_so,Thuế Cơ sở 2 tỉnh Vĩnh Long,"Khóm 5, Phường Bình Minh, Tỉnh Vĩnh Long",0270.3890313,
+86,vinhlong,co_so,Thuế Cơ sở 3 tỉnh Vĩnh Long,"Khóm Tường Lễ, xã Tam Bình, Tỉnh Vĩnh Long",0270.3860273,
+86,vinhlong,co_so,Thuế Cơ sở 4 tỉnh Vĩnh Long,"Ấp Minh Xuân 1, Xã Trung Thành, Tỉnh Vĩnh Long",0270.3870243,
+86,vinhlong,co_so,Thuế Cơ sở 5 tỉnh Vĩnh Long,"Số 104 Đường Trần Văn Long, Khóm 1, Phường Nguyệt Hóa, Tỉnh Vĩnh Long",0294.3753215,
+86,vinhlong,co_so,Thuế Cơ sở 6 tỉnh Vĩnh Long,"Số 149, Đường 3 tháng 2, Khóm 5, Xã Trà Cú, Tỉnh Vĩnh Long",0294.3822032,
+86,vinhlong,co_so,Thuế Cơ sở 7 tỉnh Vĩnh Long,"Số 89 Đường 3 tháng 2, Khóm 1, Phường Duyên Hải, Tỉnh Vĩnh Long",0294.3833997,
+86,vinhlong,co_so,Thuế Cơ sở 8 tỉnh Vĩnh Long,"Quốc lộ 53, Khóm 3, Xã Càng Long, Tỉnh Vĩnh Long",0294.3882018,
+86,vinhlong,co_so,Thuế Cơ sở 9 tỉnh Vĩnh Long,"Số 99A9 Đồng Văn Cống, Phường Bến Tre, Tỉnh Vĩnh Long",0275.3816324,
+91,angiang,tinh,Thuế tỉnh An Giang,"G15-1, đường 3/2, Phường Rạch Giá, tỉnh An Giang.",(0297) 3862.581,
+91,angiang,co_so,Thuế cơ sở 1,"G15-1 đường 3/2, phường Rạch Giá, tỉnh An Giang",02973.815.823,
+91,angiang,co_so,Thuế cơ sở 10,"Đường Nguyễn Cư Trinh, phường Long Phú, tỉnh An Giang",02963.822.261,
+91,angiang,co_so,Thuế cơ sở 11,"Số 154, đường Trà Sơn, khóm Hòa Hưng, Phường Thới Sơn, tỉnh An Giang",02963.875.248,
+91,angiang,co_so,Thuế cơ sở 2,"198K đường 30/4, khu phố 1 - Dương Đông, đặc khu Phú Quốc, tỉnh An Giang",02973.995.998,
+91,angiang,co_so,Thuế cơ sở 3,"Lô B9 - B10, đường Nguyễn Văn Cừ, phường Hà Tiên, tỉnh An Giang",02973.852.013,
+91,angiang,co_so,Thuế cơ sở 4,"Khu phố đường Hòn, xã Hòn Đất, tỉnh An Giang",02973.841.187,
+91,angiang,co_so,Thuế cơ sở 5,"Ấp Nội Ô, xã Giồng Riềng, tỉnh An Giang",02973.821.012,
+91,angiang,co_so,Thuế cơ sở 6,"Khu phố 2, xã An Minh, tỉnh An Giang",02973.884.033,
+91,angiang,co_so,Thuế cơ sở 7,"Số 03 Bùi Văn Danh, phường Long Xuyên, tỉnh An Giang",02963.846.807,
+91,angiang,co_so,Thuế cơ sở 8,"Số 50, đường Phan Đình Phùng, phường Châu Đốc, tỉnh An Giang",02963.869.093,
+91,angiang,co_so,Thuế cơ sở 9,"Số 2, đường Nguyễn Huệ, xã Chợ Mới, tỉnh An Giang",02963.887.166,
+92,cantho,tinh,Các Thuế cơ sở,,,
+92,cantho,co_so,Thuế thành phố Cần Thơ,"379 Nguyễn Văn Cừ, P. An Khánh, Q. Ninh Kiều, TP. Cần Thơ",02923.829605 - 02923.820732,02923.823915
+96,camau,tinh,Thuế tỉnh Cà Mau,"Số 292, Trần Hưng Đạo, Phường Tân Thành, Tỉnh Cà Mau",,
+96,camau,co_so,Thuế cơ sở 1 tỉnh Cà Mau,"Số 01, An Dương Vương, Phường Tân Thành, tỉnh Cà Mau",0290 3833220,
+96,camau,co_so,Thuế cơ sở 2 tỉnh Cà Mau,"Số 09, Võ Văn Kiệt, Phường Bạc Liêu, tỉnh Cà Mau",0291 3959679,
+96,camau,co_so,Thuế cơ sở 3 tỉnh Cà Mau,"Số 247, Đường Hùng Vương, Khóm 1, Xã Năm Căn, tỉnh Cà Mau",0290.3878459 - 0290.3878454,0290.3878451
+96,camau,co_so,Thuế cơ sở 4 tỉnh Cà Mau,"Số 03, Đường 19/5, Khóm 2, Xã Cái Nước, Tỉnh Cà Mau",0290 3883889,
+96,camau,co_so,Thuế cơ sở 5 tỉnh Cà Mau,"Số 79, Lê Công Nhân, Khóm 3, xã Thới Bình, tỉnh Cà Mau",0290 3860023,
+96,camau,co_so,Thuế cơ sở 6 tỉnh Cà Mau,"Số 391, QL1A, ấp Thị Trấn A, xã Hòa Bình, tỉnh Cà Mau",0291 3880131,
+96,camau,co_so,Thuế cơ sở 7 tỉnh Cà Mau,"QL1A, Khóm 1, Phường Giá Rai, tỉnh Cà Mau",0291 3850217 - 0291 3848170,
+96,camau,co_so,Thuế cơ sở 8 tỉnh Cà Mau,"Ấp Hành Chính, xã Phước Long, tỉnh Cà Mau",0291 3864278,

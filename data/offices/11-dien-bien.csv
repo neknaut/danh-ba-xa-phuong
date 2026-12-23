@@ -1,2 +1,7 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 11-thue-1,tinh,11,,,thue,Thuế tỉnh Điện Biên,"Đường 7/5, tổ dân phố 7 tháng 5, phường Điện Biên Phủ",,,021.53 837266,,https://dienbien.gdt.gov.vn,,,,,gdt-dienbien-2026,2026-12-23,transcribed,
+11-thue-101,tinh,11,,,thue,Thuế cơ sở 1 tỉnh Điện Biên,Phường Điện Biên Phủ,,,02153.810.514,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
+11-thue-201,tinh,11,,,thue,Thuế cơ sở 2 tỉnh Điện Biên,Phường Mường Thanh,,,02153.925.698,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
+11-thue-301,tinh,11,,,thue,Thuế cơ sở 3 tỉnh Điện Biên,Xã Tuần Giáo,,,02153.862.343,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
+11-thue-401,tinh,11,,,thue,Thuế cơ sở 4 tỉnh Điện Biên,Xã Na Sang,,,,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+11-thue-501,tinh,11,,,thue,Thuế cơ sở 5 tỉnh Điện Biên,Xã Mường Nhé,,,02153.740.201,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,

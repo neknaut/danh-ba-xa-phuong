@@ -1,2 +1,13 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 91-thue-1,tinh,91,,,thue,Thuế tỉnh An Giang,"G15-1, đường 3/2, phường Rạch Giá",,,,,https://angiang.gdt.gov.vn,,,,,gdt-angiang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+91-thue-1001,tinh,91,,,thue,Thuế cơ sở 10 tỉnh An Giang,"Đường Nguyễn Cư Trinh, phường Long Phú",,,02963.822.261,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-101,tinh,91,,,thue,Thuế cơ sở 1 tỉnh An Giang,"G15-1 đường 3/2, phường Rạch Giá",,,02973.815.823,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-1101,tinh,91,,,thue,Thuế cơ sở 11 tỉnh An Giang,"Số 154, đường Trà Sơn, khóm Hòa Hưng, Phường Thới Sơn",,,02963.875.248,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-201,tinh,91,,,thue,Thuế cơ sở 2 tỉnh An Giang,"198K đường 30/4, khu phố 1 - Dương Đông, đặc khu Phú Quốc",,,02973.995.998,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-301,tinh,91,,,thue,Thuế cơ sở 3 tỉnh An Giang,"Lô B9 - B10, đường Nguyễn Văn Cừ, phường Hà Tiên",,,02973.852.013,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-401,tinh,91,,,thue,Thuế cơ sở 4 tỉnh An Giang,"Khu phố đường Hòn, xã Hòn Đất",,,02973.841.187,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-501,tinh,91,,,thue,Thuế cơ sở 5 tỉnh An Giang,"Ấp Nội Ô, xã Giồng Riềng",,,02973.821.012,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-601,tinh,91,,,thue,Thuế cơ sở 6 tỉnh An Giang,"Khu phố 2, xã An Minh",,,02973.884.033,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-701,tinh,91,,,thue,Thuế cơ sở 7 tỉnh An Giang,"Số 03 Bùi Văn Danh, phường Long Xuyên",,,02963.846.807,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-801,tinh,91,,,thue,Thuế cơ sở 8 tỉnh An Giang,"Số 50, đường Phan Đình Phùng, phường Châu Đốc",,,02963.869.093,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-thue-901,tinh,91,,,thue,Thuế cơ sở 9 tỉnh An Giang,"Số 2, đường Nguyễn Huệ, xã Chợ Mới",,,02963.887.166,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,

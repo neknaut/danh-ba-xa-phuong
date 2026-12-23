@@ -186,3 +186,12 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26503-cong_an-1,xa,75,26503,Phước An,cong_an,,"Đường Hùng Vương, ấp Bàu Bông, xã Phước An",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26503-hcc-1,xa,75,26503,Phước An,hcc,,"đường Hùng Vương, ấp Bàu Bông, xã Phước An",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 75-hcc-1,tinh,75,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Đồng Nai,"225, đường Võ Thị Sáu, khu phố 7, phường Trấn Biên",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
+75-thue-1,tinh,75,,,thue,Thuế tỉnh Đồng Nai,"Số 1888/1, đường Nguyễn Ái Quốc, khu phố 4, phường Trấn Biên",,,0251.3846718,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,
+75-thue-1001,tinh,75,,,thue,Thuế cơ sở 10 tỉnh Đồng Nai,"1192 Phú Riềng Đỏ, Phường Bình Phước",,,02713. 860 312,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,
+75-thue-301,tinh,75,,,thue,Thuế cơ sở 3 tỉnh Đồng Nai,"244 Cách Mạng Tháng 8, Phường Trấn Biên",,,,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+75-thue-401,tinh,75,,,thue,Thuế cơ sở 4 tỉnh Đồng Nai,"Hiệp Tâm 1, Xã Định Quán",,,0251 3851782,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,
+75-thue-501,tinh,75,,,thue,Thuế cơ sở 5 tỉnh Đồng Nai,"Đường Nguyễn Hữu Cảnh, Khu Phước Hải, Xã Long Thành - Đồng Nai",,,0251 3547670,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,
+75-thue-601,tinh,75,,,thue,Thuế cơ sở 6 tỉnh Đồng Nai,"KP3, Đường Nguyễn Hữu Cảnh, Xã Trảng Bom",,,02513. 921279,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,
+75-thue-701,tinh,75,,,thue,Thuế cơ sở 7 tỉnh Đồng Nai,"Khu phố 1, Xã Tân Khai",,,,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+75-thue-801,tinh,75,,,thue,Thuế cơ sở 8 tỉnh Đồng Nai,"Đường Võ Nguyên Giáp, KP.5, Phường Phước Bình",,,02713 709 688,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,
+75-thue-901,tinh,75,,,thue,Thuế cơ sở 9 tỉnh Đồng Nai,"270, Quốc lộ 13, xã Lộc Ninh",,,02713 566 888,,https://dongnai.gdt.gov.vn,,,,,gdt-dc-dongnai-2026,2026-12-23,transcribed,

@@ -145,3 +145,19 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 09154-hcc-1,xa,25,09154,Vĩnh Phú,hcc,,Xã Vĩnh Phú,,,02113791118,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
 25-hcc-1,tinh,25,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Phú Thọ,"Số 398, đường Trần Phú, phường Việt Trì",,,0210 2222 555,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 2 cơ sở khác
 25-thue-1,tinh,25,,,thue,Thuế tỉnh Phú Thọ,"Số 376, Đường Nguyễn Tất Thành, Phường Việt Trì",,,0210.220.6789,,https://phutho.gdt.gov.vn,,,,,gdt-phutho-2026,2026-12-23,transcribed,
+25-thue-1001,tinh,25,,,thue,Thuế cơ sở 10 tỉnh Phú Thọ,"KM 10, Xã Tam Đảo",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-101,tinh,25,,,thue,Thuế cơ sở 1 tỉnh Phú Thọ,"Đường Vũ Thế Lang, Phường Việt Trì",,,0210 3850905,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-1101,tinh,25,,,thue,Thuế cơ sở 11 tỉnh Phú Thọ,"Tổ dân phố Long Cương, Xã Lập Thạch",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-1201,tinh,25,,,thue,Thuế cơ sở 12 tỉnh Phú Thọ,"Đường M.Colani, phường Hòa Bình",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-1301,tinh,25,,,thue,Thuế cơ sở 13 tỉnh Phú Thọ,"Khu Tân Thịnh, xã Tân Lạc",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-1401,tinh,25,,,thue,Thuế cơ sở 14 tỉnh Phú Thọ,"Số 02, đường Phạm Văn Đồng, tiểu khu 13, xã Lương Sơn",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-1501,tinh,25,,,thue,Thuế cơ sở 15 tỉnh Phú Thọ,Xã Kim Bôi,,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-1601,tinh,25,,,thue,Thuế cơ sở 16 tỉnh Phú Thọ,"Khu Phố Hàng Trạm, xã Yên Thủy",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-201,tinh,25,,,thue,Thuế cơ sở 2 tỉnh Phú Thọ,"KDC Phú Cường, Phường Phong Châu",,,02103.820.098,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-301,tinh,25,,,thue,Thuế cơ sở 3 tỉnh Phú Thọ,"Khu 2, xã Đoan Hùng",,,02103.880.259,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-401,tinh,25,,,thue,Thuế cơ sở 4 tỉnh Phú Thọ,"Khu 7, Xã Tam Nông",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+25-thue-501,tinh,25,,,thue,Thuế cơ sở 5 tỉnh Phú Thọ,"Khu Bình Dân, Xã Thanh Sơn",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+25-thue-601,tinh,25,,,thue,Thuế cơ sở 6 tỉnh Phú Thọ,"Số 216, đường Đông Phú, Xã Cẩm Khê",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+25-thue-701,tinh,25,,,thue,Thuế cơ sở 7 tỉnh Phú Thọ,"Đường Nguyễn Tất Thành, phường Phúc Yên",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-801,tinh,25,,,thue,Thuế cơ sở 8 tỉnh Phú Thọ,"Số 42 Nguyễn Trãi, phường Vĩnh Phúc",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,
+25-thue-901,tinh,25,,,thue,Thuế cơ sở 9 tỉnh Phú Thọ,"Số 110, Lê Xoay, Xã Vĩnh Tường",,,,,https://phutho.gdt.gov.vn,,,,,gdt-dc-phutho-2026,2026-12-23,transcribed,

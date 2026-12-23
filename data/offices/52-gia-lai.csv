@@ -1,3 +1,13 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 52-thue-1,tinh,52,,,thue,Thuế tỉnh Gia Lai,"Lô số CC - 02, Khu Đô thị - Du lịch - Văn hóa - Thể thao hồ Phú Hòa, phường Quy Nhơn Nam",,,0256.3821936,,https://gialai.gdt.gov.vn,,,,,gdt-gialai-2026,2026-12-23,transcribed,Trang ghi thêm 1 số điện thoại khác
+52-thue-1001,tinh,52,,,thue,Thuế cơ sở 10 tỉnh Gia Lai,"807 Hùng Vương, xã Chư Sê",,,0269.3506009,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
+52-thue-101,tinh,52,,,thue,Thuế cơ sở 1 tỉnh Gia Lai,"đường Điện Biên Phủ, phường Quy Nhơn Đông",,,,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+52-thue-1101,tinh,52,,,thue,Thuế cơ sở 11 tỉnh Gia Lai,"68A Nguyễn Huệ, phường Ayun Pa",,,0269.3852224,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
+52-thue-201,tinh,52,,,thue,Thuế cơ sở 2 tỉnh Gia Lai,"544 Trần Phú, phường Bình Định",,,,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+52-thue-301,tinh,52,,,thue,Thuế cơ sở 3 tỉnh Gia Lai,"Đường Quang Trung nối dài, xã Phù Cát",,,0356891961,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
+52-thue-401,tinh,52,,,thue,Thuế cơ sở 4 tỉnh Gia Lai,"04 Nguyễn Tất Thành, phường Bồng Sơn",,,0256.3761127,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
+52-thue-501,tinh,52,,,thue,Thuế cơ sở 5 tỉnh Gia Lai,"163 Trần Quang Diệu, xã Tây Sơn",,,,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+52-thue-601,tinh,52,,,thue,Thuế cơ sở 6 tỉnh Gia Lai,"222 Bùi Thị Xuân, phường An Khê",,,0269 3833531,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
+52-thue-801,tinh,52,,,thue,Thuế cơ sở 8 tỉnh Gia Lai,"57 - 59 Lý Thái Tổ, phường Diên Hồng",,,02693827788,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
+52-thue-901,tinh,52,,,thue,Thuế cơ sở 9 tỉnh Gia Lai,"94 Quang Trung, xã Đức Cơ",,,0269.3846109,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
 52-ubnd-1,tinh,52,,,ubnd,Ủy ban nhân dân tỉnh Gia Lai,"1 Trần Phú, phường Quy Nhơn",,,,,,,,,,gl-tru-so-2025,2026-12-23,transcribed,
