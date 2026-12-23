@@ -188,10 +188,10 @@ function province(view, p, tab) {
   );
 
   view.append(el("nav", {class:"downloads"}, el("a",{href:"#bando/"+p.code},"Bản đồ"),
-    el("a",{href:"#chatluong/"+p.code},"Độ phủ"), "Tải danh mục xã",
+    el("a",{href:"#chatluong/"+p.code},"Độ phủ"), el("span", {class:"formats"}, "Tải danh mục xã",
     ...["xlsx","csv","json"].map(ext=>el("a",{download:p.code+"."+ext,
       href:"api/v1/"+(ext==="json" ? "provinces/"+p.code+"/communes.json" : "export/"+p.code+"."+ext)},
-      ext==="xlsx" ? "Excel" : ext.toUpperCase()))));
+      ext==="xlsx" ? "Excel" : ext.toUpperCase())))));
   const secs = SECTIONS.map((s) => ({ ...s, offices: provinceOffices(p.code, s) }))
     .filter((s) => s.offices.length || CORE.includes(s.key));
   const cur = secs.find((s) => s.key === tab);

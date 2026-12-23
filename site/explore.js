@@ -93,9 +93,9 @@ export function explore(view, path, data, el) {
         stats.append(el("li", {}, el("strong", {}, n.toLocaleString("vi-VN")), el("span", {}, label)));
       }
       const rows = el("tbody");
-      const table = el("table", {}, el("thead", {}, el("tr", {},
-        ["Tỉnh, thành","Xã có địa chỉ","Mã bưu chính","Tên thôn","Chờ đối chiếu","Chênh lệch","Mốc so sánh"]
-          .map(t => el("th", {}, t)))), rows);
+      const labels = ["Tỉnh, thành","Xã có địa chỉ","Mã bưu chính","Tên thôn","Chờ đối chiếu","Chênh lệch","Mốc so sánh"];
+      const table = el("table", {"aria-label":"Độ phủ từng tỉnh"}, el("thead", {}, el("tr", {},
+        labels.map(t => el("th", {scope:"col"}, t)))), rows);
       function draw() {
         rows.replaceChildren();
         for (const item of coverage) {
@@ -105,7 +105,7 @@ export function explore(view, path, data, el) {
           rows.append(el("tr", {}, [link("#"+c,item.name), item.communes_with_address+"/"+item.communes,
             item.postal+"/"+item.communes,r.rows,r.compiled_list,r.difference === "" ? "—" : r.difference,
             r.status ? (r.status === "plan" ? "Phương án " : "Hoàn thành ") + r.as_of : "Chưa có"]
-            .map(t => el("td", {}, t))));
+            .map((t, i) => el("td", {}, i ? el("span", {class:"metric-label","aria-hidden":"true"}, labels[i]) : null, el("span", {}, t)))));
         }
       }
       select.onchange = draw;
