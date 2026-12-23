@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "site", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8765", "--directory", "C:/Users/KenaT/AppData/Local/Temp/claude/s/963862821339/scratchpad/_site"], "port": 8765 }
+  ]
+}
