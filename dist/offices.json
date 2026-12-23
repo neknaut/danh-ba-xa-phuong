@@ -13876,6 +13876,35 @@
   "address_full": "Số 167, đường Chu Văn An, Phường Đông Kinh, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "05977-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "05977",
+  "unit_name": "Đông Kinh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "số 2 Lê Lợi, phường Đông Kinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "số 2 Lê Lợi, phường Đông Kinh, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "05983-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -13903,6 +13932,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Đường Quang Trung, Phường Lương Văn Tri, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "05983-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "05983",
+  "unit_name": "Lương Văn Tri",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "số 10 Hoàng Văn Thụ, khối Cửa Bắc, phường Lương Văn Tri",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "số 10 Hoàng Văn Thụ, khối Cửa Bắc, phường Lương Văn Tri, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "05986-cong_an-1",
@@ -13934,6 +13992,35 @@
   "address_full": "Thôn Hoàng Tân, Phường Tam Thanh, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "05986-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "05986",
+  "unit_name": "Tam Thanh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "số 759 Trần Đăng Ninh, phường Tam Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "số 759 Trần Đăng Ninh, phường Tam Thanh, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06001-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -13961,6 +14048,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Khuổi Bây B, Xã Đoàn Kết, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06001-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06001",
+  "unit_name": "Đoàn Kết",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Nà Slản, xã Đoàn Kết",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Nà Slản, xã Đoàn Kết, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06004-cong_an-1",
@@ -13992,6 +14108,35 @@
   "address_full": "Thôn Long Thịnh, Xã Quốc Khánh, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06004-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06004",
+  "unit_name": "Quốc Khánh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Thống Nhất, xã Quốc Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Thống Nhất, xã Quốc Khánh, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06019-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14019,6 +14164,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Áng Mò, Xã Tân Tiến, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06019-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06019",
+  "unit_name": "Tân Tiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Áng Mò, xã Tân Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Áng Mò, xã Tân Tiến, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06037-cong_an-1",
@@ -14050,6 +14224,35 @@
   "address_full": "Thôn 4, Xã Kháng Chiến, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06037-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06037",
+  "unit_name": "Kháng Chiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Pác Pàu, xã Kháng Chiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Pác Pàu, xã Kháng Chiến, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06040-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14077,6 +14280,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Số 193, đường Hoàng Văn Thụ, Khu 1, Xã Thất Khê, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06040-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06040",
+  "unit_name": "Thất Khê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khu 1, xã Thất Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khu 1, xã Thất Khê, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06046-cong_an-1",
@@ -14108,6 +14340,35 @@
   "address_full": "Thôn Đoỏng Nà, Xã Tràng Định, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06046-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06046",
+  "unit_name": "Tràng Định",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Đoỏng Nà, xã Tràng Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Đoỏng Nà, xã Tràng Định, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06058-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14135,6 +14396,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bình Độ, Xã Quốc Việt, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06058-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06058",
+  "unit_name": "Quốc Việt",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Nà Nạ, xã Quốc Việt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Nà Nạ, xã Quốc Việt, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06073-cong_an-1",
@@ -14166,6 +14456,35 @@
   "address_full": "Thôn Nà Pàn, Xã Hoa Thám, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06073-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06073",
+  "unit_name": "Hoa Thám",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Nà Pàn, xã Hoa Thám",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Nà Pàn, xã Hoa Thám, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06076-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14193,6 +14512,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Khuổi Lùng, Xã Quý Hòa, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06076-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06076",
+  "unit_name": "Quý Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Khuổi Lùng, xã Quý Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Khuổi Lùng, xã Quý Hòa, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06079-cong_an-1",
@@ -14224,6 +14572,35 @@
   "address_full": "Thôn Kim Liên, Xã Hồng Phong, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06079-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06079",
+  "unit_name": "Hồng Phong",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Văn Mịch, xã Hồng Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Văn Mịch, xã Hồng Phong, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06085-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14251,6 +14628,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Ba Biển, Xã Thiện Hòa, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06085-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06085",
+  "unit_name": "Thiện Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Ba Biển, xã Thiện Hoà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Ba Biển, xã Thiện Hoà, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06091-cong_an-1",
@@ -14282,6 +14688,35 @@
   "address_full": "Thôn Pác Khuông, Xã Thiện Thuật, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06091-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06091",
+  "unit_name": "Thiện Thuật",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Pác Khuông, xã Thiện Thuật",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Pác Khuông, xã Thiện Thuật, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06103-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14309,6 +14744,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Nà Mèo, Xã Thiện Long, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06103-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06103",
+  "unit_name": "Thiện Long",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Tà Chu, xã Thiện Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Tà Chu, xã Thiện Long, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06112-cong_an-1",
@@ -14340,6 +14804,35 @@
   "address_full": "Khối Phố Trần Hưng Đạo, Xã Bình Gia, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06112-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06112",
+  "unit_name": "Bình Gia",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khối phố 2, xã Bình Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khối phố 2, xã Bình Gia, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06115-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14367,6 +14860,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bản Huấn, Xã Tân Văn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06115-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06115",
+  "unit_name": "Tân Văn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Bản Huấn, xã Tân Văn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Bản Huấn, xã Tân Văn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06124-cong_an-1",
@@ -14398,6 +14920,35 @@
   "address_full": "Số 88, Đường 13/10, Khu 1, Xã Na Sầm, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06124-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06124",
+  "unit_name": "Na Sầm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khu 3, xã Na Sầm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khu 3, xã Na Sầm, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06148-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14425,6 +14976,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Pác Cú, Xã Thụy Hùng, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06148-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06148",
+  "unit_name": "Thụy Hùng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Pác Cú, xã Thụy Hùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Pác Cú, xã Thụy Hùng, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06151-cong_an-1",
@@ -14456,6 +15036,35 @@
   "address_full": "Thôn Bản Kìa, Xã Hội Hoan, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06151-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06151",
+  "unit_name": "Hội Hoan",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Háng Van, xã Hội Hoan",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Háng Van, xã Hội Hoan, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06154-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14483,6 +15092,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Thống Nhất, Xã Văn Lãng, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06154-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06154",
+  "unit_name": "Văn Lãng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Tà Coóc, xã Văn Lãng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Tà Coóc, xã Văn Lãng, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06172-cong_an-1",
@@ -14514,6 +15152,35 @@
   "address_full": "175 Trục Chính, Xã Hoàng Văn Thụ, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06172-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06172",
+  "unit_name": "Hoàng Văn Thụ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Tà Lài, xã Hoàng Văn Thụ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Tà Lài, xã Hoàng Văn Thụ, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06184-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14541,6 +15208,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Số 7, đường Trần Hưng Đạo, Khu Dây Thép, Xã Đồng Đăng, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06184-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06184",
+  "unit_name": "Đồng Đăng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khu Nam Quan, xã Đồng Đăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khu Nam Quan, xã Đồng Đăng, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06187-cong_an-1",
@@ -14572,6 +15268,35 @@
   "address_full": "Số 135, Đường 03/2, Phường Kì Lừa, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06187-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06187",
+  "unit_name": "Kỳ Lừa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "số 133 đường 3-2, tổ 3, khối 6, phường Kỳ Lừa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "số 133 đường 3-2, tổ 3, khối 6, phường Kỳ Lừa, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06196-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14599,6 +15324,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bản Vàng, Xã Cao Lâu, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06196-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06196",
+  "unit_name": "Ba Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Bản Vàng, xã Ba Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Bản Vàng, xã Ba Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06211-cong_an-1",
@@ -14630,6 +15384,35 @@
   "address_full": "Thôn Bản Lòa, Xã Cao Lộc, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06211-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06211",
+  "unit_name": "Cao Lộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Bản Héc, xã Cao Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Bản Héc, xã Cao Lộc, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06220-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14657,6 +15440,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bản Luận, Xã Công Sơn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06220-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06220",
+  "unit_name": "Công Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Tồng Riền, xã Công Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Tồng Riền, xã Công Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06253-cong_an-1",
@@ -14688,6 +15500,35 @@
   "address_full": "Số 319, Phố Đức Hinh, Xã Văn Quan, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06253-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06253",
+  "unit_name": "Văn Quan",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "phố Đức Tâm, xã Văn Quan",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "phố Đức Tâm, xã Văn Quan, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06280-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14715,6 +15556,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Phố Điềm He 1, Xã Điềm He, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06280-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06280",
+  "unit_name": "Điềm He",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Phú Nhuận, xã Điềm He",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Phú Nhuận, xã Điềm He, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06286-cong_an-1",
@@ -14746,6 +15616,35 @@
   "address_full": "Thôn Nà Khàn, Xã Khánh Khê, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06286-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06286",
+  "unit_name": "Khánh Khê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xã Khánh Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "xã Khánh Khê, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06298-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14773,6 +15672,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Chợ Bãi 1, Xã Yên Phúc, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06298-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06298",
+  "unit_name": "Yên Phúc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Bản Dạ, xã Yên Phúc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Bản Dạ, xã Yên Phúc, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06313-cong_an-1",
@@ -14804,6 +15732,35 @@
   "address_full": "Thôn Bản Châu, Xã Tri Lễ, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06313-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06313",
+  "unit_name": "Tri Lễ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Bản Châu, xã Tri Lễ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Bản Châu, xã Tri Lễ, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06316-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14831,6 +15788,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Tồng Han, Xã Tân Đoàn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06316-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06316",
+  "unit_name": "Tân Đoàn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Còn Riềng, xã Tân Đoàn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Còn Riềng, xã Tân Đoàn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06325-cong_an-1",
@@ -14862,6 +15848,35 @@
   "address_full": "Số 504 Trần Đăng Ninh, Xã Bắc Sơn, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06325-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06325",
+  "unit_name": "Bắc Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khối phố Hoàng Văn Thụ, xã Bắc Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khối phố Hoàng Văn Thụ, xã Bắc Sơn, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06337-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14889,6 +15904,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Ngọc Lâu, Xã Tân Tri, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06337-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06337",
+  "unit_name": "Tân Tri",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Khau Ràng, xã Tân Tri",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Khau Ràng, xã Tân Tri, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06349-cong_an-1",
@@ -14920,6 +15964,35 @@
   "address_full": "Thôn Táng Nàng, Xã Hưng Vũ, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06349-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06349",
+  "unit_name": "Hưng Vũ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Mỏ Nhài, xã Hưng Vũ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Mỏ Nhài, xã Hưng Vũ, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06364-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -14947,6 +16020,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Vũ Lâm, Xã Vũ Lễ, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06364-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06364",
+  "unit_name": "Vũ Lễ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Hồng Minh, xã Vũ Lễ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Hồng Minh, xã Vũ Lễ, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06367-cong_an-1",
@@ -14978,6 +16080,35 @@
   "address_full": "Thôn Liên Sơn, Xã Vũ Lăng, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06367-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06367",
+  "unit_name": "Vũ Lăng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Tràng Sơn, xã Vũ Lăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Tràng Sơn, xã Vũ Lăng, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06376-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15005,6 +16136,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Gia Hòa 1, Xã Nhất Hòa, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06376-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06376",
+  "unit_name": "Nhất Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Gia Hòa 1, xã Nhất Hoà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Gia Hòa 1, xã Nhất Hoà, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06385-cong_an-1",
@@ -15036,6 +16196,35 @@
   "address_full": "Thôn Rừng Dong, Xã Hữu Lũng, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06385-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06385",
+  "unit_name": "Hữu Lũng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "đường 19-8, khu An Ninh, xã Hữu Lũng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "đường 19-8, khu An Ninh, xã Hữu Lũng, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06391-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15063,6 +16252,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Đồng Bụt, Xã Yên Bình, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06391-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06391",
+  "unit_name": "Yên Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Đồng Bụt, xã Yên Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Đồng Bụt, xã Yên Bình, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06400-cong_an-1",
@@ -15094,6 +16312,35 @@
   "address_full": "Thôn Đoàn Kết, Xã Hữu Liên, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06400-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06400",
+  "unit_name": "Hữu Liên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Gò Mãn, xã Hữu Liên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Gò Mãn, xã Hữu Liên, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06415-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15121,6 +16368,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Nhị Liên, Xã Vân Nham, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06415-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06415",
+  "unit_name": "Vân Nham",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Nhị Liên, xã Vân Nham",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Nhị Liên, xã Vân Nham, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06427-cong_an-1",
@@ -15152,6 +16428,35 @@
   "address_full": "Thôn Đằng, Xã Cai Kinh, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06427-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06427",
+  "unit_name": "Cai Kinh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Đồng Ngầu, xã Cai Kinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Đồng Ngầu, xã Cai Kinh, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06436-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15179,6 +16484,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Đoàn Kết, Xã Thiện Tân, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06436-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06436",
+  "unit_name": "Thiện Tân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Lân Luông, xã Thiện Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Lân Luông, xã Thiện Tân, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06445-cong_an-1",
@@ -15210,6 +16544,35 @@
   "address_full": "Thôn Bắc Lệ, Xã Tân Thành, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06445-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06445",
+  "unit_name": "Tân Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Đồng Liên, xã Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Đồng Liên, xã Tân Thành, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06457-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15237,6 +16600,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Suối Ngang I, Xã Tuấn Sơn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06457-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06457",
+  "unit_name": "Tuấn Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Keo, xã Tuấn Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Keo, xã Tuấn Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06463-cong_an-1",
@@ -15268,6 +16660,35 @@
   "address_full": "Khu Hữu Nghị, Xã Chi Lăng, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06463-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06463",
+  "unit_name": "Chi Lăng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khu trung tâm, xã Chi Lăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khu trung tâm, xã Chi Lăng, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06475-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15295,6 +16716,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Nam Nội, Xã Bằng Mạc, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06475-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06475",
+  "unit_name": "Bằng Mạc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Làng Giang, xã Bằng Mạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Làng Giang, xã Bằng Mạc, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06481-cong_an-1",
@@ -15326,6 +16776,35 @@
   "address_full": "Thôn Nà Lầm, Xã Chiến Thắng, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06481-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06481",
+  "unit_name": "Chiến Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Làng Thành, xã Chiến Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Làng Thành, xã Chiến Thắng, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06496-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15353,6 +16832,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Lạng Giai A, Xã Nhân Lý, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06496-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06496",
+  "unit_name": "Nhân Lý",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Lạng Giai A, xã Nhân Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Lạng Giai A, xã Nhân Lý, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06505-cong_an-1",
@@ -15384,6 +16892,35 @@
   "address_full": "Thôn Phố Cũ, Xã Vạn Linh, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06505-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06505",
+  "unit_name": "Vạn Linh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Phố mới, xã Vạn Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Phố mới, xã Vạn Linh, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06517-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15411,6 +16948,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Làng Hăng, Xã Quan Sơn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06517-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06517",
+  "unit_name": "Quan Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Làng Hăng, xã Quan Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Làng Hăng, xã Quan Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06526-cong_an-1",
@@ -15442,6 +17008,35 @@
   "address_full": "Khu 4, Xã Na Dương, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06526-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06526",
+  "unit_name": "Na Dương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "phố 2, xã Na Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "phố 2, xã Na Dương, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06529-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15469,6 +17064,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Khu Hòa Bình, Xã Lộc Bình, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06529-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06529",
+  "unit_name": "Lộc Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khu Hòa Bình, xã Lộc Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khu Hòa Bình, xã Lộc Bình, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06541-cong_an-1",
@@ -15500,6 +17124,35 @@
   "address_full": "Thôn Chi Ma, Xã Mẫu Sơn, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06541-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06541",
+  "unit_name": "Mẫu Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Long Đầu, xã Mẫu Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Long Đầu, xã Mẫu Sơn, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06565-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15527,6 +17180,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Bó Luồng, Xã Khuất Xá, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06565-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06565",
+  "unit_name": "Khuất Xá",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Bản Chu, xã Khuất Xá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Bản Chu, xã Khuất Xá, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06577-cong_an-1",
@@ -15558,6 +17240,35 @@
   "address_full": "Thông Khuôn Săm, Xã Thống Nhất, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06577-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06577",
+  "unit_name": "Thống Nhất",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Khòn Nà, xã Thống Nhất",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Khòn Nà, xã Thống Nhất, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06601-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15585,6 +17296,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Nà U, Xã Lợi Bác, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06601-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06601",
+  "unit_name": "Lợi Bác",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Nà U, xã Lợi Bác",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Nà U, xã Lợi Bác, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06607-cong_an-1",
@@ -15616,6 +17356,35 @@
   "address_full": "Thôn Pò Chang, Xã Xuân Dương, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06607-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06607",
+  "unit_name": "Xuân Dương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Pò Chang, xã Xuân Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Pò Chang, xã Xuân Dương, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06613-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15643,6 +17412,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Phật Chỉ, Xã Đình Lập, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06613-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06613",
+  "unit_name": "Đình Lập",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khu 4, xã Đình Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khu 4, xã Đình Lập, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06616-cong_an-1",
@@ -15674,6 +17472,35 @@
   "address_full": "Khu Thống Nhất, Xã Thái Bình, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06616-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06616",
+  "unit_name": "Thái Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khu Thống Nhất, xã Thái Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "khu Thống Nhất, xã Thái Bình, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06625-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15703,6 +17530,35 @@
   "address_full": "Thôn Bản Phục, Xã Kiên Mộc, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06625-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06625",
+  "unit_name": "Kiên Mộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Bản Phục, xã Kiên Mộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Bản Phục, xã Kiên Mộc, Tỉnh Lạng Sơn"
+ },
+ {
   "office_id": "06637-cong_an-1",
   "level": "xa",
   "province_code": "20",
@@ -15730,6 +17586,35 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Thôn Thống Nhất, Xã Châu Sơn, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "06637-ubnd-1",
+  "level": "xa",
+  "province_code": "20",
+  "unit_code": "06637",
+  "unit_name": "Châu Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Thống nhất, xã Châu Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ls-ubnd-65-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "thôn Thống nhất, xã Châu Sơn, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "07210-cong_an-1",

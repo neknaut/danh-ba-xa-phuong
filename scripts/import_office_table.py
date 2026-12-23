@@ -35,6 +35,7 @@ TABLES = [
      {"m’đrắk": "m’drắk", "ea m’dróh": "ea m’droh"}),
     ("75", "75-dong-nai.csv", "75-dong-nai/ca-dong-nai-2025.csv", "dni-ca-95-2025", {}),
     ("20", "20-lang-son.csv", "20-lang-son/ca-lang-son-2025.csv", "ls-ca-65-2025", {}),
+    ("20", "20-lang-son.csv", "20-lang-son/ubnd-lang-son-2025.csv", "ls-ubnd-65-2025", {}),
     ("96", "96-ca-mau.csv", "96-ca-mau/ca-ca-mau-2025.csv", "cm-ca-64-2025", {}),
 ]
 PROVINCE_ROW = "cấp tỉnh"

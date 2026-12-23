@@ -25,3 +25,4 @@ Mỗi thư mục con `<mã tỉnh>-<tên>/` chứa bản chép **giữ nguyên c
 | `20-lang-son/ca-lang-son-2025.csv` | Công an tỉnh Lạng Sơn công bố địa chỉ trụ sở chính 65 Công an xã, phường (trang congan.langson.gov.vn, 4/7/2025) | Đủ 65 dòng |
 | `96-ca-mau/ca-ca-mau-2025.csv` | Công an tỉnh Cà Mau thông báo trụ sở làm việc 64 Công an xã, phường (trang congan.camau.gov.vn, 14/7/2025) | 63 dòng và trụ sở Công an tỉnh; dòng Ninh Quới ghi trùng địa chỉ với Cái Nước nên bỏ |
 | `thue/thue-tinh-2026.csv` | Chân trang trang thông tin điện tử của từng Thuế tỉnh, thành phố (`<trang>.gdt.gov.vn`), đọc ngày 23/12/2026 | 20/34; 14 trang không ghi địa chỉ ở chân trang hoặc từ chối truy cập; nạp bằng `scripts/import_thue_tinh.py` |
+| `20-lang-son/ubnd-lang-son-2025.csv` | Trụ sở Đảng ủy, UBND 65 xã, phường do UBND tỉnh Lạng Sơn thông báo (báo Tuổi Trẻ, 6/7/2025) | Đủ 65 dòng; chỉ chép cột UBND |

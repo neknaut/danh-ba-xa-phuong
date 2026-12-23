@@ -50,7 +50,7 @@ Cập nhật 23/12/2026.
 | Ranh giới, diện tích, GeoJSON | ⬜ Chưa có. Diện tích từng xã chưa thấy công bố; bản đồ của Bộ Nông nghiệp và Môi trường chưa ghi điều kiện dùng lại |
 | Trang xem theo tỉnh, xã, cơ quan | ✅ Trong `site/`, tự đăng lên GitHub Pages khi bật |
 | Đơn vị ở hải đảo (cột `is_island`) | ✅ 21 đơn vị (13 đặc khu, 8 xã) theo Công văn 10996/BNV-CQĐP của Bộ Nội vụ |
-| Cơ quan nhà nước | 🟡 Một phần, có ở 25/34 tỉnh, thành phố. Cấp xã: công an 813/3.321 (Hà Nội, TP Hồ Chí Minh, Bắc Ninh, Tây Ninh, Đắk Lắk, Đồng Nai, Lạng Sơn, Cà Mau), UBND 291 (Hà Nội 85, Đà Nẵng, Lai Châu, Sơn La), trung tâm hoặc điểm phục vụ hành chính công 563 (Hà Nội, Đà Nẵng, Đồng Nai, Lai Châu, Sơn La, Phú Thọ). Cấp tỉnh: Thuế tỉnh, thành phố 20/34; UBND tỉnh 2; trung tâm hành chính công tỉnh 4; Công an tỉnh 1. Thuế cơ sở chưa có |
+| Cơ quan nhà nước | 🟡 Một phần, có ở 25/34 tỉnh, thành phố. Cấp xã: công an 813/3.321 (Hà Nội, TP Hồ Chí Minh, Bắc Ninh, Tây Ninh, Đắk Lắk, Đồng Nai, Lạng Sơn, Cà Mau), UBND 356 (Hà Nội 85, Đà Nẵng, Lai Châu, Sơn La, Lạng Sơn), trung tâm hoặc điểm phục vụ hành chính công 563 (Hà Nội, Đà Nẵng, Đồng Nai, Lai Châu, Sơn La, Phú Thọ). Cấp tỉnh: Thuế tỉnh, thành phố 20/34; UBND tỉnh 2; trung tâm hành chính công tỉnh 4; Công an tỉnh 1. Thuế cơ sở chưa có |
 
 Chi tiết theo tỉnh và loại cơ quan: [COVERAGE.md](COVERAGE.md).
 Ô trống nghĩa là **chưa có nguồn**, không phải "không có". Dự án không điền giá trị đoán.
