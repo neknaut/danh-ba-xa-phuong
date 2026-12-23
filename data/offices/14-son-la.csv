@@ -147,5 +147,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 04240-ubnd-1,xa,14,04240,Mường Lèo,ubnd,,"Bản Mạt, xã Mường Lèo",,,,,,,,,,sl-tru-so-75-2025,2026-12-23,transcribed,
 04246-hcc-1,xa,14,04246,Mường Lạn,hcc,,"Bản Mường Lạn, xã Mường Lạn",,,,,,,,,,sl-tru-so-75-2025,2026-12-23,transcribed,
 04246-ubnd-1,xa,14,04246,Mường Lạn,ubnd,,"Bản Mường Lạn, xã Mường Lạn",,,,,,,,,,sl-tru-so-75-2025,2026-12-23,transcribed,
+14-cong_an-1,tinh,14,,,cong_an,Công an tỉnh Sơn La,"số 678, đường Lê Duẩn – P.Chiềng Sinh",,,,banbientap@congansonla.gov.vn,https://congan.sonla.gov.vn,,,,,congan-sonla-2026,2026-12-23,transcribed,
 14-hcc-1,tinh,14,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Sơn La,"Tầng 1, tòa nhà 7 tầng, Trung tâm Lưu trữ lịch sử tỉnh Sơn La, khu quảng trường Tây Bắc, phường Chiềng Cơi",,,,,,,,,,sl-tru-so-75-2025,2026-12-23,transcribed,
 14-thue-1,tinh,14,,,thue,Thuế tỉnh Sơn La,"Đường Hoàng Quốc Việt, Phường Chiềng Cơi",,,0212 3852 229,,https://sonla.gdt.gov.vn,,,,,gdt-sonla-2026,2026-12-23,transcribed,"Trang còn ghi ""TP Sơn La"" (cấp cũ) giữa tên phường và tên tỉnh, đã bỏ"
+14-ubnd-1,tinh,14,,,ubnd,Ủy ban nhân dân tỉnh Sơn La,"Trụ sở HĐND - UBND - UBMTTQVN tỉnh và một số Sở, ban, ngành của tỉnh. Phường Chiềng Cơi",,,02123.852.011,,https://sonla.gov.vn,,,,,sonla-2026,2026-12-23,transcribed,"Chân trang chỉ ghi phường, chưa có số nhà, đường; số điện thoại là bộ phận văn thư"

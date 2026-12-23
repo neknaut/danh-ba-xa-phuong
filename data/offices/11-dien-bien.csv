@@ -1,4 +1,10 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+03203-ubnd-1,xa,11,03203,Na Son,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Na Son,,,,,https://nason.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03208-ubnd-1,xa,11,03208,Xa Dung,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Xa Dung - Bản Phì Nhừ B xã Xa Dung,,,,,https://xadung.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03358-ubnd-1,xa,11,03358,Núa Ngam,ubnd,,Xã Núa Ngam,,,0215 3900 696,,https://nuangam.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+03368-ubnd-1,xa,11,03368,Mường Nhà,ubnd,,"Bản Xẻ, xã Mường Nhà",,,,,https://muongnha.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03370-ubnd-1,xa,11,03370,Pu Nhi,ubnd,,Trụ sở Đảng ủy - HĐND & UBND xã Pu Nhi,,,,,https://punhi.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+11-cong_an-1,tinh,11,,,cong_an,Công an tỉnh Điện Biên,"SỐ 312, ĐƯỜNG VÕ NGUYÊN GIÁP, PHƯỜNG ĐIỆN BIÊN PHỦ",,,0335.27.27.27,cadienbien@gmail.com,https://congan.dienbien.gov.vn,,,,,congan-dienbien-2026,2026-12-23,transcribed,
 11-thue-1,tinh,11,,,thue,Thuế tỉnh Điện Biên,"Đường 7/5, tổ dân phố 7 tháng 5, phường Điện Biên Phủ",,,021.53 837266,,https://dienbien.gdt.gov.vn,,,,,gdt-dienbien-2026,2026-12-23,transcribed,
 11-thue-101,tinh,11,,,thue,Thuế cơ sở 1 tỉnh Điện Biên,Phường Điện Biên Phủ,,,02153.810.514,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
 11-thue-201,tinh,11,,,thue,Thuế cơ sở 2 tỉnh Điện Biên,Phường Mường Thanh,,,02153.925.698,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,

@@ -1,2 +1,3 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+19-cong_an-1,tinh,19,,,cong_an,Công an tỉnh Thái Nguyên,"238/1, Đường Bắc Kạn, Phường Phan Đình Phùng Tỉnh Thái Nguyên",,,0692.666.109,congantinh@thainguyen.gov.vn,https://congan.thainguyen.gov.vn,,,,,congan-thainguyen-2026,2026-12-23,transcribed,
 19-thue-1,tinh,19,,,thue,Thuế tỉnh Thái Nguyên,"Số 11 – 13 đường Cách Mạng Tháng Tám, phường Phan Đình Phùng",,,,,https://thainguyen.gdt.gov.vn,,,,,gdt-thainguyen-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

@@ -43,13 +43,13 @@ có nguồn**; dự án không điền giá trị đoán.
 
 | Phần | Tình trạng |
 |---|---|
-| Tỉnh, xã: mã, tên, loại, tên không dấu | ✅ 34 tỉnh (26 tỉnh, 8 thành phố); 3.321 xã (2.599 xã, 709 phường, 13 đặc khu) |
+| Tỉnh, xã: mã, tên, loại, tên không dấu | ✅ 34 tỉnh (25 tỉnh, 9 thành phố); 3.321 xã (2.599 xã, 709 phường, 13 đặc khu) |
 | Thay đổi địa giới sau 1/7/2025 | 🟡 4 nghị quyết năm 2026; có thể còn thiếu ([lịch sử](docs/lich-su-thay-doi.md)) |
 | Mã bưu chính | ✅ 3.319/3.321 xã (Quyết định 2334/QĐ-BKHCN) |
 | Đơn vị hải đảo (`is_island`) | ✅ 21 đơn vị (Công văn 10996/BNV-CQĐP) |
 | Ranh giới, diện tích | 🟡 34/34 tỉnh, 3.318/3.321 xã từ OpenStreetMap; diện tích tính từ hình, không phải số chính thức |
-| Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 1.442 xã; công an 1.042; UBND 356 |
-| Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 30/34; Thuế cơ sở 179/350; trung tâm phục vụ hành chính công 16 tỉnh; UBND, Công an tỉnh 2 |
+| Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 1.442 xã; công an 1.042; UBND 1.839 |
+| Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 179/350; trung tâm phục vụ hành chính công 16 tỉnh; Công an tỉnh 24; UBND tỉnh 4 |
 
 Chỉ nạp địa chỉ ghi theo địa giới sau 1/7/2025. Nguồn còn ghi quận, huyện, thị trấn thì dòng đó
 để trống, chờ nguồn mới.

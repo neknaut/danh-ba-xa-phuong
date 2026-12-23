@@ -19,6 +19,7 @@ change_id,effective_date,level,code,field,old_value,new_value,source_id,notes
 2026-04-30-dong-nai,2026-04-30,xa,26326,unit_full_name,Xã Dầu Giây,Phường Dầu Giây,nq-237-2026,
 2026-04-30-dong-nai,2026-04-30,xa,25363,unit_type,Xã,Phường,nq-237-2026,Thành lập phường trên cơ sở nguyên trạng xã
 2026-04-30-dong-nai,2026-04-30,xa,25363,unit_full_name,Xã Đồng Phú,Phường Đồng Phú,nq-237-2026,
+2026-04-30-dong-nai-thanh-pho,2026-04-30,tinh,75,province_full_name,Tỉnh Đồng Nai,Thành phố Đồng Nai,nq-30-2026-qh16,"Thành lập thành phố trực thuộc trung ương trên cơ sở toàn bộ diện tích, dân số tỉnh Đồng Nai"
 2026-09-01-quang-ninh,2026-09-01,tinh,22,province_full_name,Tỉnh Quảng Ninh,Thành phố Quảng Ninh,nq-36-2026-qh16,"Thành lập thành phố trực thuộc trung ương trên cơ sở toàn bộ diện tích, dân số tỉnh Quảng Ninh"
 2026-09-20-bac-ninh,2026-09-20,tinh,24,province_full_name,Tỉnh Bắc Ninh,Thành phố Bắc Ninh,nq-39-2026-qh16,"Thành lập thành phố trực thuộc trung ương trên cơ sở toàn bộ diện tích, dân số tỉnh Bắc Ninh"
 2026-09-20-bac-ninh-phuong,2026-09-20,xa,09193,unit_type,Xã,Phường,nq-388-2026,Thành lập phường trên cơ sở nguyên trạng xã

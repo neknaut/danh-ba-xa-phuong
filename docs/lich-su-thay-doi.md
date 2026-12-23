@@ -32,6 +32,12 @@ Nghị quyết về việc thành lập thành phố Quảng Ninh (hiệu lực 
 
 - `22` Tỉnh Quảng Ninh → Thành phố Quảng Ninh
 
+## 2026-04-30: 30/2026/QH16
+
+Nghị quyết về việc thành lập thành phố Đồng Nai (hiệu lực 30/4/2026); số hiệu, ngày theo phần căn cứ của Kế hoạch 10/KH-UBND ngày 7/5/2026 của UBND thành phố Đồng Nai
+
+- `75` Tỉnh Đồng Nai → Thành phố Đồng Nai
+
 ## 2026-04-30: 237/NQ-UBTVQH16
 
 Nghị quyết thành lập 10 phường thuộc tỉnh Đồng Nai (hiệu lực 30/4/2026), tóm tắt trên LuatVietnam
