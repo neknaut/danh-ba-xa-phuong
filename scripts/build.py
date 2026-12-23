@@ -13,7 +13,7 @@ import json
 import sys
 from collections import defaultdict
 
-from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, write_csv, load_ref
+from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGES_CSV, read_csv, write_csv, load_ref
 from validate import run
 from offices import merge
 from vn_text import nfc
@@ -70,6 +70,9 @@ def main():
         })
     (DIST / "directory.json").write_text(json.dumps(directory, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
+    n_villages = defaultdict(int)
+    for r in (read_csv(VILLAGES_CSV) if VILLAGES_CSV.exists() else []):
+        n_villages[r["unit_code"]] += 1
     site = {
         "generated": max([o["provenance"][k]["checked_date"] for o in offices for k in o["provenance"]] or [""]),
         "office_types": {k: v[0] for k, v in OFFICE_TYPES.items()},
@@ -77,7 +80,8 @@ def main():
                       for c, p in sorted(prov.items())],
         "communes": [{"code": c, "name": u["unit_name"], "full": u["unit_full_name"], "type": u["unit_type"],
                       "p": u["province_code"], **({"island": True} if u.get("is_island") == "true" else {}),
-                      **({"postal": u["postal_code"]} if u.get("postal_code") else {})}
+                      **({"postal": u["postal_code"]} if u.get("postal_code") else {}),
+                      **({"v": n_villages[c]} if n_villages.get(c) else {})}
                      for c, u in sorted(units.items())],
         "offices": [{k: v for k, v in o.items() if v not in ("", None, {})} for o in offices],
         "sources": {sid: {k: s[k] for k in ("issuer", "doc_number", "issued_date", "title", "url", "kind") if s[k]}

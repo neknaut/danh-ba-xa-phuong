@@ -103,7 +103,7 @@ def village_record(r, srcs):
             "unchanged": True if r["formed_from"] == "giữ nguyên" else (False if r["formed_from"] else None),
             "source": {"id": r["source_id"], "title": s.get("title", ""), "issuer": s.get("issuer", ""),
                        "doc_number": s.get("doc_number", ""), "issued_date": s.get("issued_date", ""),
-                       "url": s.get("url", "")},
+                       "url": s.get("url", ""), "kind": s.get("kind", "")},
             "links": {"commune": f"communes/{r['unit_code']}.json"}}
 
 
