@@ -246,6 +246,7 @@ def openapi(counts):
         "/openapi.json": plain("Tài liệu OpenAPI này"),
         "/offices.json": plain("Mọi cơ quan", {"type": "array", "items": {"$ref": "#/components/schemas/Office"}}),
         "/sources.json": plain("Nguồn dữ liệu", {"type": "array", "items": {"type": "object"}}),
+        "/historical/provinces-2025-07-01.json": plain("Đối chiếu tên tỉnh cũ và số liệu tại ngày 01/07/2025", {"type": "object"}),
         "/changes.json": plain("Thay đổi địa giới sau 1/7/2025", {"type": "array", "items": {"type": "object"}}),
         "/search-index.json": plain("Chỉ mục tìm kiếm có dấu và không dấu (lọc phía client)",
                                     {"type": "array", "items": {"type": "object"}}),
@@ -349,7 +350,13 @@ def build(out_dir):
         write(root / "office-types" / t / "offices.json", by_type.get(t, []))
     write(root / "offices.json", recs)
 
+    if (ROOT / "data/address_mapping/provinces-2025-07-01.csv").exists():
+        from province_history import snapshot
+        history = snapshot(ROOT / "data", prov, srcs)
+        write(root / "historical/provinces-2025-07-01.json", history)
     used = {x["id"] for r in recs for x in r["sources"]}
+    if "qh-202-pdf-2025" in srcs:
+        used.add("qh-202-pdf-2025")
     used |= {p["source_id"] for p in prov.values()} | {u["source_id"] for u in units.values()}
     used |= {v["source_id"] for v in villages.values()} | {v["source_id"] for v in prov_villages.values()}
     used |= {v["source"]["id"] for v in vrecs}

@@ -2,8 +2,7 @@
 
 **Cơ sở dữ liệu hành chính Việt Nam** · [English](README.en.md)
 
-Đơn vị hành chính và cơ quan nhà nước theo địa chính 2 cấp (từ 1/7/2025). Giá trị nào cũng có
-nguồn văn bản.
+Đơn vị hành chính và cơ quan nhà nước theo địa chính 2 cấp (từ 1/7/2025). Nguồn của từng nhóm được ghi trong [danh mục dữ liệu](data/README.md).
 
 **Tra cứu trực tuyến:** <https://neknaut.github.io/vietnam-administrative-database/>
 
@@ -20,6 +19,11 @@ UBND xa, trung tam hanh chinh cong)*
 
 > Dự án cộng đồng, **không phải ấn phẩm chính thức**. Dữ liệu có thể thiếu hoặc đã cũ: trước khi
 > đến làm thủ tục, hãy gọi điện hoặc kiểm tra trên Cổng dịch vụ công quốc gia.
+
+## Dữ liệu theo thời điểm
+
+- [63 tên tỉnh cũ → 34 mã tỉnh](data/address_mapping/) và [dân số, diện tích của 23 đơn vị hình thành sau sắp xếp](data/demographics/) theo [Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf). Mốc 01/07/2025, chưa chuyển đổi địa chỉ cấp xã.
+- [Đối chiếu thôn, tổ dân phố theo tỉnh](data/villages/audit.csv). Cột compiled_list cho biết số tên còn chờ xác minh. Xem [cách đọc](data/villages/).
 
 ## Lấy dữ liệu
 
@@ -57,6 +61,7 @@ không cần khoá, có CORS. Dữ liệu cập nhật mỗi khi `main` thay đ�
 | `/village-types.json` | Các loại thôn, tổ dân phố |
 | `/offices.json`, `/offices/{mã cơ quan}.json` | Mọi cơ quan; một cơ quan |
 | `/office-types.json`, `/office-types/{loại}/offices.json` | Các loại cơ quan; mọi cơ quan một loại |
+| `/historical/provinces-2025-07-01.json` | Đối chiếu tên tỉnh và số liệu tại thời điểm sắp xếp |
 | `/sources.json`, `/changes.json` | Nguồn dữ liệu; thay đổi địa giới sau 1/7/2025 |
 | `/search-index.json` | Tên tỉnh, xã, thôn, cơ quan có dấu và không dấu, để lọc phía client |
 | `/export/units.json`, `.csv`, `/export/units-tree.json`, `/export/offices.json`, `.csv` | Tải toàn bộ |
@@ -86,9 +91,9 @@ có nguồn**; dự án không điền giá trị đoán.
 | Mã bưu chính | ✅ 3.319/3.321 xã (Quyết định 2334/QĐ-BKHCN) |
 | Đơn vị hải đảo (`is_island`) | ✅ 21 đơn vị (Công văn 10996/BNV-CQĐP) |
 | Ranh giới, diện tích | 🟡 34/34 tỉnh, 3.318/3.321 xã từ OpenStreetMap; diện tích tính từ hình, không phải số chính thức |
-| Tên thôn, tổ dân phố | 🟡 47.966 thôn, tổ dân phố ở 3.318/3.321 xã (3 đặc khu Cồn Cỏ, Hoàng Sa, Trường Sa không có). Hà Tĩnh 66 xã theo văn bản, trang xã; còn lại **dùng tạm** bảng tổng hợp người dùng gửi (nguồn loại `compiled_list`), chưa đối chiếu văn bản nhà nước ([ghi chú](docs/nguon-da-biet.md)) |
+| Tên thôn, tổ dân phố | 🟡 47.966 thôn, tổ dân phố ở 3.318/3.321 xã (3 đặc khu Cồn Cỏ, Hoàng Sa, Trường Sa không có). Hà Tĩnh 69 xã, phường theo văn bản, trang xã; còn lại **dùng tạm** bảng tổng hợp người dùng gửi (nguồn loại `compiled_list`), chưa đối chiếu văn bản nhà nước ([ghi chú](docs/nguon-da-biet.md)) |
 | Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 1.349 xã; công an 1.013; UBND 1.707 (chỉ tính địa chỉ có số nhà, đường, thôn, tổ hoặc khu) |
-| Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 162/350; trung tâm phục vụ hành chính công 19 tỉnh; Công an tỉnh 24; UBND tỉnh 29 |
+| Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 162/350; trung tâm phục vụ hành chính công 19 tỉnh; Công an tỉnh 24; UBND tỉnh 30 |
 
 Chỉ nạp địa chỉ ghi theo địa giới sau 1/7/2025. Nguồn còn ghi quận, huyện, thị trấn thì dòng đó
 để trống, chờ nguồn mới.
@@ -130,7 +135,7 @@ từng cột trong `provenance` ở `dist/offices.json`. Mô tả đầy đủ: 
 ## Nguồn
 
 Chỉ văn bản và trang của cơ quan nhà nước, trang mạng xã hội chính thức, báo đăng lại có số hiệu
-văn bản, hoặc xác nhận trực tiếp. Không chép từ bộ dữ liệu của bên thứ ba. Danh mục xã theo Phụ
+văn bản, hoặc xác nhận trực tiếp. Riêng tên thôn có nguồn tạm compiled_list như ghi ở trên. Danh mục xã theo Phụ
 lục I Công văn 1027/CTK-CSCL của Cục Thống kê; mã tỉnh theo Quyết định 19/2025/QĐ-TTg. Mọi nguồn
 khác: [`data/sources.csv`](data/sources.csv).
 

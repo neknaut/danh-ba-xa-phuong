@@ -438,6 +438,104 @@
           "path": "https://www.openstreetmap.org/copyright"
         }
       ]
+    },
+    {
+      "name": "demographics-2025",
+      "title": "Số liệu theo Nghị quyết 202/2025/QH15",
+      "path": "data/demographics/provinces-2025-07-01.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "population",
+            "type": "integer"
+          },
+          {
+            "name": "official_area_km2",
+            "type": "number"
+          },
+          {
+            "name": "article_1_clause",
+            "type": "integer"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "address-mapping-2025",
+      "title": "Đối chiếu tên tỉnh trước sắp xếp với mã tỉnh từ 01/07/2025",
+      "path": "data/address_mapping/provinces-2025-07-01.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "old_province_name",
+            "type": "string"
+          },
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "article_1_clause",
+            "type": "integer"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "villages-audit",
+      "title": "Đối chiếu tổng số thôn theo tỉnh",
+      "format": "csv",
+      "path": "data/villages/audit.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "rows",
+            "type": "integer"
+          },
+          {
+            "name": "compiled_list",
+            "type": "integer"
+          },
+          {
+            "name": "reference_count",
+            "type": "integer"
+          },
+          {
+            "name": "difference",
+            "type": "integer"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "as_of",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ]
+      }
     }
   ]
 }
