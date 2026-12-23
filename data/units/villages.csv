@@ -672,6 +672,21 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18787,Xã Kỳ Văn,42,thon,Xuân Sơn,Đông Xuân; Nam Sơn; một phần Liên Sơn,nq-kyvan-18-2026
 18787,Xã Kỳ Văn,42,thon,Đất Đỏ,Trung Sơn; Đất Đỏ; Bắc Sơn,nq-kyvan-18-2026
 18787,Xã Kỳ Văn,42,thon,Nam Xuân,giữ nguyên,nq-kyvan-18-2026
+18790,Xã Kỳ Khang,42,thon,Trung Tân,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Trung Tiến,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Sơn Hải,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Tiến Thành,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Phú Giang,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Đồng Tiến,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Vĩnh Ái,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Quảng Ích,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Hoàng Dụ,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Trường Thọ,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Sơn Thọ,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Vĩnh Sơn,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Thanh Hòa,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Liên Bình,,tt-kykhang-thon-2026
+18790,Xã Kỳ Khang,42,thon,Đan Du,,tt-kykhang-thon-2026
 18814,Xã Kỳ Hoa,42,thon,Xuân Thọ,,tt-kyhoa-thon-2026
 18814,Xã Kỳ Hoa,42,thon,Văn Miếu,,tt-kyhoa-thon-2026
 18814,Xã Kỳ Hoa,42,thon,Trung Thượng,,tt-kyhoa-thon-2026
@@ -681,6 +696,15 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18814,Xã Kỳ Hoa,42,thon,Hoa Trung,,tt-kyhoa-thon-2026
 18814,Xã Kỳ Hoa,42,thon,Hoa Thắng,,tt-kyhoa-thon-2026
 18814,Xã Kỳ Hoa,42,thon,Tiến Sơn,,tt-kyhoa-thon-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Trường Sơn,,tt-vungang-tdp-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Trường Yên,,tt-vungang-tdp-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Cảnh Trường,,tt-vungang-tdp-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Tây Yên,,tt-vungang-tdp-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Tân Long,,tt-vungang-tdp-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Kỳ Long,,tt-vungang-tdp-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Kỳ Thịnh,,tt-vungang-tdp-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Tân Phong,,tt-vungang-tdp-2026
+18823,Phường Vũng Áng,42,to_dan_pho,Thượng Phong,,tt-vungang-tdp-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Kỳ Liên,Liên Phú; Lê Lợi,nq-hoanhson-14-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Liên Sơn,Liên Sơn; Hoành Nam,nq-hoanhson-14-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Tân Phương,Nhân Thắng; Hồng Sơn,nq-hoanhson-14-2026
