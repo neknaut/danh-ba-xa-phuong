@@ -70,6 +70,22 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,8 Thuận Lộc,Hồng Lam; Hồng Nguyệt; Tân Hòa,bc-namhonglinh-198-2026
 18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,9 Thuận Lộc,Thuận Sơn; Thuận Trung; Thuận Giang,bc-namhonglinh-198-2026
 18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,10 Thuận Lộc,Chùa; Phúc Thuận; Đồi Cao,bc-namhonglinh-198-2026
+18133,Xã Hương Sơn,42,thon,Bắc Phố,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Hương Phố,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Phố Châu,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Sơn Phố,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Tân Phố,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Nam Phố,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Trung Hà,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Trung Thành,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Trung Mỹ,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Bắc Phú,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Hương Phú,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Hồng Phú,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Sơn Bằng,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Hữu Bằng,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Sơn Ninh,,qd-huongson-thon-2026
+18133,Xã Hương Sơn,42,thon,Ninh Xá,,qd-huongson-thon-2026
 18202,Xã Tứ Mỹ,42,thon,Sơn Bình,,nq-tumy-15-2026
 18202,Xã Tứ Mỹ,42,thon,Đại Châu,,nq-tumy-15-2026
 18202,Xã Tứ Mỹ,42,thon,Sơn Châu,,nq-tumy-15-2026
