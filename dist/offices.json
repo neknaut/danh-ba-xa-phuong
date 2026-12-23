@@ -24921,6 +24921,45 @@
   "address_full": "Xã Chí Đám, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08-cong_an-1",
+  "level": "tinh",
+  "province_code": "08",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Tuyên Quang",
+  "address": "Tổ 11, Phường An Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://congan.tuyenquang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi",
+  "provenance": {
+   "name": {
+    "source_id": "congan-tuyenquang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-tuyenquang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-tuyenquang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 11, Phường An Tường, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "08-hcc-1",
   "level": "tinh",
   "province_code": "08",
@@ -38314,6 +38353,50 @@
   },
   "province_name": "Hải Phòng",
   "address_full": "Khu 1 đặc khu Bạch Long Vĩ, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "12-cong_an-1",
+  "level": "tinh",
+  "province_code": "12",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Lai Châu",
+  "address": "Đường Nguyễn Hữu Thọ, Tổ 16, phường Tân Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "069.2469.502",
+  "email": "",
+  "website": "https://congan.laichau.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi địa chỉ không có nhãn",
+  "provenance": {
+   "name": {
+    "source_id": "congan-laichau-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-laichau-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-laichau-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-laichau-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Đường Nguyễn Hữu Thọ, Tổ 16, phường Tân Phong, Tỉnh Lai Châu"
  },
  {
   "office_id": "14-cong_an-1",
@@ -64002,6 +64085,55 @@
   },
   "province_name": "Quảng Ngãi",
   "address_full": "Thôn Ya De, xã Ya Ly, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "24-cong_an-1",
+  "level": "tinh",
+  "province_code": "24",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an thành phố Bắc Ninh",
+  "address": "Đường Hùng Vương, phường Tân Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02043.854.328",
+  "email": "bbt.ca@bacninh.gov.vn",
+  "website": "https://congan.bacninh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại là tổng đài",
+  "provenance": {
+   "name": {
+    "source_id": "congan-bacninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-bacninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-bacninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-bacninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-bacninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Hùng Vương, phường Tân Tiến, Thành phố Bắc Ninh"
  },
  {
   "office_id": "24-hcc-1",
@@ -96910,6 +97042,55 @@
   "address_full": "64 Hùng Vương, Phường Bàn Thạch, Thành phố Đà Nẵng"
  },
  {
+  "office_id": "51-cong_an-1",
+  "level": "tinh",
+  "province_code": "51",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Quảng Ngãi",
+  "address": "Xã An Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "069.4309.303",
+  "email": "ca@quangngai.gov.vn",
+  "website": "https://congan.quangngai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang chỉ ghi xã, chưa có số nhà, đường",
+  "provenance": {
+   "name": {
+    "source_id": "congan-quangngai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-quangngai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-quangngai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-quangngai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-quangngai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Xã An Phú, Tỉnh Quảng Ngãi"
+ },
+ {
   "office_id": "51-hcc-1",
   "level": "tinh",
   "province_code": "51",
@@ -98097,6 +98278,50 @@
   "address_full": "số 17 đường 19/5, khu đô thị Vĩnh Điềm Trung, phường Tây Nha Trang, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "66-cong_an-1",
+  "level": "tinh",
+  "province_code": "66",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Đắk Lắk",
+  "address": "Số 58 Nguyễn Tất Thành, phường Buôn Ma Thuột",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "congan@daklak.gov.vn",
+  "website": "https://congan.daklak.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-daklak-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-daklak-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-daklak-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-daklak-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đắk Lắk",
+  "address_full": "Số 58 Nguyễn Tất Thành, phường Buôn Ma Thuột, Tỉnh Đắk Lắk"
+ },
+ {
   "office_id": "66-thue-1",
   "level": "tinh",
   "province_code": "66",
@@ -99111,6 +99336,55 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "63 Vũ Tông Phan, phường Bình Trưng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "80-cong_an-1",
+  "level": "tinh",
+  "province_code": "80",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Tây Ninh",
+  "address": "Số 599, Hùng Vương, phường Long An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "069.3609174",
+  "email": "congan@tayninh.gov.vn",
+  "website": "https://congan.tayninh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-tayninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-tayninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-tayninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-tayninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-tayninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 599, Hùng Vương, phường Long An, Tỉnh Tây Ninh"
  },
  {
   "office_id": "80-hcc-1",

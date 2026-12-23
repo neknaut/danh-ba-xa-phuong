@@ -3415,6 +3415,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "08-cong_an-1",
    "08-hcc-1",
    "08-thue-1"
   ],
@@ -6257,7 +6258,9 @@
   "full_name_en": "Lai Chau Province",
   "source_id": "qd-19-2025",
   "updated_by": "",
-  "offices": [],
+  "offices": [
+   "12-cong_an-1"
+  ],
   "units": [
    {
     "unit_code": "03388",
@@ -13843,6 +13846,7 @@
   "source_id": "nq-39-2026-qh16",
   "updated_by": "2026-09-20-bac-ninh",
   "offices": [
+   "24-cong_an-1",
    "24-hcc-1",
    "24-thue-1",
    "24-thue-1001",
@@ -34401,6 +34405,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "51-cong_an-1",
    "51-hcc-1",
    "51-thue-1",
    "51-thue-1001",
@@ -39527,6 +39532,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "66-cong_an-1",
    "66-thue-1",
    "66-thue-101",
    "66-thue-201",
@@ -48500,6 +48506,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "80-cong_an-1",
    "80-hcc-1",
    "80-hcc-2",
    "80-thue-1",

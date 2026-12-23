@@ -50,5 +50,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 02611-hcc-1,xa,08,02611,Phú Lương,hcc,,"Thôn Gia Cát, xã Phú Lương",,,02073 500333,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02620-hcc-1,xa,08,02620,Sơn Thủy,hcc,,"Thôn Quyết Thắng, xã Sơn Thủy",,,02073 500666,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02623-hcc-1,xa,08,02623,Trường Sinh,hcc,,"Thôn Thắng Lợi, xã Trường Sinh",,,02073 500678,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+08-cong_an-1,tinh,08,,,cong_an,Công an tỉnh Tuyên Quang,"Tổ 11, Phường An Tường",,,,,https://congan.tuyenquang.gov.vn,,,,,congan-tuyenquang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 08-hcc-1,tinh,08,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Tuyên Quang,"Số 609, đường Quang Trung, phường Minh Xuân",,,02073 889988,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 08-thue-1,tinh,08,,,thue,Thuế tỉnh Tuyên Quang,"Số 252, đường Chiến Thắng Sông Lô,Phường Minh Xuân",,,,,https://tuyenquang.gdt.gov.vn,,,,,gdt-dc-tuyenquang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

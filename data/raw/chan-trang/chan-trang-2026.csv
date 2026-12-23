@@ -17,3 +17,9 @@ province_code,trang,office_type,ten,dia_chi,dien_thoai,email,ghi_chu
 92,congan.cantho.gov.vn,cong_an,Công an thành phố Cần Thơ,"Số 9A, Trần Phú, Phường Cái Khế, Thành phố Cần Thơ",0693.672010,catp@cantho.gov.vn,
 20,langson.gov.vn,ubnd,Ủy ban nhân dân tỉnh Lạng Sơn,"Số 02 đường Hùng Vương, phường Lương Văn Tri, tỉnh Lạng Sơn",,,Chân trang ghi địa chỉ này cho cơ quan chủ quản UBND tỉnh
 14,sonla.gov.vn,ubnd,Ủy ban nhân dân tỉnh Sơn La,"Trụ sở HĐND - UBND - UBMTTQVN tỉnh và một số Sở, ban, ngành của tỉnh. Phường Chiềng Cơi, tỉnh Sơn La.",02123.852.011,,"Chân trang chỉ ghi phường, chưa có số nhà, đường; số điện thoại là bộ phận văn thư"
+08,congan.tuyenquang.gov.vn,cong_an,Công an tỉnh Tuyên Quang,"Tổ 11, Phường An Tường, Tỉnh Tuyên Quang.",069.2526.112 hoặc 02073.816.600,,
+12,congan.laichau.gov.vn,cong_an,Công an tỉnh Lai Châu,"Đường Nguyễn Hữu Thọ, Tổ 16, phường Tân Phong, tỉnh Lai Châu",069.2469.502,,Chân trang ghi địa chỉ không có nhãn
+24,congan.bacninh.gov.vn,cong_an,Công an thành phố Bắc Ninh,"Đường Hùng Vương, phường Tân Tiến, thành phố Bắc Ninh",02043.854.328,bbt.ca@bacninh.gov.vn,Số điện thoại là tổng đài
+51,congan.quangngai.gov.vn,cong_an,Công an tỉnh Quảng Ngãi,"Xã An Phú, Tỉnh Quảng Ngãi",069.4309.303,ca@quangngai.gov.vn,"Chân trang chỉ ghi xã, chưa có số nhà, đường"
+66,congan.daklak.gov.vn,cong_an,Công an tỉnh Đắk Lắk,"Số 58 Nguyễn Tất Thành, phường Buôn Ma Thuột, tỉnh Đắk Lắk",,congan@daklak.gov.vn,
+80,congan.tayninh.gov.vn,cong_an,Công an tỉnh Tây Ninh,"Số 599, Hùng Vương, phường Long An, tỉnh Tây Ninh",069.3609174,congan@tayninh.gov.vn,

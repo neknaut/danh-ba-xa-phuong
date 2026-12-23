@@ -101,6 +101,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24598-cong_an-1,xa,66,24598,Đắk Phơi,cong_an,,"Buôn Dhăm 1, xã Đắk Phơi",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24604-cong_an-1,xa,66,24604,Krông Nô,cong_an,,"Buôn Đắk Tro, xã Krông Nô",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24607-cong_an-1,xa,66,24607,Nam Ka,cong_an,,"Buôn Tua Sria, xã Nam Ka",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
+66-cong_an-1,tinh,66,,,cong_an,Công an tỉnh Đắk Lắk,"Số 58 Nguyễn Tất Thành, phường Buôn Ma Thuột",,,,congan@daklak.gov.vn,https://congan.daklak.gov.vn,,,,,congan-daklak-2026,2026-12-23,transcribed,
 66-thue-1,tinh,66,,,thue,Thuế tỉnh Đắk Lắk,"12 Lý Thái Tổ, phường Tân An",,,,,https://daklak.gdt.gov.vn,,,,,gdt-daklak-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 66-thue-101,tinh,66,,,thue,Thuế cơ sở 1 tỉnh Đắk Lắk,"Số 90 Ngô Thì Nhậm, Phường Tân An",,,02623.958221,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,
 66-thue-201,tinh,66,,,thue,Thuế cơ sở 2 tỉnh Đắk Lắk,"Trụ sở số 02 Lê Lợi, xã Quảng Phú",,,02623.481.104,,https://daklak.gdt.gov.vn,,,,,gdt-dc-daklak-2026,2026-12-23,transcribed,
