@@ -218,3 +218,11 @@ class Pipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SchemaInSync(unittest.TestCase):
+    def test_office_type_enum_matches_common(self):
+        """schema/office.schema.json viết tay: danh sách office_type phải theo OFFICE_TYPES."""
+        import common
+        s = json.loads((REPO / "schema" / "office.schema.json").read_text(encoding="utf-8"))
+        self.assertEqual(s["properties"]["office_type"]["enum"], list(common.OFFICE_TYPES))
