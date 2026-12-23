@@ -42,4 +42,12 @@ To add data from a second source to an existing office, add another row with the
 `office_id` and only the new columns filled; `build.py` merges rows and keeps per-field sources.
 
 CI runs the unit tests, `validate.py`, `apply_changes.py` (generated lists must match
-base + changes), `build.py` and the JSON Schema check on every pull request.
+base + changes), `build.py` and the JSON Schema check, and `check_package.py` (datapackage.json, boundaries/,
+CITATION.cff, plus `cffconvert --validate`) on every pull request.
+
+## Releases (maintainers)
+
+Set `version` (`YYYY.MM.DD`) and `date-released` in `CITATION.cff`, commit to `main`, then run
+**Actions → Phát hành → Run workflow** with that version (or push tag `vYYYY.MM.DD`). The workflow
+re-runs the checks, zips `data/` + `dist/` and `boundaries/` with `SHA256SUMS.txt`, and creates
+the release. It stops if the version does not match `CITATION.cff`.

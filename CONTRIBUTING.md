@@ -127,8 +127,22 @@ Mỗi pull request chạy:
    hợp lệ, địa chỉ 2 cấp, điện thoại/email/đường dẫn đúng dạng, không mâu thuẫn giữa nguồn.
 3. `apply_changes.py`: danh mục hiện hành khớp với gốc + nhật ký thay đổi.
 4. `build.py` và JSON Schema: bản gộp hợp lệ.
+5. `check_package.py`: mọi tệp khai báo trong `datapackage.json` có thật và đúng cột; GeoJSON
+   trong `boundaries/` đọc được, mã tỉnh, xã có thật, khớp `index.csv`; `CITATION.cff` đúng
+   chuẩn (kiểm thêm bằng `cffconvert --validate`).
 
 ## Duyệt pull request
 
 Người duyệt kiểm tra: nguồn có thật và đúng nội dung, mức `verification` phù hợp, không có thông
 tin cá nhân. Sau khi gộp, nếu `dist/` chưa được sinh lại, người duyệt chạy `python scripts/build.py`.
+
+## Phát hành (người duy trì)
+
+1. Sửa `version` và `date-released` trong `CITATION.cff` theo ngày phát hành (`version` dạng
+   `YYYY.MM.DD`), cập nhật ngày trong mục Hiện có gì của README, commit lên `main`.
+2. Vào **Actions → Phát hành → Run workflow**, nhập phiên bản (ví dụ `2026.12.23`). Hoặc đẩy tag
+   `v2026.12.23`.
+3. Quy trình chạy lại các bước kiểm tra, đóng gói `data/` + `dist/` và `boundaries/` thành tệp
+   `.zip`, kèm `SHA256SUMS.txt`, rồi tạo bản phát hành có tag `v<phiên bản>`.
+
+Phiên bản trong `CITATION.cff` khác phiên bản nhập thì quy trình dừng, không phát hành.

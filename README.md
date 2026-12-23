@@ -8,8 +8,11 @@
 [![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
+[![Boundaries: ODbL](https://img.shields.io/badge/boundaries-ODbL%201.0-lightgrey.svg)](boundaries/LICENSE)
+[![Release](https://img.shields.io/github/v/release/neknaut/vietnam-administrative-database?sort=date)](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
 ![Tỉnh: 34](https://img.shields.io/badge/t%E1%BB%89nh-34-success)
 ![Xã: 3.321](https://img.shields.io/badge/x%C3%A3%2C%20ph%C6%B0%E1%BB%9Dng-3.321-success)
+![Ranh giới: 34 tỉnh, 3.318 xã](https://img.shields.io/badge/ranh%20gi%E1%BB%9Bi-34%20t%E1%BB%89nh%2C%203.318%20x%C3%A3-informational)
 
 [English](README.en.md) · [Trang xem](#trang-xem-dữ-liệu) · [Đóng góp](CONTRIBUTING.md) · [Độ phủ](COVERAGE.md) · [Lịch sử thay đổi địa giới](docs/lich-su-thay-doi.md) · [Nguồn đã biết](docs/nguon-da-biet.md)
 
@@ -17,8 +20,32 @@
 > Dữ liệu có thể chưa đầy đủ hoặc đã cũ. Trước khi đến làm thủ tục, hãy gọi điện hoặc kiểm tra
 > trên Cổng dịch vụ công quốc gia.
 
+## Bắt đầu nhanh
+
+Không cần cài gì, chọn một cách:
+
+| Cách | Dùng khi |
+|---|---|
+| Tải bản phát hành mới nhất ở [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest): tệp `.zip` dữ liệu, `.zip` ranh giới, kèm `SHA256SUMS.txt` | Cần một phiên bản cố định để dùng hoặc trích dẫn |
+| Đọc thẳng tệp trên GitHub, ví dụ `https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/data/units/communes.csv` | Luôn lấy dữ liệu mới nhất từ `main` |
+| `git clone https://github.com/neknaut/vietnam-administrative-database.git` | Muốn chạy script tra cứu, kiểm tra hoặc đóng góp |
+
+Tệp hay dùng nhất:
+
+| Tệp | Nội dung |
+|---|---|
+| [`data/units/provinces.csv`](data/units/provinces.csv) | 34 tỉnh, thành phố |
+| [`data/units/communes.csv`](data/units/communes.csv) | 3.321 xã, phường, đặc khu, kèm mã bưu chính |
+| [`dist/offices.json`](dist/offices.json), [`dist/offices.csv`](dist/offices.csv) | Cơ quan nhà nước, có nguồn cho từng giá trị |
+| [`boundaries/provinces.geojson`](boundaries/provinces.geojson), [`boundaries/communes/`](boundaries/communes/) | Ranh giới GeoJSON (OpenStreetMap, ODbL) |
+| [`datapackage.json`](datapackage.json) | Mô tả mọi tệp theo chuẩn [Frictionless Data Package](https://datapackage.org/) |
+
+Script trong `scripts/` chỉ cần Python 3.9 trở lên, không cần thư viện ngoài (trừ
+`build_boundaries.py`).
+
 ## Mục lục
 
+- [Bắt đầu nhanh](#bắt-đầu-nhanh)
 - [Vì sao có dự án này](#vì-sao-có-dự-án-này)
 - [Hiện có gì](#hiện-có-gì)
 - [Trang xem dữ liệu](#trang-xem-dữ-liệu)
@@ -29,6 +56,8 @@
 - [Cập nhật khi địa giới thay đổi](#cập-nhật-khi-địa-giới-thay-đổi)
 - [Đóng góp](#đóng-góp)
 - [Giấy phép](#giấy-phép)
+- [Trích dẫn](#trích-dẫn)
+- [Miễn trừ trách nhiệm](#miễn-trừ-trách-nhiệm)
 
 ## Vì sao có dự án này
 
@@ -94,10 +123,12 @@ dist/                        Bản gộp để dùng               (sinh tự đ
 site/                        Trang xem tĩnh (HTML, JS, CSS)
 schema/office.schema.json    JSON Schema cho dist/offices.json
 datapackage.json             Mô tả theo chuẩn Frictionless Data
+CITATION.cff                 Thông tin trích dẫn
 scripts/                     Công cụ, Python 3.9+, không cần thư viện ngoài
 tests/                       Kiểm thử bằng dữ liệu giả (Python, và tests/js cho trang xem)
 docs/                        Lịch sử thay đổi, nguồn đã biết
 boundaries/                  Ranh giới từ OpenStreetMap, giấy phép ODbL (tách riêng)
+.github/workflows/           CI kiểm tra dữ liệu, đăng trang xem, tạo bản phát hành
 ```
 
 ## Mô tả dữ liệu
@@ -198,6 +229,17 @@ communes = pd.read_csv("data/units/communes.csv", dtype=str)
 communes.groupby(["province_code", "unit_type"]).size()
 ```
 
+**Ranh giới GeoJSON, geopandas**
+
+```python
+import geopandas as gpd
+communes = gpd.read_file("boundaries/communes/01-ha-noi.geojson")
+communes[["unit_code", "unit_full_name", "area_km2"]].head()
+```
+
+`unit_code` và `province_code` trong GeoJSON là mã chính thức, ghép được với
+`data/units/communes.csv`. `area_km2` tính từ hình OpenStreetMap, không phải số chính thức.
+
 GeoJSON ranh giới (OpenStreetMap, ODbL) nằm ở [boundaries/](boundaries/README.md): `provinces.geojson`, mỗi tỉnh một tệp xã trong `communes/`, diện tích và khung bao trong `index.csv`. Tạo lại bằng `scripts/build_boundaries.py`, xem cách làm trong [boundaries/README.md](boundaries/README.md). Toạ độ cơ quan, khi có, nằm ở
 `latitude`, `longitude` trong `dist/offices.json`.
 
@@ -240,6 +282,7 @@ chính 2 cấp, không mâu thuẫn giữa các nguồn.
 
 ```bash
 python scripts/validate.py
+python scripts/check_package.py   # datapackage.json, boundaries/, CITATION.cff
 python -m unittest discover -s tests
 python scripts/build.py
 ```
@@ -255,8 +298,12 @@ python scripts/build.py
 Nội dung gốc là văn bản hành chính của cơ quan nhà nước, không thuộc đối tượng bảo hộ quyền
 tác giả theo Điều 15 Luật Sở hữu trí tuệ.
 
-Trích dẫn: xem [CITATION.cff](CITATION.cff) (GitHub hiện nút "Cite this repository"). Mỗi bản
-phát hành có tag ngày, ví dụ `v2026.12.23`, để dùng cố định một phiên bản.
+## Trích dẫn
+
+Thông tin trích dẫn ở [CITATION.cff](CITATION.cff); trên GitHub, bấm **Cite this repository**
+ở cột bên phải để lấy APA hoặc BibTeX. Ghi kèm phiên bản (tag ngày, ví dụ `v2026.12.23`) để
+người khác lấy đúng bộ dữ liệu bạn đã dùng. Nếu dùng ranh giới, ghi thêm
+"© OpenStreetMap contributors".
 
 ## Miễn trừ trách nhiệm
 

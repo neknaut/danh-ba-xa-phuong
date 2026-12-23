@@ -5,6 +5,9 @@ on:
     branches: [main]
 permissions:
   contents: read
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -19,6 +22,12 @@ jobs:
         run: node --test tests/js/*.test.mjs
       - name: Kiểm tra dữ liệu (cột, mã, nguồn, địa chỉ 2 cấp, mâu thuẫn)
         run: python scripts/validate.py
+      - name: Kiểm tra datapackage.json, ranh giới (boundaries/), CITATION.cff
+        run: python scripts/check_package.py
+      - name: CITATION.cff đúng chuẩn CFF 1.2
+        run: |
+          pip install --quiet "cffconvert>=2,<3"
+          cffconvert --validate
       - name: Danh mục hiện hành khớp gốc + nhật ký thay đổi
         run: |
           python scripts/apply_changes.py

@@ -7,11 +7,30 @@ Administrative units and government offices under Vietnam's two-tier system (fro
 [![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
+[![Boundaries: ODbL](https://img.shields.io/badge/boundaries-ODbL%201.0-lightgrey.svg)](boundaries/LICENSE)
+[![Release](https://img.shields.io/github/v/release/neknaut/vietnam-administrative-database?sort=date)](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
 
 [Tiếng Việt](README.md) · [Contributing](CONTRIBUTING.en.md) · [Coverage](COVERAGE.md) · [Change log](docs/lich-su-thay-doi.md)
 
 > **Disclaimer:** community-maintained, **not an official government publication**. Data may be
 > incomplete or outdated; the original government documents always prevail.
+
+## Quick start
+
+No install needed. Pick one:
+
+| How | When |
+|---|---|
+| Download the latest [release](https://github.com/neknaut/vietnam-administrative-database/releases/latest): a data `.zip`, a boundaries `.zip` and `SHA256SUMS.txt` | You want a fixed version to use or cite |
+| Read files directly, e.g. `https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/data/units/communes.csv` | You always want the latest data on `main` |
+| `git clone https://github.com/neknaut/vietnam-administrative-database.git` | You want to run the lookup or validation scripts, or contribute |
+
+Main files: [`data/units/provinces.csv`](data/units/provinces.csv) (34 provinces),
+[`data/units/communes.csv`](data/units/communes.csv) (3,321 communes, with postal codes),
+[`dist/offices.json`](dist/offices.json) / [`.csv`](dist/offices.csv) (government offices with
+per-field sources), [`boundaries/`](boundaries/README.md) (GeoJSON, OpenStreetMap, ODbL), and
+[`datapackage.json`](datapackage.json) ([Frictionless Data Package](https://datapackage.org/)).
+Scripts need Python 3.9+ and no third-party packages (except `build_boundaries.py`).
 
 Since 1 July 2025 Vietnam has no district level: 34 provinces/centrally-run cities and 3,321
 communes, wards and special zones. This project collects, **from government documents and
@@ -52,6 +71,11 @@ offices = json.load(open("dist/offices.json", encoding="utf-8"))
 python scripts/lookup.py "Ba Đình"
 ```
 
+```python
+import geopandas as gpd
+communes = gpd.read_file("boundaries/communes/01-ha-noi.geojson")  # unit_code joins communes.csv
+```
+
 GeoJSON boundaries (OpenStreetMap, ODbL) are in [boundaries/](boundaries/README.md): `provinces.geojson`, one commune file per province in `communes/`, area and bounding box in `index.csv`; rebuild with `scripts/build_boundaries.py`; office coordinates, where known, are in `latitude`/`longitude`.
 
 ## Sources and updates
@@ -75,4 +99,8 @@ License: code [MIT](LICENSE), data [CC BY 4.0](LICENSE-DATA.md), boundaries in `
 government administrative documents, excluded from copyright under Article 15 of Vietnam's
 Law on Intellectual Property. Not affiliated with any government body.
 
-To cite, see [CITATION.cff](CITATION.cff). Releases are tagged by date (e.g. `v2026.12.23`).
+## Citation
+
+See [CITATION.cff](CITATION.cff), or click **Cite this repository** on GitHub for APA or
+BibTeX. Include the release tag (e.g. `v2026.12.23`) so others get the same data. When using
+boundaries, also credit "© OpenStreetMap contributors".

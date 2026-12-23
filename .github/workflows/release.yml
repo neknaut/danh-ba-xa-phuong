@@ -1,0 +1,83 @@
+name: Phát hành
+
+# Tạo bản phát hành trên GitHub kèm tệp nén dữ liệu.
+# Cách 1: Actions → Phát hành → Run workflow, nhập phiên bản (YYYY.MM.DD). Quy trình tự tạo tag v<phiên bản>.
+# Cách 2: đẩy tag dạng vYYYY.MM.DD lên GitHub.
+# Phiên bản phải khớp `version` trong CITATION.cff.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Phiên bản, dạng YYYY.MM.DD (khớp CITATION.cff)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Xác định phiên bản
+        id: ver
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then v="$INPUT_VERSION"; else v="${GITHUB_REF_NAME#v}"; fi
+          if ! printf '%s' "$v" | grep -Eq '^[0-9]{4}\.[0-9]{2}\.[0-9]{2}$'; then
+            echo "::error::Phiên bản '$v' không theo dạng YYYY.MM.DD"; exit 1
+          fi
+          cff=$(sed -n 's/^version: *"\{0,1\}\([^"]*\)"\{0,1\} *$/\1/p' CITATION.cff)
+          if [ "$cff" != "$v" ]; then
+            echo "::error::CITATION.cff ghi version $cff, khác $v. Sửa CITATION.cff (version, date-released) trước"; exit 1
+          fi
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          echo "tag=v$v" >> "$GITHUB_OUTPUT"
+
+      - name: Kiểm tra dữ liệu
+        run: |
+          python -m unittest discover -s tests
+          python scripts/validate.py
+          python scripts/check_package.py
+          python scripts/build.py
+          git diff --exit-code -- dist COVERAGE.md || (echo "::error::dist/ chưa được sinh lại" && exit 1)
+
+      - name: Đóng gói
+        env:
+          TAG: ${{ steps.ver.outputs.tag }}
+        run: |
+          mkdir -p release
+          zip -qr "release/vietnam-administrative-data-$TAG.zip" data dist datapackage.json LICENSE-DATA.md CITATION.cff README.md README.en.md
+          zip -qr "release/vietnam-boundaries-osm-$TAG.zip" boundaries
+          cp dist/offices.csv dist/offices.json boundaries/provinces.geojson release/
+          cp data/units/provinces.csv data/units/communes.csv release/
+          (cd release && sha256sum * > SHA256SUMS.txt)
+          ls -la release
+
+      - name: Tạo bản phát hành
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.ver.outputs.tag }}
+        run: |
+          {
+            echo "Dữ liệu tại commit ${GITHUB_SHA::7}. Kiểm tra toàn vẹn bằng \`SHA256SUMS.txt\`."
+            echo
+            echo "- \`vietnam-administrative-data-$TAG.zip\`: \`data/\`, \`dist/\`, \`datapackage.json\` (CC BY 4.0)"
+            echo "- \`vietnam-boundaries-osm-$TAG.zip\`: \`boundaries/\`, © OpenStreetMap contributors, ODbL 1.0"
+            echo "- Tệp lẻ: \`provinces.csv\`, \`communes.csv\`, \`offices.csv\`, \`offices.json\`, \`provinces.geojson\`"
+            echo
+            echo "Diện tích trong \`boundaries/\` tính từ hình OSM, không phải số liệu chính thức."
+          } > notes.md
+          gh release create "$TAG" release/* --target "$GITHUB_SHA" --title "$TAG" --notes-file notes.md --generate-notes
