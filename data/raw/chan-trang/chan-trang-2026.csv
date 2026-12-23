@@ -23,3 +23,5 @@ province_code,trang,office_type,ten,dia_chi,dien_thoai,email,ghi_chu
 51,congan.quangngai.gov.vn,cong_an,Công an tỉnh Quảng Ngãi,"Xã An Phú, Tỉnh Quảng Ngãi",069.4309.303,ca@quangngai.gov.vn,"Chân trang chỉ ghi xã, chưa có số nhà, đường"
 66,congan.daklak.gov.vn,cong_an,Công an tỉnh Đắk Lắk,"Số 58 Nguyễn Tất Thành, phường Buôn Ma Thuột, tỉnh Đắk Lắk",,congan@daklak.gov.vn,
 80,congan.tayninh.gov.vn,cong_an,Công an tỉnh Tây Ninh,"Số 599, Hùng Vương, phường Long An, tỉnh Tây Ninh",069.3609174,congan@tayninh.gov.vn,
+42,hatinh.gov.vn,ubnd,Ủy ban nhân dân tỉnh Hà Tĩnh,Số 19 đường Nguyễn Tất Thành - phường Thành Sen - tỉnh Hà Tĩnh,02393.857.717,ubhatinh@hatinh.gov.vn,"Chép ở trang Cơ cấu tổ chức (mục Thông tin chung: Tên cơ quan, Địa chỉ)"
+37,ninhbinh.gov.vn,ubnd,Ủy ban nhân dân tỉnh Ninh Bình,"Số 3, Đường Lê Hồng Phong, phường Hoa Lư, tỉnh Ninh Bình",+84-(0229) 3871059,,Chép ở mục Thông tin liên hệ của cổng

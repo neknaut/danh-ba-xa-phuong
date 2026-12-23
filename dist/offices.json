@@ -164716,6 +164716,45 @@
   "address_full": "Số 213, TDP số 3, xã Hải Hậu, Tỉnh Ninh Bình"
  },
  {
+  "office_id": "37-ubnd-1",
+  "level": "tinh",
+  "province_code": "37",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Ninh Bình",
+  "address": "Số 3, Đường Lê Hồng Phong, phường Hoa Lư",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://ninhbinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin liên hệ của cổng; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi",
+  "provenance": {
+   "name": {
+    "source_id": "ninhbinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "ninhbinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "ninhbinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Số 3, Đường Lê Hồng Phong, phường Hoa Lư, Tỉnh Ninh Bình"
+ },
+ {
   "office_id": "38-cong_an-1",
   "level": "tinh",
   "province_code": "38",
@@ -165465,6 +165504,55 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "179 đường Xuân Diệu, phường Thành Sen, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "42-ubnd-1",
+  "level": "tinh",
+  "province_code": "42",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Hà Tĩnh",
+  "address": "Số 19 đường Nguyễn Tất Thành, phường Thành Sen",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02393.857.717",
+  "email": "ubhatinh@hatinh.gov.vn",
+  "website": "https://hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở trang Cơ cấu tổ chức (mục Thông tin chung: Tên cơ quan, Địa chỉ)",
+  "provenance": {
+   "name": {
+    "source_id": "hatinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hatinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hatinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "hatinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "hatinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 19 đường Nguyễn Tất Thành, phường Thành Sen, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "44-thue-1",
