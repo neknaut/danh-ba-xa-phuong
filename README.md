@@ -36,6 +36,28 @@ UBND xa, trung tam hanh chinh cong)*
 | [`boundaries/`](boundaries/README.md) | Ranh giới GeoJSON (OpenStreetMap, ODbL) |
 | [`datapackage.json`](datapackage.json) | Mô tả mọi tệp và cột ([Frictionless Data](https://datapackage.org/)) |
 
+## API cho dropdown tỉnh → xã → cơ quan
+
+API JSON tĩnh, đăng cùng trang xem trên GitHub Pages. Gọi `GET` thẳng từ trình duyệt hay máy chủ,
+không cần khoá. Dữ liệu cập nhật mỗi khi `main` thay đổi.
+
+| Đường dẫn | Trả về |
+|---|---|
+| [`https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json) | 34 tỉnh, thành phố (`code`, `name`, `full_name`, `commune_count`) |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces/{mã tỉnh}.json` | Một tỉnh: cơ quan cấp tỉnh và danh sách xã (`communes`) |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes/{mã xã}.json` | Một xã: tỉnh, cơ quan cấp xã (`offices`) kèm nguồn |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes.json` | Toàn bộ 3.321 xã, phường, đặc khu (gọn, để tìm kiếm) |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/offices/{loại}.json` | Mọi cơ quan một loại: `ubnd`, `hcc`, `cong_an`, `thue`, ... |
+
+```js
+const API = "https://neknaut.github.io/vietnam-administrative-database/api/v1";
+const provinces = await (await fetch(`${API}/provinces.json`)).json();            // dropdown tỉnh
+const { communes } = await (await fetch(`${API}/provinces/42.json`)).json();       // dropdown xã của tỉnh 42
+const { offices } = await (await fetch(`${API}/communes/${communes[0].code}.json`)).json(); // cơ quan của xã
+```
+
+Dựng trên máy: `python scripts/build.py && python scripts/build_api.py` (ra `dist/api/v1`).
+
 ## Hiện có gì
 
 Cập nhật 23/12/2026. Chi tiết theo tỉnh: [COVERAGE.md](COVERAGE.md). Ô trống nghĩa là **chưa

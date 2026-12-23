@@ -29,6 +29,20 @@ commune police and tax offices.
 | [`boundaries/`](boundaries/README.md) | GeoJSON boundaries (OpenStreetMap, ODbL) |
 | [`datapackage.json`](datapackage.json) | Every file and column ([Frictionless Data](https://datapackage.org/)) |
 
+## API for province → commune → office dropdowns
+
+A static JSON API published with the viewer on GitHub Pages: plain `GET`, no key needed.
+
+| Path | Returns |
+|---|---|
+| [`https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json) | 34 provinces |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces/{province_code}.json` | One province: provincial offices and its communes |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes/{commune_code}.json` | One commune: its province and offices, with sources |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes.json` | All 3,321 communes (compact) |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/offices/{type}.json` | All offices of one type (`ubnd`, `hcc`, `cong_an`, `thue`, ...) |
+
+Build locally: `python scripts/build.py && python scripts/build_api.py` (writes `dist/api/v1`).
+
 ## Coverage
 
 As of 23 December 2026. Per province: [COVERAGE.md](COVERAGE.md). An empty cell means **no

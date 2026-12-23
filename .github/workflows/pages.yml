@@ -1,6 +1,6 @@
 name: Đăng trang xem dữ liệu
 
-# Dựng lại trang xem (site/ + dist/site-data.json) và đăng lên GitHub Pages
+# Dựng lại trang xem (site/ + dist/site-data.json) và API JSON tĩnh (_site/api/v1), đăng lên GitHub Pages
 # mỗi khi dữ liệu hoặc mã trang thay đổi trên main.
 # Chưa bật Pages (Settings > Pages > Source: GitHub Actions) thì quy trình chỉ
 # kiểm tra rồi bỏ qua bước đăng, không báo lỗi.
@@ -59,6 +59,7 @@ jobs:
           mkdir -p _site
           cp site/index.html site/app.js site/search.js site/style.css site/robots.txt site/sitemap.xml _site/
           cp dist/site-data.json _site/
+          python scripts/build_api.py _site/api
           touch _site/.nojekyll
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

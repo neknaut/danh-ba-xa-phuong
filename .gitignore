@@ -4,3 +4,4 @@ templates/
 .DS_Store
 preview-artifact/
 *.osm.pbf
+dist/api/
