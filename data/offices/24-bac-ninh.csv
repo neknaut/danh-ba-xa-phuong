@@ -2,6 +2,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 07210-cong_an-1,xa,24,07210,Bắc Giang,cong_an,,"số 89 Lê Lai, phường Bắc Giang",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
 07210-ubnd-1,xa,24,07210,Bắc Giang,ubnd,,"Số 10, đường Hoàng Văn Thụ, phường Bắc Giang",,,0204 3688699,bacgiang@bacninh.gov.vn,https://bacgiang.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 07228-cong_an-1,xa,24,07228,Đa Mai,cong_an,,"đường Phan Bội Châu, phường Đa Mai",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
+07228-ubnd-1,xa,24,07228,Đa Mai,ubnd,,"Số 57, đường Phan Chu Trinh, phường Đa Mai",,,,damai@bacninh.gov.vn,https://damai.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 07246-cong_an-1,xa,24,07246,Xuân Lương,cong_an,,"bản Nà Táng, xã Xuân Lương",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 07246-ubnd-1,xa,24,07246,Xuân Lương,ubnd,,"Bản Nà Táng, xã Xuân Lương",,,02043.830.114,,https://xuanluong.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 07264-cong_an-1,xa,24,07264,Tam Tiến,cong_an,,"thôn La Thành, xã Tam Tiến",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
@@ -112,6 +113,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 09208-ubnd-1,xa,24,09208,Tam Đa,ubnd,,"Thôn Thuỵ Hoà, xã Tam Đa",,,,,https://tamda.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09238-cong_an-1,xa,24,09238,Văn Môn,cong_an,,"thôn Thọ Khê, xã Văn Môn",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09247-cong_an-1,xa,24,09247,Quế Võ,cong_an,,"đường Trần Hưng Đạo, khu 3, phường Quế Võ",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
+09247-ubnd-1,xa,24,09247,Quế Võ,ubnd,,TDP 3 phường Quế Võ,,,,,https://quevo.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09253-cong_an-1,xa,24,09253,Nhân Hòa,cong_an,,"khu phố Bất Phí, phường Nhân Hòa",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
 09253-ubnd-1,xa,24,09253,Nhân Hòa,ubnd,,"Tổ dân phố Đại Liễn, phường Nhân Hoà",,,,nhanhoa@bacninh.gov.vn,https://nhanhoa.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09265-cong_an-1,xa,24,09265,Phương Liễu,cong_an,,"đường gom quốc lộ 18, khu phố Giang Liễu, phường Phương Liễu",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
@@ -121,6 +123,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 09292-cong_an-1,xa,24,09292,Phù Lãng,cong_an,,"thôn Vệ Xá, xã Phù Lãng",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
 09292-ubnd-1,xa,24,09292,Phù Lãng,ubnd,,"Tổ dân phố Thất Gian, phường Phù Lãng",,,,phulang@bacninh.gov.vn,https://phulang.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09295-cong_an-1,xa,24,09295,Bồng Lai,cong_an,,"thôn Trạc Nhiệt, phường Bồng Lai",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,
+09295-ubnd-1,xa,24,09295,Bồng Lai,ubnd,,"Tổ Dân phố Vũ Dương, P. Bồng Lai",,,,bonglai@bacninh.gov.vn,https://bonglai.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09301-cong_an-1,xa,24,09301,Đào Viên,cong_an,,"thôn Long Khê, phường Đào Viên",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 cơ sở khác
 09301-ubnd-1,xa,24,09301,Đào Viên,ubnd,,"Tổ dân phố Đào Phú, phường Đào Viên",,,,daovien@bacninh.gov.vn,https://daovien.bacninh.gov.vn,,,,,trang-xa-24-2026,2026-12-23,transcribed,
 09313-cong_an-1,xa,24,09313,Chi Lăng,cong_an,,"thôn Quảng Lãm, xã Chi Lăng",,,,,,,,,,bn-ca-99-2025,2026-12-23,transcribed,

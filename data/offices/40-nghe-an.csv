@@ -6,6 +6,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 16708-hcc-1,xa,40,16708,Vinh Lộc,hcc,,"Số 05, đường Lộc Đa, phường Vinh Lộc",,,0879858999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16732-hcc-1,xa,40,16732,Cửa Lò,hcc,,"Số 19 A, đường Hoàng Văn Tâm, phường Cửa Lò",,,0888681188,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16738-hcc-1,xa,40,16738,Quế Phong,hcc,,"Khối Tây Sơn, xã Quế Phong",,,02383886860,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Quế Phong
+16738-ubnd-1,xa,40,16738,Quế Phong,ubnd,,xóm Kim Sơn xã Quế Phong,,,,quephong@nghean.gov.vn,https://quephong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16744-hcc-1,xa,40,16744,Thông Thụ,hcc,,"Bản Đồng Mới, xã Thông Thụ",,,0377118596,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16750-hcc-1,xa,40,16750,Tiền Phong,hcc,,"bản Long Quang, xã Tiền Phong",,,0972570874,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tiền Phong
 16750-ubnd-1,xa,40,16750,Tiền Phong,ubnd,,"Bản Vinh Tiến, xã Tiền Phong",,,,tienphong@nghean.gov.vn,https://tienphong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
@@ -107,6 +108,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17560-ubnd-1,xa,40,17560,Vân Du,ubnd,,"xóm Yên Thịnh, xã Vân Du",,,,vandu@nghean.gov.vn,https://vandu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17569-hcc-1,xa,40,17569,Quan Thành,hcc,,"Xóm 3, xã Quan Thành",,,0985601677,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17611-hcc-1,xa,40,17611,Vân Tụ,hcc,,"Xóm 2, xã Vân Tụ",,,0976964696,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
+17623-ubnd-1,xa,40,17623,Bạch Ngọc,ubnd,,"Xóm Lam Sơn 2, xã Bạch Ngọc",,,,,https://bachngoc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17641-hcc-1,xa,40,17641,Lương Sơn,hcc,,"xóm 4, xã Lương Sơn",,,0989456670,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tràng Sơn (cũ)
 17662-hcc-1,xa,40,17662,Đô Lương,hcc,,"xóm Minh Hòa, xã Đô Lương",,,0384582825,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở cơ quan Chính quyền huyện Đô Lương (cũ)
 17662-ubnd-1,xa,40,17662,Đô Lương,ubnd,,"Xóm Yên Sơn 1, Xã Đô Lương",,,,,https://doluong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
@@ -120,6 +122,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17791-hcc-1,xa,40,17791,Kim Bảng,hcc,,"Thôn Hà Lương, xã Kim Bảng",,,02383989022,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17791-ubnd-1,xa,40,17791,Kim Bảng,ubnd,,"Thôn Võ Liệt, Xã Kim Bảng",,,,kimbang@nghean.gov.vn,https://kimbang.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17827-hcc-1,xa,40,17827,Nghi Lộc,hcc,,"khối 4, xã Nghi Lộc",,,0912516524,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Nghi Lộc
+17827-ubnd-1,xa,40,17827,Nghi Lộc,ubnd,,"Xóm Quán Hành 3, xã Nghi Lộc",,,,,https://nghiloc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17833-hcc-1,xa,40,17833,Hải Lộc,hcc,,"xóm Trung Sơn, xã Hải Lộc",,,0915149507,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Yên
 17833-ubnd-1,xa,40,17833,Hải Lộc,ubnd,,"xóm Trung Sơn, xã Hải Lộc",,,,hailoc@nghean.gov.vn,https://hailoc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17842-hcc-1,xa,40,17842,Thần Lĩnh,hcc,,"xóm 7, xã Thần Lĩnh",,,0989689606,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Đồng

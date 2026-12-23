@@ -5,10 +5,12 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 00769-ubnd-1,xa,08,00769,Mèo Vạc,ubnd,,"Đường 3/2, Thôn Chúng Pả, xã Mèo Vạc",,,,,https://meovac.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 00787-ubnd-1,xa,08,00787,Sủng Máng,ubnd,,"Thôn Sủng Trà, xã Sủng Máng",,,,,https://sungmang.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 00802-ubnd-1,xa,08,00802,Khâu Vai,ubnd,,Thôn Sảng Chải A xã Khâu Vai tỉnh Tuyên Quang,,,,,https://khauvai.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
+00808-ubnd-1,xa,08,00808,Tát Ngà,ubnd,,"Thôn Tát Ngà, xã Tát Ngà",,,,,https://tatnga.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 00817-ubnd-1,xa,08,00817,Niêm Sơn,ubnd,,"Thôn Niêm Đồng, xã Niêm Sơn",,,,niemson@tuyenquang.gov.vn,https://niemson.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 00925-ubnd-1,xa,08,00925,Tùng Bá,ubnd,,"Thôn Hồng Tiến, xã Tùng Bá",,,,,https://tungba.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 00952-ubnd-1,xa,08,00952,Cao Bồ,ubnd,,"Thôn Thác Tăng, xã Cao Bồ",,,,,https://caobo.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 00958-ubnd-1,xa,08,00958,Thượng Sơn,ubnd,,"Thôn Vằng Luông, xã Thượng Sơn",,,,,https://thuongson.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
+00967-ubnd-1,xa,08,00967,Việt Lâm,ubnd,,"Thôn Hát, xã Việt Lâm",,,,ubnd.xavietlam@tuyenquang.gov.vn,https://vietlam.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 00976-ubnd-1,xa,08,00976,Bạch Ngọc,ubnd,,Thôn Phai xã Bạch Ngọc,,,,vphong.xbachngoc@tuyenquang.gov.vn,https://bachngoc.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 01006-ubnd-1,xa,08,01006,Yên Cường,ubnd,,"Văn phòng UBND xã Yên Cường, thôn Bản Chung, xã Yên Cường",,,,ubnd.xyencuong@tuyenquang.gov.vn,https://yencuong.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 01021-ubnd-1,xa,08,01021,Hoàng Su Phì,ubnd,,"Thôn Pố Lũng, xã Hoàng Su Phì",,,,,https://hoangsuphi.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
@@ -42,7 +44,9 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 02305-hcc-1,xa,08,02305,Trung Hà,hcc,,"Thôn Nà Lừa, xã Trung Hà",,,0377690688,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02305-ubnd-1,xa,08,02305,Trung Hà,ubnd,,"Thôn Tân Hà, xã Trung Hà",,,,,https://trungha.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 02308-hcc-1,xa,08,02308,Tân Mỹ,hcc,,"Thôn Thôm Bưa, xã Tân Mỹ",,,0378458382,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+02308-ubnd-1,xa,08,02308,Tân Mỹ,ubnd,,"Thôn Tân Tiến, xã Tân Mỹ",,,,ubnd.xatanmy@tuyenquang.gov.vn,https://tanmy.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 02317-hcc-1,xa,08,02317,Yên Lập,hcc,,"Thôn Tồng Mọoc, xã Yên Lập",,,0977851279,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+02317-ubnd-1,xa,08,02317,Yên Lập,ubnd,,"Thôn Tồng Mọ oc, xã Yên Lập",,,,,https://yenlap.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 02320-hcc-1,xa,08,02320,Tân An,hcc,,"Thôn An Thịnh, xã Tân An",,,0393818999,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 02320-ubnd-1,xa,08,02320,Tân An,ubnd,,"Thôn An Thịnh, xã Tân An",,,,,https://tanan.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 02332-hcc-1,xa,08,02332,Kiên Đài,hcc,,"Thôn Tạng Khiếc, Xã Kiên Đài",,,02073 853169,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
@@ -52,6 +56,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 02353-ubnd-1,xa,08,02353,Hòa An,ubnd,,"Thôn Chắng Hạ, xã Hòa An",,,,,https://hoaan.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 02359-hcc-1,xa,08,02359,Tri Phú,hcc,,"Thôn Tiến Thành 1, xã Tri Phú",,,0385501805,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02365-hcc-1,xa,08,02365,Yên Nguyên,hcc,,"Thôn Nhân Thọ 2, xã Yên Nguyên",,,0389934006,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+02365-ubnd-1,xa,08,02365,Yên Nguyên,ubnd,,"Thôn Nhân Thọ 2, xã Yên Nguyên",,,,,https://yennguyen.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 02374-hcc-1,xa,08,02374,Hàm Yên,hcc,,"Thôn Bắc Mục, xã Hàm Yên",,,02073 800666,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02374-ubnd-1,xa,08,02374,Hàm Yên,ubnd,,"Thôn Bắc Mục, Xã Hàm Yên",,,02073 841 425,,https://hamyen.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 02380-hcc-1,xa,08,02380,Bạch Xa,hcc,,"Thôn Phù Hương, xã Bạch Xa",,,0962277487,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,

@@ -11,6 +11,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10546-hcc-1,xa,31,10546,Chí Linh,hcc,,"Số 228 đường Lê Thành Tông, phường Chí Linh",,,0984.340.694,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 10546-ubnd-1,xa,31,10546,Chí Linh,ubnd,,"số 228 Lê Thánh Tông, phường Chí Linh",,,,phuongchilinh@haiphong.gov.vn,https://chilinh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10549-hcc-1,xa,31,10549,Chu Văn An,hcc,,"Số 168, Nguyễn Trãi 2, phường Chu Văn An",,,0989.847.884,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+10549-ubnd-1,xa,31,10549,Chu Văn An,ubnd,,"Số 356 đường Nguyễn Trãi, phường Chu Văn An",,,,,https://chuvanan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 10552-hcc-1,xa,31,10552,Nguyễn Trãi,hcc,,Khu 3 phường Nguyễn Trãi,,,0976.799.184,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10570-hcc-1,xa,31,10570,Trần Hưng Đạo,hcc,,"Số 68, đường Trần Nguyên Đán, Khu dân cư Bích Động Tân Tiến, phường Trần Hưng Đạo",,,0368.221.666,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đơn vị này 2 lần (dòng 22 và 60) cùng địa chỉ
 10573-hcc-1,xa,31,10573,Trần Nhân Tông,hcc,,"Số 14, Phố Đại Tân, phường Trần Nhân Tông",,,0328.112.389,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
@@ -110,6 +111,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11593-hcc-1,xa,31,11593,An Phong,hcc,,"số 388, đường An Phong, phường An Phong",,,0968.686.228,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11593-ubnd-1,xa,31,11593,An Phong,ubnd,,"Số 388 An Phong, tổ dân phố Đình Ngọ, phường An Phong",,,02253.917.575,anphong@haiphong.gov.vn,https://anphong.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11602-hcc-1,xa,31,11602,Hồng An,hcc,,"Tổ dân phố Lê Lác 2, phường Hồng An",,,0904.191.188,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11602-ubnd-1,xa,31,11602,Hồng An,ubnd,,"Số 01, đường 351, Tổ dân phố An Hồng, phường Hồng An",,,02253.963.039,phuonghongan@haiphong.gov.vn,https://hongan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11617-hcc-1,xa,31,11617,An Hải,hcc,,"Số 47 Bạch Mai, phường An Hải",,,0396.096.368,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11617-ubnd-1,xa,31,11617,An Hải,ubnd,,"số 47 đường Bạch Mai, TDP Bạch Mai, phường An Hải",,,,,https://anhai.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11629-hcc-1,xa,31,11629,An Lão,hcc,,"Số 17 & 19 Nguyễn Văn Trỗi, xã An Lão",,,0914.316.793,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,

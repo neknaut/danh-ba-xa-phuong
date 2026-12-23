@@ -1,4 +1,5 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+21553-ubnd-1,xa,52,21553,Quy Nhơn Bắc,ubnd,,"Số 09 Thuận Ninh, phường Quy Nhơn Bắc",,,,,https://quynhonbac.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 21616-ubnd-1,xa,52,21616,An Vinh,ubnd,,"Thôn 3, xã An Vinh",,,,hopthucongvu@anvinh.gialai.gov.vn,https://anvinh.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 21664-ubnd-1,xa,52,21664,Hoài Nhơn,ubnd,,"Tổ dân phố Tài Lương, phường Hoài Nhơn",,,02563903799,ubnd@hoainhon.gialai.gov.vn,https://hoainhon.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 21673-ubnd-1,xa,52,21673,Hoài Nhơn Nam,ubnd,,"Số 2376 Quang Trung, phường Hoài Nhơn Nam",,,,ubnd@hoainhonnam.gialai.gov.vn,https://hoainhonnam.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
@@ -13,6 +14,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 23788-ubnd-1,xa,52,23788,Ia Chia,ubnd,,"Làng Lang, xã Ia Chia",,,,,https://iachia.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 23833-ubnd-1,xa,52,23833,Ya Ma,ubnd,,"Làng Hưnh Dơng, xã Ya Ma",,,,vanphong@yama.gialai.gov.vn,https://yama.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 23954-ubnd-1,xa,52,23954,Al Bá,ubnd,,"Làng Ser Dơ Mó, Xã Al Bá",,,02693506868,ubnd@alba.gialai.gov.vn,https://alba.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+24061-ubnd-1,xa,52,24061,Ia Hiao,ubnd,,"thôn Sô Ma Lơng, xã Ia Hiao",,,,iahiao@iahiao.gialai.gov.vn,https://iahiao.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 52-thue-1,tinh,52,,,thue,Thuế tỉnh Gia Lai,"Lô số CC - 02, Khu Đô thị - Du lịch - Văn hóa - Thể thao hồ Phú Hòa, phường Quy Nhơn Nam",,,0256.3821936,,https://gialai.gdt.gov.vn,,,,,gdt-gialai-2026,2026-12-23,transcribed,Trang ghi thêm 1 số điện thoại khác
 52-thue-1001,tinh,52,,,thue,Thuế cơ sở 10 tỉnh Gia Lai,"807 Hùng Vương, xã Chư Sê",,,0269.3506009,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
 52-thue-101,tinh,52,,,thue,Thuế cơ sở 1 tỉnh Gia Lai,"đường Điện Biên Phủ, phường Quy Nhơn Đông",,,,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

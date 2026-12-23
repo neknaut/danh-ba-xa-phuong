@@ -325,6 +325,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10342-hcc-1,xa,01,10342,Đại Xuyên,hcc,,"Thôn Hoà Thượng, xã Đại Xuyên",,,0975034688,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 10342-ubnd-1,xa,01,10342,Đại Xuyên,ubnd,,"Thôn Hoà Thượng, xã Đại Xuyên",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
 10354-cong_an-1,xa,01,10354,Vân Đình,cong_an,,"số 19 Lê Lợi, xã Vân Đình",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
+10354-ubnd-1,xa,01,10354,Vân Đình,ubnd,,"Thôn Hoàng Xá, xã Vân Đình",,,,,https://vandinh.hanoi.gov.vn,,,,,trang-xa-01-2026,2026-12-23,transcribed,
 10369-hcc-1,xa,01,10369,Ứng Thiên,hcc,,"Thôn Trung Thịnh, xã Ứng Thiên",,,0768.221.221,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 10369-ubnd-1,xa,01,10369,Ứng Thiên,ubnd,,"59 thôn Trường Thịnh, Xã Ứng Thiên",,,0246.688.7896,,https://ungthien.hanoi.gov.vn,,,,,trang-xa-01-2026,2026-12-23,transcribed,
 10402-hcc-1,xa,01,10402,Ứng Hòa,hcc,,"Thôn Trạch Bái, xã Ứng Hoà",,,0768.221.221,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
