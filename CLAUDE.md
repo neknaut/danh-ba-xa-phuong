@@ -22,6 +22,17 @@ Mọi dữ liệu nạp vào `data/` phải theo địa giới hành chính 2 c�
   dòng bị bỏ, không âm thầm sửa địa chỉ cũ thành địa chỉ mới.
 - Không tự suy ra địa chỉ mới từ địa chỉ cũ. Nguồn không ghi theo địa giới mới thì để trống.
 
+## Tìm nguồn
+
+- Được dùng Google, Bing hay công cụ tìm kiếm khác (kể cả `site:gov.vn`) để **tìm** văn bản và trang
+  nhà nước. Dữ liệu phải chép từ chính trang hoặc văn bản tìm được; `url` trong `data/sources.csv`
+  trỏ tới trang đó, không trỏ tới trang kết quả tìm kiếm.
+- Không chép từ đoạn trích của công cụ tìm kiếm, Google Maps hay bản đồ, vì chúng không phải văn bản
+  ban hành và điều khoản không cho sao chép.
+- Báo và trang tổng hợp chỉ dùng làm đầu mối để tìm văn bản gốc. Trang luật đăng lại nguyên văn
+  văn bản (có số hiệu) chỉ dùng khi không tìm được bản trên trang nhà nước, và ghi rõ trong cột
+  `notes` của nguồn. Không tìm được văn bản thì ghi vào `docs/nguon-da-biet.md`, không nạp.
+
 ## Nguyên tắc chung
 
 Theo [CONTRIBUTING.md](CONTRIBUTING.md): chỉ chép, không đoán; chỉ nguồn nhà nước; mỗi dòng có
