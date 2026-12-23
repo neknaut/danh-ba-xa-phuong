@@ -27,6 +27,8 @@ UBND xa, trung tam hanh chinh cong)*
 
 ## Lấy dữ liệu
 
+Có thể [xuất ZIP theo nhóm](data/README.md#xuất-từng-nhóm) bằng `python scripts/export_domain.py villages`. Chạy lệnh không kèm tên nhóm để xem danh sách.
+
 - **Bản cố định:** tải `.zip` ở [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
   (kèm `SHA256SUMS.txt`).
 - **Bản mới nhất:** đọc thẳng từ `main`, ví dụ

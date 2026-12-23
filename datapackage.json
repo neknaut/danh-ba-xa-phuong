@@ -1,7 +1,7 @@
 {
   "name": "vietnam-administrative-database",
   "title": "Cơ sở dữ liệu hành chính Việt Nam (Vietnam administrative database)",
-  "description": "Đơn vị hành chính (34 tỉnh, thành phố; 3.321 xã, phường, đặc khu) và cơ quan nhà nước (UBND, trung tâm phục vụ hành chính công, công an, trạm y tế...) theo địa chính 2 cấp từ 1/7/2025; mỗi giá trị có nguồn văn bản nhà nước. Ranh giới tỉnh, xã từ OpenStreetMap ở boundaries/ theo giấy phép ODbL 1.0, tách riêng.",
+  "description": "Đơn vị hành chính (34 tỉnh, thành phố; 3.321 xã, phường, đặc khu) và cơ quan nhà nước (UBND, trung tâm phục vụ hành chính công, công an, trạm y tế...) theo địa chính 2 cấp từ 1/7/2025; tên thôn nguồn compiled_list còn chờ đối chiếu. Ranh giới tỉnh, xã từ OpenStreetMap ở boundaries/ theo giấy phép ODbL 1.0, tách riêng.",
   "homepage": "https://github.com/neknaut/vietnam-administrative-database",
   "licenses": [
     {
@@ -56,7 +56,8 @@
           }
         ],
         "primaryKey": "source_id"
-      }
+      },
+      "domain": "shared"
     },
     {
       "name": "provinces",
@@ -108,7 +109,8 @@
             }
           }
         ]
-      }
+      },
+      "domain": "units"
     },
     {
       "name": "communes",
@@ -188,7 +190,8 @@
             }
           }
         ]
-      }
+      },
+      "domain": "units"
     },
     {
       "name": "changes",
@@ -243,7 +246,8 @@
             }
           }
         ]
-      }
+      },
+      "domain": "historical"
     },
     {
       "name": "islands",
@@ -273,14 +277,16 @@
         "primaryKey": [
           "unit_code"
         ]
-      }
+      },
+      "domain": "units"
     },
     {
       "name": "offices",
       "path": "dist/offices.csv",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "Bản gộp phẳng; bản có nguồn từng cột ở dist/offices.json (schema/office.schema.json)"
+      "description": "Bản gộp phẳng; bản có nguồn từng cột ở dist/offices.json (schema/office.schema.json)",
+      "domain": "offices"
     },
     {
       "name": "boundaries-index",
@@ -360,7 +366,8 @@
           "level",
           "code"
         ]
-      }
+      },
+      "domain": "geography"
     },
     {
       "name": "boundaries-provinces",
@@ -381,7 +388,8 @@
           "title": "© OpenStreetMap contributors",
           "path": "https://www.openstreetmap.org/copyright"
         }
-      ]
+      ],
+      "domain": "geography"
     },
     {
       "name": "boundaries-communes",
@@ -437,7 +445,8 @@
           "title": "© OpenStreetMap contributors",
           "path": "https://www.openstreetmap.org/copyright"
         }
-      ]
+      ],
+      "domain": "geography"
     },
     {
       "name": "demographics-2025",
@@ -467,7 +476,8 @@
             "type": "string"
           }
         ]
-      }
+      },
+      "domain": "demographics"
     },
     {
       "name": "address-mapping-2025",
@@ -493,7 +503,8 @@
             "type": "string"
           }
         ]
-      }
+      },
+      "domain": "address_mapping"
     },
     {
       "name": "villages-audit",
@@ -535,6 +546,154 @@
             "type": "string"
           }
         ]
+      },
+      "domain": "villages"
+    },
+    {
+      "name": "postal-codes",
+      "title": "Mã bưu chính",
+      "domain": "postal",
+      "format": "csv",
+      "path": "data/units/postal-codes.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "unit_code",
+            "type": "string"
+          },
+          {
+            "name": "unit_full_name",
+            "type": "string"
+          },
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "postal_code",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "unit_code"
+      }
+    },
+    {
+      "name": "villages",
+      "title": "Tên thôn và tổ dân phố",
+      "domain": "villages",
+      "format": "csv",
+      "path": "data/units/villages.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "unit_code",
+            "type": "string"
+          },
+          {
+            "name": "unit_full_name",
+            "type": "string"
+          },
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "village_type",
+            "type": "string"
+          },
+          {
+            "name": "village_name",
+            "type": "string"
+          },
+          {
+            "name": "formed_from",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "village-counts",
+      "title": "Số thôn theo xã",
+      "domain": "villages",
+      "format": "csv",
+      "path": "data/units/village-counts.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "unit_code",
+            "type": "string"
+          },
+          {
+            "name": "unit_full_name",
+            "type": "string"
+          },
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "count_before",
+            "type": "integer"
+          },
+          {
+            "name": "count_after",
+            "type": "integer"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "unit_code"
+      }
+    },
+    {
+      "name": "village-counts-provinces",
+      "title": "Số thôn theo tỉnh",
+      "domain": "villages",
+      "format": "csv",
+      "path": "data/units/village-counts-provinces.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "province_full_name",
+            "type": "string"
+          },
+          {
+            "name": "count_before",
+            "type": "integer"
+          },
+          {
+            "name": "count_after",
+            "type": "integer"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "as_of",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "province_code"
       }
     }
   ]

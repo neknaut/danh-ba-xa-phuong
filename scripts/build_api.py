@@ -50,6 +50,9 @@ from pathlib import Path
 from common import (ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, VILLAGE_PROVINCE_CSV, VILLAGES_CSV,
                     VILLAGE_TYPES, load_ref, read_csv)
 
+from domains.geography import export_boundaries
+from domains.villages import village_indexes, village_record
+
 VERSION = "v1"
 LINKS = {
     "meta": "meta.json", "openapi": "openapi.json", "provinces": "provinces.json",
@@ -88,23 +91,6 @@ def commune_ref(u):
 def commune_links(c, pc):
     return {"self": f"communes/{c}.json", "offices": f"communes/{c}/offices.json",
             "villages": f"communes/{c}/villages.json", "province": f"provinces/{pc}.json"}
-
-
-def village_record(r, srcs):
-    """Một thôn, tổ dân phố: loại, tên, các thôn cũ hợp thành, nguồn.
-    formed_from ghi "giữ nguyên" khi không sắp xếp; để trống khi nguồn không ghi (formed_from, unchanged = null)."""
-    s = srcs.get(r["source_id"], {})
-    type_name = VILLAGE_TYPES[r["village_type"]]
-    return {"type": r["village_type"], "type_name": type_name, "name": r["village_name"],
-            "full_name": f"{type_name} {r['village_name']}", "commune_code": r["unit_code"],
-            "province_code": r["province_code"],
-            "formed_from": ([x.strip() for x in r["formed_from"].split(";") if x.strip()]
-                            if r["formed_from"] not in ("", "giữ nguyên") else None),
-            "unchanged": True if r["formed_from"] == "giữ nguyên" else (False if r["formed_from"] else None),
-            "source": {"id": r["source_id"], "title": s.get("title", ""), "issuer": s.get("issuer", ""),
-                       "doc_number": s.get("doc_number", ""), "issued_date": s.get("issued_date", ""),
-                       "url": s.get("url", ""), "kind": s.get("kind", "")},
-            "links": {"commune": f"communes/{r['unit_code']}.json"}}
 
 
 def office_record(o, srcs):
@@ -284,24 +270,8 @@ def build(out_dir):
     units_by_prov = defaultdict(list)
     for _, u in sorted(units.items()):
         units_by_prov[u["province_code"]].append(u)
-    villages = {r["unit_code"]: {"count": int(r["count_after"]),
-                                 "count_before": int(r["count_before"]) if r["count_before"] else None,
-                                 "source_id": r["source_id"]}
-                for r in (read_csv(VILLAGE_COUNTS_CSV) if VILLAGE_COUNTS_CSV.exists() else [])}
-    prov_villages = {r["province_code"]: {"count": int(r["count_after"]),
-                                          "count_before": int(r["count_before"]) if r["count_before"] else None,
-                                          "status": r["status"], "as_of": r["as_of"], "source_id": r["source_id"]}
-                     for r in (read_csv(VILLAGE_PROVINCE_CSV) if VILLAGE_PROVINCE_CSV.exists() else [])}
-    vrecs = [village_record(r, srcs) for r in (read_csv(VILLAGES_CSV) if VILLAGES_CSV.exists() else [])]
-    v_by_commune, v_by_prov = defaultdict(list), defaultdict(list)
-    for v in vrecs:
-        v_by_commune[v["commune_code"]].append(v)
-        v_by_prov[v["province_code"]].append(v)
-    for c, items in v_by_commune.items():
-        villages[c] = (villages.get(c) or {"count": len(items), "count_before": None,
-                                           "source_id": items[0]["source"]["id"]}) | {"items": items}
-    for v in villages.values():
-        v.setdefault("items", None)
+    villages, prov_villages, vrecs, v_by_commune, v_by_prov = village_indexes(
+        srcs, VILLAGE_COUNTS_CSV, VILLAGE_PROVINCE_CSV, VILLAGES_CSV)
     generated = max((s["checked_date"] for r in recs for s in r["sources"]), default="")
     counts = {"provinces": len(prov), "communes": len(units), "offices": len(recs)}
 
@@ -409,16 +379,7 @@ def build(out_dir):
                    [{k: ("" if r.get(k) is None else r.get(k)) for k in ofields}
                     | {"source_ids": ";".join(x["id"] for x in r["sources"])} for r in recs], ofields)
 
-    geo_dir = ROOT / "boundaries"
-    if (geo_dir / "provinces.geojson").exists():
-        g = json.loads((geo_dir / "provinces.geojson").read_text(encoding="utf-8"))
-        write(root / "geo" / "provinces.geojson", g)
-        head = {k: v for k, v in g.items() if k != "features"}
-        for f in g["features"]:
-            write(root / "geo" / "provinces" / f"{f['properties']['province_code']}.geojson", head | {"features": [f]})
-        for f in sorted((geo_dir / "communes").glob("*.geojson")):
-            write(root / "geo" / "provinces" / f.name[:2] / "communes.geojson",
-                  json.loads(f.read_text(encoding="utf-8")))
+    export_boundaries(ROOT / "boundaries", root, write)
     return counts
 
 
