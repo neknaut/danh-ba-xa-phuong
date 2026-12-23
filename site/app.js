@@ -1,3 +1,4 @@
+import { explore } from "./explore.js";
 import { fold, searchUnits, groupOffices } from "./search.js";
 
 const TYPE_ORDER = ["ubnd", "hcc", "diem_tiep_nhan", "cong_an", "thue", "tram_y_te", "khac"];
@@ -79,6 +80,12 @@ function route() {
   const view = $("#view");
   view.replaceChildren();
   window.scrollTo(0, 0);
+  for (const a of document.querySelectorAll(".tools a")) {
+    if (a.getAttribute("href") === "#" + (D.pByCode.has(parts[0]) ? "" : path))
+      a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  }
+  if (explore(view, raw, D, el)) return;
   if (parts.length === 0) return home(view);
   const p = D.pByCode.get(parts[0]);
   if (!p) return notFound(view);
@@ -180,6 +187,11 @@ function province(view, p, tab) {
       vTotal ? el("li", {}, el("b", {}, nf(vTotal)), " thôn, tổ dân phố") : null),
   );
 
+  view.append(el("nav", {class:"downloads"}, el("a",{href:"#bando/"+p.code},"Bản đồ"),
+    el("a",{href:"#chatluong/"+p.code},"Độ phủ"), "Tải danh mục xã",
+    ...["xlsx","csv","json"].map(ext=>el("a",{download:p.code+"."+ext,
+      href:"api/v1/"+(ext==="json" ? "provinces/"+p.code+"/communes.json" : "export/"+p.code+"."+ext)},
+      ext==="xlsx" ? "Excel" : ext.toUpperCase()))));
   const secs = SECTIONS.map((s) => ({ ...s, offices: provinceOffices(p.code, s) }))
     .filter((s) => s.offices.length || CORE.includes(s.key));
   const cur = secs.find((s) => s.key === tab);
@@ -220,6 +232,21 @@ function province(view, p, tab) {
 
 // Danh sách một loại cơ quan trong tỉnh: cấp tỉnh trước (thẻ đầy đủ), cấp xã sau (dòng gọn, lọc được).
 function officeList(view, p, sec) {
+  const verified = el("input", {type:"checkbox"});
+  const results = el("div");
+  view.append(el("label", {}, verified, " Chỉ địa chỉ đã xác minh"), results);
+  const refresh = () => {
+    results.replaceChildren();
+    const offices = sec.offices.filter(o => !verified.checked || o.provenance?.address?.verification === "checked");
+    if (!offices.length && verified.checked) {
+      results.append(empty("Chưa có địa chỉ đã xác minh cho nhóm này."));
+    } else renderOfficeList(results, p, {...sec, offices});
+  };
+  verified.onchange = refresh;
+  refresh();
+}
+
+function renderOfficeList(view, p, sec) {
   const top = sec.offices.filter((o) => o.level === "tinh");
   const xa = sec.offices.filter((o) => o.level === "xa");
   if (!sec.offices.length) {
@@ -406,6 +433,11 @@ function officeCard(o) {
   const addr = o.address_full || o.address;
 
   const actions = el("div", { class: "actions" });
+  if (addr) actions.append(el("button", {class:"btn", type:"button", onclick:async e=>{
+    const button = e.currentTarget;
+    try { await navigator.clipboard.writeText(addr); button.textContent="Đã sao chép"; }
+    catch { window.prompt("Sao chép địa chỉ",addr); }
+  }}, "Sao chép địa chỉ"));
   const phones = (o.phone || "").split(/\s*[;,]\s*/).filter(Boolean);
   for (const ph of phones) actions.append(el("a", { class: "btn primary", href: "tel:" + ph.replace(/[^\d+]/g, "") }, "Gọi " + ph));
   if (addr) actions.append(el("a", { class: "btn", href: mapUrl(o), target: "_blank", rel: "noopener" }, "Chỉ đường"));
@@ -432,6 +464,12 @@ function officeCard(o) {
       s && s.title && s.doc_number ? el("small", {}, " — " + s.title) : null));
   }
 
+  const fields = {address:"Địa chỉ",phone:"Điện thoại",email:"Email",website:"Trang web",
+    working_hours:"Giờ làm việc",name:"Tên",reception_schedule:"Lịch tiếp dân"};
+  for (const [key, info] of Object.entries(o.provenance || {})) {
+    src.append(el("p", {}, fields[key] || key, " · ", info.source_id, " · ", fmtDate(info.checked_date),
+      " · ", VERIFY[info.verification]?.[0] || info.verification));
+  }
   return el("article", { class: "card" },
     el("header", {},
       el("h3", {}, o.name || typeName),
@@ -500,3 +538,9 @@ function setupSearch() {
 
 load().then(() => { setupSearch(); window.addEventListener("hashchange", route); route(); })
   .catch((err) => { $("#view").replaceChildren(el("p", {}, "Không tải được dữ liệu (" + err.message + "). Hãy tải lại trang.")); });
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(console.warn);
+function connection() { $("#offline").hidden = navigator.onLine; }
+window.addEventListener("online", connection);
+window.addEventListener("offline", connection);
+connection();

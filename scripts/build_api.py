@@ -53,8 +53,13 @@ from common import (ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, 
 from domains.geography import export_boundaries
 from domains.villages import village_indexes, village_record
 
+from api.catalog import ROUTES, document, publish
+from core.dates import last_observation
+
 VERSION = "v1"
 LINKS = {
+    **{key: path for key, (path, _) in ROUTES.items()},
+    "history": "historical/provinces-2025-07-01.json",
     "meta": "meta.json", "openapi": "openapi.json", "provinces": "provinces.json",
     "province": "provinces/{province}.json", "province_communes": "provinces/{province}/communes.json",
     "province_offices": "provinces/{province}/offices.json", "communes": "communes.json",
@@ -115,6 +120,7 @@ def office_record(o, srcs):
                         "doc_number": s.get("doc_number", ""), "url": s.get("url", ""),
                         "checked_date": pv["checked_date"], "verification": pv["verification"]})
     out["sources"] = sources
+    out["provenance"] = o["provenance"]
     owner = f"communes/{o['unit_code']}.json" if o.get("unit_code") else f"provinces/{o['province_code']}.json"
     out["links"] = {"self": f"offices/{o['office_id']}.json", "owner": owner}
     return out
@@ -248,6 +254,7 @@ def openapi(counts):
         "/geo/provinces/{province}/communes.geojson": {"get": {**plain(
             "Ranh giới các xã của tỉnh", None, "application/geo+json")["get"], "parameters": [pp]}},
     }
+    document(paths, plain)
     return {"openapi": "3.1.0",
             "info": {"title": "Vietnam administrative database API", "version": VERSION,
                      "license": {"name": "CC-BY-4.0", "identifier": "CC-BY-4.0"},
@@ -272,7 +279,7 @@ def build(out_dir):
         units_by_prov[u["province_code"]].append(u)
     villages, prov_villages, vrecs, v_by_commune, v_by_prov = village_indexes(
         srcs, VILLAGE_COUNTS_CSV, VILLAGE_PROVINCE_CSV, VILLAGES_CSV)
-    generated = max((s["checked_date"] for r in recs for s in r["sources"]), default="")
+    generated = last_observation(srcs, offices)
     counts = {"provinces": len(prov), "communes": len(units), "offices": len(recs)}
 
     def province_item(c, p):
@@ -304,6 +311,8 @@ def build(out_dir):
         mine = by_owner.get(c, [])
         write(root / "communes" / f"{c}.json", commune_item(u) | {
             "name_en": u["name_en"], "full_name_en": u["full_name_en"], "postal_code": u.get("postal_code") or None,
+            "postal_source_id": u.get("postal_source_id") or None,
+            "island_source_id": u.get("island_source_id") or None,
             "is_island": u.get("is_island") == "true",
             "province": province_item(u["province_code"], prov[u["province_code"]]),
             "office_types": sorted({r["type"] for r in mine}), "villages": villages.get(c)})
@@ -324,12 +333,7 @@ def build(out_dir):
         from province_history import snapshot
         history = snapshot(ROOT / "data", prov, srcs)
         write(root / "historical/provinces-2025-07-01.json", history)
-    used = {x["id"] for r in recs for x in r["sources"]}
-    if "qh-202-pdf-2025" in srcs:
-        used.add("qh-202-pdf-2025")
-    used |= {p["source_id"] for p in prov.values()} | {u["source_id"] for u in units.values()}
-    used |= {v["source_id"] for v in villages.values()} | {v["source_id"] for v in prov_villages.values()}
-    used |= {v["source"]["id"] for v in vrecs}
+    used = set(srcs)
     write(root / "sources.json", [{"id": sid, **{k: s.get(k, "") for k in (
         "kind", "issuer", "doc_number", "issued_date", "title", "url", "accessed_date", "notes")}}
         for sid, s in sorted(srcs.items()) if sid in used])
@@ -380,6 +384,7 @@ def build(out_dir):
                     | {"source_ids": ";".join(x["id"] for x in r["sources"])} for r in recs], ofields)
 
     export_boundaries(ROOT / "boundaries", root, write)
+    publish(root, prov, units, recs, vrecs, search, changes, generated, write, write_text_csv)
     return counts
 
 

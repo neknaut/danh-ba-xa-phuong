@@ -1,0 +1,52 @@
+name: Data quality
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 19 * * *'
+    - cron: '47 20 * * 0'
+  push:
+    branches: [main]
+    paths: ['data/**', 'scripts/**', 'boundaries/**']
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: |
+          python scripts/audit_villages.py
+          python scripts/build.py
+          python scripts/build_api.py _api
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data-quality
+          path: |
+            COVERAGE.md
+            data/villages/audit.csv
+            _api/v1/coverage.json
+            _api/v1/quality.json
+      - run: git diff --exit-code -- data/villages/audit.csv COVERAGE.md dist
+  sources:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '47 20 * * 0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v4
+        with:
+          path: observations.json
+          key: sources-${{ github.run_id }}
+          restore-keys: sources-
+      - run: python scripts/audits/sources.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review-sources
+          path: review.json
