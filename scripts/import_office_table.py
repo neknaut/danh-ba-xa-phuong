@@ -1,0 +1,128 @@
+"""Nạp các bảng trụ sở cấp xã đã chép theo một mẫu chung vào data/offices/<tỉnh>.csv.
+
+Mỗi bảng nằm ở data/raw/<tỉnh>/... với các cột:
+    stt, ten_don_vi, tru_so_ubnd, trung_tam_hcc, cong_an, dien_thoai, ghi_chu (không bắt buộc)
+Cột nào văn bản không có thì để trống. trung_tam_hcc ghi "cùng địa chỉ" khi văn bản nói
+trung tâm ở cùng trụ sở UBND. Số điện thoại (nếu có) là số văn bản công bố cho đơn vị; văn bản
+ghi nhiều số (cách nhau bằng ;) thì lấy số đầu. ten_don_vi là "cấp tỉnh" cho cơ quan cấp tỉnh.
+ghi_chu là ghi chú của người chép về chỗ văn bản viết khác danh mục.
+
+Danh sách bảng và nguồn ở TABLES bên dưới. Chạy lại bao nhiêu lần cũng được: mỗi bảng chỉ
+thay các dòng có source_id của nó.
+
+    python scripts/import_office_table.py            # nạp tất cả
+    python scripts/import_office_table.py 12         # chỉ tỉnh mã 12
+"""
+import re
+import sys
+from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_rows, load_ref
+from offices import PHONE_RE, OLD_LEVEL_RE
+from vn_text import norm_name
+
+CHECKED = "2026-12-23"
+SAME = "cùng địa chỉ"
+TABLES = [
+    # (mã tỉnh, file kết quả, bảng chép, source_id, tên khác trong văn bản -> tên trong danh mục)
+    ("12", "12-lai-chau.csv", "12-lai-chau/ubnd-hcc-lai-chau-2025.csv", "lc-ubnd-hcc-38-2025",
+     {"hum bua": "hua bum"}),
+    ("24", "24-bac-ninh.csv", "24-bac-ninh/ca-bac-ninh-2025.csv", "bn-ca-99-2025", {}),
+    ("24", "24-bac-ninh.csv", "24-bac-ninh/co-quan-cap-tinh-2025.csv", "bn-tru-so-99-2025", {}),
+    ("80", "80-tay-ninh.csv", "80-tay-ninh/ca-tay-ninh-2025.csv", "tn-ca-96-2025", {}),
+    ("25", "25-phu-tho.csv", "25-phu-tho/ttpvhcc-phu-tho-2025.csv", "pt-ttpvhcc-148-2025", {}),
+]
+PROVINCE_ROW = "cấp tỉnh"
+TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
+MULTI_RE = re.compile(r"^(?:trụ sở chính|cơ sở 1)\s*:\s*([^;]+)(.*)$", re.I)
+# "(trụ sở UBND huyện X cũ)": văn bản tả nơi đặt trụ sở theo tòa nhà cũ, không phải địa chỉ
+OLD_PLACE_RE = re.compile(r"\s*\(([^()]*\bcũ)\)\s*$", re.I)
+PREFIX_RE = re.compile(r"^(xã|phường|đặc khu)\s+", re.I)
+
+
+def main_site(addr):
+    """Văn bản ghi nhiều cơ sở thì lấy trụ sở chính (hoặc cơ sở 1); trả về (địa chỉ, số cơ sở khác)."""
+    m = MULTI_RE.match(addr.strip())
+    if not m:
+        return addr, 0
+    return m.group(1), m.group(2).count(";")
+
+
+def phone_ok(phone):
+    """Di động 10 chữ số, máy bàn (02x) 11 chữ số."""
+    digits = re.sub(r"\D", "", phone.replace("+84", "0", 1))
+    return bool(PHONE_RE.match(phone)) and len(digits) == (11 if digits.startswith("02") else 10)
+
+
+def clean(addr, province_name):
+    """Bỏ đuôi tên tỉnh (address_full tự thêm), kể cả khi văn bản ghi "tỉnh X" trước khi đổi tên."""
+    addr = re.sub(r",\s*(?:tỉnh|thành phố|tp\.?)?\s*" + re.escape(province_name) + r"\s*\.?\s*$", "",
+                  addr.strip(), flags=re.I)
+    return re.sub(r"\s*,\s*,", ",", addr).strip(" ,.")
+
+
+def run(code, out_name, raw, source_id, alias, provinces, units):
+    prov = provinces[code]
+    by_name = {norm_name(u["unit_name"]): u for u in units.values() if u["province_code"] == code}
+    rows, problems, skipped = [], [], []
+    pname = prov["province_name"]
+    for r in read_csv(ROOT / "data" / "raw" / raw):
+        top = r["ten_don_vi"].strip().lower() == PROVINCE_ROW
+        if not top:
+            key = norm_name(PREFIX_RE.sub("", re.sub(r"^công an\s+", "", r["ten_don_vi"].strip(), flags=re.I)))
+            u = by_name.get(alias.get(key, key))
+            if not u:
+                problems.append(f"{raw} STT {r['stt']}: không khớp '{r['ten_don_vi']}'")
+                continue
+        phones = [p.strip() for p in r.get("dien_thoai", "").split(";") if p.strip()]
+        notes = [r["ghi_chu"].strip()] if r.get("ghi_chu", "").strip() else []
+        phone = phones[0] if phones else ""
+        if phone and not phone_ok(phone):
+            notes.append("Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi")
+            phone = ""
+        if len(phones) > 1:
+            notes.append(f"Văn bản ghi thêm {len(phones) - 1} số điện thoại khác")
+        base = {f: "" for f in OFFICE_FIELDS} | {
+            "level": "tinh" if top else "xa", "province_code": code,
+            "unit_code": "" if top else u["unit_code"], "unit_name": "" if top else u["unit_name"],
+            "phone": phone, "source_id": source_id, "checked_date": CHECKED, "verification": "transcribed",
+            "notes": "; ".join(notes)}
+        ubnd = clean(r.get("tru_so_ubnd", ""), pname)
+        hcc = r.get("trung_tam_hcc", "").strip()
+        hcc = ubnd if hcc == SAME else clean(hcc, pname)
+        ca = clean(r.get("cong_an", ""), pname)
+        for typ, addr in (("ubnd", ubnd), ("hcc", hcc), ("cong_an", ca)):
+            if not addr:
+                continue
+            addr, extra = main_site(addr)
+            addr = clean(addr, pname)
+            m = OLD_PLACE_RE.search(addr)
+            if m:
+                addr = clean(addr[:m.start()], pname)
+            row_notes = base["notes"]
+            if extra:
+                row_notes = "; ".join(filter(None, [row_notes, f"Văn bản ghi thêm {extra} cơ sở khác"]))
+            if m:
+                row_notes = "; ".join(filter(None, [row_notes, f"Văn bản ghi đặt tại {m.group(1)}"]))
+            if OLD_LEVEL_RE.search(addr):
+                skipped.append(f"STT {r['stt']} {r['ten_don_vi']} ({typ}): {addr}")
+                continue
+            owner = code if top else u["unit_code"]
+            name = f"{TYPE_NAMES[typ]} {prov['province_full_name'][0].lower() + prov['province_full_name'][1:]}" if top else ""
+            rows.append(base | {"office_id": f"{owner}-{typ}-1", "office_type": typ, "name": name,
+                                "address": addr.strip(" ,."), "notes": row_notes})
+    if problems:
+        sys.exit("\n".join(problems))
+    replace_source_rows(OFFICES_DIR / out_name, source_id, rows, OFFICE_FIELDS)
+    print(f"{raw}: ghi {len(rows)} dòng vào data/offices/{out_name}")
+    for s in skipped:
+        print(f"  chưa nạp vì địa chỉ còn cấp cũ: {s}")
+
+
+def main(argv):
+    provinces, units, _ = load_ref()
+    for t in TABLES:
+        if not argv or t[0] in argv:
+            run(*t, provinces, units)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
