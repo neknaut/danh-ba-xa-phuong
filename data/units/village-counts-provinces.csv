@@ -1,4 +1,7 @@
 province_code,province_full_name,count_before,count_after,status,as_of,source_id
+08,Tỉnh Tuyên Quang,3802,1890,plan,2026-06-13,nd-tuyenquang-thon-2026
+11,Tỉnh Điện Biên,,888,done,2026-09-11,vnp-dienbien-thon-2026
+15,Tỉnh Lào Cai,2906,1609,done,2026-12-16,blc-laocai-thon-2026
 19,Tỉnh Thái Nguyên,3145,1416,plan,2026-06-11,tp-thainguyen-thon-2026
 22,Thành phố Quảng Ninh,1452,624,done,2026-07-13,ddk-quangninh-thon-2026
 24,Thành phố Bắc Ninh,2858,1385,done,2026-07-08,tp-bacninh-thon-2026
