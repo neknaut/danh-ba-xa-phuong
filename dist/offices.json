@@ -29285,6 +29285,45 @@
   "address_full": "Số 113 đường Tân Lập, phường Hà Tu, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06652-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06652",
+  "unit_name": "Hà Tu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 113, đường Tân Lập, khu phố 1, phường Hà Tu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndhatu.hl@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/hatu",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 113, đường Tân Lập, khu phố 1, phường Hà Tu, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06658-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -29351,6 +29390,40 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Tổ 19, khu Hà Khẩu 2, phường Việt Hưng, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06661-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06661",
+  "unit_name": "Việt Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 5 khu Giếng Đáy 3B phường Việt Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/viethung",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 5 khu Giếng Đáy 3B phường Việt Hưng, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06673-hcc-1",
@@ -29421,6 +29494,40 @@
   "address_full": "Tổ 56 khu 6, phường Hà Lầm, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06676-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06676",
+  "unit_name": "Hà Lầm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 56 khu Cao Thắng 6, phường Hà Lầm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/halam",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 56 khu Cao Thắng 6, phường Hà Lầm, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06685-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -29453,6 +29560,40 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 8A, Đường 25/4, phường Hồng Gai, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06685-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06685",
+  "unit_name": "Hồng Gai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 10, khu 4 Trần Hưng Đạo, Phường Hồng Gai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/honggai",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 10, khu 4 Trần Hưng Đạo, Phường Hồng Gai, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06688-hcc-1",
@@ -29489,6 +29630,40 @@
   "address_full": "Số 68, phố Đinh Lễ, phường Hạ Long, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06688-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06688",
+  "unit_name": "Hạ Long",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 6, khu Hồng Hải 6, phường Hạ Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/halong",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 6, khu Hồng Hải 6, phường Hạ Long, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06706-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -29521,6 +29696,40 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Tổ 2, khu Đại Đán, phường Tuần Châu, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06706-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06706",
+  "unit_name": "Tuần Châu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 2 - Khu Đại Đán, Phường Tuần Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/tuanchau",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 2 - Khu Đại Đán, Phường Tuần Châu, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06709-hcc-1",
@@ -29659,6 +29868,45 @@
   "address_full": "Thôn 6, xã Hải Ninh, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06733-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06733",
+  "unit_name": "Hải Ninh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Hải Tiến 6 xã Hải Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "UBNDxaHaiNinh@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/haininh",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "thôn Hải Tiến 6 xã Hải Ninh, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06736-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -29693,6 +29941,50 @@
   "address_full": "Khu 5 phường Móng Cái 3, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06736-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06736",
+  "unit_name": "Móng Cái 3",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu Hải Yên 4, phường Móng Cái 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0203.3881892",
+  "email": "ubnd.pmc3@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/mongcai3",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Hải Yên 4, phường Móng Cái 3, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06757-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -29725,6 +30017,40 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn 2, xã Vĩnh Thực, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06757-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06757",
+  "unit_name": "Vĩnh Thực",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 2, Xã Vĩnh Thực",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/vinhthuc",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn 2, Xã Vĩnh Thực, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06760-hcc-1",
@@ -29829,6 +30155,50 @@
   "address_full": "Số 558 đường Hoàng Quốc Việt, phường Cửa Ông, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06781-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06781",
+  "unit_name": "Cửa Ông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Phường Cửa Ông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0203.3.865171",
+  "email": "ubnd.pco@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/cuaong",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Phường Cửa Ông, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06793-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -29861,6 +30231,50 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 376, đường Trần Phú, phường Cẩm Phả, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06793-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06793",
+  "unit_name": "Cẩm Phả",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "số 376, đường Trần Phú, phường Cẩm Phả",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02033 862 291",
+  "email": "ubnd.pcp@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/campha",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "số 376, đường Trần Phú, phường Cẩm Phả, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06799-hcc-1",
@@ -29897,6 +30311,45 @@
   "address_full": "Thôn Khe, xã Hải Hòa, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06799-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06799",
+  "unit_name": "Hải Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 68, Thôn Hà thành, xã Hải Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02033739029",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/haihoa",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 68, Thôn Hà thành, xã Hải Hòa, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06811-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -29929,6 +30382,45 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 3, đường Trần Hưng Đạo, phường Uông Bí, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06811-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06811",
+  "unit_name": "Uông Bí",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 3, Trần Hưng Đạo, khu Thanh Sơn 2, phường Uông Bí",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02033854207",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/uongbi",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 3, Trần Hưng Đạo, khu Thanh Sơn 2, phường Uông Bí, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06820-hcc-1",
@@ -29965,6 +30457,50 @@
   "address_full": "Khu Trưng Vương 3, phường Vàng Danh, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06820-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06820",
+  "unit_name": "Vàng Danh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu Trưng Vương 2, phường Vàng Danh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02033.854.127",
+  "email": "ubnd.pvd@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/vangdanh",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Trưng Vương 2, phường Vàng Danh, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06832-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -29999,6 +30535,45 @@
   "address_full": "Khu Dốc Đỏ 1, phường Yên Tử, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06832-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06832",
+  "unit_name": "Yên Tử",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu Dốc Đỏ, phường Yên Tử",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubnd.pyt@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/yentu",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Dốc Đỏ, phường Yên Tử, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06838-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30026,6 +30601,40 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Khu Co Nhan, xã Bình Liêu, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06838-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06838",
+  "unit_name": "Bình Liêu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xã Bình Liêu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/binhlieu",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Xã Bình Liêu, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06841-hcc-1",
@@ -30062,6 +30671,45 @@
   "address_full": "Thôn Đồng Mô, xã Hoành Mô, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06841-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06841",
+  "unit_name": "Hoành Mô",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xã Hoành Mô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndxhoanhmo.bl@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/hoanhmo",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "xã Hoành Mô, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06856-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30096,6 +30744,45 @@
   "address_full": "Thôn Nà Khau, xã Đồng Tâm, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06856-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06856",
+  "unit_name": "Lục Hồn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Khau, xã Lục Hồn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndxaluchon@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/luchon",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Nà Khau, xã Lục Hồn, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06862-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30122,6 +30809,40 @@
    },
    "phone": {
     "source_id": "qni-ttpvhcc-152-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Phố Đông Tiến 1, xã Tiên Yên, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06862-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06862",
+  "unit_name": "Tiên Yên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Phố Đông Tiến 1, xã Tiên Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/tienyen",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -30198,6 +30919,45 @@
   "address_full": "Thôn Đông Ngũ, xã Đông Ngũ, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06877-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06877",
+  "unit_name": "Đông Ngũ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đông Ngũ, xã Đông Ngũ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubnd.xdn@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/dongngu",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Đông Ngũ, xã Đông Ngũ, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06886-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30232,6 +30992,74 @@
   "address_full": "Thôn Thống Nhất, xã Hải Lạng, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06886-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06886",
+  "unit_name": "Hải Lạng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thống Nhất, Xã Hải Lạng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/hailang",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Thống Nhất, Xã Hải Lạng, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06895-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06895",
+  "unit_name": "Đầm Hà",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Lê Lương, xã Đầm Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/damha",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Đường Lê Lương, xã Đầm Hà, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06913-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30258,6 +31086,40 @@
    },
    "phone": {
     "source_id": "qni-ttpvhcc-152-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Tân Liên, xã Quảng Tân, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06913-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06913",
+  "unit_name": "Quảng Tân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tân Liên, xã Quảng Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/quangtan",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -30298,6 +31160,45 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 01 Ngô Quyền, xã Quảng Hà, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06922-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06922",
+  "unit_name": "Quảng Hà",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu phố Hà Cối, xã Quảng Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndquangha.hh@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/quangha",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu phố Hà Cối, xã Quảng Hà, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06931-hcc-1",
@@ -30402,6 +31303,45 @@
   "address_full": "Thôn Cái Chiên, xã Cái Chiên, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06967-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06967",
+  "unit_name": "Cái Chiên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cái Chiên, xã Cái Chiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubnd.xcc@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/caichien",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Cái Chiên, xã Cái Chiên, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06970-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30436,6 +31376,45 @@
   "address_full": "Số 354 đường Hải Chi, xã Ba Chẽ, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06970-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06970",
+  "unit_name": "Ba Chẽ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 399, đường Hải Chi, xã Ba Chẽ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02033 888 409",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/bache",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 399, đường Hải Chi, xã Ba Chẽ, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06979-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30468,6 +31447,40 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Bắc Tập, xã Kỳ Thượng, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06979-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06979",
+  "unit_name": "Kỳ Thượng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hồng Tiến, xã Kỳ Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/kythuong",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Hồng Tiến, xã Kỳ Thượng, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06985-hcc-1",
@@ -30536,6 +31549,45 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Khu 5, Cái Rồng, đặc khu Vân Đồn, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06994-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06994",
+  "unit_name": "Vân Đồn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đặc khu Vân Đồn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndvd@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/vandon",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Đặc khu Vân Đồn, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07030-hcc-1",
@@ -30640,6 +31692,45 @@
   "address_full": "Thôn chợ, xã Thống Nhất, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07060-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07060",
+  "unit_name": "Thống Nhất",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Chợ, xã Thống Nhất",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndthongnhat.hb@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/thongnhat",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Chợ, xã Thống Nhất, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07069-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30672,6 +31763,45 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Khu Vĩnh Thông, phường Mạo Khê, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07069-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07069",
+  "unit_name": "Mạo Khê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Phường Mạo Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubnd.pmk@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/maokhe",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Phường Mạo Khê, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07081-hcc-1",
@@ -30742,6 +31872,45 @@
   "address_full": "Đường Lê Chân, khu Bình Sơn Tây, phường An Sinh, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07090-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07090",
+  "unit_name": "An Sinh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu Bình Sơn Tây, Phường An Sinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndansinh.dt@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/AnSinh",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Bình Sơn Tây, Phường An Sinh, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07093-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30776,6 +31945,40 @@
   "address_full": "Số 192, đường Nguyễn Bình, phường Đông Triều, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07093-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07093",
+  "unit_name": "Đông Triều",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Phường Đông Triều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/dongtrieu",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Phường Đông Triều, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07114-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30808,6 +32011,45 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Khu Hoành Mô, phường Hoàng Quế, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07114-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07114",
+  "unit_name": "Hoàng Quế",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu Hoành Mô, Phường Hoàng Quế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndphoangque@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/hoangque",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Hoành Mô, Phường Hoàng Quế, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07132-hcc-1",
@@ -30878,6 +32120,40 @@
   "address_full": "Số 15, phố Nghi Tân, phường Đông Mai, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07135-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07135",
+  "unit_name": "Đông Mai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 15, Phố Nghi Tân, Khu Biểu Nghi, Phường Đông Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/dongmai",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 15, Phố Nghi Tân, Khu Biểu Nghi, Phường Đông Mai, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07147-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30910,6 +32186,50 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 4, khu phố 2, phường Hiệp Hoà, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07147-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07147",
+  "unit_name": "Hiệp Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu phố Đông Thắng, phường Hiệp Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02033.875.203",
+  "email": "ubnd.phh@quangninh.gov.vn",
+  "website": "https://www.quangninh.gov.vn/donvi/hiephoa",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu phố Đông Thắng, phường Hiệp Hòa, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07168-hcc-1",
@@ -30946,6 +32266,45 @@
   "address_full": "Số 89 khu phố Thống Nhất 1, phường Hà An, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07168-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07168",
+  "unit_name": "Hà An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 89, Khu phố Thống Nhất, phường Hà An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02033688868",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/haan",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 89, Khu phố Thống Nhất, phường Hà An, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07180-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -30978,6 +32337,45 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Khu phố Liên Hoà 4, phường Liên Hoà, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07180-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07180",
+  "unit_name": "Liên Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu Liên Hoà 4, phường Liên Hoà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0203 2211 828",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/lienhoa",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Liên Hoà 4, phường Liên Hoà, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07183-hcc-1",
@@ -31046,6 +32444,40 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Tầng 1 Trụ sở UBND xã Đông Tiến, Thôn Hải Tiến, đặc khu Cô Tô, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07192-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07192",
+  "unit_name": "Cô Tô",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu phố Chàng Sơn, đặc khu Cô Tô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://www.quangninh.gov.vn/donvi/coto",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-22-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu phố Chàng Sơn, đặc khu Cô Tô, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07210-cong_an-1",
