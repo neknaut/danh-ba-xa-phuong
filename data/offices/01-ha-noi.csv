@@ -178,6 +178,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 00685-cong_an-1,xa,01,00685,Nam Phù,cong_an,,"thôn 2, xã Nam Phù",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
 00685-hcc-1,xa,01,00685,Nam Phù,hcc,,"Thôn 2 Đông Mỹ, xã Nam Phù",,,0389.448.879,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 00685-ubnd-1,xa,01,00685,Nam Phù,ubnd,,"Thôn 2 Đông Mỹ, xã Nam Phù",,,,,https://namphu.hanoi.gov.vn,,,,,trang-xa-01-2026,2026-12-23,transcribed,
+01-hcc-1,tinh,01,,,hcc,Trung tâm Phục vụ hành chính công thành phố Hà Nội,"258 Đ. Võ Chí Công, phường Tây Hồ",,,,vanthu_tthcc@hanoi.gov.vn,https://ttpvhcc.hanoi.gov.vn,,,,,ttpvhcc-hanoi-2026,2026-12-23,transcribed,Chép ở mục Thông tin liên hệ của trang thông tin điện tử Trung tâm
 01-thue-1,tinh,01,,,thue,Thuế thành phố Hà Nội,"Số 187 Giảng Võ, phường Ô Chợ Dừa",,,,,https://hanoi.gdt.gov.vn,,,,,gdt-hanoi-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 04930-cong_an-1,xa,01,04930,Yên Xuân,cong_an,,"thôn Cửa Khâu, xã Yên Xuân",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
 04930-hcc-1,xa,01,04930,Yên Xuân,hcc,,"Yên Bình, xã Thạch Thất",,,0979.767.688,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,

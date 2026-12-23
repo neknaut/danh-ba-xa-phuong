@@ -32,6 +32,11 @@ def source_id(trang):
     return trang.removesuffix(".gov.vn").replace(".", "-") + "-2026"
 
 
+def row_source(r):
+    """Cột nguon (nếu có) là trang chép địa chỉ; cột trang là trang web của chính cơ quan."""
+    return source_id(r.get("nguon") or r["trang"])
+
+
 def existing_ids(src_ids):
     """office_id đã có từ nguồn khác (không phải các nguồn của bản chép này)."""
     ids = set()
@@ -58,7 +63,7 @@ def main():
         names[u["province_code"]].add(norm_name(u["unit_name"]))
     cities = {norm_name(p["province_name"]) for p in provinces.values() if p["province_type"] == "Thành phố"}
     raw, raw_xa = read_csv(SRC), read_csv(XA_SRC)
-    taken = existing_ids({source_id(r["trang"]) for r in raw} | {f"trang-xa-{r['province_code']}-2026" for r in raw_xa})
+    taken = existing_ids({row_source(r) for r in raw} | {f"trang-xa-{r['province_code']}-2026" for r in raw_xa})
     rows, skipped = defaultdict(list), []
 
     def check(code, oid, label, src, addr_raw):
@@ -73,7 +78,7 @@ def main():
         return clean(SEP_RE.sub(", ", addr_raw), provinces[code]["province_name"])
 
     for r in raw:
-        code, src = r["province_code"], source_id(r["trang"])
+        code, src = r["province_code"], row_source(r)
         oid = f"{code}-{r['office_type']}-1"
         addr = check(code, oid, r["ten"], src, r["dia_chi"])
         if addr:

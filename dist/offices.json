@@ -5955,6 +5955,50 @@
   "address_full": "Thôn Phai xã Bạch Ngọc, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01-hcc-1",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công thành phố Hà Nội",
+  "address": "258 Đ. Võ Chí Công, phường Tây Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "vanthu_tthcc@hanoi.gov.vn",
+  "website": "https://ttpvhcc.hanoi.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin liên hệ của trang thông tin điện tử Trung tâm",
+  "provenance": {
+   "name": {
+    "source_id": "ttpvhcc-hanoi-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "ttpvhcc-hanoi-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "ttpvhcc-hanoi-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "ttpvhcc-hanoi-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "258 Đ. Võ Chí Công, phường Tây Hồ, Thành phố Hà Nội"
+ },
+ {
   "office_id": "01-thue-1",
   "level": "tinh",
   "province_code": "01",
@@ -31985,6 +32029,55 @@
   "address_full": "Số 252, đường Chiến Thắng Sông Lô,Phường Minh Xuân, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "08-ubnd-1",
+  "level": "tinh",
+  "province_code": "08",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Tuyên Quang",
+  "address": "Số 160, đường Trần Hưng Đạo, phường Minh Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0207 3822484",
+  "email": "tuyenquang@chinhphu.vn",
+  "website": "https://tuyenquang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Số 160, đường Trần Hưng Đạo, phường Minh Xuân, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "08023-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -43582,6 +43675,55 @@
   "address_full": "Đường 7/5, tổ dân phố 7 tháng 5, phường Điện Biên Phủ, Tỉnh Điện Biên"
  },
  {
+  "office_id": "11-ubnd-1",
+  "level": "tinh",
+  "province_code": "11",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Điện Biên",
+  "address": "Số 851, Đường Võ Nguyên Giáp, Phường Điện Biên Phủ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0215 3827726",
+  "email": "vpubnd@dienbien.gov.vn",
+  "website": "https://dienbien.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Điện Biên",
+  "address_full": "Số 851, Đường Võ Nguyên Giáp, Phường Điện Biên Phủ, Tỉnh Điện Biên"
+ },
+ {
   "office_id": "11002-hcc-1",
   "level": "xa",
   "province_code": "31",
@@ -46901,6 +47043,55 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Đường Nguyễn Hữu Thọ, Tổ 16, phường Tân Phong, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "12-ubnd-1",
+  "level": "tinh",
+  "province_code": "12",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Lai Châu",
+  "address": "Nhà B, Tầng 1, 2, 3, Trung tâm Hành chính, Đại lộ Lê Lợi, Phường Tân Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0213 3876337",
+  "email": "laichau@chinhphu.vn",
+  "website": "https://laichau.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Nhà B, Tầng 1, 2, 3, Trung tâm Hành chính, Đại lộ Lê Lợi, Phường Tân Phong, Tỉnh Lai Châu"
  },
  {
   "office_id": "12004-ubnd-1",
@@ -50278,41 +50469,46 @@
   "unit_name": "",
   "office_type": "ubnd",
   "name": "Ủy ban nhân dân tỉnh Sơn La",
-  "address": "Trụ sở HĐND - UBND - UBMTTQVN tỉnh và một số Sở, ban, ngành của tỉnh. Phường Chiềng Cơi",
+  "address": "Khu quảng trường Tây Bắc, Phường Chiềng Cơi",
   "latitude": "",
   "longitude": "",
-  "phone": "02123.852.011",
-  "email": "",
+  "phone": "0212 3852010",
+  "email": "ubnd@sonla.gov.vn",
   "website": "https://sonla.gov.vn",
   "facebook": "",
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Chân trang chỉ ghi phường, chưa có số nhà, đường; số điện thoại là bộ phận văn thư",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
   "provenance": {
    "name": {
-    "source_id": "sonla-2026",
+    "source_id": "chinhphu-vn-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
    "address": {
-    "source_id": "sonla-2026",
+    "source_id": "chinhphu-vn-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
    "phone": {
-    "source_id": "sonla-2026",
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
    "website": {
-    "source_id": "sonla-2026",
+    "source_id": "chinhphu-vn-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
   },
   "province_name": "Sơn La",
-  "address_full": "Trụ sở HĐND - UBND - UBMTTQVN tỉnh và một số Sở, ban, ngành của tỉnh. Phường Chiềng Cơi, Tỉnh Sơn La"
+  "address_full": "Khu quảng trường Tây Bắc, Phường Chiềng Cơi, Tỉnh Sơn La"
  },
  {
   "office_id": "14014-ubnd-1",
@@ -53385,6 +53581,55 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Số 121, đường Điện Biên, tổ 2, phường Nghĩa Lộ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "15-ubnd-1",
+  "level": "tinh",
+  "province_code": "15",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Lào Cai",
+  "address": "Số 1227 đường Yên Ninh, phường Yên Bái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0216 3.852.808",
+  "email": "contact-ubnd@laocai.gov.vn",
+  "website": "https://laocai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Số 1227 đường Yên Ninh, phường Yên Bái, Tỉnh Lào Cai"
  },
  {
   "office_id": "15001-cong_an-1",
@@ -67179,6 +67424,55 @@
   },
   "province_name": "Thái Nguyên",
   "address_full": "Số 11 – 13 đường Cách Mạng Tháng Tám, phường Phan Đình Phùng, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "19-ubnd-1",
+  "level": "tinh",
+  "province_code": "19",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Thái Nguyên",
+  "address": "Số 18 đường Nha Trang, phường Phan Đình Phùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0208 3858543",
+  "email": "vpubndt@thainguyen.gov.vn",
+  "website": "https://thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Số 18 đường Nha Trang, phường Phan Đình Phùng, Tỉnh Thái Nguyên"
  },
  {
   "office_id": "19009-ubnd-1",
@@ -96063,6 +96357,55 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Số 110, Lê Xoay, Xã Vĩnh Tường, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "25-ubnd-1",
+  "level": "tinh",
+  "province_code": "25",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Phú Thọ",
+  "address": "Đường Trần Phú, phường Việt Trì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0210 3846647",
+  "email": "vpub@phutho.gov.vn",
+  "website": "https://phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Đường Trần Phú, phường Việt Trì, Tỉnh Phú Thọ"
  },
  {
   "office_id": "25000-hcc-1",
@@ -126984,6 +127327,50 @@
   "address_full": "Số 89 đường Bùi Viện, phường An Biên, Thành phố Hải Phòng"
  },
  {
+  "office_id": "31-ubnd-1",
+  "level": "tinh",
+  "province_code": "31",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân thành phố Hải Phòng",
+  "address": "Tòa nhà B, Trung tâm Chính trị - Hành chính thành phố, phường Thủy Nguyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubnd@haiphong.gov.vn",
+  "website": "https://haiphong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Tòa nhà B, Trung tâm Chính trị - Hành chính thành phố, phường Thủy Nguyên, Thành phố Hải Phòng"
+ },
+ {
   "office_id": "31108-ubnd-1",
   "level": "xa",
   "province_code": "91",
@@ -139288,6 +139675,55 @@
   "address_full": "01 Nam Cao, phường Phố Hiến, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "33-ubnd-1",
+  "level": "tinh",
+  "province_code": "33",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Hưng Yên",
+  "address": "Số 10 đường Chùa Chuông, Phường Phố Hiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0221 3863823",
+  "email": "hungyen@chinhphu.vn",
+  "website": "https://hungyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Số 10 đường Chùa Chuông, Phường Phố Hiến, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "37-cong_an-1",
   "level": "tinh",
   "province_code": "37",
@@ -140244,6 +140680,55 @@
   "address_full": "Tổ dân phố Đại Đồng, xã Cẩm Thủy, Tỉnh Thanh Hóa"
  },
  {
+  "office_id": "38-ubnd-1",
+  "level": "tinh",
+  "province_code": "38",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Thanh Hóa",
+  "address": "35 Đại lộ Lê Lợi, phường Hạc Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0237 3852246",
+  "email": "vanphongub@thanhhoa.gov.vn",
+  "website": "https://thanhhoa.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "35 Đại lộ Lê Lợi, phường Hạc Thành, Tỉnh Thanh Hóa"
+ },
+ {
   "office_id": "40-hcc-1",
   "level": "tinh",
   "province_code": "40",
@@ -140325,6 +140810,55 @@
   },
   "province_name": "Nghệ An",
   "address_full": "366, Đại lộ Lê Nin, phường Trường Vinh, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "40-ubnd-1",
+  "level": "tinh",
+  "province_code": "40",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Nghệ An",
+  "address": "Số 3 đường Trường Thi, Phường Trường Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0238 3844522",
+  "email": "banbientap@nghean.gov.vn",
+  "website": "https://nghean.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 3 đường Trường Thi, Phường Trường Vinh, Tỉnh Nghệ An"
  },
  {
   "office_id": "42-cong_an-1",
@@ -140452,6 +140986,55 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 19 đường Nguyễn Tất Thành, phường Thành Sen, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "44-hcc-1",
+  "level": "tinh",
+  "province_code": "44",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm phục vụ hành chính công tỉnh Quảng Trị",
+  "address": "Số 96 Phạm Văn Đồng, phường Đồng Hới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02323.812.812",
+  "email": "ttpvhcc.vpubnd@quangtri.gov.vn",
+  "website": "https://hcc.quangtri.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở chân trang trang thông tin điện tử Trung tâm",
+  "provenance": {
+   "name": {
+    "source_id": "hcc-quangtri-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hcc-quangtri-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcc-quangtri-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "hcc-quangtri-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "hcc-quangtri-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Số 96 Phạm Văn Đồng, phường Đồng Hới, Tỉnh Quảng Trị"
  },
  {
   "office_id": "44-thue-1",
@@ -140835,6 +141418,55 @@
   "address_full": "Số 257 Lê Duẫn, xã Khe Sanh, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "44-ubnd-1",
+  "level": "tinh",
+  "province_code": "44",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Quảng Trị",
+  "address": "06 Hùng Vương, phường Đồng Hới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0233 3852501",
+  "email": "vpubndt@quangtri.gov.vn",
+  "website": "https://quangtri.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "06 Hùng Vương, phường Đồng Hới, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "46-thue-1",
   "level": "tinh",
   "province_code": "46",
@@ -141043,6 +141675,94 @@
   },
   "province_name": "Huế",
   "address_full": "191 đường Hồ Chí Minh, xã A Lưới 2, Thành phố Huế"
+ },
+ {
+  "office_id": "46-ubnd-1",
+  "level": "tinh",
+  "province_code": "46",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân thành phố Huế",
+  "address": "Số 16 Lê Lợi, phường Thuận Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234 3822584",
+  "email": "",
+  "website": "https://hue.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 16 Lê Lợi, phường Thuận Hóa, Thành phố Huế"
+ },
+ {
+  "office_id": "48-hcc-1",
+  "level": "tinh",
+  "province_code": "48",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công thành phố Đà Nẵng",
+  "address": "03 Lý Tự Trọng, Phường Hải Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0236.3818.558",
+  "email": "",
+  "website": "https://hcc.danang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở chân trang trang thông tin điện tử Trung tâm; trang ghi hai số: (0236) 3815.556 và 0236.3818.558",
+  "provenance": {
+   "name": {
+    "source_id": "hcc-danang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hcc-danang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcc-danang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "hcc-danang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đà Nẵng",
+  "address_full": "03 Lý Tự Trọng, Phường Hải Châu, Thành phố Đà Nẵng"
  },
  {
   "office_id": "48-thue-1",
@@ -141478,6 +142198,55 @@
   },
   "province_name": "Đà Nẵng",
   "address_full": "64 Hùng Vương, Phường Bàn Thạch, Thành phố Đà Nẵng"
+ },
+ {
+  "office_id": "48-ubnd-1",
+  "level": "tinh",
+  "province_code": "48",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân thành phố Đà Nẵng",
+  "address": "Số 24 Trần Phú, phường Hải Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0236 3821293",
+  "email": "vpub@danang.gov.vn",
+  "website": "https://danang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đà Nẵng",
+  "address_full": "Số 24 Trần Phú, phường Hải Châu, Thành phố Đà Nẵng"
  },
  {
   "office_id": "51-hcc-1",
@@ -142047,6 +142816,55 @@
   "address_full": "233A Hùng Vương, xã Đăk Tô, Tỉnh Quảng Ngãi"
  },
  {
+  "office_id": "51-ubnd-1",
+  "level": "tinh",
+  "province_code": "51",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Quảng Ngãi",
+  "address": "Số 52 Hùng Vương, phường Cẩm Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3822855",
+  "email": "ubnd@quangngai.gov.vn",
+  "website": "https://quangngai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 52 Hùng Vương, phường Cẩm Thành, Tỉnh Quảng Ngãi"
+ },
+ {
   "office_id": "52-thue-1",
   "level": "tinh",
   "province_code": "52",
@@ -142550,6 +143368,50 @@
   "address_full": "1 Trần Phú, phường Quy Nhơn, Tỉnh Gia Lai"
  },
  {
+  "office_id": "56-cong_an-1",
+  "level": "tinh",
+  "province_code": "56",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Khánh Hòa",
+  "address": "80 Trần Phú, phường Nha Trang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0694.401468",
+  "email": "",
+  "website": "https://congan.khanhhoa.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ chép từ thông báo đấu giá tài sản của Công an tỉnh đăng ngày 21/12/2026 (Tên đơn vị, Địa chỉ); số điện thoại ở chân trang",
+  "provenance": {
+   "name": {
+    "source_id": "congan-khanhhoa-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-khanhhoa-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-khanhhoa-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-khanhhoa-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "80 Trần Phú, phường Nha Trang, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "56-hcc-1",
   "level": "tinh",
   "province_code": "56",
@@ -142665,6 +143527,55 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "số 17 đường 19/5, khu đô thị Vĩnh Điềm Trung, phường Tây Nha Trang, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "56-ubnd-1",
+  "level": "tinh",
+  "province_code": "56",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Khánh Hòa",
+  "address": "Số 46, đường Trần Phú, phường Nha Trang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0258 3822661",
+  "email": "vp.ubnd@khanhhoa.gov.vn",
+  "website": "https://khanhhoa.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 46, đường Trần Phú, phường Nha Trang, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "66-cong_an-1",
@@ -142997,6 +143908,45 @@
   },
   "province_name": "Đắk Lắk",
   "address_full": "Trụ sở Khu phố 3, Phường Đông Hòa, Tỉnh Đắk Lắk"
+ },
+ {
+  "office_id": "66-ubnd-1",
+  "level": "tinh",
+  "province_code": "66",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Đắk Lắk",
+  "address": "Số 09 Lê Duẩn, phường Buôn Ma Thuột",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://daklak.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đắk Lắk",
+  "address_full": "Số 09 Lê Duẩn, phường Buôn Ma Thuột, Tỉnh Đắk Lắk"
  },
  {
   "office_id": "68-cong_an-1",
@@ -143593,6 +144543,55 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "63 Vũ Tông Phan, phường Bình Trưng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "79-ubnd-1",
+  "level": "tinh",
+  "province_code": "79",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân thành phố Hồ Chí Minh",
+  "address": "Số 86 đường Lê Thánh Tôn, phường Sài Gòn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028 38296052",
+  "email": "vpubndtp@tphcm.gov.vn",
+  "website": "https://hochiminhcity.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 86 đường Lê Thánh Tôn, phường Sài Gòn, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "80-cong_an-1",
@@ -144206,6 +145205,55 @@
   "address_full": "Số 104, đường Hai Bà Trưng, khu phố 3, phường Long Hoa, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "80-ubnd-1",
+  "level": "tinh",
+  "province_code": "80",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Tây Ninh",
+  "address": "61 Nguyễn Huệ, phường Long An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02723 838454",
+  "email": "vpubnd@tayninh.gov.vn",
+  "website": "https://tayninh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "61 Nguyễn Huệ, phường Long An, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "82-thue-1",
   "level": "tinh",
   "province_code": "82",
@@ -144463,6 +145511,55 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Quốc lộ 80, Ấp Bình Lợi, xã Lấp Vò, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "82-ubnd-1",
+  "level": "tinh",
+  "province_code": "82",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Đồng Tháp",
+  "address": "Số 23, đường 30/4, phường Mỹ Tho",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 3873153",
+  "email": "vp-ubnd@dongthap.gov.vn",
+  "website": "https://dongthap.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 23, đường 30/4, phường Mỹ Tho, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "86-cong_an-1",
@@ -145125,6 +146222,55 @@
   "address_full": "Số 99A9 Đồng Văn Cống, Phường Bến Tre, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "86-ubnd-1",
+  "level": "tinh",
+  "province_code": "86",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Vĩnh Long",
+  "address": "Số 88 Võ Văn Kiệt, Phường Long Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0270 3825531",
+  "email": "vpubnd@vinhlong.gov.vn",
+  "website": "https://vinhlong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 88 Võ Văn Kiệt, Phường Long Châu, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "91-cong_an-1",
   "level": "tinh",
   "province_code": "91",
@@ -145692,6 +146838,55 @@
   "address_full": "Số 2, đường Nguyễn Huệ, xã Chợ Mới, Tỉnh An Giang"
  },
  {
+  "office_id": "91-ubnd-1",
+  "level": "tinh",
+  "province_code": "91",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh An Giang",
+  "address": "Số 06 đường Nguyễn Công Trứ, phường Rạch Giá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0296 3854070",
+  "email": "vpubnd@angiang.gov.vn",
+  "website": "https://angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 06 đường Nguyễn Công Trứ, phường Rạch Giá, Tỉnh An Giang"
+ },
+ {
   "office_id": "92-cong_an-1",
   "level": "tinh",
   "province_code": "92",
@@ -145910,6 +147105,50 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 379 Nguyễn Văn Cừ, Phường Tân An, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-ubnd-1",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân thành phố Cần Thơ",
+  "address": "Số 2 đường Hòa Bình, phường Ninh Kiều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "vpubndtp@cantho.gov.vn",
+  "website": "https://cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 2 đường Hòa Bình, phường Ninh Kiều, Thành phố Cần Thơ"
  },
  {
   "office_id": "96-cong_an-1",
@@ -146364,5 +147603,54 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Ấp Hành Chính, xã Phước Long, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "96-ubnd-1",
+  "level": "tinh",
+  "province_code": "96",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Cà Mau",
+  "address": "Số 02 đường Hùng Vương, phường Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0290 3831352",
+  "email": "ubndt@camau.gov.vn",
+  "website": "https://camau.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",
+  "provenance": {
+   "name": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "chinhphu-vn-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Số 02 đường Hùng Vương, phường Tân Thành, Tỉnh Cà Mau"
  }
 ]

@@ -9,6 +9,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "01-hcc-1",
    "01-thue-1"
   ],
   "units": [
@@ -3479,7 +3480,8 @@
   "offices": [
    "08-cong_an-1",
    "08-hcc-1",
-   "08-thue-1"
+   "08-thue-1",
+   "08-ubnd-1"
   ],
   "units": [
    {
@@ -5645,7 +5647,8 @@
   "updated_by": "",
   "offices": [
    "11-cong_an-1",
-   "11-thue-1"
+   "11-thue-1",
+   "11-ubnd-1"
   ],
   "units": [
    {
@@ -6398,7 +6401,8 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
-   "12-cong_an-1"
+   "12-cong_an-1",
+   "12-ubnd-1"
   ],
   "units": [
    {
@@ -8578,7 +8582,8 @@
    "15-thue-201",
    "15-thue-401",
    "15-thue-601",
-   "15-thue-801"
+   "15-thue-801",
+   "15-ubnd-1"
   ],
   "units": [
    {
@@ -10254,7 +10259,8 @@
   "updated_by": "",
   "offices": [
    "19-cong_an-1",
-   "19-thue-1"
+   "19-thue-1",
+   "19-ubnd-1"
   ],
   "units": [
    {
@@ -15976,7 +15982,8 @@
    "25-thue-601",
    "25-thue-701",
    "25-thue-801",
-   "25-thue-901"
+   "25-thue-901",
+   "25-ubnd-1"
   ],
   "units": [
    {
@@ -18592,7 +18599,8 @@
    "31-cong_an-1",
    "31-diem_tiep_nhan-1",
    "31-hcc-1",
-   "31-thue-1"
+   "31-thue-1",
+   "31-ubnd-1"
   ],
   "units": [
    {
@@ -20686,7 +20694,8 @@
   "updated_by": "",
   "offices": [
    "33-cong_an-1",
-   "33-thue-1"
+   "33-thue-1",
+   "33-ubnd-1"
   ],
   "units": [
    {
@@ -24724,7 +24733,8 @@
    "38-thue-601",
    "38-thue-701",
    "38-thue-801",
-   "38-thue-901"
+   "38-thue-901",
+   "38-ubnd-1"
   ],
   "units": [
    {
@@ -27804,7 +27814,8 @@
   "updated_by": "",
   "offices": [
    "40-hcc-1",
-   "40-thue-1"
+   "40-thue-1",
+   "40-ubnd-1"
   ],
   "units": [
    {
@@ -31364,6 +31375,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "44-hcc-1",
    "44-thue-1",
    "44-thue-101",
    "44-thue-201",
@@ -31372,7 +31384,8 @@
    "44-thue-601",
    "44-thue-701",
    "44-thue-801",
-   "44-thue-901"
+   "44-thue-901",
+   "44-ubnd-1"
   ],
   "units": [
    {
@@ -32683,7 +32696,8 @@
    "46-thue-101",
    "46-thue-301",
    "46-thue-401",
-   "46-thue-501"
+   "46-thue-501",
+   "46-ubnd-1"
   ],
   "units": [
    {
@@ -33372,6 +33386,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "48-hcc-1",
    "48-thue-1",
    "48-thue-101",
    "48-thue-201",
@@ -33381,7 +33396,8 @@
    "48-thue-601",
    "48-thue-701",
    "48-thue-801",
-   "48-thue-901"
+   "48-thue-901",
+   "48-ubnd-1"
   ],
   "units": [
    {
@@ -35193,7 +35209,8 @@
    "51-thue-601",
    "51-thue-701",
    "51-thue-801",
-   "51-thue-901"
+   "51-thue-901",
+   "51-ubnd-1"
   ],
   "units": [
    {
@@ -39182,9 +39199,11 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "56-cong_an-1",
    "56-hcc-1",
    "56-hcc-2",
-   "56-thue-1"
+   "56-thue-1",
+   "56-ubnd-1"
   ],
   "units": [
    {
@@ -40420,7 +40439,8 @@
    "66-thue-301",
    "66-thue-501",
    "66-thue-801",
-   "66-thue-901"
+   "66-thue-901",
+   "66-ubnd-1"
   ],
   "units": [
    {
@@ -46509,7 +46529,8 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
-   "79-thue-1"
+   "79-thue-1",
+   "79-ubnd-1"
   ],
   "units": [
    {
@@ -49563,7 +49584,8 @@
    "80-thue-601",
    "80-thue-701",
    "80-thue-801",
-   "80-thue-901"
+   "80-thue-901",
+   "80-ubnd-1"
   ],
   "units": [
    {
@@ -51477,7 +51499,8 @@
    "82-thue-601",
    "82-thue-701",
    "82-thue-801",
-   "82-thue-901"
+   "82-thue-901",
+   "82-ubnd-1"
   ],
   "units": [
    {
@@ -53270,7 +53293,8 @@
    "86-thue-601",
    "86-thue-701",
    "86-thue-801",
-   "86-thue-901"
+   "86-thue-901",
+   "86-ubnd-1"
   ],
   "units": [
    {
@@ -55523,7 +55547,8 @@
    "91-thue-601",
    "91-thue-701",
    "91-thue-801",
-   "91-thue-901"
+   "91-thue-901",
+   "91-ubnd-1"
   ],
   "units": [
    {
@@ -57176,7 +57201,8 @@
    "92-diem_tiep_nhan-1",
    "92-diem_tiep_nhan-2",
    "92-hcc-1",
-   "92-thue-1"
+   "92-thue-1",
+   "92-ubnd-1"
   ],
   "units": [
    {
@@ -59100,7 +59126,8 @@
    "96-thue-401",
    "96-thue-501",
    "96-thue-701",
-   "96-thue-801"
+   "96-thue-801",
+   "96-ubnd-1"
   ],
   "units": [
    {

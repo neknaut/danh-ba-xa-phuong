@@ -21,6 +21,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 19669-ubnd-1,xa,44,19669,Ái Tử,ubnd,,"Thôn Triệu Ái, xã Ái Tử",,,0233.3828.307,ubndaitu@quangtri.gov.vn,https://aitu.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19681-ubnd-1,xa,44,19681,Diên Sanh,ubnd,,"Số 33, đường Bùi Dục Tài, thôn 5, xã Diên Sanh",,,,,https://diensanh.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19702-ubnd-1,xa,44,19702,Hải Lăng,ubnd,,"Thôn Phú Hưng, xã Hải Lăng",,,,,https://hailang.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
+44-hcc-1,tinh,44,,,hcc,Trung tâm phục vụ hành chính công tỉnh Quảng Trị,"Số 96 Phạm Văn Đồng, phường Đồng Hới",,,02323.812.812,ttpvhcc.vpubnd@quangtri.gov.vn,https://hcc.quangtri.gov.vn,,,,,hcc-quangtri-2026,2026-12-23,transcribed,Chép ở chân trang trang thông tin điện tử Trung tâm
 44-thue-1,tinh,44,,,thue,Thuế tỉnh Quảng Trị,"Số 147 đường Phạm Văn Đồng, phường Đồng Hới",,,0232.3845275,,https://quangtri.gdt.gov.vn,,,,,gdt-dc-quangtri-2026,2026-12-23,transcribed,
 44-thue-101,tinh,44,,,thue,Thuế cơ sở 1 tỉnh Quảng Trị,"Đường 23/8, phường Đồng Hới",,,0232.3821575,,https://quangtri.gdt.gov.vn,,,,,gdt-dc-quangtri-2026,2026-12-23,transcribed,
 44-thue-201,tinh,44,,,thue,Thuế cơ sở 2 tỉnh Quảng Trị,"Số 02 đường Phạm Văn Đồng, phường Nam Đông Hà",,,,,https://quangtri.gdt.gov.vn,,,,,gdt-dc-quangtri-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
@@ -30,3 +31,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 44-thue-701,tinh,44,,,thue,Thuế cơ sở 7 tỉnh Quảng Trị,"Số 379 đường Quang Trung, phường Ba Đồn",,,,,https://quangtri.gdt.gov.vn,,,,,gdt-dc-quangtri-2026,2026-12-23,transcribed,
 44-thue-801,tinh,44,,,thue,Thuế cơ sở 8 tỉnh Quảng Trị,"Số 7, đường Lê Lợi, xã Đồng Lê",,,0232.3684146,,https://quangtri.gdt.gov.vn,,,,,gdt-dc-quangtri-2026,2026-12-23,transcribed,
 44-thue-901,tinh,44,,,thue,Thuế cơ sở 9 tỉnh Quảng Trị,"Số 257 Lê Duẫn, xã Khe Sanh",,,0233.3880559,,https://quangtri.gdt.gov.vn,,,,,gdt-dc-quangtri-2026,2026-12-23,transcribed,
+44-ubnd-1,tinh,44,,,ubnd,Ủy ban nhân dân tỉnh Quảng Trị,"06 Hùng Vương, phường Đồng Hới",,,0233 3852501,vpubndt@quangtri.gov.vn,https://quangtri.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

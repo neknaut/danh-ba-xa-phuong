@@ -42,7 +42,7 @@ source yet**; nothing is guessed.
 | Island units (`is_island`) | ✅ 21 units |
 | Boundaries, area | 🟡 34/34 provinces, 3,318/3,321 communes from OpenStreetMap; area computed from shapes, not official |
 | Commune offices | 🟡 Public service centers 1,349 communes; police 1,013; People's Committees 1,622 (only addresses with a house number, street, hamlet or block) |
-| Province offices | 🟡 Provincial tax 31/34; local tax units (Thuế cơ sở) 162/350; public service centers in 16 provinces; provincial police 23; provincial People's Committee 6 |
+| Province offices | 🟡 Provincial tax 31/34; local tax units (Thuế cơ sở) 162/350; public service centers in 19 provinces; provincial police 24; provincial People's Committee 29 |
 
 Only addresses written in the post-1 July 2025 divisions are loaded.
 
