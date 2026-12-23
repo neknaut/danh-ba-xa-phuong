@@ -333,6 +333,21 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18562,Xã Thạch Hà,42,thon,Bắc Sơn,,tt-thachha-thon-2026
 18562,Xã Thạch Hà,42,thon,Nam Sơn,,tt-thachha-thon-2026
 18562,Xã Thạch Hà,42,thon,Tây Sơn,,tt-thachha-thon-2026
+18568,Xã Lộc Hà,42,thon,Thạch Bằng,Phú Nghĩa; Xuân Hòa,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Xuân Yên,Khánh Yên; Yên Bình; Phú Đông; Xuân Khánh,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Hải Bằng,Xuân Hải; Phú Xuân; Phú Mậu,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Cửa Sót,Giang Hà; Hoa Thành,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Thạch Kim,Sơn Bằng; Liên Tân,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Thịnh Lộc,Quang Trung; Hồng Thịnh,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Yên Định,Yên Định; Hòa Bình; Nam Sơn,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Lộc Nguyên,Thống Nhất; Xuân Triều; một phần Quyết Thắng,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,An Lộc,Bình Nguyên; Chân Thành; phần còn lại Quyết Thắng,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Bình Lộc,1; 2; 3,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Nam Hà,4; 5; 6,nq-locha-12-2026
+18568,Xã Lộc Hà,42,thon,Yên Điềm,,tb-locha-tvh-2026
+18568,Xã Lộc Hà,42,thon,Trung Nghĩa,,tb-locha-tvh-2026
+18568,Xã Lộc Hà,42,thon,Long Hải,,tb-locha-tvh-2026
+18568,Xã Lộc Hà,42,thon,Xuân Phượng,,tb-locha-tvh-2026
 18583,Xã Mai Phụ,42,thon,Thanh Tiến,Thanh Hoà; Thanh Lương,nq-maiphu-15-2026
 18583,Xã Mai Phụ,42,thon,Ngọc Mỹ,Thanh Ngọc; Thanh Mỹ; Bắc Sơn,nq-maiphu-15-2026
 18583,Xã Mai Phụ,42,thon,Phù Lưu,Mỹ Hoà; Đông Châu; Thái Hoà,nq-maiphu-15-2026
@@ -413,6 +428,21 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18673,Xã Cẩm Xuyên,42,thon,Quang Thành,Nam Thành; Đông Thành; Trung Thành,nq-camxuyen-13-2026
 18673,Xã Cẩm Xuyên,42,thon,Quang Sơn,Nhân Sơn; Thọ Sơn; Trung Sơn; Quang Đồng,nq-camxuyen-13-2026
 18673,Xã Cẩm Xuyên,42,thon,Thiện Nộ,giữ nguyên,nq-camxuyen-13-2026
+18676,Xã Thiên Cầm,42,thon,Trung Thành,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Đình Phùng,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Đông Đoài,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Trường Phong,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Tân Trường,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Tây Phúc,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Đông Phúc,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Cẩm Long,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Nhân Hòa,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Trần Phú,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Tân Hải,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Liên Thành,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Phúc Hải,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Hoàng Càn,,tt-thiencam-thon-2026
+18676,Xã Thiên Cầm,42,thon,Cửa Nhượng,,tt-thiencam-thon-2026
 18682,Xã Yên Hòa,42,thon,Nhân Hòa,Nhân Hòa; Quý Hòa,nq-yenhoa-12-2026
 18682,Xã Yên Hòa,42,thon,Minh Hòa,Đông Hòa; Minh Hòa; Đại Hòa,nq-yenhoa-12-2026
 18682,Xã Yên Hòa,42,thon,Mỹ Hòa,Bắc Hòa; Phú Hòa; Mỹ Hòa,nq-yenhoa-12-2026
@@ -422,6 +452,18 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18682,Xã Yên Hòa,42,thon,Bắc Thành,Bắc Thành; Nam Thành; Liên Hương,nq-yenhoa-12-2026
 18682,Xã Yên Hòa,42,thon,Trung Dương,Trung Tiến; Trung Dương; Trung Đoài,nq-yenhoa-12-2026
 18682,Xã Yên Hòa,42,thon,Hoàng Vân,Hoàng Vân; Rạng Đông; Trung Đông,nq-yenhoa-12-2026
+18685,Xã Cẩm Bình,42,thon,Tây Thành,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Cẩm Thành,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Tân Vĩnh Cần,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Hưng Mỹ,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Bình Tân,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Bình Tiến,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Bình Thắng,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Đông Yên,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Thạch Bình,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Quyết Thắng,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Cẩm Vịnh,,tb-cambinh-tvh-2026
+18685,Xã Cẩm Bình,42,thon,Thống Nhất,,tb-cambinh-tvh-2026
 18739,Xã Cẩm Duệ,42,thon,Mỹ Yên,Mỹ Hà; Mỹ Yên,nq-camdue-15-2026
 18739,Xã Cẩm Duệ,42,thon,Quốc Tuấn,Mỹ Phú; Mỹ Đông; Quốc Tuấn,nq-camdue-15-2026
 18739,Xã Cẩm Duệ,42,thon,Mỹ Sơn,Mỹ Sơn; một phần Mỹ Trung,nq-camdue-15-2026
