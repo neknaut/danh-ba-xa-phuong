@@ -9,6 +9,44 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18115,Phường Bắc Hồng Lĩnh,42,to_dan_pho,Hồng Lam,3; 9; 10,nq-bachonglinh-21-2026
 18115,Phường Bắc Hồng Lĩnh,42,to_dan_pho,Bình Lãng,7; Đồng Thuận,nq-bachonglinh-21-2026
 18115,Phường Bắc Hồng Lĩnh,42,to_dan_pho,Bắc Hồng,4; 5; 8,nq-bachonglinh-21-2026
+18202,Xã Tứ Mỹ,42,thon,Sơn Bình,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Đại Châu,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Sơn Châu,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Thanh Bình,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Sơn Hà,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Mỹ Hà,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Sơn Mỹ,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Sơn Tân,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Long Hạ,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Long Thượng,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Sơn Trà,,nq-tumy-15-2026
+18202,Xã Tứ Mỹ,42,thon,Trà Mỹ,,nq-tumy-15-2026
+18229,Xã Đức Thọ,42,thon,Mai Hồ,1; 2; 3,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Yên Trấn,4; 5; 6,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Yên Trung,7; 8; một phần Đại Lợi,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Yên Liên,Đại Thành; Tân Định; phần còn lại Đại Lợi,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Yên Long,Đại Nghĩa; Hùng Dũng; Cầu Đôi,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Đức Phong,Châu Nội; Yên Hội; Đông Thái,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Trần Phú,Châu Trinh; Châu Tùng,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Tùng Ảnh,Châu Linh; Vọng Sơn; Thông Tự; Sơn Lễ,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Đức Sơn,Dương Tượng; Thạch Thành; Châu Lĩnh,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Thượng Long,Phượng Thành; Long Lập; Lộc Phúc,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Tân Dân,Long Sơn; Trẫm Bàng,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Hạ Long,Đồng Vịnh; Thịnh Cường,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Đức Lập,Tân Xuyên; Tân Mỹ; Đồng Hòa; Tân Tiến,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Hòa Lạc,Yên Cường; Yên Thắng; Tân Sơn; Trại Trắn,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Đức Hòa,Đông Đoài; Làng Hạ; Thượng Lĩnh; Phúc Xá; Đông Xá,nq-ductho-12-2026
+18229,Xã Đức Thọ,42,thon,Đức Lạc,Thượng Tiến; Đồng Lạc; Thị Hòa; Hòa Thái,nq-ductho-12-2026
+18244,Xã Đức Minh,42,thon,Đức Trường,Vĩnh Khánh; Ninh Thái; Kim Mã,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Trường Sơn,Vạn Phúc; Cửu Yên; một phần Bến Hầu; một phần Ngõ Lối,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Trường Xuân,phần còn lại Bến Hầu; phần còn lại Ngõ Lối; một phần Bến Hến; một phần Sâm Văn Hội; một phần Bến Đền,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Đức Tân,phần còn lại Sâm Văn Hội; phần còn lại Bến Đền; phần còn lại Bến Hến,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Yên Thái,Yên Phú; Yên Mỹ,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Đức Tùng,Tân An; Văn Khang; một phần Thịnh Kim,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Tùng Châu,Thanh Kim; Châu Thịnh; phần còn lại Thịnh Kim,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Đức Châu,Đại Châu; Diên Phúc,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Thọ Tường,giữ nguyên,nq-ducminh-21-2026
+18244,Xã Đức Minh,42,thon,Thọ Ninh,giữ nguyên,nq-ducminh-21-2026
 18304,Xã Đức Đồng,42,thon,Đồng Thanh,Đồng Tâm; Thanh Sơn; Phúc Hòa,nq-ducdong-16-2026
 18304,Xã Đức Đồng,42,thon,Thanh Quang,Thanh Phúc; Đồng Quang,nq-ducdong-16-2026
 18304,Xã Đức Đồng,42,thon,Du Đồng,Đồng Vịnh; Hồng Hoa,nq-ducdong-16-2026
@@ -24,7 +62,100 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18328,Xã Thượng Đức,42,thon,Cao Thắng,Hương Đại; 1; 2,nq-thuongduc-14-2026
 18328,Xã Thượng Đức,42,thon,Đức Bồng,3; 4; 8,nq-thuongduc-14-2026
 18328,Xã Thượng Đức,42,thon,Bồng Thượng,5; 6; 7,nq-thuongduc-14-2026
-18328,Xã Thượng Đức,42,thon,Hương Đồng,,nq-thuongduc-14-2026
+18328,Xã Thượng Đức,42,thon,Hương Đồng,giữ nguyên,nq-thuongduc-14-2026
+18466,Xã Gia Hanh,42,thon,Hồng Lam,Hòa Bình; Thăng Bình,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Khánh Lộc,Thái Kiều; Quần Ngọc; Kiều Mộc,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Hồng Phong,Vân Cửu; Lương Hội,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Đại Bản,Đại Bản; Hạ Triều,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Chiến Thắng,Chiến Thắng; Thượng Phúc; Tứ Xuyên,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Yên Huy,Đông Lĩnh; Thạch Ngọc; Tràng Sơn,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Thống Nhất,Đình Sơn; Phong Sơn; Yên Sơn,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Liên Minh,Phan Sơn; Nghĩa Sơn; Bình Sơn,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Nhân Phong,Bắc Trung Sơn; Nhân Phong,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Đại Thành,Ngọc Lâm; Kim Sơn,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Hợp Thành,Trung Ngọc; Hồng Tiên; Tân Bình,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Đồng Hòa,Đồng Lâm; Thạch Tĩnh,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Tân Sơn,Tân Tiến; Hợp Sơn,tt-giahanh-thon-2026
+18466,Xã Gia Hanh,42,thon,Mỹ Thủy,giữ nguyên,tt-giahanh-thon-2026
+18523,Xã Hương Bình,42,thon,Hương Châu,1 - Phúc Đồng; 3 Phúc Đồng,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Minh Sơn,4 - Phúc Đồng; 5 - Phúc Đồng; một phần 6 - Phúc Đồng,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Hương Đồng,phần còn lại 6 - Phúc Đồng; 8 - Phúc Đồng,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Long Giang,10 - Phúc Đồng; 11 - Phúc Đồng; một phần 8 - Hòa Hải,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Tân Hương,Bình Giang; Bình Hải; một phần Bình Hà,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Trung Hà,Bình Thái; Bình Minh; phần còn lại Bình Hà,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Nam Trạch,Bình Hưng; Bình Trung; Bình Thành,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Tân Hòa,1 - Hòa Hải; 2 - Hòa Hải,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Thống Nhất,3 - Hòa Hải; 4 - Hòa Hải; 5 - Hòa Hải; một phần 6 - Hòa Hải,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Minh Hòa,7 - Hòa Hải; phần còn lại 8 - Hòa Hải; 9 - Hòa Hải; phần còn lại 6 - Hòa Hải,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Đại Đồng,10 - Hòa Hải; 11 Hòa Hải,nq-huongbinh-14-2026
+18523,Xã Hương Bình,42,thon,Ngọc Mỹ,12 - Hòa Hải; 13 - Hòa Hải,nq-huongbinh-14-2026
+18583,Xã Mai Phụ,42,thon,Thanh Tiến,Thanh Hoà; Thanh Lương,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Ngọc Mỹ,Thanh Ngọc; Thanh Mỹ; Bắc Sơn,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Phù Lưu,Mỹ Hoà; Đông Châu; Thái Hoà,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,An Sơn,Báo Ân; Đại Yên,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Thạch Mỹ,Hà Ân; Hữu Ninh; Tây Giang,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Vĩnh Lộc,Liên Giang; Tân Phú; Phú Mỹ,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Thạch Châu,Hồng Lạc; Đức Châu; Tiến Châu; Bằng Châu,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Gia Thiện,Quang Phú; Kim Ngọc; Thanh Tân,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Gia Mỹ,Minh Quý; An Lộc; Châu Hạ; Lâm Châu,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Triều Sơn,Sơn Phú; Đồng Sơn,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Mai Lâm,Mai Lâm; Đông Thắng; một phần Hợp Tiến,nq-maiphu-15-2026
+18583,Xã Mai Phụ,42,thon,Thạch Bắc,Đông Vĩnh; Liên Tiến; phần còn lại Hợp Tiến,nq-maiphu-15-2026
+18604,Xã Thạch Khê,42,thon,Trường Xuân,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Thanh Lan,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Đồng Giang,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Long Phúc,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Minh Hải,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Thạch Hải,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Vĩnh Hòa,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Đình Hòe,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Tân Phong,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Thanh Long,,tt-thachkhe-thon-2026
+18604,Xã Thạch Khê,42,thon,Văn Sơn,,tt-thachkhe-thon-2026
+18634,Xã Toàn Lưu,42,thon,Thạch Lưu,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Thượng Lưu,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Thạch Vĩnh,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Tân Đình,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Hương Xá,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Thiên Thai,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Sơn Hà,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Khe Giao,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Ngọc Sơn,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Đồng Vĩnh,,tt-toanluu-thon-2026
+18634,Xã Toàn Lưu,42,thon,Xuân Sơn,,tt-toanluu-thon-2026
+18667,Xã Thạch Xuân,42,thon,Đồng Xuân,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Bắc Xuân,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Nam Xuân,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Nam Hương,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Nam Sơn,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Nam Điền,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Thạch Điền,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Trung Điền,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Tây Điền,,tt-thachxuan-thon-2026
+18667,Xã Thạch Xuân,42,thon,Lộc Nội,giữ nguyên,tt-thachxuan-thon-2026
+18673,Xã Cẩm Xuyên,42,thon,Hữu Quyền,1; 10,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Cẩm Huy,3; 7,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Cẩm Bào,4; 5,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Cẩm Tiến,6; 8,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Gia Hội,9; 12; 13,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Giếng Vàng,14; 15,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Sông Hội,16; Mỹ Am,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Thanh Tân,Thanh Sơn; Thanh Mỹ,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Vĩnh Phú,Vĩnh Phú; Thủy Triều,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Hồng Tiến,Thượng Long; Chi Quan; Tân Tiến,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Quang Trung,Ưu Tràng; Nam Vinh; Đông Hoa Vinh,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Quang Thành,Nam Thành; Đông Thành; Trung Thành,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Quang Sơn,Nhân Sơn; Thọ Sơn; Trung Sơn; Quang Đồng,nq-camxuyen-13-2026
+18673,Xã Cẩm Xuyên,42,thon,Thiện Nộ,giữ nguyên,nq-camxuyen-13-2026
+18682,Xã Yên Hòa,42,thon,Nhân Hòa,Nhân Hòa; Quý Hòa,nq-yenhoa-12-2026
+18682,Xã Yên Hòa,42,thon,Minh Hòa,Đông Hòa; Minh Hòa; Đại Hòa,nq-yenhoa-12-2026
+18682,Xã Yên Hòa,42,thon,Mỹ Hòa,Bắc Hòa; Phú Hòa; Mỹ Hòa,nq-yenhoa-12-2026
+18682,Xã Yên Hòa,42,thon,Yên Quý,Minh Lạc; Yên Quý; Yên Thành,nq-yenhoa-12-2026
+18682,Xã Yên Hòa,42,thon,Yên Giang,Yên Giang; Yên Mỹ,nq-yenhoa-12-2026
+18682,Xã Yên Hòa,42,thon,Hồ Phượng,Hồ Phượng; Bình Thọ,nq-yenhoa-12-2026
+18682,Xã Yên Hòa,42,thon,Bắc Thành,Bắc Thành; Nam Thành; Liên Hương,nq-yenhoa-12-2026
+18682,Xã Yên Hòa,42,thon,Trung Dương,Trung Tiến; Trung Dương; Trung Đoài,nq-yenhoa-12-2026
+18682,Xã Yên Hòa,42,thon,Hoàng Vân,Hoàng Vân; Rạng Đông; Trung Đông,nq-yenhoa-12-2026
 18739,Xã Cẩm Duệ,42,thon,Mỹ Yên,Mỹ Hà; Mỹ Yên,nq-camdue-15-2026
 18739,Xã Cẩm Duệ,42,thon,Quốc Tuấn,Mỹ Phú; Mỹ Đông; Quốc Tuấn,nq-camdue-15-2026
 18739,Xã Cẩm Duệ,42,thon,Mỹ Sơn,Mỹ Sơn; một phần Mỹ Trung,nq-camdue-15-2026
@@ -37,6 +168,25 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18739,Xã Cẩm Duệ,42,thon,Bắc Nguyên,Bắc Nguyên; Xuân Lâu,nq-camdue-15-2026
 18739,Xã Cẩm Duệ,42,thon,Na Trung,Cẩm Đồng; Na Trung,nq-camdue-15-2026
 18739,Xã Cẩm Duệ,42,thon,Mỹ Thành,Đại Tăng; Mỹ Thành,nq-camdue-15-2026
+18742,Xã Cẩm Trung,42,thon,Bắc Lĩnh,,tt-camtrung-thon-2026
+18742,Xã Cẩm Trung,42,thon,Nam Lĩnh,,tt-camtrung-thon-2026
+18742,Xã Cẩm Trung,42,thon,Trung Lĩnh,,tt-camtrung-thon-2026
+18742,Xã Cẩm Trung,42,thon,Đông Trung,,tt-camtrung-thon-2026
+18742,Xã Cẩm Trung,42,thon,Nam Trung,,tt-camtrung-thon-2026
+18742,Xã Cẩm Trung,42,thon,Quang Trung,,tt-camtrung-thon-2026
+18742,Xã Cẩm Trung,42,thon,Trung Lộc,,tt-camtrung-thon-2026
+18742,Xã Cẩm Trung,42,thon,Bắc Lộc,,tt-camtrung-thon-2026
+18742,Xã Cẩm Trung,42,thon,Vinh Lộc,,tt-camtrung-thon-2026
+18748,Xã Cẩm Lạc,42,thon,Minh Khai,1; 2; 3,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Liên Minh,4; 5,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Đồng Minh,7; 8; 9,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Trần Phú,Hưng Đạo; Phú Đoài,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Hoa Thám,Hoa Thám; Lạc Thọ,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Đinh Hồ,Đinh Hồ; Đinh Phùng; Yên Lạc,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Quang Trung,Quang Trung 1; Quang Trung 2; Hà Văn,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Đông Sơn,Lĩnh Sơn; Hương Sơn; Trung Sơn,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Tây Sơn,Phúc Sơn; Thọ Sơn; An Sơn,nq-camlac-22-2026
+18748,Xã Cẩm Lạc,42,thon,Nam Sơn,Vinh Sơn; Thượng Sơn; Quỳnh Sơn,nq-camlac-22-2026
 18775,Xã Kỳ Anh,42,thon,Tứ Yên,Sơn Thịnh; Hồ Hải; một phần Hưng Phú,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Kỳ Tiến,Hoàng Diệu; phần còn lại Hưng Phú,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Quyết Tiến,Kim Nam Tiến; Bình Lợi,nq-kyanh-13-2026
@@ -44,15 +194,15 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18775,Xã Kỳ Anh,42,thon,Tân Thắng,Tân Khê; Tân Đình; Tân Thắng,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Kỳ Giang,Tân Giang; Tân Phan; một phần Tân Khê,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Tân Phong,Tân Thành; Tân Phong,nq-kyanh-13-2026
-18775,Xã Kỳ Anh,42,thon,Đồng Phú,,nq-kyanh-13-2026
+18775,Xã Kỳ Anh,42,thon,Đồng Phú,giữ nguyên,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Kỳ Đồng,Đồng Tiến; Hải Vân,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Đồng Trụ,Đồng Trụ Đông; Đồng Trụ Tây,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Hồ Nam Sơn,Hồ Vân Giang; Yên Sơn,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Kỳ Phú,Phú Thượng; Phú Trung; Phú Minh,nq-kyanh-13-2026
-18775,Xã Kỳ Anh,42,thon,Phú Hải,,nq-kyanh-13-2026
-18775,Xã Kỳ Anh,42,thon,Phú Lợi,,nq-kyanh-13-2026
+18775,Xã Kỳ Anh,42,thon,Phú Hải,giữ nguyên,nq-kyanh-13-2026
+18775,Xã Kỳ Anh,42,thon,Phú Lợi,giữ nguyên,nq-kyanh-13-2026
 18775,Xã Kỳ Anh,42,thon,Phú Long,Phú Long; Phú Sơn,nq-kyanh-13-2026
-18775,Xã Kỳ Anh,42,thon,Phú Tân,,nq-kyanh-13-2026
+18775,Xã Kỳ Anh,42,thon,Phú Tân,giữ nguyên,nq-kyanh-13-2026
 18781,Phường Hải Ninh,42,to_dan_pho,Bắc Hải,Bắc Hải; Bắc Sơn Hải,nq-haininh-18-2026
 18781,Phường Hải Ninh,42,to_dan_pho,Nam Hải,Thượng Hải; Nam Hải,nq-haininh-18-2026
 18781,Phường Hải Ninh,42,to_dan_pho,Trung Hà,Tây Hà; Trung Hải,nq-haininh-18-2026
@@ -61,7 +211,7 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18781,Phường Hải Ninh,42,to_dan_pho,Tân Thắng,Tân Thắng; một phần Hải Hà 2,nq-haininh-18-2026
 18781,Phường Hải Ninh,42,to_dan_pho,Tam Đồng,Tiến Thắng; Tân Tiến; một phần Hải Hà 2,nq-haininh-18-2026
 18781,Phường Hải Ninh,42,to_dan_pho,Bắc Ninh,Vĩnh Thuận; Bàn Hải; Tân Thành,nq-haininh-18-2026
-18781,Phường Hải Ninh,42,to_dan_pho,Bắc Hà,,nq-haininh-18-2026
+18781,Phường Hải Ninh,42,to_dan_pho,Bắc Hà,giữ nguyên,nq-haininh-18-2026
 18787,Xã Kỳ Văn,42,thon,Văn Thanh,Thanh Sơn; Sa Xá,nq-kyvan-18-2026
 18787,Xã Kỳ Văn,42,thon,Văn Mỹ,Hoà Hợp; Nam Mỹ Lợi,nq-kyvan-18-2026
 18787,Xã Kỳ Văn,42,thon,Đồng Văn,Đại Đồng; một phần Văn Lạc,nq-kyvan-18-2026
@@ -73,7 +223,16 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18787,Xã Kỳ Văn,42,thon,Trung Xuân,Minh Xuân; phần còn lại Trung Xuân,nq-kyvan-18-2026
 18787,Xã Kỳ Văn,42,thon,Xuân Sơn,Đông Xuân; Nam Sơn; một phần Liên Sơn,nq-kyvan-18-2026
 18787,Xã Kỳ Văn,42,thon,Đất Đỏ,Trung Sơn; Đất Đỏ; Bắc Sơn,nq-kyvan-18-2026
-18787,Xã Kỳ Văn,42,thon,Nam Xuân,,nq-kyvan-18-2026
+18787,Xã Kỳ Văn,42,thon,Nam Xuân,giữ nguyên,nq-kyvan-18-2026
+18814,Xã Kỳ Hoa,42,thon,Xuân Thọ,,tt-kyhoa-thon-2026
+18814,Xã Kỳ Hoa,42,thon,Văn Miếu,,tt-kyhoa-thon-2026
+18814,Xã Kỳ Hoa,42,thon,Trung Thượng,,tt-kyhoa-thon-2026
+18814,Xã Kỳ Hoa,42,thon,Tân Đức,,tt-kyhoa-thon-2026
+18814,Xã Kỳ Hoa,42,thon,Trường Sơn,,tt-kyhoa-thon-2026
+18814,Xã Kỳ Hoa,42,thon,Hoa Tân,,tt-kyhoa-thon-2026
+18814,Xã Kỳ Hoa,42,thon,Hoa Trung,,tt-kyhoa-thon-2026
+18814,Xã Kỳ Hoa,42,thon,Hoa Thắng,,tt-kyhoa-thon-2026
+18814,Xã Kỳ Hoa,42,thon,Tiến Sơn,,tt-kyhoa-thon-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Kỳ Liên,Liên Phú; Lê Lợi,nq-hoanhson-14-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Liên Sơn,Liên Sơn; Hoành Nam,nq-hoanhson-14-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Tân Phương,Nhân Thắng; Hồng Sơn,nq-hoanhson-14-2026
@@ -83,4 +242,14 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18832,Phường Hoành Sơn,42,to_dan_pho,Đông Yên 2,Đông Yên 2; Đông Yên 3,nq-hoanhson-14-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Kỳ Nam,Quý Huệ; một phần Tân Tiến,nq-hoanhson-14-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Minh Đức,Tân Thành; Minh Đức; một phần Tân Tiến,nq-hoanhson-14-2026
-18832,Phường Hoành Sơn,42,to_dan_pho,Đông Yên 4,,nq-hoanhson-14-2026
+18832,Phường Hoành Sơn,42,to_dan_pho,Đông Yên 4,giữ nguyên,nq-hoanhson-14-2026
+18844,Xã Kỳ Thượng,42,thon,Phúc Lập,Phúc Lập; Phúc Sơn,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Phúc Môn,Phúc Môn; Phúc Độ,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Phúc Thành,Phúc Thành 1; Phúc Thành 2,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Tân Tiến,Bắc Tiến; một phần Tân Tiến,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Tiến Thượng,Tiến Thượng; một phần Trung Tiến; phần còn lại Tân Tiến,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Tiến Vinh,Tiến Vinh; Tiến Quang; phần còn lại Trung Tiến,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Sơn Bình,Sơn Bình 1; một phần Sơn Bình 2,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Mỹ Tân,Mỹ Tân; Mỹ Lạc; phần còn lại Sơn Bình 2,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Mỹ Lợi,Mỹ Thuận; một phần Mỹ Lợi,nq-kythuong-12-2026
+18844,Xã Kỳ Thượng,42,thon,Sơn Trung,Sơn Trung 2; Sơn Trung 1; phần còn lại Mỹ Lợi,nq-kythuong-12-2026

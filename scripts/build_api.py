@@ -91,14 +91,16 @@ def commune_links(c, pc):
 
 
 def village_record(r, srcs):
-    """Một thôn, tổ dân phố: loại, tên, các thôn cũ hợp thành (rỗng: giữ nguyên), nguồn."""
+    """Một thôn, tổ dân phố: loại, tên, các thôn cũ hợp thành, nguồn.
+    formed_from ghi "giữ nguyên" khi không sắp xếp; để trống khi nguồn không ghi (formed_from, unchanged = null)."""
     s = srcs.get(r["source_id"], {})
     type_name = VILLAGE_TYPES[r["village_type"]]
     return {"type": r["village_type"], "type_name": type_name, "name": r["village_name"],
             "full_name": f"{type_name} {r['village_name']}", "commune_code": r["unit_code"],
             "province_code": r["province_code"],
-            "formed_from": [x.strip() for x in r["formed_from"].split(";") if x.strip()],
-            "unchanged": not r["formed_from"].strip(),
+            "formed_from": ([x.strip() for x in r["formed_from"].split(";") if x.strip()]
+                            if r["formed_from"] not in ("", "giữ nguyên") else None),
+            "unchanged": True if r["formed_from"] == "giữ nguyên" else (False if r["formed_from"] else None),
             "source": {"id": r["source_id"], "title": s.get("title", ""), "issuer": s.get("issuer", ""),
                        "doc_number": s.get("doc_number", ""), "issued_date": s.get("issued_date", ""),
                        "url": s.get("url", "")},
@@ -178,9 +180,10 @@ def openapi(counts):
                                                   "description": "Danh sách tên (null: chưa chép)"}}}})]},
         "Village": obj({"type": {"enum": list(VILLAGE_TYPES)}, "type_name": s, "name": s, "full_name": s,
                         "commune_code": s, "province_code": s,
-                        "formed_from": {"type": "array", "items": s,
-                                        "description": "Thôn, tổ dân phố cũ hợp thành; rỗng nếu giữ nguyên"},
-                        "unchanged": {"type": "boolean"}, "source": {"type": "object"}, "links": links},
+                        "formed_from": {"type": ["array", "null"], "items": s,
+                                        "description": "Thôn, tổ dân phố cũ hợp thành; null nếu giữ nguyên hoặc nguồn không ghi"},
+                        "unchanged": {"type": ["boolean", "null"],
+                                      "description": "true: giữ nguyên; false: hình thành do sắp xếp; null: nguồn không ghi"}, "source": {"type": "object"}, "links": links},
                        ["type", "name", "full_name", "commune_code", "source"]),
         "Source": obj({"id": s, "title": s, "issuer": s, "doc_number": s, "url": s, "checked_date": s,
                        "verification": s}),
