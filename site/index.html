@@ -39,34 +39,31 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="#">Cơ sở dữ liệu hành chính Việt Nam</a>
-      <p class="sub">34 tỉnh, thành phố · 3.321 xã, phường, đặc khu · trụ sở cơ quan nhà nước, có nguồn văn bản</p>
-      <div class="searchbox">
+  <header class="bar">
+    <div class="wrap bar-in">
+      <a class="brand" href="#" aria-label="Trang đầu"><span class="logo" aria-hidden="true">VN</span><span class="brand-text">Tra cứu hành chính</span></a>
+      <div class="searchbox" role="search">
         <label for="q" class="visually-hidden">Tìm tỉnh, xã, phường</label>
-        <input id="q" type="search" placeholder="Tìm tỉnh, xã, phường: gõ có dấu, không dấu hoặc mã số" autocomplete="off">
-        <ul id="results" class="results" hidden></ul>
+        <input id="q" type="search" placeholder="Tìm xã, phường, tỉnh…" autocomplete="off"
+          role="combobox" aria-controls="results" aria-expanded="false" aria-autocomplete="list">
+        <ul id="results" class="results" role="listbox" hidden></ul>
       </div>
     </div>
   </header>
 
   <main class="wrap">
-    <nav id="crumbs" class="crumbs" aria-label="Đường dẫn"></nav>
+    <nav id="crumbs" class="crumbs" aria-label="Đường dẫn" hidden></nav>
     <section id="view" aria-live="polite"><p class="muted">Đang tải dữ liệu…</p></section>
   </main>
 
   <footer class="foot wrap">
-    <p><strong>Lưu ý:</strong> dự án cộng đồng, không phải ấn phẩm chính thức của cơ quan nhà nước.
-      Dữ liệu có thể chưa đầy đủ hoặc đã cũ, và văn bản gốc luôn có giá trị cao hơn.
-      Trước khi đến làm thủ tục, hãy gọi điện hoặc xem
-      <a href="https://dichvucong.gov.vn" rel="noopener">Cổng dịch vụ công quốc gia</a>.</p>
-    <p><a href="https://github.com/neknaut/vietnam-administrative-database">Mã nguồn và dữ liệu trên GitHub</a> ·
-      Dữ liệu CC BY 4.0 · <span id="updated"></span></p>
+    <p>Dự án cộng đồng, không phải ấn phẩm chính thức. Dữ liệu có thể chưa đủ hoặc đã cũ; trước khi đến làm thủ tục,
+      hãy gọi điện hoặc xem <a href="https://dichvucong.gov.vn" rel="noopener">Cổng dịch vụ công quốc gia</a>.</p>
+    <p><a href="https://github.com/neknaut/vietnam-administrative-database">Mã nguồn và dữ liệu</a> · Dữ liệu CC BY 4.0 · <span id="updated"></span></p>
   </footer>
   <script type="module" src="app.js"></script>
 </body>
