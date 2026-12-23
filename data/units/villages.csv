@@ -167,6 +167,18 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18304,Xã Đức Đồng,42,thon,Đức Lạng,Tiến Lạng; Minh Lạng; Tân Quang 1,nq-ducdong-16-2026
 18304,Xã Đức Đồng,42,thon,Tân Hương,Tân Lộc; Tân Nhân,nq-ducdong-16-2026
 18304,Xã Đức Đồng,42,thon,Tân Quang,Tân Thành; Tân Quang 2,nq-ducdong-16-2026
+18313,Xã Vũ Quang,42,thon,Hương Điền,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Bình Yên,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Sơn Thọ,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Tân Sơn,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Hương Đại,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Hợp Trí,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Hòa Bình,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Hương Minh,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Đồng Lý,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Hương Thọ,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Song Hương,,tb-vuquang-tvh-2026
+18313,Xã Vũ Quang,42,thon,Hương Quang,,tb-vuquang-tvh-2026
 18328,Xã Thượng Đức,42,thon,Liên Bình,Liên Châu; Liên Hoà; Bình Quang,nq-thuongduc-14-2026
 18328,Xã Thượng Đức,42,thon,Đức Liên,Tân Lệ; Đồn Thượng; Hội Trung,nq-thuongduc-14-2026
 18328,Xã Thượng Đức,42,thon,Hương Phùng,Hương Phùng; Hương Hoà; Hương Giang,nq-thuongduc-14-2026
@@ -360,6 +372,16 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18583,Xã Mai Phụ,42,thon,Triều Sơn,Sơn Phú; Đồng Sơn,nq-maiphu-15-2026
 18583,Xã Mai Phụ,42,thon,Mai Lâm,Mai Lâm; Đông Thắng; một phần Hợp Tiến,nq-maiphu-15-2026
 18583,Xã Mai Phụ,42,thon,Thạch Bắc,Đông Vĩnh; Liên Tiến; phần còn lại Hợp Tiến,nq-maiphu-15-2026
+18586,Xã Đông Kinh,42,thon,Liên Thanh,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Liên Bình,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Liên Hợp,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Tri Lễ,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Chi Lưu,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Cổ Kênh,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Ích Hậu,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Lương Trung,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Thống Nhất,,qd-dongkinh-tvh-2026
+18586,Xã Đông Kinh,42,thon,Ích Mỹ,,qd-dongkinh-tvh-2026
 18604,Xã Thạch Khê,42,thon,Trường Xuân,,tt-thachkhe-thon-2026
 18604,Xã Thạch Khê,42,thon,Thanh Lan,,tt-thachkhe-thon-2026
 18604,Xã Thạch Khê,42,thon,Đồng Giang,,tt-thachkhe-thon-2026
@@ -563,6 +585,14 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18832,Phường Hoành Sơn,42,to_dan_pho,Kỳ Nam,Quý Huệ; một phần Tân Tiến,nq-hoanhson-14-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Minh Đức,Tân Thành; Minh Đức; một phần Tân Tiến,nq-hoanhson-14-2026
 18832,Phường Hoành Sơn,42,to_dan_pho,Đông Yên 4,giữ nguyên,nq-hoanhson-14-2026
+18838,Xã Kỳ Lạc,42,thon,Sơn Hà,,tb-kylac-tvh-2026
+18838,Xã Kỳ Lạc,42,thon,Hải Hà,,tb-kylac-tvh-2026
+18838,Xã Kỳ Lạc,42,thon,Đông Hà,,tb-kylac-tvh-2026
+18838,Xã Kỳ Lạc,42,thon,Minh Châu,,tb-kylac-tvh-2026
+18838,Xã Kỳ Lạc,42,thon,Tân Xuân,,tb-kylac-tvh-2026
+18838,Xã Kỳ Lạc,42,thon,Xuân Tiến,,tb-kylac-tvh-2026
+18838,Xã Kỳ Lạc,42,thon,Lạc Vinh,,tb-kylac-tvh-2026
+18838,Xã Kỳ Lạc,42,thon,Lạc Thắng,,tb-kylac-tvh-2026
 18844,Xã Kỳ Thượng,42,thon,Phúc Lập,Phúc Lập; Phúc Sơn,nq-kythuong-12-2026
 18844,Xã Kỳ Thượng,42,thon,Phúc Môn,Phúc Môn; Phúc Độ,nq-kythuong-12-2026
 18844,Xã Kỳ Thượng,42,thon,Phúc Thành,Phúc Thành 1; Phúc Thành 2,nq-kythuong-12-2026
