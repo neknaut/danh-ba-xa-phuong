@@ -31932,18 +31932,18 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 22651,Xã Diên Khánh,56,thon,Phú Lộc Đông 2,,gs-thon-56-2026
 22651,Xã Diên Khánh,56,thon,Phú Lộc Tây 1,,gs-thon-56-2026
 22651,Xã Diên Khánh,56,thon,Phú Lộc Tây 2,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Phú Nẫm,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Phú Ân Bắc B,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Phú Cấp,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Phú Ân Bắc A,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Đại Điền Đông 1,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Đại Điền Đông 2,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Đại Điền Trung 1,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Đại Điền Trung 2,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Đại Điền Nam 1,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Đại Điền Nam 2,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Đại Điền Tây 1,,gs-thon-56-2026
-22657,Xã Diên Điền,56,thon,Đại Điền Tây 2,,gs-thon-56-2026
+22657,Xã Diên Điền,56,thon,Phú Nẫm,1,anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Phú Ân Bắc B,2,anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Phú Cấp,3,anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Phú Ân Bắc A,4,anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Đại Điền Đông 1,Đông 1,anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Đại Điền Đông 2,Đông 2; Đông 3,anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Đại Điền Trung 1,Trung 1; Nam 3 (03 hộ),anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Đại Điền Trung 2,Trung 2,anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Đại Điền Nam 1,Nam 1; Nam 3 (173 hộ),anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Đại Điền Nam 2,Nam 2; Nam 3 (212 hộ),anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Đại Điền Tây 1,Tây 1; Tây 4; Nam 3 (102 hộ),anh-diendien-thon-2026
+22657,Xã Diên Điền,56,thon,Đại Điền Tây 2,Tây 2; Tây 3,anh-diendien-thon-2026
 22660,Xã Diên Lâm,56,thon,Phú Cốc,,gs-thon-56-2026
 22660,Xã Diên Lâm,56,thon,Xuân Lâm,,gs-thon-56-2026
 22660,Xã Diên Lâm,56,thon,Đất Sét,,gs-thon-56-2026
