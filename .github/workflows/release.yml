@@ -60,6 +60,9 @@ jobs:
         run: |
           mkdir -p release
           python scripts/exporters/release.py "$TAG"
+          python -m pip install -r requirements-export.txt
+          python scripts/exporters/national.py --out release
+          python tests/check_downloads.py release
           cp dist/offices.csv dist/offices.json boundaries/provinces.geojson release/
           cp data/units/provinces.csv data/units/communes.csv release/
           (cd release && sha256sum * > SHA256SUMS.txt)
@@ -75,6 +78,7 @@ jobs:
             echo
             echo "- \`vietnam-administrative-data-$TAG.zip\`: \`data/\`, \`dist/\`, \`datapackage.json\` (CC BY 4.0)"
             echo "- \`vietnam-boundaries-osm-$TAG.zip\`: \`boundaries/\`, © OpenStreetMap contributors, ODbL 1.0"
+            echo "- 8 gói toàn quốc: Excel, SQLite, PostgreSQL, MySQL/MariaDB, SQL Server, MongoDB, Parquet và PostGIS."
             echo "- Tệp lẻ: \`provinces.csv\`, \`communes.csv\`, \`offices.csv\`, \`offices.json\`, \`provinces.geojson\`"
             echo
             echo "Diện tích trong \`boundaries/\` tính từ hình OSM, không phải số liệu chính thức."
