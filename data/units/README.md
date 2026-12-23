@@ -9,6 +9,7 @@ Tỉnh, thành phố trực thuộc trung ương và xã, phường, đặc khu 
 | `base/provinces-2025-07-01.csv` | 34 tỉnh, thành phố ngày 1/7/2025, mã theo Quyết định 19/2025/QĐ-TTg |
 | `base/communes-2025-07-01.csv` | 3.321 xã, phường, đặc khu ngày 1/7/2025 (2.621 xã, 687 phường, 13 đặc khu), từ Phụ lục I kèm Công văn 1027/CTK-CSCL ngày 25/6/2025 của Cục Thống kê |
 | `changes.csv` | Nhật ký thay đổi sau 1/7/2025, mỗi dòng một cột thay đổi, có số hiệu nghị quyết |
+| `islands.csv` | Đơn vị cấp xã ở hải đảo (21 đơn vị theo Công văn 10996/BNV-CQĐP ngày 21/11/2025), điền cột `is_island` của `communes.csv` |
 | `provinces.csv` | **Danh mục tỉnh hiện hành** (sinh tự động từ base + changes) |
 | `communes.csv` | **Danh mục xã hiện hành** (sinh tự động từ base + changes) |
 

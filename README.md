@@ -49,7 +49,8 @@ Cập nhật 23/12/2026.
 | Mã bưu chính | ⬜ Chưa có. Nguồn chính thức là phụ lục Quyết định 2334/QĐ-BKHCN ngày 24/8/2025, chưa có bản công khai để chép |
 | Ranh giới, diện tích, GeoJSON | ⬜ Chưa có. Diện tích từng xã chưa thấy công bố; bản đồ của Bộ Nông nghiệp và Môi trường chưa ghi điều kiện dùng lại |
 | Trang xem theo tỉnh, xã, cơ quan | ✅ Trong `site/`, tự đăng lên GitHub Pages khi bật |
-| Cơ quan nhà nước | 🟡 85 trụ sở UBND phường, xã ở Hà Nội; tỉnh khác chưa có |
+| Đơn vị ở hải đảo (cột `is_island`) | ✅ 21 đơn vị (13 đặc khu, 8 xã) theo Công văn 10996/BNV-CQĐP của Bộ Nội vụ |
+| Cơ quan nhà nước | 🟡 Hà Nội: 85/126 trụ sở UBND, 126/126 trụ sở công an phường, xã; tỉnh khác chưa có |
 
 Chi tiết theo tỉnh và loại cơ quan: [COVERAGE.md](COVERAGE.md).
 Ô trống nghĩa là **chưa có nguồn**, không phải "không có". Dự án không điền giá trị đoán.

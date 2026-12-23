@@ -27,7 +27,8 @@ every value.
 | Postal codes | Not yet: the official list is the appendix to Decision 2334/QĐ-BKHCN (24 Aug 2025), not yet publicly available to transcribe |
 | Boundaries, area, GeoJSON | Not yet: commune areas not yet published; the ministry's maps state no reuse terms |
 | Browse site (province → commune → offices) | Ready in `site/`, deploys to GitHub Pages once enabled |
-| Offices | 85 Hanoi ward/commune People's Committees so far |
+| Island units (`is_island`) | 21 (13 special zones, 8 communes), per Ministry of Home Affairs letter 10996/BNV-CQĐP |
+| Offices | Hanoi only so far: 85/126 People's Committees, 126/126 commune/ward police |
 
 English names are generated ASCII transliterations plus unit type, not official names.
 An empty value means "no source yet", never "none". Nothing is guessed.

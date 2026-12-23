@@ -122,6 +122,23 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
         self.assertIn("giá trị cũ", r.stdout)
 
+    def test_islands_are_marked_and_checked(self):
+        self.import_units()
+        isl = self.tmp / "data/units/islands.csv"
+        write(isl, [{"unit_code": "99003", "unit_full_name": "Đặc khu Mẫu Ba", "province_code": "99",
+                     "source_id": "fake-src"}], self.c.ISLAND_FIELDS)
+        a = self.run_script("apply_changes.py")
+        self.assertEqual(a.returncode, 0, a.stdout + a.stderr)
+        with open(self.tmp / "data/units/communes.csv", encoding="utf-8") as f:
+            u = {r["unit_code"]: r for r in csv.DictReader(f)}
+        self.assertEqual((u["99003"]["is_island"], u["99003"]["island_source_id"]), ("true", "fake-src"))
+        self.assertEqual(u["99002"]["is_island"], "")
+        write(isl, [{"unit_code": "99003", "unit_full_name": "Xã Mẫu Ba", "province_code": "99",
+                     "source_id": "fake-src"}], self.c.ISLAND_FIELDS)
+        a = self.run_script("apply_changes.py")
+        self.assertEqual(a.returncode, 1)
+        self.assertIn("islands.csv", a.stdout)
+
     def test_valid_data_builds(self):
         self.import_units()
         write(self.tmp / "data/offices/99-thu-nghiem.csv", [

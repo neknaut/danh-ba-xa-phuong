@@ -7,7 +7,7 @@ Cần data/units/communes.csv (xem data/units/README.md) để gán mã xã.
     python scripts/import_hanoi_729.py
 """
 import sys
-from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, write_csv, load_ref
+from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_rows, load_ref
 from vn_text import norm_name
 
 SRC = ROOT / "data" / "raw" / "01-ha-noi" / "729-TB-UBND-2025.csv"
@@ -37,7 +37,7 @@ def main():
         })
     if missing:
         sys.exit(f"Không khớp được tên với danh mục: {missing}")
-    write_csv(OUT, sorted(out, key=lambda r: r["office_id"]), OFFICE_FIELDS)
+    replace_source_rows(OUT, SOURCE_ID, out, OFFICE_FIELDS)
     print(f"Đã ghi {len(out)} trụ sở UBND vào {OUT.relative_to(ROOT)}")
 
 

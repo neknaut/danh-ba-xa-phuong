@@ -1,5 +1,39 @@
 [
  {
+  "office_id": "00004-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00004",
+  "unit_name": "Ba Đình",
+  "office_type": "cong_an",
+  "name": "Công an phường Ba Đình",
+  "address": "số 83 Quán Thánh, phường Ba Đình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 83 Quán Thánh, phường Ba Đình, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00004-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -27,6 +61,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 2, phố Trúc Bạch, phường Ba Đình, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00008-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00008",
+  "unit_name": "Ngọc Hà",
+  "office_type": "cong_an",
+  "name": "Công an phường Ngọc Hà",
+  "address": "số 26 Văn Cao, phường Ngọc Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 26 Văn Cao, phường Ngọc Hà, Thành phố Hà Nội"
  },
  {
   "office_id": "00008-ubnd-1",
@@ -58,6 +126,40 @@
   "address_full": "Số 25, phố Liễu Giai, phường Ngọc Hà, Thành phố Hà Nội"
  },
  {
+  "office_id": "00025-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00025",
+  "unit_name": "Giảng Võ",
+  "office_type": "cong_an",
+  "name": "Công an phường Giảng Võ",
+  "address": "số 7 phố Thành Công, phường Giảng Võ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 7 phố Thành Công, phường Giảng Võ, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00025-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -85,6 +187,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 525, phố Kim Mã, phường Giảng Võ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00070-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00070",
+  "unit_name": "Hoàn Kiếm",
+  "office_type": "cong_an",
+  "name": "Công an phường Hoàn Kiếm",
+  "address": "số 2 Cổ Tân, phường Hoàn Kiếm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 2 Cổ Tân, phường Hoàn Kiếm, Thành phố Hà Nội"
  },
  {
   "office_id": "00070-ubnd-1",
@@ -116,6 +252,40 @@
   "address_full": "Số 126 Hàng Trống, phường Hoàn Kiếm, Thành phố Hà Nội"
  },
  {
+  "office_id": "00082-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00082",
+  "unit_name": "Cửa Nam",
+  "office_type": "cong_an",
+  "name": "Công an phường Cửa Nam",
+  "address": "số 89 Lý Thường Kiệt, phường Cửa Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 89 Lý Thường Kiệt, phường Cửa Nam, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00082-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -143,6 +313,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 29 Quang Trung, phường Cửa Nam, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00091-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00091",
+  "unit_name": "Phú Thượng",
+  "office_type": "cong_an",
+  "name": "Công an phường Phú Thượng",
+  "address": "số 1 đường Phú Xá, phường Phú Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 1 đường Phú Xá, phường Phú Thượng, Thành phố Hà Nội"
  },
  {
   "office_id": "00091-ubnd-1",
@@ -174,6 +378,40 @@
   "address_full": "Số 58 Phú Xá, phường Phú Thượng, Thành phố Hà Nội"
  },
  {
+  "office_id": "00097-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00097",
+  "unit_name": "Hồng Hà",
+  "office_type": "cong_an",
+  "name": "Công an phường Hồng Hà",
+  "address": "số 37 Tứ Liên, phường Hồng Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 37 Tứ Liên, phường Hồng Hà, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00097-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -201,6 +439,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 30 phố Tứ Liên, phường Hồng Hà, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00103-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00103",
+  "unit_name": "Tây Hồ",
+  "office_type": "cong_an",
+  "name": "Công an phường Tây Hồ",
+  "address": "số 32 đường Xuân La, phường Tây Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 32 đường Xuân La, phường Tây Hồ, Thành phố Hà Nội"
  },
  {
   "office_id": "00103-ubnd-1",
@@ -232,6 +504,40 @@
   "address_full": "Số 657 Lạc Long Quân, phường Tây Hồ, Thành phố Hà Nội"
  },
  {
+  "office_id": "00118-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00118",
+  "unit_name": "Bồ Đề",
+  "office_type": "cong_an",
+  "name": "Công an phường Bồ Đề",
+  "address": "ngõ 99 phố Ái Mộ, tổ 2, phường Bồ Đề",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "ngõ 99 phố Ái Mộ, tổ 2, phường Bồ Đề, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00118-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -259,6 +565,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 270, đường Ngọc Thuỵ, phường Bồ Đề, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00127-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00127",
+  "unit_name": "Việt Hưng",
+  "office_type": "cong_an",
+  "name": "Công an phường Việt Hưng",
+  "address": "số 2 đường Lý Sơn, Tổ 11, phường Việt Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 2 đường Lý Sơn, Tổ 11, phường Việt Hưng, Thành phố Hà Nội"
  },
  {
   "office_id": "00127-ubnd-1",
@@ -290,6 +630,40 @@
   "address_full": "Số 01 phố Vạn Hạnh, phường Việt Hưng, Thành phố Hà Nội"
  },
  {
+  "office_id": "00136-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00136",
+  "unit_name": "Phúc Lợi",
+  "office_type": "cong_an",
+  "name": "Công an phường Phúc Lợi",
+  "address": "số 1 ngõ 15 phố Tân Thụy, phường Phúc Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 1 ngõ 15 phố Tân Thụy, phường Phúc Lợi, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00136-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -317,6 +691,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Tổ 6, phường Phúc Lợi, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00145-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00145",
+  "unit_name": "Long Biên",
+  "office_type": "cong_an",
+  "name": "Công an phường Long Biên",
+  "address": "số 197 đường Bát Khối, phường Long Biên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 197 đường Bát Khối, phường Long Biên, Thành phố Hà Nội"
  },
  {
   "office_id": "00145-ubnd-1",
@@ -348,6 +756,40 @@
   "address_full": "Số 199 đường Bát Khối, phường Long Biên, Thành phố Hà Nội"
  },
  {
+  "office_id": "00160-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00160",
+  "unit_name": "Nghĩa Đô",
+  "office_type": "cong_an",
+  "name": "Công an phường Nghĩa Đô",
+  "address": "số 601 Phạm Văn Đồng, phường Nghĩa Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 601 Phạm Văn Đồng, phường Nghĩa Đô, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00160-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -375,6 +817,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 45 phố Nghĩa Tân, phường Nghĩa Đô, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00166-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00166",
+  "unit_name": "Cầu Giấy",
+  "office_type": "cong_an",
+  "name": "Công an phường Cầu Giấy",
+  "address": "số 122-124 Xuân Thủy, phường Cầu Giấy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 122-124 Xuân Thủy, phường Cầu Giấy, Thành phố Hà Nội"
  },
  {
   "office_id": "00166-ubnd-1",
@@ -406,6 +882,40 @@
   "address_full": "Số 96 Trần Thái Tông, phường Cầu Giấy, Thành phố Hà Nội"
  },
  {
+  "office_id": "00175-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00175",
+  "unit_name": "Yên Hòa",
+  "office_type": "cong_an",
+  "name": "Công an phường Yên Hòa",
+  "address": "số 73 Đỗ Quang, phường Yên Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 73 Đỗ Quang, phường Yên Hòa, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00175-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -433,6 +943,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 231 Nguyễn Ngọc Vũ, phường Yên Hòa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00190-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00190",
+  "unit_name": "Ô Chợ Dừa",
+  "office_type": "cong_an",
+  "name": "Công an phường Ô Chợ Dừa",
+  "address": "số 216 phố Hào Nam, phường Ô Chợ Dừa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 216 phố Hào Nam, phường Ô Chợ Dừa, Thành phố Hà Nội"
  },
  {
   "office_id": "00190-ubnd-1",
@@ -464,6 +1008,40 @@
   "address_full": "Số 61 phố Hoàng cầu, Thành phố Hà Nội"
  },
  {
+  "office_id": "00199-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00199",
+  "unit_name": "Láng",
+  "office_type": "cong_an",
+  "name": "Công an phường Láng",
+  "address": "số 1180 đường Láng, phường Láng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 1180 đường Láng, phường Láng, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00199-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -491,6 +1069,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 79A ngõ 25 Vũ Ngọc Phan, phường Láng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00226-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00226",
+  "unit_name": "Văn Miếu - Quốc Tử Giám",
+  "office_type": "cong_an",
+  "name": "Công an phường Văn Miếu - Quốc Tử Giám",
+  "address": "số 138 ngõ Văn Chương, phường Văn Miếu - Quốc Tử Giám",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 138 ngõ Văn Chương, phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội"
  },
  {
   "office_id": "00226-ubnd-1",
@@ -522,6 +1134,40 @@
   "address_full": "Số 188 Kim Hoa, phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội"
  },
  {
+  "office_id": "00229-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00229",
+  "unit_name": "Kim Liên",
+  "office_type": "cong_an",
+  "name": "Công an phường Kim Liên",
+  "address": "số 388 đường Trường Chinh, phường Kim Liên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 388 đường Trường Chinh, phường Kim Liên, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00229-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -549,6 +1195,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 02 ngõ 4B phố Đặng Văn Ngữ, phường Kim Liên, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00235-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00235",
+  "unit_name": "Đống Đa",
+  "office_type": "cong_an",
+  "name": "Công an phường Đống Đa",
+  "address": "số 63 Hoàng Cầu, phường Đống Đa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 63 Hoàng Cầu, phường Đống Đa, Thành phố Hà Nội"
  },
  {
   "office_id": "00235-ubnd-1",
@@ -580,6 +1260,40 @@
   "address_full": "Số 59 phố Hoàng cầu, phường Đống Đa, Thành phố Hà Nội"
  },
  {
+  "office_id": "00256-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00256",
+  "unit_name": "Hai Bà Trưng",
+  "office_type": "cong_an",
+  "name": "Công an phường Hai Bà Trưng",
+  "address": "số 135 Nguyễn Đình Chiểu, phường Hai Bà Trưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 135 Nguyễn Đình Chiểu, phường Hai Bà Trưng, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00256-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -607,6 +1321,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 30 Lê Đại Hành, phường Hai Bà Trưng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00283-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00283",
+  "unit_name": "Vĩnh Tuy",
+  "office_type": "cong_an",
+  "name": "Công an phường Vĩnh Tuy",
+  "address": "số 15 ngõ 230 Lạc Trung, phường Vĩnh Tuy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 15 ngõ 230 Lạc Trung, phường Vĩnh Tuy, Thành phố Hà Nội"
  },
  {
   "office_id": "00283-ubnd-1",
@@ -638,6 +1386,40 @@
   "address_full": "Số 35 phố Vĩnh Tuy, phường Vĩnh Tuy, Thành phố Hà Nội"
  },
  {
+  "office_id": "00292-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00292",
+  "unit_name": "Bạch Mai",
+  "office_type": "cong_an",
+  "name": "Công an phường Bạch Mai",
+  "address": "số 201 phố Minh Khai, phường Bạch Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 201 phố Minh Khai, phường Bạch Mai, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00292-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -665,6 +1447,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 33 Đại Cồ Việt, phường Bạch Mai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00301-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00301",
+  "unit_name": "Vĩnh Hưng",
+  "office_type": "cong_an",
+  "name": "Công an phường Vĩnh Hưng",
+  "address": "số 72 phố Đặng Trần Đức, phường Vĩnh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 72 phố Đặng Trần Đức, phường Vĩnh Hưng, Thành phố Hà Nội"
  },
  {
   "office_id": "00301-ubnd-1",
@@ -696,6 +1512,40 @@
   "address_full": "Số 177 phố Thanh Đàm, phường Vĩnh Hưng, Thành phố Hà Nội"
  },
  {
+  "office_id": "00316-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00316",
+  "unit_name": "Định Công",
+  "office_type": "cong_an",
+  "name": "Công an phường Định Công",
+  "address": "số 47, ngõ 292 Kim Giang, phường Định Công",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 47, ngõ 292 Kim Giang, phường Định Công, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00316-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -723,6 +1573,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 1 ngõ 282 đường Kim Giang, phường Định Công, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00322-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00322",
+  "unit_name": "Tương Mai",
+  "office_type": "cong_an",
+  "name": "Công an phường Tương Mai",
+  "address": "số 44 Nguyễn An Ninh, phường Tương Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 44 Nguyễn An Ninh, phường Tương Mai, Thành phố Hà Nội"
  },
  {
   "office_id": "00322-ubnd-1",
@@ -754,6 +1638,40 @@
   "address_full": "Số 2/224 đường Hoàng Mai, phường Tương Mai, Thành phố Hà Nội"
  },
  {
+  "office_id": "00328-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00328",
+  "unit_name": "Lĩnh Nam",
+  "office_type": "cong_an",
+  "name": "Công an phường Lĩnh Nam",
+  "address": "đường Khuyến Lương, phường Lĩnh Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "đường Khuyến Lương, phường Lĩnh Nam, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00328-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -781,6 +1699,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 669 đường Lĩnh Nam, phường Lĩnh Nam, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00331-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00331",
+  "unit_name": "Hoàng Mai",
+  "office_type": "cong_an",
+  "name": "Công an phường Hoàng Mai",
+  "address": "số 989 đường Tam Trinh, phường Hoàng Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 989 đường Tam Trinh, phường Hoàng Mai, Thành phố Hà Nội"
  },
  {
   "office_id": "00331-ubnd-1",
@@ -812,6 +1764,40 @@
   "address_full": "Số 8 ngõ 6 phố Bùi Huy Bích, phường Hoàng Mai, Thành phố Hà Nội"
  },
  {
+  "office_id": "00337-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00337",
+  "unit_name": "Hoàng Liệt",
+  "office_type": "cong_an",
+  "name": "Công an phường Hoàng Liệt",
+  "address": "ngõ 48 Ngọc Hồi, phường Hoàng Liệt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "ngõ 48 Ngọc Hồi, phường Hoàng Liệt, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00337-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -839,6 +1825,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 5, đường Linh Đường, phường Hoàng Liệt, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00340-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00340",
+  "unit_name": "Yên Sở",
+  "office_type": "cong_an",
+  "name": "Công an phường Yên Sở",
+  "address": "số 8 ngõ 6 Bùi Huy Bích, phường Hoàng Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 8 ngõ 6 Bùi Huy Bích, phường Hoàng Mai, Thành phố Hà Nội"
  },
  {
   "office_id": "00340-ubnd-1",
@@ -870,6 +1890,40 @@
   "address_full": "Số 8 ngõ 6 phố Bùi Huy Bích, Thành phố Hà Nội"
  },
  {
+  "office_id": "00352-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00352",
+  "unit_name": "Phương Liệt",
+  "office_type": "cong_an",
+  "name": "Công an phường Phương Liệt",
+  "address": "số 12D18 KĐT Định Công, phường Phương Liệt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 12D18 KĐT Định Công, phường Phương Liệt, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00352-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -897,6 +1951,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 136 Nguyễn Ngọc Nại, phường Phương Liệt, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00364-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00364",
+  "unit_name": "Khương Đình",
+  "office_type": "cong_an",
+  "name": "Công an phường Khương Đình",
+  "address": "số 2 ngõ 320 Khương Đình, phường Khương Đình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 2 ngõ 320 Khương Đình, phường Khương Đình, Thành phố Hà Nội"
  },
  {
   "office_id": "00364-ubnd-1",
@@ -928,6 +2016,40 @@
   "address_full": "Số 33 Khương Hạ, phường Khương Đình, Thành phố Hà Nội"
  },
  {
+  "office_id": "00367-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00367",
+  "unit_name": "Thanh Xuân",
+  "office_type": "cong_an",
+  "name": "Công an phường Thanh Xuân",
+  "address": "E18 tập thể Thanh Xuân Bắc, phường Thanh Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "E18 tập thể Thanh Xuân Bắc, phường Thanh Xuân, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00367-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -955,6 +2077,380 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 9 Khuất Duy Tiến, phường Thanh Xuân, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00376-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00376",
+  "unit_name": "Sóc Sơn",
+  "office_type": "cong_an",
+  "name": "Công an xã Sóc Sơn",
+  "address": "thôn Phù Mã, xã Sóc Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Phù Mã, xã Sóc Sơn, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00382-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00382",
+  "unit_name": "Kim Anh",
+  "office_type": "cong_an",
+  "name": "Công an xã Kim Anh",
+  "address": "thôn Thắng Trí, xã Kim Anh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Thắng Trí, xã Kim Anh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00385-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00385",
+  "unit_name": "Trung Giã",
+  "office_type": "cong_an",
+  "name": "Công an xã Trung Giã",
+  "address": "số 157 Phố Nỷ, xã Trung Giã",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 157 Phố Nỷ, xã Trung Giã, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00430-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00430",
+  "unit_name": "Đa Phúc",
+  "office_type": "cong_an",
+  "name": "Công an xã Đa Phúc",
+  "address": "số 115, đường 296, thôn Ngô Đạo, xã Đa Phúc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 115, đường 296, thôn Ngô Đạo, xã Đa Phúc, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00433-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00433",
+  "unit_name": "Nội Bài",
+  "office_type": "cong_an",
+  "name": "Công an xã Nội Bài",
+  "address": "thôn Yên Ninh, xã Nội Bài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Yên Ninh, xã Nội Bài, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00454-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00454",
+  "unit_name": "Đông Anh",
+  "office_type": "cong_an",
+  "name": "Công an xã Đông Anh",
+  "address": "thôn Hội Phụ, xã Đông Anh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Hội Phụ, xã Đông Anh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00466-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00466",
+  "unit_name": "Phúc Thịnh",
+  "office_type": "cong_an",
+  "name": "Công an xã Phúc Thịnh",
+  "address": "thôn Phù Liễn, xã Phúc Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Phù Liễn, xã Phúc Thịnh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00475-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00475",
+  "unit_name": "Thư Lâm",
+  "office_type": "cong_an",
+  "name": "Công an xã Thư Lâm",
+  "address": "thôn Mạnh Tân, xã Thư Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Mạnh Tân, xã Thư Lâm, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00493-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00493",
+  "unit_name": "Thiên Lộc",
+  "office_type": "cong_an",
+  "name": "Công an xã Thiên Lộc",
+  "address": "thôn Đại Độ, xã Thiên Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Đại Độ, xã Thiên Lộc, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00508-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00508",
+  "unit_name": "Vĩnh Thanh",
+  "office_type": "cong_an",
+  "name": "Công an xã Vĩnh Thanh",
+  "address": "ngã 4, khu dân cư Thăng Long, xã Vĩnh Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "ngã 4, khu dân cư Thăng Long, xã Vĩnh Thanh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00541-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00541",
+  "unit_name": "Phù Đổng",
+  "office_type": "cong_an",
+  "name": "Công an xã Phù Đổng",
+  "address": "thôn Thượng, xã Phù Đổng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Thượng, xã Phù Đổng, Thành phố Hà Nội"
  },
  {
   "office_id": "00541-ubnd-1",
@@ -986,6 +2482,40 @@
   "address_full": "Thôn Thượng, xã Phù Đổng, Thành phố Hà Nội"
  },
  {
+  "office_id": "00562-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00562",
+  "unit_name": "Thuận An",
+  "office_type": "cong_an",
+  "name": "Công an xã Thuận An",
+  "address": "xã Thuận An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Thuận An, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00562-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1013,6 +2543,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Đường Dương Đức Hiền, thôn Cừ Keo, xã Thuận An, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00565-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00565",
+  "unit_name": "Gia Lâm",
+  "office_type": "cong_an",
+  "name": "Công an xã Gia Lâm",
+  "address": "Số 6, ngõ 387 Nguyễn Đức Thuận, xã Gia Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 6, ngõ 387 Nguyễn Đức Thuận, xã Gia Lâm, Thành phố Hà Nội"
  },
  {
   "office_id": "00565-ubnd-1",
@@ -1044,6 +2608,40 @@
   "address_full": "Số 01 phố Thuận An, xã Gia Lâm, Thành phố Hà Nội"
  },
  {
+  "office_id": "00577-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00577",
+  "unit_name": "Bát Tràng",
+  "office_type": "cong_an",
+  "name": "Công an xã Bát Tràng",
+  "address": "thôn 2, Gian Cao, xã Bát Tràng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn 2, Gian Cao, xã Bát Tràng, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00577-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1071,6 +2669,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Đào Xuyên, xã Bát Tràng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00592-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00592",
+  "unit_name": "Từ Liêm",
+  "office_type": "cong_an",
+  "name": "Công an phường Từ Liêm",
+  "address": "số 145 đường Hồ Tùng Mậu, phường Từ Liêm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 145 đường Hồ Tùng Mậu, phường Từ Liêm, Thành phố Hà Nội"
  },
  {
   "office_id": "00592-ubnd-1",
@@ -1102,6 +2734,40 @@
   "address_full": "Số 125 đường Hồ Tùng Mậu, phường Từ Liêm, Thành phố Hà Nội"
  },
  {
+  "office_id": "00598-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00598",
+  "unit_name": "Thượng Cát",
+  "office_type": "cong_an",
+  "name": "Công an phường Thượng Cát",
+  "address": "số 49 Kỳ Vũ, TDP Thượng Cát 2, phường Thượng Cát",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 49 Kỳ Vũ, TDP Thượng Cát 2, phường Thượng Cát, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00598-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1129,6 +2795,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 55 đường Yên Nội, phường Thượng Cát, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00602-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00602",
+  "unit_name": "Đông Ngạc",
+  "office_type": "cong_an",
+  "name": "Công an phường Đông Ngạc",
+  "address": "số 125 đường Thụy Phương, TDP Đông Sen, phường Đông Ngạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 125 đường Thụy Phương, TDP Đông Sen, phường Đông Ngạc, Thành phố Hà Nội"
  },
  {
   "office_id": "00602-ubnd-1",
@@ -1160,6 +2860,40 @@
   "address_full": "Phố Văn Hội, TDP số 2 phường Đông Ngạc, Thành phố Hà Nội"
  },
  {
+  "office_id": "00611-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00611",
+  "unit_name": "Xuân Đỉnh",
+  "office_type": "cong_an",
+  "name": "Công an phường Xuân Đỉnh",
+  "address": "phố Minh Tảo, phường Xuân Đỉnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "phố Minh Tảo, phường Xuân Đỉnh, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00611-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1187,6 +2921,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Phố Minh Tảo, phường Xuân Đỉnh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00613-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00613",
+  "unit_name": "Tây Tựu",
+  "office_type": "cong_an",
+  "name": "Công an phường Tây Tựu",
+  "address": "phố Ngọa Long, phường Tây Tựu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "phố Ngọa Long, phường Tây Tựu, Thành phố Hà Nội"
  },
  {
   "office_id": "00613-ubnd-1",
@@ -1218,6 +2986,40 @@
   "address_full": "TDP Ngọa Long 2, phường Tây Tựu, Thành phố Hà Nội"
  },
  {
+  "office_id": "00619-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00619",
+  "unit_name": "Phú Diễn",
+  "office_type": "cong_an",
+  "name": "Công an phường Phú Diễn",
+  "address": "số 192 ngõ 193 đường Đức Diễn, phường Phú Diễn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 192 ngõ 193 đường Đức Diễn, phường Phú Diễn, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00619-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1245,6 +3047,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Tổ dân phố số 18, phường Phú Diễn, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00622-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00622",
+  "unit_name": "Xuân Phương",
+  "office_type": "cong_an",
+  "name": "Công an phường Xuân Phương",
+  "address": "đường Foresa, KĐT sinh thái Xuân Phương, phường Xuân Phương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "đường Foresa, KĐT sinh thái Xuân Phương, phường Xuân Phương, Thành phố Hà Nội"
  },
  {
   "office_id": "00622-ubnd-1",
@@ -1276,6 +3112,40 @@
   "address_full": "Số 28 đường Foresa 4B, KĐT Xuân Phương, phường Xuân Phương, Thành phố Hà Nội"
  },
  {
+  "office_id": "00634-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00634",
+  "unit_name": "Tây Mỗ",
+  "office_type": "cong_an",
+  "name": "Công an phường Tây Mỗ",
+  "address": "số 2, phố Cầu Dốc, phường Tây Mỗ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 2, phố Cầu Dốc, phường Tây Mỗ, Thành phố Hà Nội"
+ },
+ {
   "office_id": "00634-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1303,6 +3173,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 169 đường Đại Mỗ, phường Tây Mỗ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00637-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00637",
+  "unit_name": "Đại Mỗ",
+  "office_type": "cong_an",
+  "name": "Công an phường Đại Mỗ",
+  "address": "Nhà CT3, KĐT Trung Văn, phường Đại Mỗ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Nhà CT3, KĐT Trung Văn, phường Đại Mỗ, Thành phố Hà Nội"
  },
  {
   "office_id": "00637-ubnd-1",
@@ -1334,6 +3238,244 @@
   "address_full": "Số 76 đường Trung Văn, phường Đại Mỗ, Thành phố Hà Nội"
  },
  {
+  "office_id": "00640-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00640",
+  "unit_name": "Thanh Trì",
+  "office_type": "cong_an",
+  "name": "Công an xã Thanh Trì",
+  "address": "số 375 đường Ngọc Hồi, xã Thanh Trì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 375 đường Ngọc Hồi, xã Thanh Trì, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00643-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00643",
+  "unit_name": "Thanh Liệt",
+  "office_type": "cong_an",
+  "name": "Công an phường Thanh Liệt",
+  "address": "ngõ 2, xóm Lẻ, thôn Triều Khúc, phường Thanh Liệt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "ngõ 2, xóm Lẻ, thôn Triều Khúc, phường Thanh Liệt, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00664-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00664",
+  "unit_name": "Đại Thanh",
+  "office_type": "cong_an",
+  "name": "Công an xã Đại Thanh",
+  "address": "thôn Hữu Trung, xã Đại Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Hữu Trung, xã Đại Thanh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00679-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00679",
+  "unit_name": "Ngọc Hồi",
+  "office_type": "cong_an",
+  "name": "Công an xã Ngọc Hồi",
+  "address": "thôn Phương Nhị, xã Ngọc Hồi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Phương Nhị, xã Ngọc Hồi, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00685-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00685",
+  "unit_name": "Nam Phù",
+  "office_type": "cong_an",
+  "name": "Công an xã Nam Phù",
+  "address": "thôn 2, xã Nam Phù",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn 2, xã Nam Phù, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "04930-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "04930",
+  "unit_name": "Yên Xuân",
+  "office_type": "cong_an",
+  "name": "Công an xã Yên Xuân",
+  "address": "thôn Cửa Khâu, xã Yên Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Cửa Khâu, xã Yên Xuân, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "08974-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "08974",
+  "unit_name": "Quang Minh",
+  "office_type": "cong_an",
+  "name": "Công an xã Quang Minh",
+  "address": "số 5 đường Đại Thịnh, xã Quang Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 5 đường Đại Thịnh, xã Quang Minh, Thành phố Hà Nội"
+ },
+ {
   "office_id": "08974-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1361,6 +3503,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Nội Đồng, xã Quang Minh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "08980-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "08980",
+  "unit_name": "Yên Lãng",
+  "office_type": "cong_an",
+  "name": "Công an xã Yên Lãng",
+  "address": "xã Yên Lãng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Yên Lãng, Thành phố Hà Nội"
  },
  {
   "office_id": "08980-ubnd-1",
@@ -1392,6 +3568,40 @@
   "address_full": "Thôn 1 - Thạch Đà, xã Yên Lãng, Thành phố Hà Nội"
  },
  {
+  "office_id": "08995-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "08995",
+  "unit_name": "Tiến Thắng",
+  "office_type": "cong_an",
+  "name": "Công an xã Tiến Thắng",
+  "address": "thôn Ngự Tiền, xã Tiến Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Ngự Tiền, xã Tiến Thắng, Thành phố Hà Nội"
+ },
+ {
   "office_id": "08995-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1419,6 +3629,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Văn Lôi, xã Tiến Thắng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09022-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09022",
+  "unit_name": "Mê Linh",
+  "office_type": "cong_an",
+  "name": "Công an xã Mê Linh",
+  "address": "xã Mê Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Mê Linh, Thành phố Hà Nội"
  },
  {
   "office_id": "09022-ubnd-1",
@@ -1450,6 +3694,40 @@
   "address_full": "Thôn Tráng Việt, xã Mê Linh, Thành phố Hà Nội"
  },
  {
+  "office_id": "09552-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09552",
+  "unit_name": "Kiến Hưng",
+  "office_type": "cong_an",
+  "name": "Công an phường Kiến Hưng",
+  "address": "phường Kiến Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "phường Kiến Hưng, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09552-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1477,6 +3755,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Lô C3, Khu đô thị Văn Phú, phường Kiến Hưng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09556-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09556",
+  "unit_name": "Hà Đông",
+  "office_type": "cong_an",
+  "name": "Công an phường Hà Đông",
+  "address": "số 163 Lê Hồng Phong, phường Hà Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 163 Lê Hồng Phong, phường Hà Đông, Thành phố Hà Nội"
  },
  {
   "office_id": "09556-ubnd-1",
@@ -1508,6 +3820,40 @@
   "address_full": "Số 2, phố Hà Cầu, phường Hà Đông, Thành phố Hà Nội"
  },
  {
+  "office_id": "09562-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09562",
+  "unit_name": "Yên Nghĩa",
+  "office_type": "cong_an",
+  "name": "Công an phường Yên Nghĩa",
+  "address": "phường Yên Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "phường Yên Nghĩa, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09562-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1535,6 +3881,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Tổ dân phố 10, phường Yên Nghĩa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09568-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09568",
+  "unit_name": "Phú Lương",
+  "office_type": "cong_an",
+  "name": "Công an phường Phú Lương",
+  "address": "phường Phú Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "phường Phú Lương, Thành phố Hà Nội"
  },
  {
   "office_id": "09568-ubnd-1",
@@ -1566,6 +3946,142 @@
   "address_full": "Tổ dân phố 4, phường Phú Lương, Thành phố Hà Nội"
  },
  {
+  "office_id": "09574-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09574",
+  "unit_name": "Sơn Tây",
+  "office_type": "cong_an",
+  "name": "Công an phường Sơn Tây",
+  "address": "số 180 phố Lê Lợi, phường Sơn Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 180 phố Lê Lợi, phường Sơn Tây, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09604-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09604",
+  "unit_name": "Tùng Thiện",
+  "office_type": "cong_an",
+  "name": "Công an phường Tùng Thiện",
+  "address": "số 2 đường Đá Bạc, phường Tùng Thiện",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 2 đường Đá Bạc, phường Tùng Thiện, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09616-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09616",
+  "unit_name": "Đoài Phương",
+  "office_type": "cong_an",
+  "name": "Công an xã Đoài Phương",
+  "address": "xã Đoài Phương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Đoài Phương, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09619-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09619",
+  "unit_name": "Quảng Oai",
+  "office_type": "cong_an",
+  "name": "Công an xã Quảng Oai",
+  "address": "xã Quảng Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Quảng Oai, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09619-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1593,6 +4109,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 252 đường Quảng Oai, xã Quảng Oai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09634-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09634",
+  "unit_name": "Cổ Đô",
+  "office_type": "cong_an",
+  "name": "Công an xã Cổ Đô",
+  "address": "xã Cổ Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Cổ Đô, Thành phố Hà Nội"
  },
  {
   "office_id": "09634-ubnd-1",
@@ -1624,6 +4174,40 @@
   "address_full": "Thôn Mai Trai, xã Cổ Đô, Thành phố Hà Nội"
  },
  {
+  "office_id": "09661-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09661",
+  "unit_name": "Minh Châu",
+  "office_type": "cong_an",
+  "name": "Công an xã Minh Châu",
+  "address": "thôn Chu Chàng, xã Minh Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Chu Chàng, xã Minh Châu, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09661-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1651,6 +4235,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Chu Chàng, xã Minh Châu, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09664-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09664",
+  "unit_name": "Vật Lại",
+  "office_type": "cong_an",
+  "name": "Công an xã Vật Lại",
+  "address": "xã Vật Lại",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Vật Lại, Thành phố Hà Nội"
  },
  {
   "office_id": "09664-ubnd-1",
@@ -1682,6 +4300,40 @@
   "address_full": "Thôn Vật Lai 3, xã Vật Lai, Thành phố Hà Nội"
  },
  {
+  "office_id": "09676-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09676",
+  "unit_name": "Bất Bạt",
+  "office_type": "cong_an",
+  "name": "Công an xã Bất Bạt",
+  "address": "thôn Đông Thuận, xã Bất Bạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Đông Thuận, xã Bất Bạt, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09676-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1709,6 +4361,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Đan Thê, xã Bất Bạt, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09694-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09694",
+  "unit_name": "Suối Hai",
+  "office_type": "cong_an",
+  "name": "Công an xã Suối Hai",
+  "address": "thôn Cẩm Phương, xã Suối Hai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Cẩm Phương, xã Suối Hai, Thành phố Hà Nội"
  },
  {
   "office_id": "09694-ubnd-1",
@@ -1740,6 +4426,40 @@
   "address_full": "Thôn Đức Thịnh, xã Suối Hai, Thành phố Hà Nội"
  },
  {
+  "office_id": "09700-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09700",
+  "unit_name": "Ba Vì",
+  "office_type": "cong_an",
+  "name": "Công an xã Ba Vì",
+  "address": "thôn Lặt, xã Ba Vì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Lặt, xã Ba Vì, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09700-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1767,6 +4487,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Lặt, xã Ba Vì, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09706-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09706",
+  "unit_name": "Yên Bài",
+  "office_type": "cong_an",
+  "name": "Công an xã Yên Bài",
+  "address": "thôn Bài, xã Yên Bài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Bài, xã Yên Bài, Thành phố Hà Nội"
  },
  {
   "office_id": "09706-ubnd-1",
@@ -1798,6 +4552,40 @@
   "address_full": "Thôn Bặn, xã Yên Bài, Thành phố Hà Nội"
  },
  {
+  "office_id": "09715-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09715",
+  "unit_name": "Phúc Thọ",
+  "office_type": "cong_an",
+  "name": "Công an xã Phúc Thọ",
+  "address": "xã Phúc Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Phúc Thọ, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09715-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1825,6 +4613,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 39 đường Lạc Trị, xã Phúc Thọ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09739-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09739",
+  "unit_name": "Phúc Lộc",
+  "office_type": "cong_an",
+  "name": "Công an xã Phúc Lộc",
+  "address": "số 4 đường 417, xã Phúc Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 4 đường 417, xã Phúc Lộc, Thành phố Hà Nội"
  },
  {
   "office_id": "09739-ubnd-1",
@@ -1856,6 +4678,40 @@
   "address_full": "Số 99 thôn Nam Võng, xã Phúc Lộc, Thành phố Hà Nội"
  },
  {
+  "office_id": "09772-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09772",
+  "unit_name": "Hát Môn",
+  "office_type": "cong_an",
+  "name": "Công an xã Hát Môn",
+  "address": "thôn Hiệp Lộc 1, xã Hát Môn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Hiệp Lộc 1, xã Hát Môn, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09772-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1883,6 +4739,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn 1 - Tam Thuấn, xã Hát Môn, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09784-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09784",
+  "unit_name": "Đan Phượng",
+  "office_type": "cong_an",
+  "name": "Công an xã Đan Phượng",
+  "address": "số 3/1 phố Phan Đình Phùng, xã Đan Phượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 3/1 phố Phan Đình Phùng, xã Đan Phượng, Thành phố Hà Nội"
  },
  {
   "office_id": "09784-ubnd-1",
@@ -1914,6 +4804,40 @@
   "address_full": "Số 105, phố Tây Sơn, xã Đan Phượng, Thành phố Hà Nội"
  },
  {
+  "office_id": "09787-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09787",
+  "unit_name": "Liên Minh",
+  "office_type": "cong_an",
+  "name": "Công an xã Liên Minh",
+  "address": "tỉnh lộ 417, thôn Địch Trung, xã Liên Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "tỉnh lộ 417, thôn Địch Trung, xã Liên Minh, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09787-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1941,6 +4865,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 121, đường Nam Sông Hồng, thôn 7, xã Liên Minh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09817-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09817",
+  "unit_name": "Ô Diên",
+  "office_type": "cong_an",
+  "name": "Công an xã Ô Diên",
+  "address": "đường Tân Hội, xã Ô Diên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "đường Tân Hội, xã Ô Diên, Thành phố Hà Nội"
  },
  {
   "office_id": "09817-ubnd-1",
@@ -1972,6 +4930,40 @@
   "address_full": "Số 3, đường Phan Xích, xã Ô Diên, Thành phố Hà Nội"
  },
  {
+  "office_id": "09832-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09832",
+  "unit_name": "Hoài Đức",
+  "office_type": "cong_an",
+  "name": "Công an xã Hoài Đức",
+  "address": "xã Hoài Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Hoài Đức, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09832-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -1999,6 +4991,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 125 Đường Tỉnh lộ 422, xã Hoài Đức, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09856-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09856",
+  "unit_name": "Dương Hòa",
+  "office_type": "cong_an",
+  "name": "Công an xã Dương Hòa",
+  "address": "xã Dương Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Dương Hòa, Thành phố Hà Nội"
  },
  {
   "office_id": "09856-ubnd-1",
@@ -2030,6 +5056,40 @@
   "address_full": "Thôn 5, xã Dương Hòa, Thành phố Hà Nội"
  },
  {
+  "office_id": "09871-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09871",
+  "unit_name": "Sơn Đồng",
+  "office_type": "cong_an",
+  "name": "Công an xã Sơn Đồng",
+  "address": "xã Sơn Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Sơn Đồng, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09871-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -2057,6 +5117,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 6 đường Tiền Yên, thôn Tiền Lệ, xã Sơn Đồng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09877-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09877",
+  "unit_name": "An Khánh",
+  "office_type": "cong_an",
+  "name": "Công an xã An Khánh",
+  "address": "thôn Vân Lũng, xã An Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Vân Lũng, xã An Khánh, Thành phố Hà Nội"
  },
  {
   "office_id": "09877-ubnd-1",
@@ -2088,6 +5182,40 @@
   "address_full": "Thôn Lũng Vân, xã An Khánh, Thành phố Hà Nội"
  },
  {
+  "office_id": "09886-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09886",
+  "unit_name": "Dương Nội",
+  "office_type": "cong_an",
+  "name": "Công an phường Dương Nội",
+  "address": "phố Phan Kế Toại, phường Dương Nội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "phố Phan Kế Toại, phường Dương Nội, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09886-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -2115,6 +5243,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Lô HC01- khu A khu đô thị mới Dương Nội, phường Dương Nội, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09895-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09895",
+  "unit_name": "Quốc Oai",
+  "office_type": "cong_an",
+  "name": "Công an xã Quốc Oai",
+  "address": "số 2 đường 17/8, xã Quốc Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 2 đường 17/8, xã Quốc Oai, Thành phố Hà Nội"
  },
  {
   "office_id": "09895-ubnd-1",
@@ -2146,6 +5308,40 @@
   "address_full": "Số 10, đường 17/8, xã Quốc Oai, Thành phố Hà Nội"
  },
  {
+  "office_id": "09910-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09910",
+  "unit_name": "Kiều Phú",
+  "office_type": "cong_an",
+  "name": "Công an xã Kiều Phú",
+  "address": "thôn Thế Trụ, xã Kiều Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Thế Trụ, xã Kiều Phú, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09910-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -2173,6 +5369,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Phú Mỹ, xã Kiều Phú, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09931-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09931",
+  "unit_name": "Hưng Đạo",
+  "office_type": "cong_an",
+  "name": "Công an xã Hưng Đạo",
+  "address": "xã Hưng Đạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Hưng Đạo, Thành phố Hà Nội"
  },
  {
   "office_id": "09931-ubnd-1",
@@ -2204,6 +5434,40 @@
   "address_full": "Thôn Thị Ngoại, xã Hưng Đạo, Thành phố Hà Nội"
  },
  {
+  "office_id": "09952-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09952",
+  "unit_name": "Phú Cát",
+  "office_type": "cong_an",
+  "name": "Công an xã Phú Cát",
+  "address": "xã Phú Cát",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Phú Cát, Thành phố Hà Nội"
+ },
+ {
   "office_id": "09952-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -2231,6 +5495,380 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Đông Hạ, xã Phú Cát, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09955-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09955",
+  "unit_name": "Thạch Thất",
+  "office_type": "cong_an",
+  "name": "Công an xã Thạch Thất",
+  "address": "số 436 đường 419, xã Thạch Thất",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 436 đường 419, xã Thạch Thất, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09982-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09982",
+  "unit_name": "Hạ Bằng",
+  "office_type": "cong_an",
+  "name": "Công an xã Hạ Bằng",
+  "address": "xã Hạ Bằng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Hạ Bằng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09988-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09988",
+  "unit_name": "Hòa Lạc",
+  "office_type": "cong_an",
+  "name": "Công an xã Hòa Lạc",
+  "address": "xã Hòa Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Hòa Lạc, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10003-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10003",
+  "unit_name": "Tây Phương",
+  "office_type": "cong_an",
+  "name": "Công an xã Tây Phương",
+  "address": "xã Tây Phương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Tây Phương, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10015-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10015",
+  "unit_name": "Chương Mỹ",
+  "office_type": "cong_an",
+  "name": "Công an phường Chương Mỹ",
+  "address": "số 29A Ninh Kiều, phường Chương Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 29A Ninh Kiều, phường Chương Mỹ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10030-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10030",
+  "unit_name": "Phú Nghĩa",
+  "office_type": "cong_an",
+  "name": "Công an xã Phú Nghĩa",
+  "address": "thôn Trường Yên 1, xã Phú Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Trường Yên 1, xã Phú Nghĩa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10045-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10045",
+  "unit_name": "Xuân Mai",
+  "office_type": "cong_an",
+  "name": "Công an xã Xuân Mai",
+  "address": "xã Xuân Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Xuân Mai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10072-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10072",
+  "unit_name": "Quảng Bị",
+  "office_type": "cong_an",
+  "name": "Công an xã Quảng Bị",
+  "address": "đội 7 thôn 2, xã Quảng Bị",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "đội 7 thôn 2, xã Quảng Bị, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10081-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10081",
+  "unit_name": "Trần Phú",
+  "office_type": "cong_an",
+  "name": "Công an xã Trần Phú",
+  "address": "thôn Trung Tiến, xã Trần Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Trung Tiến, xã Trần Phú, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10096-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10096",
+  "unit_name": "Hòa Phú",
+  "office_type": "cong_an",
+  "name": "Công an xã Hòa Phú",
+  "address": "thôn Trung, xã Hòa Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Trung, xã Hòa Phú, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10114-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10114",
+  "unit_name": "Thanh Oai",
+  "office_type": "cong_an",
+  "name": "Công an xã Thanh Oai",
+  "address": "số 93 phố Kim Bài, xã Thanh Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 93 phố Kim Bài, xã Thanh Oai, Thành phố Hà Nội"
  },
  {
   "office_id": "10114-ubnd-1",
@@ -2262,6 +5900,40 @@
   "address_full": "Số 135 phố Kim Bài, xã Thanh Oai, Thành phố Hà Nội"
  },
  {
+  "office_id": "10126-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10126",
+  "unit_name": "Bình Minh",
+  "office_type": "cong_an",
+  "name": "Công an xã Bình Minh",
+  "address": "thôn Thượng, xã Bình Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Thượng, xã Bình Minh, Thành phố Hà Nội"
+ },
+ {
   "office_id": "10126-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -2289,6 +5961,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 01 đường Bích Hòa - Cao Viên, thôn Mùi, xã Bình Minh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10144-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10144",
+  "unit_name": "Tam Hưng",
+  "office_type": "cong_an",
+  "name": "Công an xã Tam Hưng",
+  "address": "xã Tam Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Tam Hưng, Thành phố Hà Nội"
  },
  {
   "office_id": "10144-ubnd-1",
@@ -2320,6 +6026,40 @@
   "address_full": "Số 65 thôn Gia Vĩnh, xã Tam Hưng, Thành phố Hà Nội"
  },
  {
+  "office_id": "10180-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10180",
+  "unit_name": "Dân Hòa",
+  "office_type": "cong_an",
+  "name": "Công an xã Dân Hòa",
+  "address": "xã Dân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Dân Hòa, Thành phố Hà Nội"
+ },
+ {
   "office_id": "10180-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -2347,6 +6087,176 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 45 khu trung tâm thôn Tảo Dương, xã Dân Hòa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10183-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10183",
+  "unit_name": "Thường Tín",
+  "office_type": "cong_an",
+  "name": "Công an xã Thường Tín",
+  "address": "đường Lý Tử Tấn, TDP Nguyễn Du, xã Thường Tín",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "đường Lý Tử Tấn, TDP Nguyễn Du, xã Thường Tín, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10210-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10210",
+  "unit_name": "Hồng Vân",
+  "office_type": "cong_an",
+  "name": "Công an xã Hồng Vân",
+  "address": "thôn Phương Quế, xã Hồng Vân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Phương Quế, xã Hồng Vân, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10231-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10231",
+  "unit_name": "Thượng Phúc",
+  "office_type": "cong_an",
+  "name": "Công an xã Thượng Phúc",
+  "address": "thôn Nghiêm Xá, xã Thượng Phúc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Nghiêm Xá, xã Thượng Phúc, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10237-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10237",
+  "unit_name": "Chương Dương",
+  "office_type": "cong_an",
+  "name": "Công an xã Chương Dương",
+  "address": "thôn Đông Xung, xã Chương Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Đông Xung, xã Chương Dương, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10273-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10273",
+  "unit_name": "Phú Xuyên",
+  "office_type": "cong_an",
+  "name": "Công an xã Phú Xuyên",
+  "address": "xã Phú Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Phú Xuyên, Thành phố Hà Nội"
  },
  {
   "office_id": "10273-ubnd-1",
@@ -2378,6 +6288,40 @@
   "address_full": "Tiểu khu Thao Chính, xã Phú Xuyên, Thành phố Hà Nội"
  },
  {
+  "office_id": "10279-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10279",
+  "unit_name": "Phượng Dực",
+  "office_type": "cong_an",
+  "name": "Công an xã Phượng Dực",
+  "address": "xã Phượng Dực",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Phượng Dực, Thành phố Hà Nội"
+ },
+ {
   "office_id": "10279-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -2405,6 +6349,40 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Phượng Vũ, xã Phượng Dực, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10330-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10330",
+  "unit_name": "Chuyên Mỹ",
+  "office_type": "cong_an",
+  "name": "Công an xã Chuyên Mỹ",
+  "address": "xã Chuyên Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Chuyên Mỹ, Thành phố Hà Nội"
  },
  {
   "office_id": "10330-ubnd-1",
@@ -2436,6 +6414,40 @@
   "address_full": "Thôn Chính Vân, xã Chuyên Mỹ, Thành phố Hà Nội"
  },
  {
+  "office_id": "10342-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10342",
+  "unit_name": "Đại Xuyên",
+  "office_type": "cong_an",
+  "name": "Công an xã Đại Xuyên",
+  "address": "thôn Vĩnh Ninh, xã Đại Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Vĩnh Ninh, xã Đại Xuyên, Thành phố Hà Nội"
+ },
+ {
   "office_id": "10342-ubnd-1",
   "level": "xa",
   "province_code": "01",
@@ -2463,5 +6475,277 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Thôn Hoà Thượng, xã Đại Xuyên, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10354-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10354",
+  "unit_name": "Vân Đình",
+  "office_type": "cong_an",
+  "name": "Công an xã Vân Đình",
+  "address": "số 19 Lê Lợi, xã Vân Đình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "số 19 Lê Lợi, xã Vân Đình, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10369-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10369",
+  "unit_name": "Ứng Thiên",
+  "office_type": "cong_an",
+  "name": "Công an xã Ứng Thiên",
+  "address": "xã Ứng Thiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Ứng Thiên, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10402-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10402",
+  "unit_name": "Ứng Hòa",
+  "office_type": "cong_an",
+  "name": "Công an xã Ứng Hòa",
+  "address": "xã Ứng Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Ứng Hòa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10417-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10417",
+  "unit_name": "Hòa Xá",
+  "office_type": "cong_an",
+  "name": "Công an xã Hòa Xá",
+  "address": "thôn Ngoại Hoàng, xã Hòa Xá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "thôn Ngoại Hoàng, xã Hòa Xá, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10441-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10441",
+  "unit_name": "Mỹ Đức",
+  "office_type": "cong_an",
+  "name": "Công an xã Mỹ Đức",
+  "address": "đường Đại Nghĩa - An Phú, TDP Tế Tiêu, xã Mỹ Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "đường Đại Nghĩa - An Phú, TDP Tế Tiêu, xã Mỹ Đức, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10459-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10459",
+  "unit_name": "Phúc Sơn",
+  "office_type": "cong_an",
+  "name": "Công an xã Phúc Sơn",
+  "address": "xóm 6, thôn Phúc Lâm Trung, xã Phúc Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xóm 6, thôn Phúc Lâm Trung, xã Phúc Sơn, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10465-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10465",
+  "unit_name": "Hồng Sơn",
+  "office_type": "cong_an",
+  "name": "Công an xã Hồng Sơn",
+  "address": "xã Hồng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xã Hồng Sơn, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10489-cong_an-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10489",
+  "unit_name": "Hương Sơn",
+  "office_type": "cong_an",
+  "name": "Công an xã Hương Sơn",
+  "address": "xóm 10, thôn Kin Bôi, xã Hương Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hn-ca-126-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "xóm 10, thôn Kin Bôi, xã Hương Sơn, Thành phố Hà Nội"
  }
 ]

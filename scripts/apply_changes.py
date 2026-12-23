@@ -13,8 +13,8 @@ import unicodedata
 from collections import OrderedDict
 from datetime import date
 
-from common import (ROOT, BASE_PROVINCES_CSV, BASE_UNITS_CSV, CHANGES_CSV, PROVINCES_CSV, UNITS_CSV,
-                    PROVINCE_FIELDS, UNIT_FIELDS, CHANGE_FIELDS, read_csv, read_header, write_csv, load_ref)
+from common import (ROOT, BASE_PROVINCES_CSV, BASE_UNITS_CSV, CHANGES_CSV, PROVINCES_CSV, UNITS_CSV, ISLANDS_CSV,
+                    PROVINCE_FIELDS, UNIT_FIELDS, CHANGE_FIELDS, ISLAND_FIELDS, read_csv, read_header, write_csv, load_ref)
 
 TYPE_EN = {"Xã": "Commune", "Phường": "Ward", "Đặc khu": "Special Zone", "Tỉnh": "Province", "Thành phố": "City"}
 EDITABLE = {"tinh": {"province_name", "province_full_name"},
@@ -76,9 +76,31 @@ def apply(as_of, errors):
     for u in units.values():
         u["name_en"] = ascii_fold(u["unit_name"])
         u["full_name_en"] = f"{u['name_en']} {TYPE_EN[u['unit_type']]}"
+        u["is_island"], u["island_source_id"] = "", ""
         u.setdefault("postal_code", "")
         u.setdefault("postal_source_id", "")
+    mark_islands(units, srcs, errors)
     return provs, units, applied
+
+
+def mark_islands(units, srcs, errors):
+    """Đánh dấu đơn vị cấp xã ở hải đảo theo data/units/islands.csv (mỗi dòng ghi nguồn)."""
+    if not ISLANDS_CSV.exists():
+        return
+    if read_header(ISLANDS_CSV) != ISLAND_FIELDS:
+        errors.append(f"islands.csv: tiêu đề cột phải là {','.join(ISLAND_FIELDS)}")
+        return
+    for r in read_csv(ISLANDS_CSV):
+        u = units.get(r["unit_code"])
+        where = f"islands.csv [{r['unit_code']}]"
+        if u is None:
+            errors.append(f"{where}: không có mã này trong danh mục"); continue
+        if (u["unit_full_name"], u["province_code"]) != (r["unit_full_name"], r["province_code"]):
+            errors.append(f"{where}: danh mục ghi {u['unit_full_name']} ({u['province_code']}), "
+                          f"không phải {r['unit_full_name']} ({r['province_code']})"); continue
+        if r["source_id"] not in srcs:
+            errors.append(f"{where}: source_id '{r['source_id']}' chưa khai báo trong data/sources.csv"); continue
+        u["is_island"], u["island_source_id"] = "true", r["source_id"]
 
 
 def changelog(applied, srcs):

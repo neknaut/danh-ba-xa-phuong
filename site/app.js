@@ -102,9 +102,11 @@ function home(view) {
       el("small", {}, `${n} đơn vị · mã ${p.code}`))));
   }
   view.append(ul);
-  const zones = D.communes.filter((c) => c.type === "Đặc khu").sort((a, b) => a.name.localeCompare(b.name, "vi"));
+  const zones = D.communes.filter((c) => c.island).sort((a, b) => a.name.localeCompare(b.name, "vi"));
   if (zones.length) {
-    view.append(el("h2", {}, `${zones.length} đặc khu`));
+    const nZone = zones.filter((c) => c.type === "Đặc khu").length;
+    view.append(el("h2", {}, `${zones.length} đơn vị ở hải đảo`),
+      el("p", { class: "lead" }, `${nZone} đặc khu và ${zones.length - nZone} xã, theo Công văn 10996/BNV-CQĐP của Bộ Nội vụ.`));
     const zl = el("ul", { class: "grid" });
     for (const c of zones) {
       const p = D.pByCode.get(c.p);
@@ -147,7 +149,7 @@ function province(view, p) {
       if (q && !fold(c.full).includes(q) && c.code !== q) continue;
       ul.append(el("li", {}, el("a", { href: `#${p.code}-${c.code}`, class: D.oByUnit.has(c.code) ? "has" : null },
         c.full,
-        el("small", {}, `mã ${c.code}`))));
+        el("small", {}, `mã ${c.code}${c.island ? " · hải đảo" : ""}`))));
     }
     if (!ul.children.length) ul.append(el("li", { class: "muted" }, "Không có đơn vị nào khớp."));
   };
@@ -161,7 +163,7 @@ function commune(view, p, c) {
   document.title = `${c.full}, ${p.full} · Cơ sở dữ liệu hành chính Việt Nam`;
   view.append(
     el("h1", {}, c.full),
-    el("p", { class: "lead" }, `${c.type} thuộc ${p.full} · mã đơn vị ${c.code}`),
+    el("p", { class: "lead" }, `${c.type} thuộc ${p.full}${c.island ? ", ở hải đảo" : ""} · mã đơn vị ${c.code}`),
   );
   const offices = D.oByUnit.get(c.code) || [];
   if (!offices.length) {

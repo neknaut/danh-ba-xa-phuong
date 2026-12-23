@@ -146,6 +146,15 @@
             "type": "string"
           },
           {
+            "name": "is_island",
+            "type": "string",
+            "description": "\"true\" nếu là đơn vị cấp xã ở hải đảo theo data/units/islands.csv; để trống nếu không có trong danh sách"
+          },
+          {
+            "name": "island_source_id",
+            "type": "string"
+          },
+          {
             "name": "postal_code",
             "type": "string"
           },
@@ -233,6 +242,36 @@
               "fields": "source_id"
             }
           }
+        ]
+      }
+    },
+    {
+      "name": "islands",
+      "path": "data/units/islands.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "description": "Đơn vị cấp xã ở hải đảo, mỗi dòng ghi nguồn. apply_changes.py dùng file này để điền cột is_island.",
+      "schema": {
+        "fields": [
+          {
+            "name": "unit_code",
+            "type": "string"
+          },
+          {
+            "name": "unit_full_name",
+            "type": "string"
+          },
+          {
+            "name": "province_code",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "unit_code"
         ]
       }
     },

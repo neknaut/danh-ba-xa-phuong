@@ -10,6 +10,7 @@ BASE_DIR = UNITS_DIR / "base"
 BASE_PROVINCES_CSV = BASE_DIR / "provinces-2025-07-01.csv"
 BASE_UNITS_CSV = BASE_DIR / "communes-2025-07-01.csv"
 CHANGES_CSV = UNITS_DIR / "changes.csv"
+ISLANDS_CSV = UNITS_DIR / "islands.csv"
 PROVINCES_CSV = UNITS_DIR / "provinces.csv"   # hiện hành = base + changes (sinh bởi apply_changes.py)
 UNITS_CSV = UNITS_DIR / "communes.csv"
 SOURCES_CSV = DATA / "sources.csv"
@@ -21,7 +22,9 @@ BASE_UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "pr
 PROVINCE_FIELDS = ["province_code", "province_name", "province_full_name", "province_type",
                    "name_en", "full_name_en", "source_id", "updated_by"]
 UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "province_code",
-               "name_en", "full_name_en", "postal_code", "postal_source_id", "source_id", "updated_by"]
+               "name_en", "full_name_en", "is_island", "island_source_id", "postal_code", "postal_source_id",
+               "source_id", "updated_by"]
+ISLAND_FIELDS = ["unit_code", "unit_full_name", "province_code", "source_id"]
 CHANGE_FIELDS = ["change_id", "effective_date", "level", "code", "field", "old_value", "new_value",
                  "source_id", "notes"]
 SOURCE_FIELDS = ["source_id", "kind", "issuer", "doc_number", "issued_date", "title", "url",
@@ -94,6 +97,17 @@ def write_csv(path, rows, fields):
         w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
+
+
+def replace_source_rows(path, source_id, rows, fields):
+    """Ghi các dòng của một nguồn vào file cơ quan, giữ nguyên dòng của các nguồn khác.
+
+    Nhờ vậy mỗi script import chỉ đụng tới phần của mình và chạy lại bao nhiêu lần cũng được.
+    """
+    keep = [r for r in read_csv(path) if r["source_id"] != source_id] if path.exists() else []
+    allrows = sorted(keep + rows, key=lambda r: (r["office_id"], r["source_id"]))
+    write_csv(path, allrows, fields)
+    return len(keep)
 
 
 def load_ref():
