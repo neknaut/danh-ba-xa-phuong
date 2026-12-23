@@ -29616,6 +29616,5616 @@
   "address_full": "Đường Hoàng Quốc Việt, Phường Chiềng Cơi, Tỉnh Sơn La"
  },
  {
+  "office_id": "14758-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14758",
+  "unit_name": "Hàm Rồng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 343 Trần Hưng Đạo, phường Hàm Rồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.333",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 343 Trần Hưng Đạo, phường Hàm Rồng, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14797-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14797",
+  "unit_name": "Hạc Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Hà Văn Nho, phường Hạc Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.008",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường Hà Văn Nho, phường Hạc Thành, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14812-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14812",
+  "unit_name": "Bỉm Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 129, đường Trần Phú, phường Bỉm Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.168",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 129, đường Trần Phú, phường Bỉm Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14818-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14818",
+  "unit_name": "Quang Trung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 4, phường Quang Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.968",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 4, phường Quang Trung, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14845-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14845",
+  "unit_name": "Mường Lát",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Km0+540, Tỉnh lộ 521D, xã Mường Lát",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.997.282",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Km0+540, Tỉnh lộ 521D, xã Mường Lát, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14848-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14848",
+  "unit_name": "Tam Chung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường liên bản, bản Lát, xã Tam Chung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.997.283",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường liên bản, bản Lát, xã Tam Chung, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14854-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14854",
+  "unit_name": "Mường Lý",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Km số 27+700 Quốc lộ 16, bản Nàng 1, xã Mường Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.880.279",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Km số 27+700 Quốc lộ 16, bản Nàng 1, xã Mường Lý, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14857-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14857",
+  "unit_name": "Trung Lý",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Km 62+650, Quốc Lộ 15C, bản Táo, xã Trung Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.997.286",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Km 62+650, Quốc Lộ 15C, bản Táo, xã Trung Lý, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14860-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14860",
+  "unit_name": "Quang Chiểu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Km10+200 Tỉnh lộ 521E, bản Bàn, xã Quang Chiểu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.997.287",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Km10+200 Tỉnh lộ 521E, bản Bàn, xã Quang Chiểu, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14863-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14863",
+  "unit_name": "Pù Nhi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Km88, Quốc lộ 15C, bản Na Tao, xã Pù Nhi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.997.289",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Km88, Quốc lộ 15C, bản Na Tao, xã Pù Nhi, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14864-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14864",
+  "unit_name": "Nhi Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Km75+00, Quốc lộ 15C, bản Chim, xã Nhi Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.997.285",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Km75+00, Quốc lộ 15C, bản Chim, xã Nhi Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14866-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14866",
+  "unit_name": "Mường Chanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Km19, Tỉnh lộ 521E, bản Chai, xã Mường Chanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.997.288",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Km19, Tỉnh lộ 521E, bản Chai, xã Mường Chanh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14869-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14869",
+  "unit_name": "Hồi Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Chăm, xã Hồi Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.533.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Chăm, xã Hồi Xuân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14872-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14872",
+  "unit_name": "Trung Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Sơn Thành, xã Trung Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.598",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Sơn Thành, xã Trung Thành, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14875-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14875",
+  "unit_name": "Trung Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Pạo, xã Trung Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.515.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Pạo, xã Trung Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14878-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14878",
+  "unit_name": "Phú Lệ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Tân Phúc, xã Phú Lệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.597",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Tân Phúc, xã Phú Lệ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14890-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14890",
+  "unit_name": "Phú Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Mỏ, xã Phú Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.515.188",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Mỏ, xã Phú Xuân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14896-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14896",
+  "unit_name": "Hiền Kiệt",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Pọng 1, xã Hiền Kiệt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.596",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Pọng 1, xã Hiền Kiệt, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14902-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14902",
+  "unit_name": "Nam Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nam Xuân, xã Nam Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.589",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Nam Xuân, xã Nam Xuân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14908-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14908",
+  "unit_name": "Thiên Phủ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Chiềng, xã Thiên Phủ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.595",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Chiềng, xã Thiên Phủ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14923-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14923",
+  "unit_name": "Bá Thước",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 28, đường Lê Thái Tổ, phố 1, xã Bá Thước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 28, đường Lê Thái Tổ, phố 1, xã Bá Thước, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14932-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14932",
+  "unit_name": "Điền Quang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Né, xã Điền Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.217",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Né, xã Điền Quang, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14950-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14950",
+  "unit_name": "Điền Lư",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đan, xã Điền Lư",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.218",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Đan, xã Điền Lư, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14953-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14953",
+  "unit_name": "Quý Lương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đòn, xã Quý Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.220",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Đòn, xã Quý Lương, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14956-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14956",
+  "unit_name": "Pù Luông",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Pù Luông, xã Pù Luông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.223",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Pù Luông, xã Pù Luông, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14959-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14959",
+  "unit_name": "Cổ Lũng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nà Khà, xã Cổ Lũng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.221",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Nà Khà, xã Cổ Lũng, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14974-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14974",
+  "unit_name": "Văn Nho",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Pọong, xã Văn Nho",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.216",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Pọong, xã Văn Nho, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "14980-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "14980",
+  "unit_name": "Thiết Ống",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Chảy Kế, xã Thiết Ống",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.215",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Chảy Kế, xã Thiết Ống, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15001-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15001",
+  "unit_name": "Trung Hạ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Piềng Phố, xã Trung Hạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.625",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Piềng Phố, xã Trung Hạ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15007-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15007",
+  "unit_name": "Tam Thanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Bôn, xã Tam Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.590.686",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Bôn, xã Tam Thanh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15010-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15010",
+  "unit_name": "Sơn Thủy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Sơn Thuỷ, xã Sơn Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.590.118",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Sơn Thuỷ, xã Sơn Thủy, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15013-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15013",
+  "unit_name": "Na Mèo",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Xộp Huối, xã Na Mèo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.591.279",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Xộp Huối, xã Na Mèo, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15016-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15016",
+  "unit_name": "Quan Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 56, Mường Hạ, xã Quan Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.619",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 56, Mường Hạ, xã Quan Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15019-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15019",
+  "unit_name": "Tam Lư",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Hậu, xã Tam Lư",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.616",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Hậu, xã Tam Lư, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15022-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15022",
+  "unit_name": "Sơn Điện",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Na Nghịu, xã Sơn Điện",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.656",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Na Nghịu, xã Sơn Điện, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15025-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15025",
+  "unit_name": "Mường Mìn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Quốc lộ 16, Bản Luốc Làu, xã Mường Mìn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.590.669",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Quốc lộ 16, Bản Luốc Làu, xã Mường Mìn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15031-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15031",
+  "unit_name": "Yên Khương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Chiềng Nưa, xã Yên Khương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.293",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Chiềng Nưa, xã Yên Khương, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15034-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15034",
+  "unit_name": "Yên Thắng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Ngàm Pốc, xã Yên Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.295",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Ngàm Pốc, xã Yên Thắng, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15043-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15043",
+  "unit_name": "Giao An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Poọng, xã Giao An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.292",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Poọng, xã Giao An, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15049-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15049",
+  "unit_name": "Văn Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Cháo Pi, xã Văn Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.290",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Bản Cháo Pi, xã Văn Phú, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15055-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15055",
+  "unit_name": "Linh Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 142 đường 15/2 Khu phố Lê Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.288",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 142 đường 15/2 Khu phố Lê Lợi, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15058-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15058",
+  "unit_name": "Đồng Lương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Chiềng Khạt, xã Đồng Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.289",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Chiềng Khạt, xã Đồng Lương, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15061-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15061",
+  "unit_name": "Ngọc Lặc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 489, phố Lê Lợi, xã Ngọc Lặc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.377",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 489, phố Lê Lợi, xã Ngọc Lặc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15085-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15085",
+  "unit_name": "Thạch Lập",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 02, đường xã NL-TL01, thôn Thạch Yến, xã Thạch Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.378",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 02, đường xã NL-TL01, thôn Thạch Yến, xã Thạch Lập, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15091-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15091",
+  "unit_name": "Ngọc Liên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 51, đường số 09 DXNS-NL, thôn Thanh Sơn, xã Ngọc Liên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.379",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 51, đường số 09 DXNS-NL, thôn Thanh Sơn, xã Ngọc Liên, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15106-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15106",
+  "unit_name": "Nguyệt Ấn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Âm, xã Nguyệt Ấn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.381",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Âm, xã Nguyệt Ấn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15112-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15112",
+  "unit_name": "Kiên Thọ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Làng Cốc, xã Kiên Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.382",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Làng Cốc, xã Kiên Thọ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15124-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15124",
+  "unit_name": "Minh Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 79ĐH, thôn Tiến Sơn, xã Minh Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.380",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 79ĐH, thôn Tiến Sơn, xã Minh Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15127-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15127",
+  "unit_name": "Cẩm Thủy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Quang Trung, xã Cẩm Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.226",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Tổ dân phố Quang Trung, xã Cẩm Thủy, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15142-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15142",
+  "unit_name": "Cẩm Thạch",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thành Long, xã Cẩm Thạch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.526.003",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Thành Long, xã Cẩm Thạch, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15148-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15148",
+  "unit_name": "Cẩm Tú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quý Trung, xã Cẩm Tú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.228",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Quý Trung, xã Cẩm Tú, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15163-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15163",
+  "unit_name": "Cẩm Vân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Độ, xã Cẩm Vân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.229",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Trung Độ, xã Cẩm Vân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15178-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15178",
+  "unit_name": "Cẩm Tân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Vân Ngọc, xã Cẩm Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.232",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Vân Ngọc, xã Cẩm Tân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15187-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15187",
+  "unit_name": "Kim Tân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu phố 6, xã Kim Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.658",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Khu phố 6, xã Kim Tân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15190-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15190",
+  "unit_name": "Vân Du",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bông Bụt, xã Vân Du",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.659",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Bông Bụt, xã Vân Du, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15199-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15199",
+  "unit_name": "Thạch Quảng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nghéo, xã Thạch Quảng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.665",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Nghéo, xã Thạch Quảng, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15211-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15211",
+  "unit_name": "Thạch Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cự Môn, xã Thạch Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.662",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Cự Môn, xã Thạch Bình, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15229-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15229",
+  "unit_name": "Thành Vinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Minh Hải, xã Thành Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.663",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Minh Hải, xã Thành Vinh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15250-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15250",
+  "unit_name": "Ngọc Trạo",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nông Lý, xã Ngọc Trạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.660",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Nông Lý, xã Ngọc Trạo, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15271-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15271",
+  "unit_name": "Hà Trung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Kim Phú Na, xã Hà Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.233",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Kim Phú Na, xã Hà Trung, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15274-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15274",
+  "unit_name": "Hà Long",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trạng Sơn, xã Hà Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.236",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Trạng Sơn, xã Hà Long, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15286-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15286",
+  "unit_name": "Hoạt Giang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Vân Hưng, xã Hoạt Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.237",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Vân Hưng, xã Hoạt Giang, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15298-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15298",
+  "unit_name": "Lĩnh Toại",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nga Đông, xã Lĩnh Toại",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.238",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Nga Đông, xã Lĩnh Toại, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15316-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15316",
+  "unit_name": "Tống Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quý Tiến, xã Tống Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.235",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Quý Tiến, xã Tống Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15349-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15349",
+  "unit_name": "Vĩnh Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bái Xuân, xã Vĩnh Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.857",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Bái Xuân, xã Vĩnh Lộc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15361-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15361",
+  "unit_name": "Tây Đô",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tiến Ích 2, xã Tây Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.859",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Tiến Ích 2, xã Tây Đô, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15382-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15382",
+  "unit_name": "Biện Thượng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Xóm Đoài, xã Biện Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.865",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Xóm Đoài, xã Biện Thượng, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15409-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15409",
+  "unit_name": "Yên Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bùi Hạ 2, xã Yên Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.869",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Bùi Hạ 2, xã Yên Phú, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15412-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15412",
+  "unit_name": "Quý Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Lộc 1, xã Quý Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.879",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Tân Lộc 1, xã Quý Lộc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15421-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15421",
+  "unit_name": "Yên Trường",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phượng Lai, xã Yên Trường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.555",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Phượng Lai, xã Yên Trường, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15442-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15442",
+  "unit_name": "Yên Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hòa Thượng, xã Yên Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.666",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Hòa Thượng, xã Yên Ninh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15448-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15448",
+  "unit_name": "Định Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cẩm Trường 2, xã Định Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.998",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Cẩm Trường 2, xã Định Hòa, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15457-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15457",
+  "unit_name": "Định Tân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trịnh Diện, xã Định Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Trịnh Diện, xã Định Tân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15469-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15469",
+  "unit_name": "Yên Định",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phúc Thôn, xã Yên Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Phúc Thôn, xã Yên Định, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15499-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15499",
+  "unit_name": "Thọ Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bất Căng 1, xã Thọ Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.690.789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Bất Căng 1, xã Thọ Xuân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15505-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15505",
+  "unit_name": "Thọ Long",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 4, xã Thọ Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.669",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 4, xã Thọ Long, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15520-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15520",
+  "unit_name": "Xuân Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thịnh Mỹ 2, xã Xuân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.677",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Thịnh Mỹ 2, xã Xuân Hòa, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15544-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15544",
+  "unit_name": "Lam Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Minh Thành 1, xã Lam Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.681",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Minh Thành 1, xã Lam Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15553-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15553",
+  "unit_name": "Sao Vàng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Lê Thần Tông, khu phố 4, xã Sao Vàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.679",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường Lê Thần Tông, khu phố 4, xã Sao Vàng, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15568-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15568",
+  "unit_name": "Thọ Lập",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Thành, xã Thọ Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.543.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Tân Thành, xã Thọ Lập, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15574-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15574",
+  "unit_name": "Xuân Tín",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 6, xã Xuân Tín",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.685",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 6, xã Xuân Tín, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15592-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15592",
+  "unit_name": "Xuân Lập",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Vũ Hạ, xã Xuân Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.696",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Vũ Hạ, xã Xuân Lập, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15607-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15607",
+  "unit_name": "Bát Mọt",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Quốc lộ 47, thôn Cạn, xã Bát Mọt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.516.516",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Quốc lộ 47, thôn Cạn, xã Bát Mọt, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15610-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15610",
+  "unit_name": "Yên Nhân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Na Nghịu, xã Yên Nhân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.518.518",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Na Nghịu, xã Yên Nhân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15622-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15622",
+  "unit_name": "Vạn Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Công Thương, xã Vạn Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.965.333",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Công Thương, xã Vạn Xuân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15628-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15628",
+  "unit_name": "Lương Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ngọc Sơn, xã Lương Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.553.333",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Ngọc Sơn, xã Lương Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15634-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15634",
+  "unit_name": "Luận Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quyết Thắng 1, xã Luận Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.698",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Quyết Thắng 1, xã Luận Thành, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15643-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15643",
+  "unit_name": "Thắng Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Dín, xã Thắng Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.595.595",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Dín, xã Thắng Lộc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15646-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15646",
+  "unit_name": "Thường Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 266 Lê Lợi, khu phố 3, xã Thường Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.553.668",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 266 Lê Lợi, khu phố 3, xã Thường Xuân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15658-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15658",
+  "unit_name": "Xuân Chinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Xuân Ngù, xã Xuân Chinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.799",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Xuân Ngù, xã Xuân Chinh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15661-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15661",
+  "unit_name": "Tân Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thành Thượng, xã Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.699",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Thành Thượng, xã Tân Thành, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15667-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15667",
+  "unit_name": "Thọ Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thoi, xã Thọ Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.103",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Thoi, xã Thọ Bình, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15682-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15682",
+  "unit_name": "Hợp Tiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 2, xã Hợp Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.725",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 2, xã Hợp Tiến, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15715-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15715",
+  "unit_name": "Tân Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Bà Triệu, xã Tân Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.009",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường Bà Triệu, xã Tân Ninh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15724-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15724",
+  "unit_name": "Đồng Tiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Long Vân, xã Đồng Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.189",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Long Vân, xã Đồng Tiến, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15754-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15754",
+  "unit_name": "Thọ Ngọc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 2 (xã Xuân Thọ cũ), xã Thọ Ngọc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.569",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 2 (xã Xuân Thọ cũ), xã Thọ Ngọc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15763-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15763",
+  "unit_name": "Thọ Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hà Lũng Hạ, xã Thọ Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.680",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Hà Lũng Hạ, xã Thọ Phú, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15766-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15766",
+  "unit_name": "An Nông",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nga My Thượng, xã An Nông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.686",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Nga My Thượng, xã An Nông, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15772-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15772",
+  "unit_name": "Thiệu Hóa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu phố 2, xã Thiệu Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.136",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Khu phố 2, xã Thiệu Hóa, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15778-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15778",
+  "unit_name": "Thiệu Tiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thành Tiến, xã Thiệu Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.819",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Thành Tiến, xã Thiệu Tiến, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15796-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15796",
+  "unit_name": "Thiệu Quang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nhân Quang 2, xã Thiệu Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.818",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Nhân Quang 2, xã Thiệu Quang, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15820-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15820",
+  "unit_name": "Thiệu Toán",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 21 đường B8, khu phố Đồng Tiến, xã Thiệu Toán",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.826",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 21 đường B8, khu phố Đồng Tiến, xã Thiệu Toán, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15835-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15835",
+  "unit_name": "Thiệu Trung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 4, xã Thiệu Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.827",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 4, xã Thiệu Trung, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15853-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15853",
+  "unit_name": "Đông Tiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Dinh Xá, phường Đông Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.007",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Phố Dinh Xá, phường Đông Tiến, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15865-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15865",
+  "unit_name": "Hoằng Hóa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 26 Phúc Sơn, xã Hoằng Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.690.279",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 26 Phúc Sơn, xã Hoằng Hóa, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15880-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15880",
+  "unit_name": "Hoằng Giang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trinh Phúc, xã Hoằng Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.989",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Trinh Phúc, xã Hoằng Giang, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15889-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15889",
+  "unit_name": "Hoằng Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hảo Nam, xã Hoằng Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.286",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Hảo Nam, xã Hoằng Phú, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15910-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15910",
+  "unit_name": "Hoằng Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 01, tỉnh lộ 509, xã Hoằng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.285",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 01, tỉnh lộ 509, xã Hoằng Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15925-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15925",
+  "unit_name": "Nguyệt Viên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Phượng Đình 1, phường Nguyệt Viên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.886",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Phố Phượng Đình 1, phường Nguyệt Viên, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15961-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15961",
+  "unit_name": "Hoằng Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 1, xã Hoằng Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.086",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 1, xã Hoằng Lộc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15976-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15976",
+  "unit_name": "Hoằng Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Gia Hòa, xã Hoằng Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.283",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Gia Hòa, xã Hoằng Châu, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15991-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "15991",
+  "unit_name": "Hoằng Tiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường 510B, Thôn 1, xã Hoằng Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.268",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường 510B, Thôn 1, xã Hoằng Tiến, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16000-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16000",
+  "unit_name": "Hoằng Thanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường ĐT510, xã Hoằng Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.269",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường ĐT510, xã Hoằng Thanh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16012-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16012",
+  "unit_name": "Hậu Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 26, khu phố 5, xã Hậu Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.263",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 26, khu phố 5, xã Hậu Lộc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16021-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16021",
+  "unit_name": "Triệu Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Châu Tử, xã Triệu Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.239",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Châu Tử, xã Triệu Lộc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16033-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16033",
+  "unit_name": "Đông Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cách, xã Đông Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.262",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Cách, xã Đông Thành, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16072-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16072",
+  "unit_name": "Hoa Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quang Sơn, xã Hoa Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.265",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Quang Sơn, xã Hoa Lộc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16078-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16078",
+  "unit_name": "Vạn Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đông Thành, xã Vạn Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.266",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Đông Thành, xã Vạn Lộc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16093-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16093",
+  "unit_name": "Nga Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Tiên Phước, xã Nga Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.690.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường Tiên Phước, xã Nga Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16108-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16108",
+  "unit_name": "Tân Tiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 7 (xã Nga Thái cũ), xã Tân Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.366",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 7 (xã Nga Thái cũ), xã Tân Tiến, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16114-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16114",
+  "unit_name": "Nga Thắng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 3, Hậu Trạch, xã Nga Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.339",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 3, Hậu Trạch, xã Nga Thắng, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16138-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16138",
+  "unit_name": "Hồ Vương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 8, xã Hồ Vương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.365",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 8, xã Hồ Vương, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16144-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16144",
+  "unit_name": "Nga An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 2, xã Nga An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.367",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 2, xã Nga An, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16171-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16171",
+  "unit_name": "Ba Đình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tuân Đạo, xã Ba Đình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.376",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Tuân Đạo, xã Ba Đình, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16174-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16174",
+  "unit_name": "Như Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường QL45, Thôn 2, xã Như Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.397",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường QL45, Thôn 2, xã Như Xuân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16177-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16177",
+  "unit_name": "Xuân Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 12, xã Xuân Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.556",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 12, xã Xuân Bình, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16186-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16186",
+  "unit_name": "Hóa Quỳ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Làng Gió, xã Hóa Quỳ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.399",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Làng Gió, xã Hóa Quỳ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16213-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16213",
+  "unit_name": "Thanh Phong",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quang Hùng, xã Thanh Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.558",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Quang Hùng, xã Thanh Phong, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16222-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16222",
+  "unit_name": "Thanh Quân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Lâm Chính, xã Thanh Quân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.559",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Lâm Chính, xã Thanh Quân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16225-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16225",
+  "unit_name": "Thượng Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Vân Hòa, xã Thượng Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.398",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Vân Hòa, xã Thượng Ninh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16228-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16228",
+  "unit_name": "Như Thanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "497 khu phố 1, xã Như Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.099",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "497 khu phố 1, xã Như Thanh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16234-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16234",
+  "unit_name": "Xuân Du",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bái Đa 1, Xuân Du, Thanh Hoá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.383",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Bái Đa 1, Xuân Du, Thanh Hoá, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16249-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16249",
+  "unit_name": "Mậu Lâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bái Gạo 2, xã Mậu Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.386",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Bái Gạo 2, xã Mậu Lâm, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16258-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16258",
+  "unit_name": "Xuân Thái",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cây Nghia, xã Xuân Thái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.558.555",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Cây Nghia, xã Xuân Thái, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16264-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16264",
+  "unit_name": "Yên Thọ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nam Sơn, xã Yên Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.189",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Nam Sơn, xã Yên Thọ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16273-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16273",
+  "unit_name": "Thanh Kỳ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Kim Đồng, xã Thanh Kỳ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.558.222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Kim Đồng, xã Thanh Kỳ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16279-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16279",
+  "unit_name": "Nông Cống",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 143, đường Bà Triệu, tiểu khu Lê Xá 1, xã Nông Cống",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.268",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 143, đường Bà Triệu, tiểu khu Lê Xá 1, xã Nông Cống, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16297-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16297",
+  "unit_name": "Trung Chính",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 289, thôn Thanh Liêm, xã Trung Chính",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.299",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 289, thôn Thanh Liêm, xã Trung Chính, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16309-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16309",
+  "unit_name": "Thắng Lợi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Côn Sơn, xã Thắng Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.318",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Côn Sơn, xã Thắng Lợi, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16342-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16342",
+  "unit_name": "Thăng Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thọ Khang, xã Thăng Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.319",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Thọ Khang, xã Thăng Bình, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16348-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16348",
+  "unit_name": "Trường Văn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 375 thôn Phúc Đỗi, xã Trường Văn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.316",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 375 thôn Phúc Đỗi, xã Trường Văn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16363-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16363",
+  "unit_name": "Tượng Lĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 420, đường Tỉnh lộ 512B, thôn Thái Tượng, xã Tượng Lĩnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.326",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 420, đường Tỉnh lộ 512B, thôn Thái Tượng, xã Tượng Lĩnh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16369-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16369",
+  "unit_name": "Công Chính",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Yên Lai, xã Công Chính",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.668",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Yên Lai, xã Công Chính, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16378-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16378",
+  "unit_name": "Đông Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Đại Từ 1, phường Đông Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Phố Đại Từ 1, phường Đông Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16417-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16417",
+  "unit_name": "Đông Quang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 10, đường Lê Hưng, phường Đông Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.881.111",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 10, đường Lê Hưng, phường Đông Quang, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16438-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16438",
+  "unit_name": "Lưu Vệ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 71, Đường Tố Hữu, Thôn 2, xã Lưu Vệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.089",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 71, Đường Tố Hữu, Thôn 2, xã Lưu Vệ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16480-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16480",
+  "unit_name": "Quảng Yên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 4, xã Quảng Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.756.666",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 4, xã Quảng Yên, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16489-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16489",
+  "unit_name": "Quảng Chính",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 216 QL1A, Ngọc Trà 1, xã Quảng Chính",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.585",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 216 QL1A, Ngọc Trà 1, xã Quảng Chính, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16498-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16498",
+  "unit_name": "Quảng Ngọc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 258, Tỉnh lộ 504, thôn Quang Minh, xã Quảng Ngọc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.936.666",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 258, Tỉnh lộ 504, thôn Quang Minh, xã Quảng Ngọc, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16516-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16516",
+  "unit_name": "Nam Sầm Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Hòa Đông, phường Nam Sầm Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.666",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại UBND Quảng Đại cũ",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Hòa Đông, phường Nam Sầm Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16522-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16522",
+  "unit_name": "Quảng Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Đông Quang, phường Quảng Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.368",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Phố Đông Quang, phường Quảng Phú, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16531-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16531",
+  "unit_name": "Sầm Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Bà Triệu, phường Sầm Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường Bà Triệu, phường Sầm Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16540-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16540",
+  "unit_name": "Quảng Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 3, xã Quảng Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02378.976.666",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 3, xã Quảng Ninh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16543-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16543",
+  "unit_name": "Quảng Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 131, Đường Lê Hương, Thôn Lê Hương, xã Quảng Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.958.888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Số 131, Đường Lê Hương, Thôn Lê Hương, xã Quảng Bình, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16549-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16549",
+  "unit_name": "Tiên Trang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ngọc Lâm, xã Tiên Trang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.279",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Ngọc Lâm, xã Tiên Trang, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16561-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16561",
+  "unit_name": "Tĩnh Gia",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Khánh Vân, phường Tĩnh Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.389",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Phố Khánh Vân, phường Tĩnh Gia, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16576-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16576",
+  "unit_name": "Ngọc Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Hồng Phong 2, phường Ngọc Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.182",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Tổ dân phố Hồng Phong 2, phường Ngọc Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16591-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16591",
+  "unit_name": "Các Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quế Lam, xã Các Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.190",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Quế Lam, xã Các Sơn, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16594-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16594",
+  "unit_name": "Tân Dân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Lương Lâm, Thôn 14, phường Tân Dân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.183",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường Lương Lâm, Thôn 14, phường Tân Dân, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16597-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16597",
+  "unit_name": "Hải Lĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hồng Quang, phường Hải Lĩnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.890.889",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Hồng Quang, phường Hải Lĩnh, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16609-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16609",
+  "unit_name": "Đào Duy Từ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Tây Sơn, tổ dân phố Sa Thôn, phường Đào Duy Từ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.680.555",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Đường Tây Sơn, tổ dân phố Sa Thôn, phường Đào Duy Từ, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16624-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16624",
+  "unit_name": "Trúc Lâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Trường Sơn 2, phường Trúc Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.188",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Trường Sơn 2, phường Trúc Lâm, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16636-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16636",
+  "unit_name": "Trường Lâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 7, xã Trường Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.191",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn 7, xã Trường Lâm, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16645-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16645",
+  "unit_name": "Hải Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Thắng Hải, phường Hải Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.880.187",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Tổ dân phố Thắng Hải, phường Hải Bình, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "16654-cong_an-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16654",
+  "unit_name": "Nghi Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Hà Tây, phường Nghi Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02373.881.118",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "th-ca-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Phố Hà Tây, phường Nghi Sơn, Tỉnh Thanh Hóa"
+ },
+ {
   "office_id": "19-thue-1",
   "level": "tinh",
   "province_code": "19",
