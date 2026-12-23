@@ -147337,6 +147337,50 @@
   "address_full": "Số 01 Đường Trần Phú, Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng"
  },
  {
+  "office_id": "68-ubnd-1",
+  "level": "tinh",
+  "province_code": "68",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Lâm Đồng",
+  "address": "Số 4 Trần Hưng Đạo, phường Xuân Hương - Đà Lạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0263 3822307",
+  "email": "vpubnd@lamdong.gov.vn",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Thông tin chung. Chỉ lấy số điện thoại viết đủ mã vùng. Ngày kiểm tra theo UTC.",
+  "provenance": {
+   "name": {
+    "source_id": "ld-ubnd-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "ld-ubnd-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ld-ubnd-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "ld-ubnd-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 4 Trần Hưng Đạo, phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng"
+ },
+ {
   "office_id": "75-cong_an-1",
   "level": "tinh",
   "province_code": "75",
