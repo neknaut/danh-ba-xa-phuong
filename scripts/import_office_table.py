@@ -37,6 +37,8 @@ TABLES = [
     ("20", "20-lang-son.csv", "20-lang-son/ca-lang-son-2025.csv", "ls-ca-65-2025", {}),
     ("20", "20-lang-son.csv", "20-lang-son/ubnd-lang-son-2025.csv", "ls-ubnd-65-2025", {}),
     ("96", "96-ca-mau.csv", "96-ca-mau/ca-ca-mau-2025.csv", "cm-ca-64-2025", {}),
+    ("56", "56-khanh-hoa.csv", "56-khanh-hoa/ca-khanh-hoa-64-2025.csv", "kh-ca-64-2025",
+     {"bắc ái đông": "bác ái đông", "khánh": "khánh vĩnh"}),
     ("38", "38-thanh-hoa.csv", "38-thanh-hoa/ca-tinh-thanh-hoa-2025.csv", "th-ca-tru-so-2025", {}),
     ("38", "38-thanh-hoa.csv", "38-thanh-hoa/ca-thanh-hoa-166-2025.csv", "th-ca-166-2025", {}),
 ]

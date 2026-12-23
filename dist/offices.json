@@ -42609,6 +42609,2152 @@
   "address_full": "Khu phố Định Thọ 1, xã Phú Hoà 1, Tỉnh Đắk Lắk"
  },
  {
+  "office_id": "22333-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22333",
+  "unit_name": "Bắc Nha Trang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 01, đường Nguyễn Thượng Hiền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.550022",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 01, đường Nguyễn Thượng Hiền, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22366-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22366",
+  "unit_name": "Nha Trang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 17, đường Yersin",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.819494",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 17, đường Yersin, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22390-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22390",
+  "unit_name": "Tây Nha Trang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 176, đường Thống Nhất",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.822294",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 176, đường Thống Nhất, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22402-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22402",
+  "unit_name": "Nam Nha Trang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 1109, đường Lê Hồng Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.884966",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 1109, đường Lê Hồng Phong, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22411-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22411",
+  "unit_name": "Bắc Cam Ranh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 451 Đại lộ Hùng Vương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.857867",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 451 Đại lộ Hùng Vương, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22420-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22420",
+  "unit_name": "Cam Ranh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 04 đường Phạm Hùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.955789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 04 đường Phạm Hùng, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22423-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22423",
+  "unit_name": "Ba Ngòi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Giải Phóng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.854381",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Giải Phóng, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22432-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22432",
+  "unit_name": "Cam Linh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 460 đường 3/4",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.950070",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 460 đường 3/4, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22435-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22435",
+  "unit_name": "Cam Hiệp",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tỉnh lộ 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ; Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Tỉnh lộ 3, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22453-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22453",
+  "unit_name": "Cam Lâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Phạm Văn Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Đường Phạm Văn Đồng, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22465-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22465",
+  "unit_name": "Cam An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tỉnh lộ 9",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Tỉnh lộ 9, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22480-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22480",
+  "unit_name": "Nam Cam Ranh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thịnh Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.865770",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Thịnh Sơn, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22489-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22489",
+  "unit_name": "Vạn Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 471 Hùng Vương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.840313",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 471 Hùng Vương, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22498-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22498",
+  "unit_name": "Tu Bông",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Phước Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.930015",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản viết “Thông Tân Phước Trung”; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Tân Phước Trung, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22504-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22504",
+  "unit_name": "Đại Lãnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đông Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.842223",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi cùng số điện thoại với Công an xã Suối Hiệp; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Đông Nam, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22516-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22516",
+  "unit_name": "Vạn Thắng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Dõng 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.841083",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Trung Dõng 1, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22525-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22525",
+  "unit_name": "Vạn Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Xuân Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.910579",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Xuân Vinh, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22528-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22528",
+  "unit_name": "Ninh Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường 16/7",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.631555",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Đường 16/7, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22546-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22546",
+  "unit_name": "Bắc Ninh Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Sơn Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.621222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Sơn Lộc, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22552-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22552",
+  "unit_name": "Tây Ninh Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.848197",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Tân Lập, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22558-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22558",
+  "unit_name": "Hòa Trí",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Tứ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.663045",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Tân Tứ, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22561-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22561",
+  "unit_name": "Đông Ninh Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 346 đường Hòn Khói, TDP 8",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.849345",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 nơi đăng ký cư trú; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 346 đường Hòn Khói, TDP 8, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22576-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22576",
+  "unit_name": "Tân Định",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tuân Thừa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.641673",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Tuân Thừa, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22591-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22591",
+  "unit_name": "Hòa Thắng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường N5",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.845119",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Đường N5, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22597-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22597",
+  "unit_name": "Nam Ninh Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phong Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.654064",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Phong Thạnh, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22609-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22609",
+  "unit_name": "Khánh Vĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 47 Lê Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.790226",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi tên “Công an xã Khánh”, nằm giữa các xã Khánh Vĩnh; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 47 Lê Hồng, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22612-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22612",
+  "unit_name": "Trung Khánh Vĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hòn Lay",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.796009",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Hòn Lay, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22615-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22615",
+  "unit_name": "Bắc Khánh Vĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bến Khế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản viết “Thông Bến Khế”, ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Bến Khế, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22624-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22624",
+  "unit_name": "Tây Khánh Vĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tà Gộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Tà Gộc, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22648-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22648",
+  "unit_name": "Nam Khánh Vĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trà Liên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Trà Liên, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22651-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22651",
+  "unit_name": "Diên Khánh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 126 đường Lý Tự Trọng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.850310",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 126 đường Lý Tự Trọng, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22657-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22657",
+  "unit_name": "Diên Điền",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 04 Quốc lộ 1A, thôn 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.770704",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 04 Quốc lộ 1A, thôn 3, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22660-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22660",
+  "unit_name": "Diên Lâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 23 hương lộ 39, thôn Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.785015",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 23 hương lộ 39, thôn Trung, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22672-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22672",
+  "unit_name": "Diên Thọ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cây Sung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.783182",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Cây Sung, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22678-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22678",
+  "unit_name": "Diên Lạc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quang Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.508897",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Quang Thạnh, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22702-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22702",
+  "unit_name": "Suối Hiệp",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Quốc lộ 1A, thôn Cư Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.842.223",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi cùng số điện thoại với Công an xã Đại Lãnh; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Quốc lộ 1A, thôn Cư Thạnh, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22708-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22708",
+  "unit_name": "Suối Dầu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Xương 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.740260",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Tân Xương 1, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22714-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22714",
+  "unit_name": "Khánh Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 04 Lê Duẩn, TDP Hạp Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.869205",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 04 Lê Duẩn, TDP Hạp Phú, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22720-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22720",
+  "unit_name": "Tây Khánh Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Du Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.509444",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Du Oai, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22732-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22732",
+  "unit_name": "Đông Khánh Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ma O",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.509456",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Ma O, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22738-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22738",
+  "unit_name": "Đô Vinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 11A đường Minh Mạng, khu phố 4",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.888112",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 11A đường Minh Mạng, khu phố 4, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22741-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22741",
+  "unit_name": "Bảo An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 51 Hàm Nghi, khu phố 5",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.824008",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 51 Hàm Nghi, khu phố 5, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22759-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22759",
+  "unit_name": "Phan Rang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 39 đường Lê Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.822563",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 39 đường Lê Lợi, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22780-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22780",
+  "unit_name": "Đông Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 10 đường Phạm Văn Lân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.832259",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 10 đường Phạm Văn Lân, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22786-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22786",
+  "unit_name": "Bác Ái Tây",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ma Ty",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.517641",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Ma Ty, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22795-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22795",
+  "unit_name": "Bác Ái",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Suối Rớ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.517654",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Suối Rớ, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22801-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22801",
+  "unit_name": "Bác Ái Đông",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tà Lú 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.500079",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Tà Lú 1, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22810-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22810",
+  "unit_name": "Ninh Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 67 đường Nguyễn Huệ, khu phố 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.854223",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 67 đường Nguyễn Huệ, khu phố 3, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22813-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22813",
+  "unit_name": "Lâm Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Lập Lá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.852557",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Lập Lá, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22822-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22822",
+  "unit_name": "Mỹ Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Rã Trên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.840071",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Rã Trên, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22828-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22828",
+  "unit_name": "Anh Dũng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.856613",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Ú, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22834-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22834",
+  "unit_name": "Ninh Chử",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 324 đường Trường Trinh, khu phố Khánh Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.873323",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 324 đường Trường Trinh, khu phố Khánh Hiệp, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22840-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22840",
+  "unit_name": "Công Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hiệp Kiết",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.770882",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Hiệp Kiết, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22846-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22846",
+  "unit_name": "Vĩnh Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Khánh Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.879077",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Khánh Phước, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22849-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22849",
+  "unit_name": "Thuận Bắc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ấn Đạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.625013",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Ấn Đạt, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22852-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22852",
+  "unit_name": "Ninh Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Xóm Bằng 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.610014",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Xóm Bằng 2, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22861-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22861",
+  "unit_name": "Xuân Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh lộ 705, thôn An Xuân 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0829363713",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Đường tỉnh lộ 705, thôn An Xuân 1, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22870-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22870",
+  "unit_name": "Ninh Phước",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Quốc lộ 1, xã Ninh Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.864529",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Quốc lộ 1, xã Ninh Phước, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22873-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22873",
+  "unit_name": "Phước Hậu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phước Thiện 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.862954",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Phước Thiện 1, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22888-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22888",
+  "unit_name": "Phước Dinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Sơn Hải 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.634113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Sơn Hải 1, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22891-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22891",
+  "unit_name": "Phước Hữu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thành Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.763113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Thành Đức, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22897-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22897",
+  "unit_name": "Thuận Nam",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Văn Lâm 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.750100",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Văn Lâm 3, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22900-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22900",
+  "unit_name": "Phước Hà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0792055252",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn 1, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22909-cong_an-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22909",
+  "unit_name": "Cà Ná",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Lạc Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0888859198",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ca-64-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Lạc Tân, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "24-hcc-1",
   "level": "tinh",
   "province_code": "24",
