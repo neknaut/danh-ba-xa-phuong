@@ -8312,7 +8312,10 @@
   "full_name_en": "Lao Cai Province",
   "source_id": "qd-19-2025",
   "updated_by": "",
-  "offices": [],
+  "offices": [
+   "15-hcc-1",
+   "15-hcc-2"
+  ],
   "units": [
    {
     "unit_code": "02647",
@@ -38088,6 +38091,8 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "56-hcc-1",
+   "56-hcc-2",
    "56-thue-1"
   ],
   "units": [
@@ -51708,6 +51713,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "86-hcc-1",
    "86-thue-1"
   ],
   "units": [

@@ -38281,6 +38281,94 @@
   "address_full": "Thôn Chảy Kế, xã Thiết Ống, Tỉnh Thanh Hóa"
  },
  {
+  "office_id": "15-hcc-1",
+  "level": "tinh",
+  "province_code": "15",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Lào Cai - Cơ sở 1",
+  "address": "Số 64, đường Lý Tự Trọng, phường Yên Bái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02163.871.871",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "Thứ Hai đến thứ Sáu: sáng 7:30-11:30, chiều 13:00-17:00",
+  "reception_schedule": "",
+  "notes": "Số điện thoại là đường dây nóng tiếp nhận phản ánh về thủ tục hành chính",
+  "provenance": {
+   "name": {
+    "source_id": "lca-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "lca-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "lca-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "working_hours": {
+    "source_id": "lca-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Số 64, đường Lý Tự Trọng, phường Yên Bái, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "15-hcc-2",
+  "level": "tinh",
+  "province_code": "15",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Lào Cai - Cơ sở 2",
+  "address": "Đại lộ Trần Hưng Đạo, phường Cam Đường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02143.906.868",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "Thứ Hai đến thứ Sáu: sáng 7:30-11:30, chiều 13:00-17:00",
+  "reception_schedule": "",
+  "notes": "Số điện thoại là đường dây nóng tiếp nhận phản ánh về thủ tục hành chính",
+  "provenance": {
+   "name": {
+    "source_id": "lca-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "lca-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "lca-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "working_hours": {
+    "source_id": "lca-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Đại lộ Trần Hưng Đạo, phường Cam Đường, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "15001-cong_an-1",
   "level": "xa",
   "province_code": "38",
@@ -92137,6 +92225,84 @@
   "address_full": "1 Trần Phú, phường Quy Nhơn, Tỉnh Gia Lai"
  },
  {
+  "office_id": "56-hcc-1",
+  "level": "tinh",
+  "province_code": "56",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Khánh Hòa - Cơ sở 1",
+  "address": "84 Hoàng Hoa Thám, phường Nha Trang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02583.881122",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại là đường dây nóng",
+  "provenance": {
+   "name": {
+    "source_id": "kh-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "kh-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "84 Hoàng Hoa Thám, phường Nha Trang, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "56-hcc-2",
+  "level": "tinh",
+  "province_code": "56",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Khánh Hòa - Cơ sở 2",
+  "address": "450 Thống Nhất, phường Phan Rang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02593.828269",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại là đường dây nóng",
+  "provenance": {
+   "name": {
+    "source_id": "kh-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "kh-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "kh-ttpvhcc-tinh-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "450 Thống Nhất, phường Phan Rang, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "56-thue-1",
   "level": "tinh",
   "province_code": "56",
@@ -92403,6 +92569,45 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Số 900, đường Lý Thường Kiệt, phường Đạo Thạnh, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "86-hcc-1",
+  "level": "tinh",
+  "province_code": "86",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Vĩnh Long",
+  "address": "Số 68A, đường Nguyễn Đáng, Khóm 10, phường Long Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703.838.616",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Làm việc tại địa chỉ này từ 12/1/2026 (cổng sau Trung tâm Hội nghị - Nhà khách tỉnh); trước đó ở số 12C đường Hoàng Thái Hiếu, phường Long Châu; Văn bản ghi thêm 2 số điện thoại khác",
+  "provenance": {
+   "name": {
+    "source_id": "vl-ttpvhcc-tinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "vl-ttpvhcc-tinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-tinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 68A, đường Nguyễn Đáng, Khóm 10, phường Long Châu, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "86-thue-1",
