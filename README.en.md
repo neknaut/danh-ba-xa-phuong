@@ -2,6 +2,10 @@
 
 [Tiếng Việt](README.md) · [Browse the map and directory](https://neknaut.github.io/vietnam-administrative-database/) · [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
 
+[API explorer](https://neknaut.github.io/vietnam-administrative-database/#api) · [Quality dashboard](https://neknaut.github.io/vietnam-administrative-database/#chatluong) · [Map](https://neknaut.github.io/vietnam-administrative-database/#bando) · [API reference in Vietnamese](docs/open-api.md)
+
+Run `python scripts/serve.py` with Python 3.12 and open [localhost](http://127.0.0.1:8080/). GET static files under `api/v1/` without a key. Try `health.json`, `coverage.json`, `quality.json`, `versions.json`, `changelog.json`, `postal/11120.json`, `search/01.json` or `export/01.xlsx`. Commune history starts on 1 July 2025. OSM-derived neighbors are approximate and licensed under ODbL 1.0.
+
 Explore 34 provinces and cities, 3,321 communes, wards and special zones, and 4,347 government office records under Vietnam’s two-tier system. Use the static JSON API or download CSV and GeoJSON files.
 
 > Community project, **not an official publication**. Data may be incomplete or out of date:

@@ -4,7 +4,6 @@ from common import (read_csv, VILLAGE_COUNTS_CSV, VILLAGE_COUNT_FIELDS, VILLAGE_
 from offices import _date_ok
 
 
-
 def check_village_counts(units, srcs, errors):
     """Mỗi dòng: mã xã có trong danh mục, đúng tên và tỉnh, số nguyên, nguồn đã khai báo."""
     if not VILLAGE_COUNTS_CSV.exists():

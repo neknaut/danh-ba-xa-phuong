@@ -4,9 +4,9 @@ type: dataset
 title: "Cơ sở dữ liệu hành chính Việt Nam (Vietnam administrative database)"
 abstract: >-
   Đơn vị hành chính (34 tỉnh, thành phố; 3.321 xã, phường, đặc khu) và cơ quan nhà nước theo
-  địa chính 2 cấp từ 1/7/2025, mỗi giá trị có nguồn văn bản nhà nước; ranh giới từ
+  địa chính 2 cấp từ 1/7/2025, tên thôn từ bảng tổng hợp cần đối chiếu; ranh giới từ
   OpenStreetMap. Administrative units and government offices of Vietnam's two-tier system,
-  with a cited government source for every value; boundaries from OpenStreetMap.
+  with provisional village names flagged by source; boundaries from OpenStreetMap.
 authors:
   - name: "vietnam-administrative-database contributors"
 repository-code: "https://github.com/neknaut/vietnam-administrative-database"

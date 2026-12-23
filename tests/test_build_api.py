@@ -77,6 +77,39 @@ class BuildApi(unittest.TestCase):
                 prov[pc] = {key(v) for v in self.load(f"provinces/{pc}/villages.json")}
             self.assertTrue(all(key(v) in prov[pc] for v in items))
 
+    def test_quality_and_coverage(self):
+        health = self.load("health.json")
+        quality = self.load("quality.json")
+        coverage = self.load("coverage.json")
+        self.assertEqual(len(coverage), health["provinces"])
+        for key in ("communes", "offices"):
+            self.assertEqual(sum(r[key] for r in coverage), health[key])
+        names = self.load("search/villages.json")
+        self.assertEqual(quality["village_rows"], len(names))
+        self.assertEqual(quality["compiled_list"], sum(r["provisional"] for r in names))
+
+    def test_postal_and_history(self):
+        sources = {r["id"] for r in self.load("sources.json")}
+        self.assertIn("00004", [r["unit_code"] for r in self.load("postal/11120.json")["communes"]])
+        self.assertTrue({"bkhcn-2334-2025", "bnv-10996-2025"} <= sources)
+        record = self.load("mapping/communes/26248.json")
+        self.assertEqual(record["pre_merger_status"], "unavailable")
+        self.assertTrue(any(x["old_value"] == "Xã Trảng Bom" for x in record["changes"]))
+        self.assertTrue(all(r["source_id"] in sources for r in self.load("changelog.json")))
+
+    def test_neighbors_and_downloads(self):
+        from zipfile import ZipFile
+        from xml.etree import ElementTree
+        for p in self.load("provinces.json"):
+            code = p["code"]
+            row = self.load(f"neighbors/{code}.json")
+            for other in row["neighbors"]:
+                self.assertIn(code, self.load(f"neighbors/{other}.json")["neighbors"])
+            with ZipFile(self.root / f"export/{code}.xlsx") as z:
+                xml = ElementTree.fromstring(z.read("xl/worksheets/sheet1.xml"))
+                self.assertEqual(len(xml.findall(".//{*}row")), p["commune_count"] + 1)
+            self.assertTrue(self.load(f"search/{code}.json"))
+
     def test_openapi_lists_index_paths(self):
         spec = self.load("openapi.json")
         self.assertEqual(spec["openapi"], "3.1.0")

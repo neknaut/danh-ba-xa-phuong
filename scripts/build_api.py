@@ -38,6 +38,7 @@ tài nguyên liên quan (đường dẫn tương đối với gốc v1). Trườ
 Mọi cơ quan ghi kèm `sources`.
 """
 import csv
+import os
 import io
 import json
 import re
@@ -74,7 +75,7 @@ LINKS = {
     "villages": "villages.json", "village_types": "village-types.json",
     "province_villages": "provinces/{province}/villages.json", "commune_villages": "communes/{commune}/villages.json",
 }
-BASE_URL = f"https://neknaut.github.io/vietnam-administrative-database/api/{VERSION}"
+BASE_URL = os.environ.get("API_BASE_URL", f"https://neknaut.github.io/vietnam-administrative-database/api/{VERSION}").rstrip("/")
 LEVEL = {"tinh": "province", "xa": "commune"}
 
 
@@ -162,7 +163,8 @@ def openapi(counts):
         "Commune": obj({"code": s, "name": s, "full_name": s, "type": s, "province_code": s, "links": links},
                        ["code", "name", "full_name", "province_code"]),
         "CommuneDetail": {"allOf": [{"$ref": "#/components/schemas/Commune"}, obj({
-            "name_en": s, "full_name_en": s, "postal_code": nn, "is_island": {"type": "boolean"},
+            "name_en": s, "full_name_en": s, "postal_code": nn,
+            "postal_source_id": nn, "island_source_id": nn, "is_island": {"type": "boolean"},
             "province": {"$ref": "#/components/schemas/Province"},
             "office_types": {"type": "array", "items": s},
             "villages": {"type": ["object", "null"], "description": "Số thôn, tổ dân phố (null: chưa có nguồn)",
