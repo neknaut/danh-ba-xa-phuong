@@ -1,15 +1,8 @@
-# vietnam-administrative-database
+# Cơ sở dữ liệu hành chính Việt Nam
 
-**Cơ sở dữ liệu hành chính Việt Nam** · [English](README.en.md)
+[English](README.en.md) · [Tra cứu trực tuyến](https://neknaut.github.io/vietnam-administrative-database/) · [Tải bản phát hành](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
 
-Đơn vị hành chính và cơ quan nhà nước theo địa chính 2 cấp (từ 1/7/2025). Nguồn của từng nhóm được ghi trong [danh mục dữ liệu](data/README.md).
-
-**Tra cứu trực tuyến:** <https://neknaut.github.io/vietnam-administrative-database/>
-
-Danh sách 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu **sau sáp nhập**; mã đơn vị hành chính;
-mã bưu chính; địa chỉ UBND xã, trung tâm phục vụ hành chính công, công an xã, Thuế tỉnh, Thuế cơ
-sở; ranh giới GeoJSON. *(danh sach xa phuong sau sap nhap, 34 tinh thanh, ma buu chinh, dia chi
-UBND xa, trung tam hanh chinh cong)*
+Tra cứu 34 tỉnh, thành phố, 3.321 xã, phường, đặc khu và 4.347 bản ghi cơ quan theo mô hình chính quyền địa phương hai cấp. Dữ liệu có thể dùng qua API JSON tĩnh hoặc tải về dạng CSV và GeoJSON.
 
 [![validate](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml/badge.svg)](https://github.com/neknaut/vietnam-administrative-database/actions/workflows/validate.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
@@ -27,8 +20,6 @@ UBND xa, trung tam hanh chinh cong)*
 
 ## Lấy dữ liệu
 
-Có thể [xuất ZIP theo nhóm](data/README.md#xuất-từng-nhóm) bằng `python scripts/export_domain.py villages`. Chạy lệnh không kèm tên nhóm để xem danh sách.
-
 - **Bản cố định:** tải `.zip` ở [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
   (kèm `SHA256SUMS.txt`).
 - **Bản mới nhất:** đọc thẳng từ `main`, ví dụ
@@ -39,8 +30,34 @@ Có thể [xuất ZIP theo nhóm](data/README.md#xuất-từng-nhóm) bằng `py
 | [`data/units/provinces.csv`](data/units/provinces.csv) | 34 tỉnh, thành phố |
 | [`data/units/communes.csv`](data/units/communes.csv) | 3.321 xã, phường, đặc khu, kèm mã bưu chính |
 | [`dist/offices.csv`](dist/offices.csv), [`dist/offices.json`](dist/offices.json) | Cơ quan nhà nước, có nguồn cho từng cột |
+| [Tên thôn, tổ dân phố](data/units/villages.csv) | 47.966 tên, trong đó 47.139 tên còn chờ đối chiếu |
+| [Mã bưu chính](data/units/postal-codes.csv) | Ghép với danh mục xã bằng `unit_code` |
 | [`boundaries/`](boundaries/README.md) | Ranh giới GeoJSON (OpenStreetMap, ODbL) |
-| [`datapackage.json`](datapackage.json) | Mô tả mọi tệp và cột ([Frictionless Data](https://datapackage.org/)) |
+| [`datapackage.json`](datapackage.json) | Đường dẫn và schema theo nhóm ([Frictionless Data](https://datapackage.org/)) |
+
+## Xuất từng nhóm dữ liệu
+
+Dùng Python 3.12 tại thư mục gốc của repo. Lệnh xuất không kèm tham số sẽ liệt kê các nhóm hiện có.
+
+```bash
+python scripts/build.py
+python scripts/export_domain.py
+python scripts/export_domain.py villages
+python scripts/export_domain.py postal --out ./exports
+```
+
+Ví dụ trên tạo `exports/villages.zip` và `exports/postal.zip`. Mỗi gói có `datapackage.json` và giấy phép riêng. Khi nhập CSV, giữ mã ở dạng chuỗi để tránh mất số 0 đầu.
+
+| Nhóm | Nội dung |
+|---|---|
+| `units`, `offices`, `postal`, `villages` | Đơn vị hành chính, cơ quan, mã bưu chính, thôn và tổ dân phố |
+| `historical`, `address_mapping`, `demographics` | Biến động sau sáp nhập, đối chiếu tên tỉnh, số liệu theo thời điểm |
+| `geography` | Ranh giới OpenStreetMap theo ODbL |
+| `shared` | Danh mục nguồn |
+
+[Cấu trúc dữ liệu](data/README.md) · [Mã xử lý theo nhóm](scripts/domains/) · [Tệp sinh tự động](dist/) · [Trang tra cứu](site/)
+
+Các nhóm y tế, giáo dục, tư pháp, dịch vụ công và giao thông đang ở bước thiết kế, chưa có gói riêng.
 
 ## API cho dropdown tỉnh → xã → cơ quan
 
@@ -90,7 +107,7 @@ có nguồn**; dự án không điền giá trị đoán.
 |---|---|
 | Tỉnh, xã: mã, tên, loại, tên không dấu | ✅ 34 tỉnh (25 tỉnh, 9 thành phố); 3.321 xã (2.599 xã, 709 phường, 13 đặc khu) |
 | Thay đổi địa giới sau 1/7/2025 | 🟡 4 nghị quyết năm 2026; có thể còn thiếu ([lịch sử](docs/lich-su-thay-doi.md)) |
-| Mã bưu chính | ✅ 3.319/3.321 xã (Quyết định 2334/QĐ-BKHCN) |
+| Mã bưu chính | 🟡 3.319/3.321 xã (Quyết định 2334/QĐ-BKHCN) |
 | Đơn vị hải đảo (`is_island`) | ✅ 21 đơn vị (Công văn 10996/BNV-CQĐP) |
 | Ranh giới, diện tích | 🟡 34/34 tỉnh, 3.318/3.321 xã từ OpenStreetMap; diện tích tính từ hình, không phải số chính thức |
 | Tên thôn, tổ dân phố | 🟡 47.966 thôn, tổ dân phố ở 3.318/3.321 xã (3 đặc khu Cồn Cỏ, Hoàng Sa, Trường Sa không có). Hà Tĩnh 69 xã, phường theo văn bản, trang xã; còn lại **dùng tạm** bảng tổng hợp người dùng gửi (nguồn loại `compiled_list`), chưa đối chiếu văn bản nhà nước ([ghi chú](docs/nguon-da-biet.md)) |
