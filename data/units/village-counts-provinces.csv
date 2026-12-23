@@ -1,13 +1,17 @@
 province_code,province_full_name,count_before,count_after,status,as_of,source_id
+01,Thành phố Hà Nội,5467,2755,done,2026-07-01,ct-hanoi-thon-2026
 04,Tỉnh Cao Bằng,1462,917,done,2026-07-24,tp-caobang-thon-2026
 08,Tỉnh Tuyên Quang,3802,1890,plan,2026-06-13,nd-tuyenquang-thon-2026
 11,Tỉnh Điện Biên,,888,done,2026-09-11,vnp-dienbien-thon-2026
+12,Tỉnh Lai Châu,956,616,plan,2026-06-10,lc-1169-2026
 14,Tỉnh Sơn La,2233,1394,done,2026-07-09,bsl-sonla-ban-2026
 15,Tỉnh Lào Cai,2906,1609,done,2026-12-16,blc-laocai-thon-2026
 19,Tỉnh Thái Nguyên,3145,1416,plan,2026-06-11,tp-thainguyen-thon-2026
+20,Tỉnh Lạng Sơn,1646,923,done,2026-07-06,ttxvn-langson-thon-2026
 22,Thành phố Quảng Ninh,1452,624,done,2026-07-13,ddk-quangninh-thon-2026
 24,Thành phố Bắc Ninh,2858,1385,done,2026-07-08,tp-bacninh-thon-2026
 25,Tỉnh Phú Thọ,5049,3082,plan,2026-06-15,dbnd-phutho-thon-2026
+31,Thành phố Hải Phòng,3086,1723,plan,2026-06-13,tp-haiphong-thon-2026
 33,Tỉnh Hưng Yên,,1322,plan,2026-06-26,vnp-hungyen-thon-2026
 37,Tỉnh Ninh Bình,4482,1753,plan,2026-06-29,vnp-ninhbinh-thon-2026
 38,Tỉnh Thanh Hóa,4351,1933,done,2026-06-27,xdcs-thanhhoa-thon-2026
@@ -20,6 +24,7 @@ province_code,province_full_name,count_before,count_after,status,as_of,source_id
 52,Tỉnh Gia Lai,2693,1400,done,2026-07-02,vov-gialai-thon-2026
 56,Tỉnh Khánh Hòa,1233,880,done,2026-06-26,vnp-khanhhoa-thon-2026
 66,Tỉnh Đắk Lắk,2801,1556,plan,2026-07-02,vov-daklak-thon-2026
+68,Tỉnh Lâm Đồng,2773,1656,plan,2026-06-08,bld-lamdong-thon-2026
 75,Thành phố Đồng Nai,1771,599,plan,2026-06-22,vov-dongnai-ap-2026
 79,Thành phố Hồ Chí Minh,5947,3925,done,2026-07-13,dbnd-hcm-khupho-2026
 80,Tỉnh Tây Ninh,1531,979,done,2026-07-08,tp-tayninh-ap-2026
