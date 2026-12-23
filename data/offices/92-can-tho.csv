@@ -102,6 +102,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31795-hcc-1,xa,92,31795,Vĩnh Hải,hcc,,"Ấp Trà Sết, xã Vĩnh Hải",,,0299.3865751,xavinhhai@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31804-hcc-1,xa,92,31804,Vĩnh Phước,hcc,,"Khóm Xẻo Me, phường Vĩnh Phước",,,0299.3863994,phuongvinhphuoc@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31810-hcc-1,xa,92,31810,Lai Hòa,hcc,,"Ấp Lai Hòa A, xã Lai Hòa",,,0299.3887030,xalaihoa@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
+92-cong_an-1,tinh,92,,,cong_an,Công an thành phố Cần Thơ,"Số 9A, Trần Phú, Phường Cái Khế",,,0693.672010,catp@cantho.gov.vn,https://congan.cantho.gov.vn,,,,,congan-cantho-2026,2026-12-23,transcribed,
 92-diem_tiep_nhan-1,tinh,92,,,diem_tiep_nhan,Trung tâm Phục vụ hành chính công thành phố Cần Thơ - Điểm tiếp nhận và trả kết quả số 01,"Số 01, đường Châu Văn Tiếp, phường Phú Lợi",,,02993.879789,ttpvhcctpct@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 92-diem_tiep_nhan-2,tinh,92,,,diem_tiep_nhan,Trung tâm Phục vụ hành chính công thành phố Cần Thơ - Điểm tiếp nhận và trả kết quả số 02,"Số 438, đường Võ Văn Kiệt, phường Vị Thanh",,,02933.554567,ttpvhcctpct@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 92-hcc-1,tinh,92,,,hcc,Trung tâm Phục vụ hành chính công thành phố Cần Thơ,"Số 109, đường Nguyễn Trãi, phường Ninh Kiều",,,0292.3817696,ttpvhcctpct@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi số điện thoại là đường dây nóng

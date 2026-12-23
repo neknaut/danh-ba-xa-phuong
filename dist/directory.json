@@ -2499,6 +2499,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "04-cong_an-1",
    "04-thue-1",
    "04-thue-101",
    "04-thue-201",
@@ -5516,6 +5517,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "11-cong_an-1",
    "11-thue-1",
    "11-thue-101",
    "11-thue-201",
@@ -6991,8 +6993,10 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "14-cong_an-1",
    "14-hcc-1",
-   "14-thue-1"
+   "14-thue-1",
+   "14-ubnd-1"
   ],
   "units": [
    {
@@ -8429,6 +8433,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "15-cong_an-1",
    "15-hcc-1",
    "15-hcc-2",
    "15-thue-1",
@@ -10036,6 +10041,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "19-cong_an-1",
    "19-thue-1"
   ],
   "units": [
@@ -11523,7 +11529,9 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
-   "20-hcc-1"
+   "20-cong_an-1",
+   "20-hcc-1",
+   "20-ubnd-1"
   ],
   "units": [
    {
@@ -12836,6 +12844,7 @@
   "source_id": "nq-36-2026-qh16",
   "updated_by": "2026-09-01-quang-ninh",
   "offices": [
+   "22-cong_an-1",
    "22-hcc-1",
    "22-thue-1",
    "22-thue-101",
@@ -18331,6 +18340,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "31-cong_an-1",
    "31-diem_tiep_nhan-1",
    "31-hcc-1",
    "31-thue-1"
@@ -20394,6 +20404,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "33-cong_an-1",
    "33-thue-1"
   ],
   "units": [
@@ -22073,6 +22084,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "37-cong_an-1",
    "37-thue-1001",
    "37-thue-1101",
    "37-thue-1201",
@@ -29527,6 +29539,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "42-cong_an-1",
    "42-thue-1"
   ],
   "units": [
@@ -41373,7 +41386,10 @@
   "full_name_en": "Lam Dong Province",
   "source_id": "qd-19-2025",
   "updated_by": "",
-  "offices": [],
+  "offices": [
+   "68-cong_an-1",
+   "68-thue-1"
+  ],
   "units": [
    {
     "unit_code": "22918",
@@ -43612,13 +43628,14 @@
  {
   "province_code": "75",
   "province_name": "Đồng Nai",
-  "province_full_name": "Tỉnh Đồng Nai",
-  "province_type": "Tỉnh",
+  "province_full_name": "Thành phố Đồng Nai",
+  "province_type": "Thành phố",
   "name_en": "Dong Nai",
-  "full_name_en": "Dong Nai Province",
-  "source_id": "qd-19-2025",
-  "updated_by": "",
+  "full_name_en": "Dong Nai City",
+  "source_id": "nq-30-2026-qh16",
+  "updated_by": "2026-04-30-dong-nai-thanh-pho",
   "offices": [
+   "75-cong_an-1",
    "75-hcc-1",
    "75-thue-1",
    "75-thue-1001",
@@ -51985,6 +52002,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "86-cong_an-1",
    "86-hcc-1",
    "86-thue-1",
    "86-thue-1001",
@@ -53997,6 +54015,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "91-cong_an-1",
    "91-thue-1",
    "91-thue-1001",
    "91-thue-101",
@@ -55655,6 +55674,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "92-cong_an-1",
    "92-diem_tiep_nhan-1",
    "92-diem_tiep_nhan-2",
    "92-hcc-1",

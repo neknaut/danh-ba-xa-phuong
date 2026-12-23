@@ -11478,6 +11478,55 @@
   "address_full": "Tiểu khu 12, xã Tân Yên, Tỉnh Sơn La"
  },
  {
+  "office_id": "04-cong_an-1",
+  "level": "tinh",
+  "province_code": "04",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Cao Bằng",
+  "address": "Đường Tân An, Phường Tân Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "069.2406.112",
+  "email": "congan@caobang.gov.vn",
+  "website": "https://congan.caobang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-caobang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-caobang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-caobang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-caobang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-caobang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cao Bằng",
+  "address_full": "Đường Tân An, Phường Tân Giang, Tỉnh Cao Bằng"
+ },
+ {
   "office_id": "04-thue-1",
   "level": "tinh",
   "province_code": "04",
@@ -35681,6 +35730,55 @@
   "address_full": "Số 348 Nguyễn Chế Nghĩa, xã Gia Lộc, Thành phố Hải Phòng"
  },
  {
+  "office_id": "11-cong_an-1",
+  "level": "tinh",
+  "province_code": "11",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Điện Biên",
+  "address": "SỐ 312, ĐƯỜNG VÕ NGUYÊN GIÁP, PHƯỜNG ĐIỆN BIÊN PHỦ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0335.27.27.27",
+  "email": "cadienbien@gmail.com",
+  "website": "https://congan.dienbien.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-dienbien-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-dienbien-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-dienbien-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-dienbien-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-dienbien-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Điện Biên",
+  "address_full": "SỐ 312, ĐƯỜNG VÕ NGUYÊN GIÁP, PHƯỜNG ĐIỆN BIÊN PHỦ, Tỉnh Điện Biên"
+ },
+ {
   "office_id": "11-thue-1",
   "level": "tinh",
   "province_code": "11",
@@ -38218,6 +38316,50 @@
   "address_full": "Khu 1 đặc khu Bạch Long Vĩ, Thành phố Hải Phòng"
  },
  {
+  "office_id": "14-cong_an-1",
+  "level": "tinh",
+  "province_code": "14",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Sơn La",
+  "address": "số 678, đường Lê Duẩn – P.Chiềng Sinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "banbientap@congansonla.gov.vn",
+  "website": "https://congan.sonla.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-sonla-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-sonla-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-sonla-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-sonla-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "số 678, đường Lê Duẩn – P.Chiềng Sinh, Tỉnh Sơn La"
+ },
+ {
   "office_id": "14-hcc-1",
   "level": "tinh",
   "province_code": "14",
@@ -38294,6 +38436,50 @@
   },
   "province_name": "Sơn La",
   "address_full": "Đường Hoàng Quốc Việt, Phường Chiềng Cơi, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "14-ubnd-1",
+  "level": "tinh",
+  "province_code": "14",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Sơn La",
+  "address": "Trụ sở HĐND - UBND - UBMTTQVN tỉnh và một số Sở, ban, ngành của tỉnh. Phường Chiềng Cơi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02123.852.011",
+  "email": "",
+  "website": "https://sonla.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang chỉ ghi phường, chưa có số nhà, đường; số điện thoại là bộ phận văn thư",
+  "provenance": {
+   "name": {
+    "source_id": "sonla-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "sonla-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sonla-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "sonla-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Trụ sở HĐND - UBND - UBMTTQVN tỉnh và một số Sở, ban, ngành của tỉnh. Phường Chiềng Cơi, Tỉnh Sơn La"
  },
  {
   "office_id": "14758-cong_an-1",
@@ -39246,6 +39432,55 @@
   },
   "province_name": "Thanh Hóa",
   "address_full": "Thôn Chảy Kế, xã Thiết Ống, Tỉnh Thanh Hóa"
+ },
+ {
+  "office_id": "15-cong_an-1",
+  "level": "tinh",
+  "province_code": "15",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Lào Cai",
+  "address": "Số 506, đường Điện Biên, phường Yên Bái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "069.2506.112",
+  "email": "contact-sca@laocai.gov.vn",
+  "website": "https://congan.laocai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-laocai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-laocai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-laocai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-laocai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-laocai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Số 506, đường Điện Biên, phường Yên Bái, Tỉnh Lào Cai"
  },
  {
   "office_id": "15-hcc-1",
@@ -48610,6 +48845,55 @@
   "address_full": "xóm 2, xã Lam Thành, Tỉnh Nghệ An"
  },
  {
+  "office_id": "19-cong_an-1",
+  "level": "tinh",
+  "province_code": "19",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Thái Nguyên",
+  "address": "238/1, Đường Bắc Kạn, Phường Phan Đình Phùng Tỉnh Thái Nguyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0692.666.109",
+  "email": "congantinh@thainguyen.gov.vn",
+  "website": "https://congan.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-thainguyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-thainguyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-thainguyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-thainguyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-thainguyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "238/1, Đường Bắc Kạn, Phường Phan Đình Phùng Tỉnh Thái Nguyên"
+ },
+ {
   "office_id": "19-thue-1",
   "level": "tinh",
   "province_code": "19",
@@ -48649,6 +48933,55 @@
   "address_full": "Số 11 – 13 đường Cách Mạng Tháng Tám, phường Phan Đình Phùng, Tỉnh Thái Nguyên"
  },
  {
+  "office_id": "20-cong_an-1",
+  "level": "tinh",
+  "province_code": "20",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Lạng Sơn",
+  "address": "Thôn Khòn Khuyên, Phường Đông Kinh, Tỉnh Lạng Sơn, Việt Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0692.566.112",
+  "email": "congantinh@langson.gov.vn",
+  "website": "https://congan.langson.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-langson-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-langson-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-langson-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-langson-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-langson-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Thôn Khòn Khuyên, Phường Đông Kinh, Tỉnh Lạng Sơn, Việt Nam"
+ },
+ {
   "office_id": "20-hcc-1",
   "level": "tinh",
   "province_code": "20",
@@ -48686,6 +49019,45 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "Phố Dã Tượng, phường Lương Văn Tri, Tỉnh Lạng Sơn"
+ },
+ {
+  "office_id": "20-ubnd-1",
+  "level": "tinh",
+  "province_code": "20",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân tỉnh Lạng Sơn",
+  "address": "Số 02 đường Hùng Vương, phường Lương Văn Tri",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://langson.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi địa chỉ này cho cơ quan chủ quản UBND tỉnh",
+  "provenance": {
+   "name": {
+    "source_id": "langson-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "langson-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "langson-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lạng Sơn",
+  "address_full": "Số 02 đường Hùng Vương, phường Lương Văn Tri, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "20194-hcc-1",
@@ -56948,6 +57320,55 @@
   },
   "province_name": "Quảng Ngãi",
   "address_full": "Thôn Đông An Vĩnh, đặc khu Lý Sơn, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "22-cong_an-1",
+  "level": "tinh",
+  "province_code": "22",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an thành phố Quảng Ninh",
+  "address": "Số 589, đường Nguyễn Văn Cừ, phường Hạ Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "069.2808.100",
+  "email": "catp@quangninh.gov.vn",
+  "website": "https://congan.quangninh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-quangninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-quangninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-quangninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-quangninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-quangninh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 589, đường Nguyễn Văn Cừ, phường Hạ Long, Thành phố Quảng Ninh"
  },
  {
   "office_id": "22-hcc-1",
@@ -69536,7 +69957,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "1167 Phú Riềng Đỏ, khu phố Phú Thanh, phường Bình Phước, Tỉnh Đồng Nai"
+  "address_full": "1167 Phú Riềng Đỏ, khu phố Phú Thanh, phường Bình Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "25195-hcc-1",
@@ -69565,7 +69986,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Cách mạng tháng 8, phường Bình Phước, Tỉnh Đồng Nai"
+  "address_full": "đường Cách mạng tháng 8, phường Bình Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "25210-cong_an-1",
@@ -69594,7 +70015,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 6, phường Đồng Xoài, Tỉnh Đồng Nai"
+  "address_full": "Ấp 6, phường Đồng Xoài, Thành phố Đồng Nai"
  },
  {
   "office_id": "25210-hcc-1",
@@ -69623,7 +70044,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 14, phường Đồng Xoài, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 14, phường Đồng Xoài, Thành phố Đồng Nai"
  },
  {
   "office_id": "25217-cong_an-1",
@@ -69652,7 +70073,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Cách Mạng Tháng 8, khu phố 5, phường Phước Long, Tỉnh Đồng Nai"
+  "address_full": "Đường Cách Mạng Tháng 8, khu phố 5, phường Phước Long, Thành phố Đồng Nai"
  },
  {
   "office_id": "25217-hcc-1",
@@ -69681,7 +70102,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Lý Thái Tổ, phường Phước Long, Tỉnh Đồng Nai"
+  "address_full": "đường Lý Thái Tổ, phường Phước Long, Thành phố Đồng Nai"
  },
  {
   "office_id": "25220-cong_an-1",
@@ -69710,7 +70131,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Nguyễn Tất Thành, khu phố 5, phường Phước Bình, Tỉnh Đồng Nai"
+  "address_full": "Đường Nguyễn Tất Thành, khu phố 5, phường Phước Bình, Thành phố Đồng Nai"
  },
  {
   "office_id": "25220-hcc-1",
@@ -69739,7 +70160,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "tòa nhà B3, Trung tâm hành chính phường Phước Bình, Tỉnh Đồng Nai"
+  "address_full": "tòa nhà B3, Trung tâm hành chính phường Phước Bình, Thành phố Đồng Nai"
  },
  {
   "office_id": "25222-cong_an-1",
@@ -69768,7 +70189,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn Bù Lư, xã Bù Gia Mập, Tỉnh Đồng Nai"
+  "address_full": "Thôn Bù Lư, xã Bù Gia Mập, Thành phố Đồng Nai"
  },
  {
   "office_id": "25222-hcc-1",
@@ -69797,7 +70218,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn Bù Lư, xã Bù Gia Mập, Tỉnh Đồng Nai"
+  "address_full": "thôn Bù Lư, xã Bù Gia Mập, Thành phố Đồng Nai"
  },
  {
   "office_id": "25225-cong_an-1",
@@ -69826,7 +70247,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 3, thôn Đắk Lim, xã Đắk Ơ, Tỉnh Đồng Nai"
+  "address_full": "Tổ 3, thôn Đắk Lim, xã Đắk Ơ, Thành phố Đồng Nai"
  },
  {
   "office_id": "25225-hcc-1",
@@ -69855,7 +70276,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn Đăk Lim, xã Đăk Ơ, Tỉnh Đồng Nai"
+  "address_full": "thôn Đăk Lim, xã Đăk Ơ, Thành phố Đồng Nai"
  },
  {
   "office_id": "25231-cong_an-1",
@@ -69884,7 +70305,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn 4, xã Đa Kia, Tỉnh Đồng Nai"
+  "address_full": "Thôn 4, xã Đa Kia, Thành phố Đồng Nai"
  },
  {
   "office_id": "25231-hcc-1",
@@ -69913,7 +70334,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn 4, xã Đa Kia, Tỉnh Đồng Nai"
+  "address_full": "thôn 4, xã Đa Kia, Thành phố Đồng Nai"
  },
  {
   "office_id": "25246-cong_an-1",
@@ -69942,7 +70363,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn 1, xã Bình Tân, Tỉnh Đồng Nai"
+  "address_full": "Thôn 1, xã Bình Tân, Thành phố Đồng Nai"
  },
  {
   "office_id": "25246-hcc-1",
@@ -69971,7 +70392,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn 1, xã Bình Tân, Tỉnh Đồng Nai"
+  "address_full": "thôn 1, xã Bình Tân, Thành phố Đồng Nai"
  },
  {
   "office_id": "25252-cong_an-1",
@@ -70000,7 +70421,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn Tân Hòa, xã Phú Riềng, Tỉnh Đồng Nai"
+  "address_full": "Thôn Tân Hòa, xã Phú Riềng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25252-hcc-1",
@@ -70029,7 +70450,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn Tân Bình, xã Phú Riềng, Tỉnh Đồng Nai"
+  "address_full": "thôn Tân Bình, xã Phú Riềng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25255-cong_an-1",
@@ -70058,7 +70479,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn 5, xã Long Hà, Tỉnh Đồng Nai"
+  "address_full": "Thôn 5, xã Long Hà, Thành phố Đồng Nai"
  },
  {
   "office_id": "25255-hcc-1",
@@ -70087,7 +70508,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn 8, xã Long Hà, Tỉnh Đồng Nai"
+  "address_full": "thôn 8, xã Long Hà, Thành phố Đồng Nai"
  },
  {
   "office_id": "25261-cong_an-1",
@@ -70116,7 +70537,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường ĐT759, thôn Đồng Tháp, xã Phú Trung, Tỉnh Đồng Nai"
+  "address_full": "Đường ĐT759, thôn Đồng Tháp, xã Phú Trung, Thành phố Đồng Nai"
  },
  {
   "office_id": "25261-hcc-1",
@@ -70145,7 +70566,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn Phú Tâm, xã Phú Trung, Tỉnh Đồng Nai"
+  "address_full": "thôn Phú Tâm, xã Phú Trung, Thành phố Đồng Nai"
  },
  {
   "office_id": "25267-cong_an-1",
@@ -70174,7 +70595,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn Tân Lập, xã Phú Nghĩa, Tỉnh Đồng Nai"
+  "address_full": "Thôn Tân Lập, xã Phú Nghĩa, Thành phố Đồng Nai"
  },
  {
   "office_id": "25267-hcc-1",
@@ -70203,7 +70624,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn Khắc Khoan, xã Phú Nghĩa, Tỉnh Đồng Nai"
+  "address_full": "thôn Khắc Khoan, xã Phú Nghĩa, Thành phố Đồng Nai"
  },
  {
   "office_id": "25270-cong_an-1",
@@ -70232,7 +70653,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu phố Ninh Thành, xã Lộc Ninh, Tỉnh Đồng Nai"
+  "address_full": "Khu phố Ninh Thành, xã Lộc Ninh, Thành phố Đồng Nai"
  },
  {
   "office_id": "25270-hcc-1",
@@ -70261,7 +70682,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 1, đường 3/2, KP. Ninh Thịnh, xã Lộc Ninh, Tỉnh Đồng Nai"
+  "address_full": "số 1, đường 3/2, KP. Ninh Thịnh, xã Lộc Ninh, Thành phố Đồng Nai"
  },
  {
   "office_id": "25279-cong_an-1",
@@ -70290,7 +70711,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 1, xã Lộc Tấn, Tỉnh Đồng Nai"
+  "address_full": "Ấp 1, xã Lộc Tấn, Thành phố Đồng Nai"
  },
  {
   "office_id": "25279-hcc-1",
@@ -70319,7 +70740,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 5A, xã Lộc Tấn, Tỉnh Đồng Nai"
+  "address_full": "ấp 5A, xã Lộc Tấn, Thành phố Đồng Nai"
  },
  {
   "office_id": "25280-cong_an-1",
@@ -70348,7 +70769,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 8C, xã Lộc Thạnh, Tỉnh Đồng Nai"
+  "address_full": "Ấp 8C, xã Lộc Thạnh, Thành phố Đồng Nai"
  },
  {
   "office_id": "25280-hcc-1",
@@ -70377,7 +70798,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Thạnh Trung, xã Lộc Thạnh, Tỉnh Đồng Nai"
+  "address_full": "ấp Thạnh Trung, xã Lộc Thạnh, Thành phố Đồng Nai"
  },
  {
   "office_id": "25292-cong_an-1",
@@ -70406,7 +70827,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Bồn Xăng, xã Lộc Quang, Tỉnh Đồng Nai"
+  "address_full": "Ấp Bồn Xăng, xã Lộc Quang, Thành phố Đồng Nai"
  },
  {
   "office_id": "25292-hcc-1",
@@ -70435,7 +70856,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Vẻ Vang, xã Lộc Phú, Tỉnh Đồng Nai"
+  "address_full": "ấp Vẻ Vang, xã Lộc Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "25294-cong_an-1",
@@ -70464,7 +70885,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Chà Là, xã Lộc Thành, Tỉnh Đồng Nai"
+  "address_full": "Ấp Chà Là, xã Lộc Thành, Thành phố Đồng Nai"
  },
  {
   "office_id": "25294-hcc-1",
@@ -70493,7 +70914,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp KLiêu, xã Lộc Thành, Tỉnh Đồng Nai"
+  "address_full": "ấp KLiêu, xã Lộc Thành, Thành phố Đồng Nai"
  },
  {
   "office_id": "25303-hcc-1",
@@ -70522,7 +70943,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 2, xã Lộc Hưng, Tỉnh Đồng Nai"
+  "address_full": "ấp 2, xã Lộc Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25308-cong_an-1",
@@ -70551,7 +70972,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "56 Nguyễn Huệ, khu phố Thanh Bình, xã Thiện Hưng, Tỉnh Đồng Nai"
+  "address_full": "56 Nguyễn Huệ, khu phố Thanh Bình, xã Thiện Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25308-hcc-1",
@@ -70580,7 +71001,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Lê Hồng Phong, ấp Thanh Xuân, xã Thiện Hưng, Tỉnh Đồng Nai"
+  "address_full": "đường Lê Hồng Phong, ấp Thanh Xuân, xã Thiện Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25309-cong_an-1",
@@ -70609,7 +71030,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 4, xã Hưng Phước, Tỉnh Đồng Nai"
+  "address_full": "Ấp 4, xã Hưng Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "25309-hcc-1",
@@ -70638,7 +71059,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 4, xã Hưng Phước, Tỉnh Đồng Nai"
+  "address_full": "ấp 4, xã Hưng Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "25318-cong_an-1",
@@ -70667,7 +71088,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Tân Nhân, xã Tân Tiến, Tỉnh Đồng Nai"
+  "address_full": "Ấp Tân Nhân, xã Tân Tiến, Thành phố Đồng Nai"
  },
  {
   "office_id": "25318-hcc-1",
@@ -70696,7 +71117,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường ĐT759B, ấp Tân Định, xã Tân Tiến, Tỉnh Đồng Nai"
+  "address_full": "đường ĐT759B, ấp Tân Định, xã Tân Tiến, Thành phố Đồng Nai"
  },
  {
   "office_id": "25326-cong_an-1",
@@ -70725,7 +71146,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "1 Phạm Ngọc Thạch, tổ 2, khu phố Phú Trung, phường Bình Long, Tỉnh Đồng Nai"
+  "address_full": "1 Phạm Ngọc Thạch, tổ 2, khu phố Phú Trung, phường Bình Long, Thành phố Đồng Nai"
  },
  {
   "office_id": "25326-hcc-1",
@@ -70754,7 +71175,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Lê Quý Đôn, phường Bình Long, Tỉnh Đồng Nai"
+  "address_full": "đường Lê Quý Đôn, phường Bình Long, Thành phố Đồng Nai"
  },
  {
   "office_id": "25333-cong_an-1",
@@ -70783,7 +71204,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 3 Thanh Hòa, phường An Lộc, Tỉnh Đồng Nai"
+  "address_full": "Tổ 3 Thanh Hòa, phường An Lộc, Thành phố Đồng Nai"
  },
  {
   "office_id": "25333-hcc-1",
@@ -70812,7 +71233,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Vườn Rau, phường Bình Long, Tỉnh Đồng Nai"
+  "address_full": "ấp Vườn Rau, phường Bình Long, Thành phố Đồng Nai"
  },
  {
   "office_id": "25345-cong_an-1",
@@ -70841,7 +71262,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường ĐT756, tổ 4, ấp Hưng Lập B, xã Tân Hưng, Tỉnh Đồng Nai"
+  "address_full": "Đường ĐT756, tổ 4, ấp Hưng Lập B, xã Tân Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25345-hcc-1",
@@ -70870,7 +71291,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường ĐT756, xã Tân Hưng, Tỉnh Đồng Nai"
+  "address_full": "đường ĐT756, xã Tân Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25349-cong_an-1",
@@ -70899,7 +71320,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 5, ấp 1A, xã Minh Đức, Tỉnh Đồng Nai"
+  "address_full": "Tổ 5, ấp 1A, xã Minh Đức, Thành phố Đồng Nai"
  },
  {
   "office_id": "25349-hcc-1",
@@ -70928,7 +71349,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường ĐT752, tổ 6 ấp 2, xã Minh Đức, Tỉnh Đồng Nai"
+  "address_full": "đường ĐT752, tổ 6 ấp 2, xã Minh Đức, Thành phố Đồng Nai"
  },
  {
   "office_id": "25351-cong_an-1",
@@ -70957,7 +71378,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường 756C, tổ 2, ấp Xạc Lây, xã Tân Quan, Tỉnh Đồng Nai"
+  "address_full": "Đường 756C, tổ 2, ấp Xạc Lây, xã Tân Quan, Thành phố Đồng Nai"
  },
  {
   "office_id": "25351-hcc-1",
@@ -70986,7 +71407,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Văn Hiên 2, xã Tân Quán, Tỉnh Đồng Nai"
+  "address_full": "ấp Văn Hiên 2, xã Tân Quán, Thành phố Đồng Nai"
  },
  {
   "office_id": "25357-cong_an-1",
@@ -71015,7 +71436,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 8, ấp 1, xã Tân Khai, Tỉnh Đồng Nai"
+  "address_full": "Tổ 8, ấp 1, xã Tân Khai, Thành phố Đồng Nai"
  },
  {
   "office_id": "25357-hcc-1",
@@ -71044,7 +71465,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "khu phố 1, xã Tân Khai, Tỉnh Đồng Nai"
+  "address_full": "khu phố 1, xã Tân Khai, Thành phố Đồng Nai"
  },
  {
   "office_id": "25363-cong_an-1",
@@ -71073,7 +71494,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Phú Riềng Đỏ, khu phố Tân An, xã Đồng Phú, Tỉnh Đồng Nai"
+  "address_full": "Đường Phú Riềng Đỏ, khu phố Tân An, xã Đồng Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "25363-hcc-1",
@@ -71102,7 +71523,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Trần Phú, khu phố Tân An, xã Đồng Phú, Tỉnh Đồng Nai"
+  "address_full": "đường Trần Phú, khu phố Tân An, xã Đồng Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "25378-cong_an-1",
@@ -71131,7 +71552,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Suối Đôi, xã Tân Lợi, Tỉnh Đồng Nai"
+  "address_full": "Ấp Suối Đôi, xã Tân Lợi, Thành phố Đồng Nai"
  },
  {
   "office_id": "25378-hcc-1",
@@ -71160,7 +71581,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường liên xã Tân Hòa-Tân Lợi, ấp Trảng Tranh, xã Tân Lợi, Tỉnh Đồng Nai"
+  "address_full": "đường liên xã Tân Hòa-Tân Lợi, ấp Trảng Tranh, xã Tân Lợi, Thành phố Đồng Nai"
  },
  {
   "office_id": "25387-cong_an-1",
@@ -71189,7 +71610,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Thuận Phú 1, xã Thuận Lợi, Tỉnh Đồng Nai"
+  "address_full": "Ấp Thuận Phú 1, xã Thuận Lợi, Thành phố Đồng Nai"
  },
  {
   "office_id": "25387-hcc-1",
@@ -71218,7 +71639,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường ĐT 741, ấp 1, xã Thuận Lợi, Tỉnh Đồng Nai"
+  "address_full": "đường ĐT 741, ấp 1, xã Thuận Lợi, Thành phố Đồng Nai"
  },
  {
   "office_id": "25390-cong_an-1",
@@ -71247,7 +71668,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 3, xã Đồng Tâm, Tỉnh Đồng Nai"
+  "address_full": "Ấp 3, xã Đồng Tâm, Thành phố Đồng Nai"
  },
  {
   "office_id": "25390-hcc-1",
@@ -71276,7 +71697,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 14, ấp 3, xã Đồng Tâm, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 14, ấp 3, xã Đồng Tâm, Thành phố Đồng Nai"
  },
  {
   "office_id": "25396-cong_an-1",
@@ -71305,7 +71726,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu phố Đức Lập, xã Bù Đăng, Tỉnh Đồng Nai"
+  "address_full": "Khu phố Đức Lập, xã Bù Đăng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25396-hcc-1",
@@ -71334,7 +71755,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 14, khu phố Hòa Đồng, xã Bù Đăng, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 14, khu phố Hòa Đồng, xã Bù Đăng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25399-cong_an-1",
@@ -71363,7 +71784,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn Thống Nhất, xã Đak Nhau, Tỉnh Đồng Nai"
+  "address_full": "Thôn Thống Nhất, xã Đak Nhau, Thành phố Đồng Nai"
  },
  {
   "office_id": "25399-hcc-1",
@@ -71392,7 +71813,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn Thống Nhất, xã Đăk Nhau, Tỉnh Đồng Nai"
+  "address_full": "thôn Thống Nhất, xã Đăk Nhau, Thành phố Đồng Nai"
  },
  {
   "office_id": "25402-cong_an-1",
@@ -71421,7 +71842,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn Sơn Thủy, xã Thọ Sơn, Tỉnh Đồng Nai"
+  "address_full": "Thôn Sơn Thủy, xã Thọ Sơn, Thành phố Đồng Nai"
  },
  {
   "office_id": "25402-hcc-1",
@@ -71450,7 +71871,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 14, thôn Sơn Lợi, xã Thọ Sơn, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 14, thôn Sơn Lợi, xã Thọ Sơn, Thành phố Đồng Nai"
  },
  {
   "office_id": "25405-cong_an-1",
@@ -71479,7 +71900,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn 4, xã Bom Bo, Tỉnh Đồng Nai"
+  "address_full": "Thôn 4, xã Bom Bo, Thành phố Đồng Nai"
  },
  {
   "office_id": "25405-hcc-1",
@@ -71508,7 +71929,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn 3, xã Bom Bo, Tỉnh Đồng Nai"
+  "address_full": "thôn 3, xã Bom Bo, Thành phố Đồng Nai"
  },
  {
   "office_id": "25417-cong_an-1",
@@ -71537,7 +71958,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn 2, xã Nghĩa Trung, Tỉnh Đồng Nai"
+  "address_full": "Thôn 2, xã Nghĩa Trung, Thành phố Đồng Nai"
  },
  {
   "office_id": "25417-hcc-1",
@@ -71566,7 +71987,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 14, thôn 2, xã nghĩa Trung, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 14, thôn 2, xã nghĩa Trung, Thành phố Đồng Nai"
  },
  {
   "office_id": "25420-cong_an-1",
@@ -71595,7 +72016,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Thôn 4, xã Phước Sơn, Tỉnh Đồng Nai"
+  "address_full": "Thôn 4, xã Phước Sơn, Thành phố Đồng Nai"
  },
  {
   "office_id": "25420-hcc-1",
@@ -71624,7 +72045,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn 3, xã Phước Sơn, Tỉnh Đồng Nai"
+  "address_full": "thôn 3, xã Phước Sơn, Thành phố Đồng Nai"
  },
  {
   "office_id": "25432-cong_an-1",
@@ -71653,7 +72074,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Phan Đình Giót, tổ 9, khu phố Trung Lợi, phường Chơn Thành, Tỉnh Đồng Nai"
+  "address_full": "Đường Phan Đình Giót, tổ 9, khu phố Trung Lợi, phường Chơn Thành, Thành phố Đồng Nai"
  },
  {
   "office_id": "25432-hcc-1",
@@ -71682,7 +72103,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Hồ Văn Huê, khu phố Trung Lợi, phường Chơn Thành, Tỉnh Đồng Nai"
+  "address_full": "đường Hồ Văn Huê, khu phố Trung Lợi, phường Chơn Thành, Thành phố Đồng Nai"
  },
  {
   "office_id": "25441-cong_an-1",
@@ -71711,7 +72132,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu phố 3, phường Minh Hưng, Tỉnh Đồng Nai"
+  "address_full": "Khu phố 3, phường Minh Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25441-hcc-1",
@@ -71740,7 +72161,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 13, khu phố 3B, phường Minh Hưng, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 13, khu phố 3B, phường Minh Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "25450-cong_an-1",
@@ -71769,7 +72190,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 14, ấp 1, xã Nha Bích, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 14, ấp 1, xã Nha Bích, Thành phố Đồng Nai"
  },
  {
   "office_id": "25450-hcc-1",
@@ -71798,7 +72219,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 14, ấp 5, xã Nha Bích, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 14, ấp 5, xã Nha Bích, Thành phố Đồng Nai"
  },
  {
   "office_id": "25459-cong_an-1",
@@ -75105,7 +75526,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 14, khu phố 2, phường Trảng Dài, Tỉnh Đồng Nai"
+  "address_full": "Tổ 14, khu phố 2, phường Trảng Dài, Thành phố Đồng Nai"
  },
  {
   "office_id": "25993-hcc-1",
@@ -75134,7 +75555,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 462, đường Bùi Trọng Nghĩa, phường Trảng Dài, Tỉnh Đồng Nai"
+  "address_full": "số 462, đường Bùi Trọng Nghĩa, phường Trảng Dài, Thành phố Đồng Nai"
  },
  {
   "office_id": "26005-cong_an-1",
@@ -75163,7 +75584,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "93, khu phố 11, phường Hố Nai, Tỉnh Đồng Nai"
+  "address_full": "93, khu phố 11, phường Hố Nai, Thành phố Đồng Nai"
  },
  {
   "office_id": "26005-hcc-1",
@@ -75192,7 +75613,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 386, Quốc lộ 1A, khu phố 1, phường Hố Nai, Tỉnh Đồng Nai"
+  "address_full": "số 386, Quốc lộ 1A, khu phố 1, phường Hố Nai, Thành phố Đồng Nai"
  },
  {
   "office_id": "26017-cong_an-1",
@@ -75221,7 +75642,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "42 Lê Thoa, phường Tam Hiệp, Tỉnh Đồng Nai"
+  "address_full": "42 Lê Thoa, phường Tam Hiệp, Thành phố Đồng Nai"
  },
  {
   "office_id": "26017-hcc-1",
@@ -75250,7 +75671,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Trần Quốc Toản, khu phố 3, phường Tam Hiệp, Tỉnh Đồng Nai"
+  "address_full": "đường Trần Quốc Toản, khu phố 3, phường Tam Hiệp, Thành phố Đồng Nai"
  },
  {
   "office_id": "26020-cong_an-1",
@@ -75279,7 +75700,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 13, khu phố 8A, phường Long Bình, Tỉnh Đồng Nai"
+  "address_full": "Tổ 13, khu phố 8A, phường Long Bình, Thành phố Đồng Nai"
  },
  {
   "office_id": "26020-hcc-1",
@@ -75308,7 +75729,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 68 Thân Nhân Trung, khu phố 8, phường Long Bình, Tỉnh Đồng Nai"
+  "address_full": "số 68 Thân Nhân Trung, khu phố 8, phường Long Bình, Thành phố Đồng Nai"
  },
  {
   "office_id": "26041-cong_an-1",
@@ -75337,7 +75758,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "225 Võ Thị Sáu, phường Trấn Biên, Tỉnh Đồng Nai"
+  "address_full": "225 Võ Thị Sáu, phường Trấn Biên, Thành phố Đồng Nai"
  },
  {
   "office_id": "26041-hcc-1",
@@ -75366,7 +75787,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 63, đường Võ Thị Sáu, khu phố 11, phường Trấn Biên, Tỉnh Đồng Nai"
+  "address_full": "số 63, đường Võ Thị Sáu, khu phố 11, phường Trấn Biên, Thành phố Đồng Nai"
  },
  {
   "office_id": "26068-cong_an-1",
@@ -75395,7 +75816,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Bùi Hữu Nghĩa, khu phố 2, phường Biên Hòa, Tỉnh Đồng Nai"
+  "address_full": "Đường Bùi Hữu Nghĩa, khu phố 2, phường Biên Hòa, Thành phố Đồng Nai"
  },
  {
   "office_id": "26068-hcc-1",
@@ -75424,7 +75845,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 277, đường Nguyễn Tri Phương, khu phố 2, phường Biên Hòa, Tỉnh Đồng Nai"
+  "address_full": "số 277, đường Nguyễn Tri Phương, khu phố 2, phường Biên Hòa, Thành phố Đồng Nai"
  },
  {
   "office_id": "26080-cong_an-1",
@@ -75453,7 +75874,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 1A, phường Long Khánh, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 1A, phường Long Khánh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26080-hcc-1",
@@ -75482,7 +75903,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Cách Mạng Tháng Tám, phường Long Khánh, Tỉnh Đồng Nai"
+  "address_full": "đường Cách Mạng Tháng Tám, phường Long Khánh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26089-cong_an-1",
@@ -75511,7 +75932,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "366 ấp Tín Nghĩa, phường Bình Lộc, Tỉnh Đồng Nai"
+  "address_full": "366 ấp Tín Nghĩa, phường Bình Lộc, Thành phố Đồng Nai"
  },
  {
   "office_id": "26089-hcc-1",
@@ -75540,7 +75961,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường N5, phường Bình Lộc, Tỉnh Đồng Nai"
+  "address_full": "đường N5, phường Bình Lộc, Thành phố Đồng Nai"
  },
  {
   "office_id": "26098-cong_an-1",
@@ -75569,7 +75990,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 6B, khu phố Ruộng Hời, phường Bảo Vinh, Tỉnh Đồng Nai"
+  "address_full": "Tổ 6B, khu phố Ruộng Hời, phường Bảo Vinh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26098-hcc-1",
@@ -75598,7 +76019,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Duy Tân, khu phố Ruộng Hời, phường Bảo Vinh, Tỉnh Đồng Nai"
+  "address_full": "đường Duy Tân, khu phố Ruộng Hời, phường Bảo Vinh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26104-cong_an-1",
@@ -75627,7 +76048,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường nội ô Phú Mỹ, tổ 3, khu phố Phú Mỹ, phường Xuân Lập, Tỉnh Đồng Nai"
+  "address_full": "Đường nội ô Phú Mỹ, tổ 3, khu phố Phú Mỹ, phường Xuân Lập, Thành phố Đồng Nai"
  },
  {
   "office_id": "26104-hcc-1",
@@ -75656,7 +76077,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 1, khu phố Bàu Sen, phường Xuân Lập, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 1, khu phố Bàu Sen, phường Xuân Lập, Thành phố Đồng Nai"
  },
  {
   "office_id": "26113-cong_an-1",
@@ -75685,7 +76106,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "25 Quốc lộ 56, khu phố Cẩm Tân, phường Hàng Gòn, Tỉnh Đồng Nai"
+  "address_full": "25 Quốc lộ 56, khu phố Cẩm Tân, phường Hàng Gòn, Thành phố Đồng Nai"
  },
  {
   "office_id": "26113-hcc-1",
@@ -75714,7 +76135,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 56, phường Hàng Gòn, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 56, phường Hàng Gòn, Thành phố Đồng Nai"
  },
  {
   "office_id": "26116-cong_an-1",
@@ -75743,7 +76164,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Chu Văn An, tổ 3, khu 7, xã Tân Phú, Tỉnh Đồng Nai"
+  "address_full": "Đường Chu Văn An, tổ 3, khu 7, xã Tân Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "26116-hcc-1",
@@ -75772,7 +76193,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 789 đường Chu Văn An, ấp 7, xã Tân Phú, Tỉnh Đồng Nai"
+  "address_full": "số 789 đường Chu Văn An, ấp 7, xã Tân Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "26119-cong_an-1",
@@ -75801,7 +76222,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 5, xã Đak Lua, Tỉnh Đồng Nai"
+  "address_full": "Ấp 5, xã Đak Lua, Thành phố Đồng Nai"
  },
  {
   "office_id": "26119-hcc-1",
@@ -75830,7 +76251,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "tổ 5, ấp 5, xã Đak Lúa, Tỉnh Đồng Nai"
+  "address_full": "tổ 5, ấp 5, xã Đak Lúa, Thành phố Đồng Nai"
  },
  {
   "office_id": "26122-cong_an-1",
@@ -75859,7 +76280,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 1, xã Nam Cát Tiên, Tỉnh Đồng Nai"
+  "address_full": "Ấp 1, xã Nam Cát Tiên, Thành phố Đồng Nai"
  },
  {
   "office_id": "26122-hcc-1",
@@ -75888,7 +76309,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường 774B Trà Cổ - Tà Lài, ấp 1, xã Nam Cát Tiên, Tỉnh Đồng Nai"
+  "address_full": "đường 774B Trà Cổ - Tà Lài, ấp 1, xã Nam Cát Tiên, Thành phố Đồng Nai"
  },
  {
   "office_id": "26134-cong_an-1",
@@ -75917,7 +76338,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Tà Lài, tổ 9, ấp 2, xã Tà Lài, Tỉnh Đồng Nai"
+  "address_full": "Đường Tà Lài, tổ 9, ấp 2, xã Tà Lài, Thành phố Đồng Nai"
  },
  {
   "office_id": "26134-hcc-1",
@@ -75946,7 +76367,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 4, xã Tà Lài, Tỉnh Đồng Nai"
+  "address_full": "ấp 4, xã Tà Lài, Thành phố Đồng Nai"
  },
  {
   "office_id": "26158-cong_an-1",
@@ -75975,7 +76396,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Đa Tôn, xã Phú Lâm, Tỉnh Đồng Nai"
+  "address_full": "Ấp Đa Tôn, xã Phú Lâm, Thành phố Đồng Nai"
  },
  {
   "office_id": "26158-hcc-1",
@@ -76004,7 +76425,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 2713 Quốc lộ 20, ấp Phú Tân, xã Phú Lâm, Tỉnh Đồng Nai"
+  "address_full": "số 2713 Quốc lộ 20, ấp Phú Tân, xã Phú Lâm, Thành phố Đồng Nai"
  },
  {
   "office_id": "26170-cong_an-1",
@@ -76033,7 +76454,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu phố 2, xã Trị An, Tỉnh Đồng Nai"
+  "address_full": "Khu phố 2, xã Trị An, Thành phố Đồng Nai"
  },
  {
   "office_id": "26173-cong_an-1",
@@ -76062,7 +76483,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ĐT 761, ấp 1, xã Phú Lý, Tỉnh Đồng Nai"
+  "address_full": "ĐT 761, ấp 1, xã Phú Lý, Thành phố Đồng Nai"
  },
  {
   "office_id": "26173-hcc-1",
@@ -76091,7 +76512,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường 761, ấp 1 xã Phú Lý, Tỉnh Đồng Nai"
+  "address_full": "đường 761, ấp 1 xã Phú Lý, Thành phố Đồng Nai"
  },
  {
   "office_id": "26179-cong_an-1",
@@ -76120,7 +76541,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 1, xã Tân An, Tỉnh Đồng Nai"
+  "address_full": "Ấp 1, xã Tân An, Thành phố Đồng Nai"
  },
  {
   "office_id": "26179-hcc-1",
@@ -76149,7 +76570,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 2, xã Tân An, Tỉnh Đồng Nai"
+  "address_full": "ấp 2, xã Tân An, Thành phố Đồng Nai"
  },
  {
   "office_id": "26188-cong_an-1",
@@ -76178,7 +76599,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường ĐT768, ấp Bình Phước, phường Tân Triều, Tỉnh Đồng Nai"
+  "address_full": "Đường ĐT768, ấp Bình Phước, phường Tân Triều, Thành phố Đồng Nai"
  },
  {
   "office_id": "26188-hcc-1",
@@ -76207,7 +76628,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường 768, ấp 2, xã Thạnh Phú, Tỉnh Đồng Nai"
+  "address_full": "đường 768, ấp 2, xã Thạnh Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "26206-cong_an-1",
@@ -76236,7 +76657,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu phố Hiệp Lợi, xã Định Quán, Tỉnh Đồng Nai"
+  "address_full": "Khu phố Hiệp Lợi, xã Định Quán, Thành phố Đồng Nai"
  },
  {
   "office_id": "26209-cong_an-1",
@@ -76265,7 +76686,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 11, ấp 2, xã Thanh Sơn, Tỉnh Đồng Nai"
+  "address_full": "Tổ 11, ấp 2, xã Thanh Sơn, Thành phố Đồng Nai"
  },
  {
   "office_id": "26209-hcc-1",
@@ -76294,7 +76715,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường DT 776, Tổ 11, Ấp 2, xã Thanh Sơn, Tỉnh Đồng Nai"
+  "address_full": "đường DT 776, Tổ 11, Ấp 2, xã Thanh Sơn, Thành phố Đồng Nai"
  },
  {
   "office_id": "26215-cong_an-1",
@@ -76323,7 +76744,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 5, xã Phú Vinh, Tỉnh Đồng Nai"
+  "address_full": "Ấp 5, xã Phú Vinh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26215-hcc-1",
@@ -76352,7 +76773,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 20, khu 1, ấp 5, xã Phú Vinh, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 20, khu 1, ấp 5, xã Phú Vinh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26221-cong_an-1",
@@ -76381,7 +76802,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Phú Lợi, phố 9, ấp 5, xã Phú Hòa, Tỉnh Đồng Nai"
+  "address_full": "Đường Phú Lợi, phố 9, ấp 5, xã Phú Hòa, Thành phố Đồng Nai"
  },
  {
   "office_id": "26221-hcc-1",
@@ -76410,7 +76831,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "khu dân cư 7, ấp 2, xã Phú Hòa, Tỉnh Đồng Nai"
+  "address_full": "khu dân cư 7, ấp 2, xã Phú Hòa, Thành phố Đồng Nai"
  },
  {
   "office_id": "26227-cong_an-1",
@@ -76439,7 +76860,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 3, ấp Phú Quý II, xã La Ngà, Tỉnh Đồng Nai"
+  "address_full": "Tổ 3, ấp Phú Quý II, xã La Ngà, Thành phố Đồng Nai"
  },
  {
   "office_id": "26227-hcc-1",
@@ -76468,7 +76889,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "tổ nhân dân số 7, Ấp 3, xã La Ngà, Tỉnh Đồng Nai"
+  "address_full": "tổ nhân dân số 7, Ấp 3, xã La Ngà, Thành phố Đồng Nai"
  },
  {
   "office_id": "26248-cong_an-1",
@@ -76497,7 +76918,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường 29/4, xã Trảng Bom, Tỉnh Đồng Nai"
+  "address_full": "Đường 29/4, xã Trảng Bom, Thành phố Đồng Nai"
  },
  {
   "office_id": "26248-hcc-1",
@@ -76526,7 +76947,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Nguyễn Hữu Cảnh, khu phố 3, xã Trảng Bom, Tỉnh Đồng Nai"
+  "address_full": "đường Nguyễn Hữu Cảnh, khu phố 3, xã Trảng Bom, Thành phố Đồng Nai"
  },
  {
   "office_id": "26254-cong_an-1",
@@ -76555,7 +76976,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường 3/2, xã Bàu Hàm, Tỉnh Đồng Nai"
+  "address_full": "Đường 3/2, xã Bàu Hàm, Thành phố Đồng Nai"
  },
  {
   "office_id": "26254-hcc-1",
@@ -76584,7 +77005,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Trảng Bom - Cây Gáo, ấp Tân Lập 1, xã Bàu Hàm, Tỉnh Đồng Nai"
+  "address_full": "đường Trảng Bom - Cây Gáo, ấp Tân Lập 1, xã Bàu Hàm, Thành phố Đồng Nai"
  },
  {
   "office_id": "26278-cong_an-1",
@@ -76613,7 +77034,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "2037 Quốc lộ 1A, ấp Tân Thành, xã Bình Minh, Tỉnh Đồng Nai"
+  "address_full": "2037 Quốc lộ 1A, ấp Tân Thành, xã Bình Minh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26278-hcc-1",
@@ -76642,7 +77063,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường 65, ấp Tân Bắc, xã Bình Minh, Tỉnh Đồng Nai"
+  "address_full": "đường 65, ấp Tân Bắc, xã Bình Minh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26281-cong_an-1",
@@ -76671,7 +77092,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Hưng Bình, xã Hưng Thịnh, Tỉnh Đồng Nai"
+  "address_full": "Ấp Hưng Bình, xã Hưng Thịnh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26281-hcc-1",
@@ -76700,7 +77121,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 1A, khu 6, ấp Bàu Cá, xã Hưng Thịnh, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 1A, khu 6, ấp Bàu Cá, xã Hưng Thịnh, Thành phố Đồng Nai"
  },
  {
   "office_id": "26296-cong_an-1",
@@ -76729,7 +77150,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 15, ấp Tân Phát, xã An Viễn, Tỉnh Đồng Nai"
+  "address_full": "Tổ 15, ấp Tân Phát, xã An Viễn, Thành phố Đồng Nai"
  },
  {
   "office_id": "26296-hcc-1",
@@ -76758,7 +77179,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường ĐT777, ấp 3, xã An Viễn, Tỉnh Đồng Nai"
+  "address_full": "đường ĐT777, ấp 3, xã An Viễn, Thành phố Đồng Nai"
  },
  {
   "office_id": "26299-cong_an-1",
@@ -76787,7 +77208,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu dân cư 5, ấp Cây Xăng, xã Thống Nhất, Tỉnh Đồng Nai"
+  "address_full": "Khu dân cư 5, ấp Cây Xăng, xã Thống Nhất, Thành phố Đồng Nai"
  },
  {
   "office_id": "26299-hcc-1",
@@ -76816,7 +77237,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 20, ấp Đức Long 2, xã Thống Nhất, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 20, ấp Đức Long 2, xã Thống Nhất, Thành phố Đồng Nai"
  },
  {
   "office_id": "26311-cong_an-1",
@@ -76845,7 +77266,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 20, ấp Đông Bắc, xã Gia Kiệm, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 20, ấp Đông Bắc, xã Gia Kiệm, Thành phố Đồng Nai"
  },
  {
   "office_id": "26311-hcc-1",
@@ -76874,7 +77295,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Nam Sơn, xã Gia Kiệm, Tỉnh Đồng Nai"
+  "address_full": "ấp Nam Sơn, xã Gia Kiệm, Thành phố Đồng Nai"
  },
  {
   "office_id": "26326-cong_an-1",
@@ -76903,7 +77324,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu phố Lập Thành, xã Thống Nhất, Tỉnh Đồng Nai"
+  "address_full": "Khu phố Lập Thành, xã Thống Nhất, Thành phố Đồng Nai"
  },
  {
   "office_id": "26326-hcc-1",
@@ -76932,7 +77353,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Lập Thành, xã Dầu Giây, Tỉnh Đồng Nai"
+  "address_full": "ấp Lập Thành, xã Dầu Giây, Thành phố Đồng Nai"
  },
  {
   "office_id": "26332-cong_an-1",
@@ -76961,7 +77382,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 2, xã Xuân Quế, Tỉnh Đồng Nai"
+  "address_full": "Ấp 2, xã Xuân Quế, Thành phố Đồng Nai"
  },
  {
   "office_id": "26332-hcc-1",
@@ -76990,7 +77411,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 2, xã Xuân Quế, Tỉnh Đồng Nai"
+  "address_full": "ấp 2, xã Xuân Quế, Thành phố Đồng Nai"
  },
  {
   "office_id": "26341-cong_an-1",
@@ -77019,7 +77440,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu phố Suối Cả, xã Cẩm Mỹ, Tỉnh Đồng Nai"
+  "address_full": "Khu phố Suối Cả, xã Cẩm Mỹ, Thành phố Đồng Nai"
  },
  {
   "office_id": "26347-cong_an-1",
@@ -77048,7 +77469,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 7, ấp Cẩm Đường, xã Xuân Đường, Tỉnh Đồng Nai"
+  "address_full": "Tổ 7, ấp Cẩm Đường, xã Xuân Đường, Thành phố Đồng Nai"
  },
  {
   "office_id": "26347-hcc-1",
@@ -77077,7 +77498,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 3, xã Thừa Đức, Tỉnh Đồng Nai"
+  "address_full": "ấp 3, xã Thừa Đức, Thành phố Đồng Nai"
  },
  {
   "office_id": "26359-cong_an-1",
@@ -77106,7 +77527,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Xuân Phú, ấp 1, xã Xuân Đông, Tỉnh Đồng Nai"
+  "address_full": "Đường Xuân Phú, ấp 1, xã Xuân Đông, Thành phố Đồng Nai"
  },
  {
   "office_id": "26359-hcc-1",
@@ -77135,7 +77556,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Bể Bạc , Xã Xuân Đông, Tỉnh Đồng Nai"
+  "address_full": "ấp Bể Bạc , Xã Xuân Đông, Thành phố Đồng Nai"
  },
  {
   "office_id": "26362-cong_an-1",
@@ -77164,7 +77585,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 1, xã Sông Ray, Tỉnh Đồng Nai"
+  "address_full": "Ấp 1, xã Sông Ray, Thành phố Đồng Nai"
  },
  {
   "office_id": "26362-hcc-1",
@@ -77193,7 +77614,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 1, xã Sông Ray, Tỉnh Đồng Nai"
+  "address_full": "ấp 1, xã Sông Ray, Thành phố Đồng Nai"
  },
  {
   "office_id": "26368-cong_an-1",
@@ -77222,7 +77643,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "80 Tôn Đức Thắng, khu Phước Hải, xã Long Thành, Tỉnh Đồng Nai"
+  "address_full": "80 Tôn Đức Thắng, khu Phước Hải, xã Long Thành, Thành phố Đồng Nai"
  },
  {
   "office_id": "26368-hcc-1",
@@ -77251,7 +77672,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 01 đường Trần Quốc Toản, xã Long Thành, Tỉnh Đồng Nai"
+  "address_full": "số 01 đường Trần Quốc Toản, xã Long Thành, Thành phố Đồng Nai"
  },
  {
   "office_id": "26374-cong_an-1",
@@ -77280,7 +77701,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "16 đường số 2, Khu Công nghiệp Tam Phước, phường Tam Phước, Tỉnh Đồng Nai"
+  "address_full": "16 đường số 2, Khu Công nghiệp Tam Phước, phường Tam Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "26374-hcc-1",
@@ -77309,7 +77730,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 51, khu phố Long Đức 3, phường Tam Phước, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 51, khu phố Long Đức 3, phường Tam Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "26377-cong_an-1",
@@ -77338,7 +77759,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "KDC An Hưng Phát, Tổ 1, khu phố Đồng, phường Phước Tân, Tỉnh Đồng Nai"
+  "address_full": "KDC An Hưng Phát, Tổ 1, khu phố Đồng, phường Phước Tân, Thành phố Đồng Nai"
  },
  {
   "office_id": "26377-hcc-1",
@@ -77367,7 +77788,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 1393, quốc lộ 51, khu phố Hương Phước, phường Phước Tân, Tỉnh Đồng Nai"
+  "address_full": "số 1393, quốc lộ 51, khu phố Hương Phước, phường Phước Tân, Thành phố Đồng Nai"
  },
  {
   "office_id": "26380-cong_an-1",
@@ -77396,7 +77817,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "558A Quốc lộ 51, phường Long Hưng, Tỉnh Đồng Nai"
+  "address_full": "558A Quốc lộ 51, phường Long Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "26380-hcc-1",
@@ -77425,7 +77846,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Nguyễn Văn Tỏ, khu phố Thái Hoà, phường Long Hưng, Tỉnh Đồng Nai"
+  "address_full": "đường Nguyễn Văn Tỏ, khu phố Thái Hoà, phường Long Hưng, Thành phố Đồng Nai"
  },
  {
   "office_id": "26383-cong_an-1",
@@ -77454,7 +77875,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 52, ấp 4, xã An Phước, Tỉnh Đồng Nai"
+  "address_full": "Tổ 52, ấp 4, xã An Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "26383-hcc-1",
@@ -77483,7 +77904,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 7, xã An Phước, Tỉnh Đồng Nai"
+  "address_full": "ấp 7, xã An Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "26389-cong_an-1",
@@ -77512,7 +77933,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp An Viễng, xã Bình An, Tỉnh Đồng Nai"
+  "address_full": "Ấp An Viễng, xã Bình An, Thành phố Đồng Nai"
  },
  {
   "office_id": "26389-hcc-1",
@@ -77541,7 +77962,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Nguyễn Thi Giờ, khu 13, xã Bình an, Tỉnh Đồng Nai"
+  "address_full": "đường Nguyễn Thi Giờ, khu 13, xã Bình an, Thành phố Đồng Nai"
  },
  {
   "office_id": "26413-cong_an-1",
@@ -77570,7 +77991,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 51, ấp Phước Hòa, xã Long Phước, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 51, ấp Phước Hòa, xã Long Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "26413-hcc-1",
@@ -77599,7 +78020,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Phước Hòa, xã Long Phước, Tỉnh Đồng Nai"
+  "address_full": "ấp Phước Hòa, xã Long Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "26422-cong_an-1",
@@ -77628,7 +78049,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Long Phú, xã Phước Thái, Tỉnh Đồng Nai"
+  "address_full": "Ấp Long Phú, xã Phước Thái, Thành phố Đồng Nai"
  },
  {
   "office_id": "26422-hcc-1",
@@ -77657,7 +78078,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Long Phú, xã Phước Thái, Tỉnh Đồng Nai"
+  "address_full": "ấp Long Phú, xã Phước Thái, Thành phố Đồng Nai"
  },
  {
   "office_id": "26425-cong_an-1",
@@ -77686,7 +78107,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Việt Kiều, xã Xuân Lộc, Tỉnh Đồng Nai"
+  "address_full": "Ấp Việt Kiều, xã Xuân Lộc, Thành phố Đồng Nai"
  },
  {
   "office_id": "26425-hcc-1",
@@ -77715,7 +78136,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "số 08 đường Hoàng Văn Thụ, khu phố 1, xã Xuân Lộc, Tỉnh Đồng Nai"
+  "address_full": "số 08 đường Hoàng Văn Thụ, khu phố 1, xã Xuân Lộc, Thành phố Đồng Nai"
  },
  {
   "office_id": "26428-cong_an-1",
@@ -77744,7 +78165,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 14, ấp 2B, xã Xuân Bắc, Tỉnh Đồng Nai"
+  "address_full": "Tổ 14, ấp 2B, xã Xuân Bắc, Thành phố Đồng Nai"
  },
  {
   "office_id": "26428-hcc-1",
@@ -77773,7 +78194,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp 2B, xã Xuân Bắc, Tỉnh Đồng Nai"
+  "address_full": "ấp 2B, xã Xuân Bắc, Thành phố Đồng Nai"
  },
  {
   "office_id": "26434-cong_an-1",
@@ -77802,7 +78223,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Tân Hòa, xã Xuân Thành, Tỉnh Đồng Nai"
+  "address_full": "Ấp Tân Hòa, xã Xuân Thành, Thành phố Đồng Nai"
  },
  {
   "office_id": "26434-hcc-1",
@@ -77831,7 +78252,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tỉnh lộ 766, ấp Tân Hòa, xã Xuân Thành, Tỉnh Đồng Nai"
+  "address_full": "Tỉnh lộ 766, ấp Tân Hòa, xã Xuân Thành, Thành phố Đồng Nai"
  },
  {
   "office_id": "26446-cong_an-1",
@@ -77860,7 +78281,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp 3, xã Xuân Hòa, Tỉnh Đồng Nai"
+  "address_full": "Ấp 3, xã Xuân Hòa, Thành phố Đồng Nai"
  },
  {
   "office_id": "26446-hcc-1",
@@ -77889,7 +78310,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "tổ 1, ấp 3, đường Quốc lộ 1A, xã Xuân Hòa, Tỉnh Đồng Nai"
+  "address_full": "tổ 1, ấp 3, đường Quốc lộ 1A, xã Xuân Hòa, Thành phố Đồng Nai"
  },
  {
   "office_id": "26458-cong_an-1",
@@ -77918,7 +78339,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 1A, ấp Bình Tân, xã Xuân Phú, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 1A, ấp Bình Tân, xã Xuân Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "26458-hcc-1",
@@ -77947,7 +78368,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 1A, ấp Bình Tân, xã Xuân Phú, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 1A, ấp Bình Tân, xã Xuân Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "26461-cong_an-1",
@@ -77976,7 +78397,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Tân Mỹ, xã Xuân Định, Tỉnh Đồng Nai"
+  "address_full": "Ấp Tân Mỹ, xã Xuân Định, Thành phố Đồng Nai"
  },
  {
   "office_id": "26461-hcc-1",
@@ -78005,7 +78426,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Quốc lộ 1A, ấp Bảo Định, xã Xuân Định, Tỉnh Đồng Nai"
+  "address_full": "Quốc lộ 1A, ấp Bảo Định, xã Xuân Định, Thành phố Đồng Nai"
  },
  {
   "office_id": "26485-cong_an-1",
@@ -78034,7 +78455,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Ngô Gia Tự, xã Nhơn Trạch, Tỉnh Đồng Nai"
+  "address_full": "Đường Ngô Gia Tự, xã Nhơn Trạch, Thành phố Đồng Nai"
  },
  {
   "office_id": "26485-hcc-1",
@@ -78063,7 +78484,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Phạm Văn Thuận, ấp Xóm Hố, xã Phú Hội, Tỉnh Đồng Nai"
+  "address_full": "đường Phạm Văn Thuận, ấp Xóm Hố, xã Phú Hội, Thành phố Đồng Nai"
  },
  {
   "office_id": "26491-cong_an-1",
@@ -78092,7 +78513,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Ấp Cát Lái, xã Đại Phước, Tỉnh Đồng Nai"
+  "address_full": "Ấp Cát Lái, xã Đại Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "26491-hcc-1",
@@ -78121,7 +78542,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Lý Thái Tổ, ấp Phước Lý, xã Đại Phước, Tỉnh Đồng Nai"
+  "address_full": "đường Lý Thái Tổ, ấp Phước Lý, xã Đại Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "26503-cong_an-1",
@@ -78150,7 +78571,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Hùng Vương, ấp Bàu Bông, xã Phước An, Tỉnh Đồng Nai"
+  "address_full": "Đường Hùng Vương, ấp Bàu Bông, xã Phước An, Thành phố Đồng Nai"
  },
  {
   "office_id": "26503-hcc-1",
@@ -78179,7 +78600,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "đường Hùng Vương, ấp Bàu Bông, xã Phước An, Tỉnh Đồng Nai"
+  "address_full": "đường Hùng Vương, ấp Bàu Bông, xã Phước An, Thành phố Đồng Nai"
  },
  {
   "office_id": "26506-cong_an-1",
@@ -85788,6 +86209,55 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "Đường 827C, ấp Long Thành, xã An Lục Long, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "31-cong_an-1",
+  "level": "tinh",
+  "province_code": "31",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an thành phố Hải Phòng",
+  "address": "Số 2 Lê Đại Hành, phường Hồng Bàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0225.3842298",
+  "email": "conganthanhpho@haiphong.gov.vn",
+  "website": "https://congan.haiphong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-haiphong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-haiphong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-haiphong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-haiphong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-haiphong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Số 2 Lê Đại Hành, phường Hồng Bàng, Thành phố Hải Phòng"
  },
  {
   "office_id": "31-diem_tiep_nhan-1",
@@ -93960,6 +94430,50 @@
   "address_full": "Ấp Kinh Đào, xã Đất Mũi, Tỉnh Cà Mau"
  },
  {
+  "office_id": "33-cong_an-1",
+  "level": "tinh",
+  "province_code": "33",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Hưng Yên",
+  "address": "Số 45 đường Hải Thượng Lãn Ông, phường Phố Hiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02213.863.465",
+  "email": "",
+  "website": "https://congan.hungyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại là trực ban Công an tỉnh",
+  "provenance": {
+   "name": {
+    "source_id": "congan-hungyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-hungyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-hungyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-hungyen-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Số 45 đường Hải Thượng Lãn Ông, phường Phố Hiến, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "33-thue-1",
   "level": "tinh",
   "province_code": "33",
@@ -93997,6 +94511,50 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "01 Nam Cao, phường Phố Hiến, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "37-cong_an-1",
+  "level": "tinh",
+  "province_code": "37",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Ninh Bình",
+  "address": "Đường Đinh Tất Miễn, phường Hoa Lư",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0229.3871.097",
+  "email": "",
+  "website": "https://congan.ninhbinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-ninhbinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-ninhbinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-ninhbinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-ninhbinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Đường Đinh Tất Miễn, phường Hoa Lư, Tỉnh Ninh Bình"
  },
  {
   "office_id": "37-thue-1001",
@@ -95124,6 +95682,45 @@
   },
   "province_name": "Nghệ An",
   "address_full": "366, Đại lộ Lê Nin, phường Trường Vinh, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "42-cong_an-1",
+  "level": "tinh",
+  "province_code": "42",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Hà Tĩnh",
+  "address": "Số 04 Nguyễn Thiếp, phường Thành Sen",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://congan.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-hatinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-hatinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-hatinh-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 04 Nguyễn Thiếp, phường Thành Sen, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "42-thue-1",
@@ -97920,13 +98517,150 @@
   "address_full": "Trụ sở Khu phố 3, Phường Đông Hòa, Tỉnh Đắk Lắk"
  },
  {
+  "office_id": "68-cong_an-1",
+  "level": "tinh",
+  "province_code": "68",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Lâm Đồng",
+  "address": "Số 4 đường Trần Bình Trọng, phường Cam Ly - Đà Lạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02633.822.043",
+  "email": "ca@lamdong.gov.vn",
+  "website": "https://congan.lamdong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-lamdong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-lamdong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-lamdong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-lamdong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-lamdong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 4 đường Trần Bình Trọng, phường Cam Ly - Đà Lạt, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "68-thue-1",
+  "level": "tinh",
+  "province_code": "68",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế tỉnh Lâm Đồng",
+  "address": "Số 01 Đường Trần Phú, Phường Xuân Hương - Đà Lạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://lamdong.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi",
+  "provenance": {
+   "name": {
+    "source_id": "gdt-dc-lamdong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "gdt-dc-lamdong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "gdt-dc-lamdong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lâm Đồng",
+  "address_full": "Số 01 Đường Trần Phú, Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "75-cong_an-1",
+  "level": "tinh",
+  "province_code": "75",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an thành phố Đồng Nai",
+  "address": "Đường Trần Quốc Toản, phường Trấn Biên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0693.480.100",
+  "email": "congan@dongnai.gov.vn",
+  "website": "https://congan.dongnai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-dongnai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-dongnai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-dongnai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-dongnai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-dongnai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Nai",
+  "address_full": "Đường Trần Quốc Toản, phường Trấn Biên, Thành phố Đồng Nai"
+ },
+ {
   "office_id": "75-hcc-1",
   "level": "tinh",
   "province_code": "75",
   "unit_code": "",
   "unit_name": "",
   "office_type": "hcc",
-  "name": "Trung tâm Phục vụ hành chính công tỉnh Đồng Nai",
+  "name": "Trung tâm Phục vụ hành chính công thành phố Đồng Nai",
   "address": "225, đường Võ Thị Sáu, khu phố 7, phường Trấn Biên",
   "latitude": "",
   "longitude": "",
@@ -97951,7 +98685,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "225, đường Võ Thị Sáu, khu phố 7, phường Trấn Biên, Tỉnh Đồng Nai"
+  "address_full": "225, đường Võ Thị Sáu, khu phố 7, phường Trấn Biên, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-1",
@@ -97960,11 +98694,11 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế tỉnh Đồng Nai",
-  "address": "Số 1888/1, đường Nguyễn Ái Quốc, khu phố 4, phường Trấn Biên",
+  "name": "Thuế thành phố Đồng Nai",
+  "address": "số 1888/1, Nguyễn Ái Quốc, phường Trấn Biên",
   "latitude": "",
   "longitude": "",
-  "phone": "0251.3846718",
+  "phone": "02513846718",
   "email": "",
   "website": "https://dongnai.gdt.gov.vn",
   "facebook": "",
@@ -97974,28 +98708,28 @@
   "notes": "",
   "provenance": {
    "name": {
-    "source_id": "gdt-dc-dongnai-2026",
+    "source_id": "gdt-dongnai-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
    "address": {
-    "source_id": "gdt-dc-dongnai-2026",
+    "source_id": "gdt-dongnai-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
    "phone": {
-    "source_id": "gdt-dc-dongnai-2026",
+    "source_id": "gdt-dongnai-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
    "website": {
-    "source_id": "gdt-dc-dongnai-2026",
+    "source_id": "gdt-dongnai-2026",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Số 1888/1, đường Nguyễn Ái Quốc, khu phố 4, phường Trấn Biên, Tỉnh Đồng Nai"
+  "address_full": "số 1888/1, Nguyễn Ái Quốc, phường Trấn Biên, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-1001",
@@ -98004,7 +98738,7 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế cơ sở 10 tỉnh Đồng Nai",
+  "name": "Thuế cơ sở 10 thành phố Đồng Nai",
   "address": "1192 Phú Riềng Đỏ, Phường Bình Phước",
   "latitude": "",
   "longitude": "",
@@ -98039,7 +98773,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "1192 Phú Riềng Đỏ, Phường Bình Phước, Tỉnh Đồng Nai"
+  "address_full": "1192 Phú Riềng Đỏ, Phường Bình Phước, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-301",
@@ -98048,7 +98782,7 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế cơ sở 3 tỉnh Đồng Nai",
+  "name": "Thuế cơ sở 3 thành phố Đồng Nai",
   "address": "244 Cách Mạng Tháng 8, Phường Trấn Biên",
   "latitude": "",
   "longitude": "",
@@ -98078,7 +98812,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "244 Cách Mạng Tháng 8, Phường Trấn Biên, Tỉnh Đồng Nai"
+  "address_full": "244 Cách Mạng Tháng 8, Phường Trấn Biên, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-401",
@@ -98087,7 +98821,7 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế cơ sở 4 tỉnh Đồng Nai",
+  "name": "Thuế cơ sở 4 thành phố Đồng Nai",
   "address": "Hiệp Tâm 1, Xã Định Quán",
   "latitude": "",
   "longitude": "",
@@ -98122,7 +98856,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Hiệp Tâm 1, Xã Định Quán, Tỉnh Đồng Nai"
+  "address_full": "Hiệp Tâm 1, Xã Định Quán, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-501",
@@ -98131,7 +98865,7 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế cơ sở 5 tỉnh Đồng Nai",
+  "name": "Thuế cơ sở 5 thành phố Đồng Nai",
   "address": "Đường Nguyễn Hữu Cảnh, Khu Phước Hải, Xã Long Thành - Đồng Nai",
   "latitude": "",
   "longitude": "",
@@ -98166,7 +98900,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Nguyễn Hữu Cảnh, Khu Phước Hải, Xã Long Thành - Đồng Nai, Tỉnh Đồng Nai"
+  "address_full": "Đường Nguyễn Hữu Cảnh, Khu Phước Hải, Xã Long Thành - Đồng Nai, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-601",
@@ -98175,7 +98909,7 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế cơ sở 6 tỉnh Đồng Nai",
+  "name": "Thuế cơ sở 6 thành phố Đồng Nai",
   "address": "KP3, Đường Nguyễn Hữu Cảnh, Xã Trảng Bom",
   "latitude": "",
   "longitude": "",
@@ -98210,7 +98944,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "KP3, Đường Nguyễn Hữu Cảnh, Xã Trảng Bom, Tỉnh Đồng Nai"
+  "address_full": "KP3, Đường Nguyễn Hữu Cảnh, Xã Trảng Bom, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-701",
@@ -98219,7 +98953,7 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế cơ sở 7 tỉnh Đồng Nai",
+  "name": "Thuế cơ sở 7 thành phố Đồng Nai",
   "address": "Khu phố 1, Xã Tân Khai",
   "latitude": "",
   "longitude": "",
@@ -98249,7 +98983,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Khu phố 1, Xã Tân Khai, Tỉnh Đồng Nai"
+  "address_full": "Khu phố 1, Xã Tân Khai, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-801",
@@ -98258,7 +98992,7 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế cơ sở 8 tỉnh Đồng Nai",
+  "name": "Thuế cơ sở 8 thành phố Đồng Nai",
   "address": "Đường Võ Nguyên Giáp, KP.5, Phường Phước Bình",
   "latitude": "",
   "longitude": "",
@@ -98293,7 +99027,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Đường Võ Nguyên Giáp, KP.5, Phường Phước Bình, Tỉnh Đồng Nai"
+  "address_full": "Đường Võ Nguyên Giáp, KP.5, Phường Phước Bình, Thành phố Đồng Nai"
  },
  {
   "office_id": "75-thue-901",
@@ -98302,7 +99036,7 @@
   "unit_code": "",
   "unit_name": "",
   "office_type": "thue",
-  "name": "Thuế cơ sở 9 tỉnh Đồng Nai",
+  "name": "Thuế cơ sở 9 thành phố Đồng Nai",
   "address": "270, Quốc lộ 13, xã Lộc Ninh",
   "latitude": "",
   "longitude": "",
@@ -98337,7 +99071,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "270, Quốc lộ 13, xã Lộc Ninh, Tỉnh Đồng Nai"
+  "address_full": "270, Quốc lộ 13, xã Lộc Ninh, Thành phố Đồng Nai"
  },
  {
   "office_id": "79-thue-1",
@@ -99200,6 +99934,55 @@
   "address_full": "Quốc lộ 80, Ấp Bình Lợi, xã Lấp Vò, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "86-cong_an-1",
+  "level": "tinh",
+  "province_code": "86",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Vĩnh Long",
+  "address": "71/22A, Phó Cơ Điều, Phường Phước Hậu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703.823.328",
+  "email": "bientap.ca@vinhlong.gov.vn",
+  "website": "https://congan.vinhlong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-vinhlong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-vinhlong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-vinhlong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-vinhlong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-vinhlong-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "71/22A, Phó Cơ Điều, Phường Phước Hậu, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "86-hcc-1",
   "level": "tinh",
   "province_code": "86",
@@ -99811,6 +100594,50 @@
   "address_full": "Số 99A9 Đồng Văn Cống, Phường Bến Tre, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "91-cong_an-1",
+  "level": "tinh",
+  "province_code": "91",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh An Giang",
+  "address": "Số 368 đường Trần Văn Giàu, phường Rạch Giá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "069.3686.112",
+  "email": "",
+  "website": "https://congan.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi đây là cổng số 1; cổng số 2: Số 1075k đường Lâm Quang Ky, phường Rạch Giá",
+  "provenance": {
+   "name": {
+    "source_id": "congan-angiang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-angiang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-angiang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-angiang-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 368 đường Trần Văn Giàu, phường Rạch Giá, Tỉnh An Giang"
+ },
+ {
   "office_id": "91-thue-1",
   "level": "tinh",
   "province_code": "91",
@@ -100332,6 +101159,55 @@
   },
   "province_name": "An Giang",
   "address_full": "Số 2, đường Nguyễn Huệ, xã Chợ Mới, Tỉnh An Giang"
+ },
+ {
+  "office_id": "92-cong_an-1",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an thành phố Cần Thơ",
+  "address": "Số 9A, Trần Phú, Phường Cái Khế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0693.672010",
+  "email": "catp@cantho.gov.vn",
+  "website": "https://congan.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "congan-cantho-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-cantho-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "congan-cantho-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "congan-cantho-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-cantho-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 9A, Trần Phú, Phường Cái Khế, Thành phố Cần Thơ"
  },
  {
   "office_id": "92-diem_tiep_nhan-1",

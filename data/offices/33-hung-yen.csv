@@ -1,2 +1,3 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+33-cong_an-1,tinh,33,,,cong_an,Công an tỉnh Hưng Yên,"Số 45 đường Hải Thượng Lãn Ông, phường Phố Hiến",,,02213.863.465,,https://congan.hungyen.gov.vn,,,,,congan-hungyen-2026,2026-12-23,transcribed,Số điện thoại là trực ban Công an tỉnh
 33-thue-1,tinh,33,,,thue,Thuế tỉnh Hưng Yên,"01 Nam Cao, phường Phố Hiến",,,,,https://hungyen.gdt.gov.vn,,,,,gdt-hungyen-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

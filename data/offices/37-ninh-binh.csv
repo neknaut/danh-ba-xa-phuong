@@ -1,4 +1,5 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+37-cong_an-1,tinh,37,,,cong_an,Công an tỉnh Ninh Bình,"Đường Đinh Tất Miễn, phường Hoa Lư",,,0229.3871.097,,https://congan.ninhbinh.gov.vn,,,,,congan-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-1001,tinh,37,,,thue,Thuế cơ sở 10 tỉnh Ninh Bình,"Số 37 Biên Hoà, phường Phủ Lý",,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-1101,tinh,37,,,thue,Thuế cơ sở 11 tỉnh Ninh Bình,"Đường Lê Hoàn, xã Tân Thanh",,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-1201,tinh,37,,,thue,Thuế cơ sở 12 tỉnh Ninh Bình,"Tổ dân phố số 1, phường Duy Tiên",,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,

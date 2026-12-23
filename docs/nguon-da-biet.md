@@ -13,6 +13,8 @@ Chỉ nhận địa chỉ theo địa giới sau 1/7/2025 (xem [CONTRIBUTING.md]
 | Hà Tĩnh | Thông báo 354/TB-UBND năm 2025, phụ lục | Trụ sở Đảng ủy, UBND 69 xã, phường | Cổng hatinh.gov.vn báo "tạm thời gián đoạn" (12/2026); chỉ thấy bản chép trên trang luật, không dùng được |
 | Cao Bằng | Công văn 1826/UBND-KT ngày 20/6/2025 (Báo Cao Bằng đưa tin) | Trụ sở làm việc các xã, phường mới | Cần xem địa chỉ có theo địa giới mới không |
 | Tuyên Quang | Văn bản của tỉnh về các xã thuộc tỉnh Hà Giang cũ | Trung tâm phục vụ hành chính công | Thông báo 78/TB-UBND chỉ có 51 xã của Tuyên Quang cũ |
+| Cả nước | Cổng thông tin chính thức của UBND tỉnh | Trụ sở UBND tỉnh | Chân trang phần lớn cổng chỉ ghi địa chỉ ban biên tập, không dùng được; cần trang giới thiệu hoặc văn bản ghi rõ trụ sở. Đã có Lạng Sơn, Sơn La, Bắc Ninh, Gia Lai |
+| Nhiều tỉnh | Trang `congan.<tỉnh>.gov.vn` | Trụ sở Công an tỉnh | Chưa có: Hà Nội, Tuyên Quang, Lai Châu, Bắc Ninh, Phú Thọ, Nghệ An, Quảng Trị, Huế, Đà Nẵng, Quảng Ngãi, Gia Lai, Khánh Hòa, Đắk Lắk, Tây Ninh, Đồng Tháp; TP Hồ Chí Minh chân trang còn ghi quận |
 | Thuế (nhiều tỉnh) | Trang "Địa chỉ cơ quan Thuế" trên `<tỉnh>.gdt.gov.vn` | Thuế cơ sở | 171/350 chưa có: trang còn ghi Chi cục Thuế (tổ chức cũ), địa chỉ cũ hoặc để trống. Lạng Sơn để trống cả Thuế tỉnh |
 
 ## Đã xem, không dùng được

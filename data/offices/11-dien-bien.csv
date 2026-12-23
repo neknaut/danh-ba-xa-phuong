@@ -1,4 +1,5 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+11-cong_an-1,tinh,11,,,cong_an,Công an tỉnh Điện Biên,"SỐ 312, ĐƯỜNG VÕ NGUYÊN GIÁP, PHƯỜNG ĐIỆN BIÊN PHỦ",,,0335.27.27.27,cadienbien@gmail.com,https://congan.dienbien.gov.vn,,,,,congan-dienbien-2026,2026-12-23,transcribed,
 11-thue-1,tinh,11,,,thue,Thuế tỉnh Điện Biên,"Đường 7/5, tổ dân phố 7 tháng 5, phường Điện Biên Phủ",,,021.53 837266,,https://dienbien.gdt.gov.vn,,,,,gdt-dienbien-2026,2026-12-23,transcribed,
 11-thue-101,tinh,11,,,thue,Thuế cơ sở 1 tỉnh Điện Biên,Phường Điện Biên Phủ,,,02153.810.514,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
 11-thue-201,tinh,11,,,thue,Thuế cơ sở 2 tỉnh Điện Biên,Phường Mường Thanh,,,02153.925.698,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,

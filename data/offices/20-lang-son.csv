@@ -192,4 +192,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 06637-cong_an-1,xa,20,06637,Châu Sơn,cong_an,,"Thôn Thống Nhất, Xã Châu Sơn",,,,,,,,,,ls-ca-65-2025,2026-12-23,transcribed,
 06637-hcc-1,xa,20,06637,Châu Sơn,hcc,,"Thôn Thống Nhất, xã Châu Sơn",,,0985435486,,,,,,,ls-ttpvhcc-2025,2026-12-23,transcribed,
 06637-ubnd-1,xa,20,06637,Châu Sơn,ubnd,,"thôn Thống nhất, xã Châu Sơn",,,,,,,,,,ls-ubnd-65-2025,2026-12-23,transcribed,
+20-cong_an-1,tinh,20,,,cong_an,Công an tỉnh Lạng Sơn,"Thôn Khòn Khuyên, Phường Đông Kinh, Tỉnh Lạng Sơn, Việt Nam",,,0692.566.112,congantinh@langson.gov.vn,https://congan.langson.gov.vn,,,,,congan-langson-2026,2026-12-23,transcribed,
 20-hcc-1,tinh,20,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Lạng Sơn,"Phố Dã Tượng, phường Lương Văn Tri",,,02053800007,,,,,,,ls-ttpvhcc-2025,2026-12-23,transcribed,
+20-ubnd-1,tinh,20,,,ubnd,Ủy ban nhân dân tỉnh Lạng Sơn,"Số 02 đường Hùng Vương, phường Lương Văn Tri",,,,,https://langson.gov.vn,,,,,langson-2026,2026-12-23,transcribed,Chân trang ghi địa chỉ này cho cơ quan chủ quản UBND tỉnh

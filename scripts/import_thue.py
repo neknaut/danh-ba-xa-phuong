@@ -45,6 +45,9 @@ def new_address_problem(addr, names, cities):
     units = [norm_name(m.strip()) for m in UNIT_RE.findall(addr)]
     if not units:
         return "không ghi xã, phường"
+    # Tên có gạch ngang ("Cam Ly - Đà Lạt") bị UNIT_RE cắt ở dấu gạch: so cả câu
+    if any(" - " in n and n in norm_name(addr) for n in names):
+        return ""
     if not any(u in names for u in units):
         return "tên xã, phường không có trong danh mục của tỉnh"
     return ""
