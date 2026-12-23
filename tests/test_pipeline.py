@@ -23,6 +23,7 @@ FAKE_PDF_TEXT = """
     2    99002    Xã Mẫu Hai                           Tỉnh Thử Nghiệm
     3    99003    Đặc khu Mẫu Ba Tỉnh Thử Nghiệm
     4    99004    Xã Thành Mẫu Thành phố Kiểm Tra
+5 99005 Phường Tỉnh Lộ Tp Thử Nghiệm Hai
 """
 
 OFFICE_HEADER = None
@@ -50,7 +51,9 @@ class Pipeline(unittest.TestCase):
             common.SOURCE_FIELDS)
         write(self.tmp / "data/reference/provinces.csv", [
             {"province_code": "99", "province_name": "Thử Nghiệm",
-             "province_full_name": "Tỉnh Thử Nghiệm", "source_id": "fake-src"}], common.PROVINCE_FIELDS)
+             "province_full_name": "Tỉnh Thử Nghiệm", "source_id": "fake-src"},
+            {"province_code": "98", "province_name": "Thử Nghiệm Hai",
+             "province_full_name": "Thành phố Thử Nghiệm Hai", "source_id": "fake-src"}], common.PROVINCE_FIELDS)
         (self.tmp / "data/offices").mkdir(parents=True)
 
     def tearDown(self):
@@ -79,7 +82,9 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         with open(self.tmp / "data/reference/units.csv", encoding="utf-8") as f:
             units = list(csv.DictReader(f))
-        self.assertEqual([u["unit_code"] for u in units], ["99001", "99002", "99003", "99004"])
+        self.assertEqual([u["unit_code"] for u in units], ["99001", "99002", "99003", "99004", "99005"])
+        self.assertEqual(units[4]["unit_name"], "Tỉnh Lộ")
+        self.assertEqual(units[4]["province_code"], "98")
         self.assertEqual(units[2]["unit_type"], "Đặc khu")
         self.assertEqual(units[2]["unit_name"], "Mẫu Ba")
         self.assertEqual(units[0]["province_code"], "99")
@@ -102,6 +107,16 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(o["provenance"]["coordinates"]["checked_date"], "2026-01-03")
         self.assertEqual(o["provenance"]["address"]["checked_date"], "2026-01-02")
         self.assertEqual(o["address_full"], "Số 1 đường A, phường Mẫu Một, Tỉnh Thử Nghiệm")
+        p = next(x for x in data if x["office_id"] == "99-cong_an-1")
+        self.assertEqual(p["address_full"], "Số 1 đường A, phường Mẫu Một, Tỉnh Thử Nghiệm")
+
+    def test_address_full_does_not_guess_ward(self):
+        self.import_units()
+        write(self.tmp / "data/offices/99-thu-nghiem.csv", [self.office(address="Số 8 ngõ 6 phố B")],
+              self.c.OFFICE_FIELDS)
+        self.assertEqual(self.run_script("build.py").returncode, 0)
+        data = json.loads((self.tmp / "dist/offices.json").read_text(encoding="utf-8"))
+        self.assertEqual(data[0]["address_full"], "Số 8 ngõ 6 phố B, Tỉnh Thử Nghiệm")
 
     def expect_error(self, rows, needle):
         self.import_units()

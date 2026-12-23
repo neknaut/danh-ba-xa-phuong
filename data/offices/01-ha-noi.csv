@@ -1,0 +1,86 @@
+office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+00004-ubnd-1,xa,01,00004,Ba Đình,ubnd,,"Số 2, phố Trúc Bạch, phường Ba Đình",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00008-ubnd-1,xa,01,00008,Ngọc Hà,ubnd,,"Số 25, phố Liễu Giai, phường Ngọc Hà",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00025-ubnd-1,xa,01,00025,Giảng Võ,ubnd,,"Số 525, phố Kim Mã, phường Giảng Võ",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00070-ubnd-1,xa,01,00070,Hoàn Kiếm,ubnd,,"Số 126 Hàng Trống, phường Hoàn Kiếm",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00082-ubnd-1,xa,01,00082,Cửa Nam,ubnd,,"Số 29 Quang Trung, phường Cửa Nam",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00091-ubnd-1,xa,01,00091,Phú Thượng,ubnd,,"Số 58 Phú Xá, phường Phú Thượng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00097-ubnd-1,xa,01,00097,Hồng Hà,ubnd,,"Số 30 phố Tứ Liên, phường Hồng Hà",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00103-ubnd-1,xa,01,00103,Tây Hồ,ubnd,,"Số 657 Lạc Long Quân, phường Tây Hồ",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00118-ubnd-1,xa,01,00118,Bồ Đề,ubnd,,"Số 270, đường Ngọc Thuỵ, phường Bồ Đề",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00127-ubnd-1,xa,01,00127,Việt Hưng,ubnd,,"Số 01 phố Vạn Hạnh, phường Việt Hưng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00136-ubnd-1,xa,01,00136,Phúc Lợi,ubnd,,"Tổ 6, phường Phúc Lợi",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00145-ubnd-1,xa,01,00145,Long Biên,ubnd,,"Số 199 đường Bát Khối, phường Long Biên",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00160-ubnd-1,xa,01,00160,Nghĩa Đô,ubnd,,"Số 45 phố Nghĩa Tân, phường Nghĩa Đô",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00166-ubnd-1,xa,01,00166,Cầu Giấy,ubnd,,"Số 96 Trần Thái Tông, phường Cầu Giấy",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00175-ubnd-1,xa,01,00175,Yên Hòa,ubnd,,"Số 231 Nguyễn Ngọc Vũ, phường Yên Hòa",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00190-ubnd-1,xa,01,00190,Ô Chợ Dừa,ubnd,,Số 61 phố Hoàng cầu,,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00199-ubnd-1,xa,01,00199,Láng,ubnd,,"Số 79A ngõ 25 Vũ Ngọc Phan, phường Láng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00226-ubnd-1,xa,01,00226,Văn Miếu - Quốc Tử Giám,ubnd,,"Số 188 Kim Hoa, phường Văn Miếu - Quốc Tử Giám",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00229-ubnd-1,xa,01,00229,Kim Liên,ubnd,,"Số 02 ngõ 4B phố Đặng Văn Ngữ, phường Kim Liên",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00235-ubnd-1,xa,01,00235,Đống Đa,ubnd,,"Số 59 phố Hoàng cầu, phường Đống Đa",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00256-ubnd-1,xa,01,00256,Hai Bà Trưng,ubnd,,"Số 30 Lê Đại Hành, phường Hai Bà Trưng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00283-ubnd-1,xa,01,00283,Vĩnh Tuy,ubnd,,"Số 35 phố Vĩnh Tuy, phường Vĩnh Tuy",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00292-ubnd-1,xa,01,00292,Bạch Mai,ubnd,,"Số 33 Đại Cồ Việt, phường Bạch Mai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00301-ubnd-1,xa,01,00301,Vĩnh Hưng,ubnd,,"Số 177 phố Thanh Đàm, phường Vĩnh Hưng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00316-ubnd-1,xa,01,00316,Định Công,ubnd,,"Số 1 ngõ 282 đường Kim Giang, phường Định Công",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00322-ubnd-1,xa,01,00322,Tương Mai,ubnd,,"Số 2/224 đường Hoàng Mai, phường Tương Mai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00328-ubnd-1,xa,01,00328,Lĩnh Nam,ubnd,,"Số 669 đường Lĩnh Nam, phường Lĩnh Nam",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00331-ubnd-1,xa,01,00331,Hoàng Mai,ubnd,,"Số 8 ngõ 6 phố Bùi Huy Bích, phường Hoàng Mai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00337-ubnd-1,xa,01,00337,Hoàng Liệt,ubnd,,"Số 5, đường Linh Đường, phường Hoàng Liệt",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00340-ubnd-1,xa,01,00340,Yên Sở,ubnd,,Số 8 ngõ 6 phố Bùi Huy Bích,,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00352-ubnd-1,xa,01,00352,Phương Liệt,ubnd,,"Số 136 Nguyễn Ngọc Nại, phường Phương Liệt",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00364-ubnd-1,xa,01,00364,Khương Đình,ubnd,,"Số 33 Khương Hạ, phường Khương Đình",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00367-ubnd-1,xa,01,00367,Thanh Xuân,ubnd,,"Số 9 Khuất Duy Tiến, phường Thanh Xuân",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00541-ubnd-1,xa,01,00541,Phù Đổng,ubnd,,"Thôn Thượng, xã Phù Đổng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00562-ubnd-1,xa,01,00562,Thuận An,ubnd,,"Đường Dương Đức Hiền, thôn Cừ Keo, xã Thuận An",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00565-ubnd-1,xa,01,00565,Gia Lâm,ubnd,,"Số 01 phố Thuận An, xã Gia Lâm",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00577-ubnd-1,xa,01,00577,Bát Tràng,ubnd,,"Thôn Đào Xuyên, xã Bát Tràng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00592-ubnd-1,xa,01,00592,Từ Liêm,ubnd,,"Số 125 đường Hồ Tùng Mậu, phường Từ Liêm",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00598-ubnd-1,xa,01,00598,Thượng Cát,ubnd,,"Số 55 đường Yên Nội, phường Thượng Cát",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00602-ubnd-1,xa,01,00602,Đông Ngạc,ubnd,,"Phố Văn Hội, TDP số 2 phường Đông Ngạc",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00611-ubnd-1,xa,01,00611,Xuân Đỉnh,ubnd,,"Phố Minh Tảo, phường Xuân Đỉnh",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00613-ubnd-1,xa,01,00613,Tây Tựu,ubnd,,"TDP Ngọa Long 2, phường Tây Tựu",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+00619-ubnd-1,xa,01,00619,Phú Diễn,ubnd,,"Tổ dân phố số 18, phường Phú Diễn",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00622-ubnd-1,xa,01,00622,Xuân Phương,ubnd,,"Số 28 đường Foresa 4B, KĐT Xuân Phương, phường Xuân Phương",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00634-ubnd-1,xa,01,00634,Tây Mỗ,ubnd,,"Số 169 đường Đại Mỗ, phường Tây Mỗ",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+00637-ubnd-1,xa,01,00637,Đại Mỗ,ubnd,,"Số 76 đường Trung Văn, phường Đại Mỗ",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+08974-ubnd-1,xa,01,08974,Quang Minh,ubnd,,"Thôn Nội Đồng, xã Quang Minh",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+08980-ubnd-1,xa,01,08980,Yên Lãng,ubnd,,"Thôn 1 - Thạch Đà, xã Yên Lãng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+08995-ubnd-1,xa,01,08995,Tiến Thắng,ubnd,,"Thôn Văn Lôi, xã Tiến Thắng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09022-ubnd-1,xa,01,09022,Mê Linh,ubnd,,"Thôn Tráng Việt, xã Mê Linh",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09552-ubnd-1,xa,01,09552,Kiến Hưng,ubnd,,"Lô C3, Khu đô thị Văn Phú, phường Kiến Hưng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09556-ubnd-1,xa,01,09556,Hà Đông,ubnd,,"Số 2, phố Hà Cầu, phường Hà Đông",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09562-ubnd-1,xa,01,09562,Yên Nghĩa,ubnd,,"Tổ dân phố 10, phường Yên Nghĩa",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09568-ubnd-1,xa,01,09568,Phú Lương,ubnd,,"Tổ dân phố 4, phường Phú Lương",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09619-ubnd-1,xa,01,09619,Quảng Oai,ubnd,,"Số 252 đường Quảng Oai, xã Quảng Oai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09634-ubnd-1,xa,01,09634,Cổ Đô,ubnd,,"Thôn Mai Trai, xã Cổ Đô",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09661-ubnd-1,xa,01,09661,Minh Châu,ubnd,,"Thôn Chu Chàng, xã Minh Châu",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09664-ubnd-1,xa,01,09664,Vật Lại,ubnd,,"Thôn Vật Lai 3, xã Vật Lai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09676-ubnd-1,xa,01,09676,Bất Bạt,ubnd,,"Thôn Đan Thê, xã Bất Bạt",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09694-ubnd-1,xa,01,09694,Suối Hai,ubnd,,"Thôn Đức Thịnh, xã Suối Hai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09700-ubnd-1,xa,01,09700,Ba Vì,ubnd,,"Thôn Lặt, xã Ba Vì",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09706-ubnd-1,xa,01,09706,Yên Bài,ubnd,,"Thôn Bặn, xã Yên Bài",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09715-ubnd-1,xa,01,09715,Phúc Thọ,ubnd,,"Số 39 đường Lạc Trị, xã Phúc Thọ",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09739-ubnd-1,xa,01,09739,Phúc Lộc,ubnd,,"Số 99 thôn Nam Võng, xã Phúc Lộc",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09772-ubnd-1,xa,01,09772,Hát Môn,ubnd,,"Thôn 1 - Tam Thuấn, xã Hát Môn",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09784-ubnd-1,xa,01,09784,Đan Phượng,ubnd,,"Số 105, phố Tây Sơn, xã Đan Phượng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09787-ubnd-1,xa,01,09787,Liên Minh,ubnd,,"Số 121, đường Nam Sông Hồng, thôn 7, xã Liên Minh",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09817-ubnd-1,xa,01,09817,Ô Diên,ubnd,,"Số 3, đường Phan Xích, xã Ô Diên",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09832-ubnd-1,xa,01,09832,Hoài Đức,ubnd,,"Số 125 Đường Tỉnh lộ 422, xã Hoài Đức",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09856-ubnd-1,xa,01,09856,Dương Hòa,ubnd,,"Thôn 5, xã Dương Hòa",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09871-ubnd-1,xa,01,09871,Sơn Đồng,ubnd,,"Số 6 đường Tiền Yên, thôn Tiền Lệ, xã Sơn Đồng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09877-ubnd-1,xa,01,09877,An Khánh,ubnd,,"Thôn Lũng Vân, xã An Khánh",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09886-ubnd-1,xa,01,09886,Dương Nội,ubnd,,"Lô HC01- khu A khu đô thị mới Dương Nội, phường Dương Nội",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09895-ubnd-1,xa,01,09895,Quốc Oai,ubnd,,"Số 10, đường 17/8, xã Quốc Oai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09910-ubnd-1,xa,01,09910,Kiều Phú,ubnd,,"Thôn Phú Mỹ, xã Kiều Phú",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09931-ubnd-1,xa,01,09931,Hưng Đạo,ubnd,,"Thôn Thị Ngoại, xã Hưng Đạo",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+09952-ubnd-1,xa,01,09952,Phú Cát,ubnd,,"Thôn Đông Hạ, xã Phú Cát",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+10114-ubnd-1,xa,01,10114,Thanh Oai,ubnd,,"Số 135 phố Kim Bài, xã Thanh Oai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+10126-ubnd-1,xa,01,10126,Bình Minh,ubnd,,"Số 01 đường Bích Hòa - Cao Viên, thôn Mùi, xã Bình Minh",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+10144-ubnd-1,xa,01,10144,Tam Hưng,ubnd,,"Số 65 thôn Gia Vĩnh, xã Tam Hưng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+10180-ubnd-1,xa,01,10180,Dân Hòa,ubnd,,"Số 45 khu trung tâm thôn Tảo Dương, xã Dân Hòa",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+10273-ubnd-1,xa,01,10273,Phú Xuyên,ubnd,,"Tiểu khu Thao Chính, xã Phú Xuyên",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+10279-ubnd-1,xa,01,10279,Phượng Dực,ubnd,,"Thôn Phượng Vũ, xã Phượng Dực",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+10330-ubnd-1,xa,01,10330,Chuyên Mỹ,ubnd,,"Thôn Chính Vân, xã Chuyên Mỹ",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
+10342-ubnd-1,xa,01,10342,Đại Xuyên,ubnd,,"Thôn Hoà Thượng, xã Đại Xuyên",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,

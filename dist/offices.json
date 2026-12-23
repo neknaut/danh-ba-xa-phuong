@@ -1,1 +1,2467 @@
-[]
+[
+ {
+  "office_id": "00004-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00004",
+  "unit_name": "Ba Đình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 2, phố Trúc Bạch, phường Ba Đình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 2, phố Trúc Bạch, phường Ba Đình, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00008-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00008",
+  "unit_name": "Ngọc Hà",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 25, phố Liễu Giai, phường Ngọc Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 25, phố Liễu Giai, phường Ngọc Hà, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00025-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00025",
+  "unit_name": "Giảng Võ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 525, phố Kim Mã, phường Giảng Võ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 525, phố Kim Mã, phường Giảng Võ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00070-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00070",
+  "unit_name": "Hoàn Kiếm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 126 Hàng Trống, phường Hoàn Kiếm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 126 Hàng Trống, phường Hoàn Kiếm, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00082-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00082",
+  "unit_name": "Cửa Nam",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 29 Quang Trung, phường Cửa Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 29 Quang Trung, phường Cửa Nam, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00091-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00091",
+  "unit_name": "Phú Thượng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 58 Phú Xá, phường Phú Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 58 Phú Xá, phường Phú Thượng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00097-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00097",
+  "unit_name": "Hồng Hà",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 30 phố Tứ Liên, phường Hồng Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 30 phố Tứ Liên, phường Hồng Hà, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00103-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00103",
+  "unit_name": "Tây Hồ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 657 Lạc Long Quân, phường Tây Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 657 Lạc Long Quân, phường Tây Hồ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00118-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00118",
+  "unit_name": "Bồ Đề",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 270, đường Ngọc Thuỵ, phường Bồ Đề",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 270, đường Ngọc Thuỵ, phường Bồ Đề, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00127-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00127",
+  "unit_name": "Việt Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 01 phố Vạn Hạnh, phường Việt Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 01 phố Vạn Hạnh, phường Việt Hưng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00136-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00136",
+  "unit_name": "Phúc Lợi",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 6, phường Phúc Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Tổ 6, phường Phúc Lợi, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00145-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00145",
+  "unit_name": "Long Biên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 199 đường Bát Khối, phường Long Biên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 199 đường Bát Khối, phường Long Biên, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00160-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00160",
+  "unit_name": "Nghĩa Đô",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 45 phố Nghĩa Tân, phường Nghĩa Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 45 phố Nghĩa Tân, phường Nghĩa Đô, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00166-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00166",
+  "unit_name": "Cầu Giấy",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 96 Trần Thái Tông, phường Cầu Giấy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 96 Trần Thái Tông, phường Cầu Giấy, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00175-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00175",
+  "unit_name": "Yên Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 231 Nguyễn Ngọc Vũ, phường Yên Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 231 Nguyễn Ngọc Vũ, phường Yên Hòa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00190-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00190",
+  "unit_name": "Ô Chợ Dừa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 61 phố Hoàng cầu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 61 phố Hoàng cầu, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00199-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00199",
+  "unit_name": "Láng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 79A ngõ 25 Vũ Ngọc Phan, phường Láng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 79A ngõ 25 Vũ Ngọc Phan, phường Láng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00226-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00226",
+  "unit_name": "Văn Miếu - Quốc Tử Giám",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 188 Kim Hoa, phường Văn Miếu - Quốc Tử Giám",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 188 Kim Hoa, phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00229-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00229",
+  "unit_name": "Kim Liên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 02 ngõ 4B phố Đặng Văn Ngữ, phường Kim Liên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 02 ngõ 4B phố Đặng Văn Ngữ, phường Kim Liên, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00235-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00235",
+  "unit_name": "Đống Đa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 59 phố Hoàng cầu, phường Đống Đa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 59 phố Hoàng cầu, phường Đống Đa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00256-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00256",
+  "unit_name": "Hai Bà Trưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 30 Lê Đại Hành, phường Hai Bà Trưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 30 Lê Đại Hành, phường Hai Bà Trưng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00283-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00283",
+  "unit_name": "Vĩnh Tuy",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 35 phố Vĩnh Tuy, phường Vĩnh Tuy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 35 phố Vĩnh Tuy, phường Vĩnh Tuy, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00292-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00292",
+  "unit_name": "Bạch Mai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 33 Đại Cồ Việt, phường Bạch Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 33 Đại Cồ Việt, phường Bạch Mai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00301-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00301",
+  "unit_name": "Vĩnh Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 177 phố Thanh Đàm, phường Vĩnh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 177 phố Thanh Đàm, phường Vĩnh Hưng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00316-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00316",
+  "unit_name": "Định Công",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 1 ngõ 282 đường Kim Giang, phường Định Công",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 1 ngõ 282 đường Kim Giang, phường Định Công, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00322-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00322",
+  "unit_name": "Tương Mai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 2/224 đường Hoàng Mai, phường Tương Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 2/224 đường Hoàng Mai, phường Tương Mai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00328-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00328",
+  "unit_name": "Lĩnh Nam",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 669 đường Lĩnh Nam, phường Lĩnh Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 669 đường Lĩnh Nam, phường Lĩnh Nam, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00331-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00331",
+  "unit_name": "Hoàng Mai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 8 ngõ 6 phố Bùi Huy Bích, phường Hoàng Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 8 ngõ 6 phố Bùi Huy Bích, phường Hoàng Mai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00337-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00337",
+  "unit_name": "Hoàng Liệt",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 5, đường Linh Đường, phường Hoàng Liệt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 5, đường Linh Đường, phường Hoàng Liệt, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00340-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00340",
+  "unit_name": "Yên Sở",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 8 ngõ 6 phố Bùi Huy Bích",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 8 ngõ 6 phố Bùi Huy Bích, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00352-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00352",
+  "unit_name": "Phương Liệt",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 136 Nguyễn Ngọc Nại, phường Phương Liệt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 136 Nguyễn Ngọc Nại, phường Phương Liệt, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00364-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00364",
+  "unit_name": "Khương Đình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 33 Khương Hạ, phường Khương Đình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 33 Khương Hạ, phường Khương Đình, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00367-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00367",
+  "unit_name": "Thanh Xuân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 9 Khuất Duy Tiến, phường Thanh Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 9 Khuất Duy Tiến, phường Thanh Xuân, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00541-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00541",
+  "unit_name": "Phù Đổng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thượng, xã Phù Đổng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Thượng, xã Phù Đổng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00562-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00562",
+  "unit_name": "Thuận An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Dương Đức Hiền, thôn Cừ Keo, xã Thuận An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Đường Dương Đức Hiền, thôn Cừ Keo, xã Thuận An, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00565-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00565",
+  "unit_name": "Gia Lâm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 01 phố Thuận An, xã Gia Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 01 phố Thuận An, xã Gia Lâm, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00577-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00577",
+  "unit_name": "Bát Tràng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đào Xuyên, xã Bát Tràng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Đào Xuyên, xã Bát Tràng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00592-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00592",
+  "unit_name": "Từ Liêm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 125 đường Hồ Tùng Mậu, phường Từ Liêm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 125 đường Hồ Tùng Mậu, phường Từ Liêm, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00598-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00598",
+  "unit_name": "Thượng Cát",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 55 đường Yên Nội, phường Thượng Cát",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 55 đường Yên Nội, phường Thượng Cát, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00602-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00602",
+  "unit_name": "Đông Ngạc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Phố Văn Hội, TDP số 2 phường Đông Ngạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Phố Văn Hội, TDP số 2 phường Đông Ngạc, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00611-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00611",
+  "unit_name": "Xuân Đỉnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Phố Minh Tảo, phường Xuân Đỉnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Phố Minh Tảo, phường Xuân Đỉnh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00613-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00613",
+  "unit_name": "Tây Tựu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "TDP Ngọa Long 2, phường Tây Tựu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "TDP Ngọa Long 2, phường Tây Tựu, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00619-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00619",
+  "unit_name": "Phú Diễn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố số 18, phường Phú Diễn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Tổ dân phố số 18, phường Phú Diễn, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00622-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00622",
+  "unit_name": "Xuân Phương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 28 đường Foresa 4B, KĐT Xuân Phương, phường Xuân Phương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 28 đường Foresa 4B, KĐT Xuân Phương, phường Xuân Phương, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00634-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00634",
+  "unit_name": "Tây Mỗ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 169 đường Đại Mỗ, phường Tây Mỗ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 169 đường Đại Mỗ, phường Tây Mỗ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "00637-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "00637",
+  "unit_name": "Đại Mỗ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 76 đường Trung Văn, phường Đại Mỗ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 76 đường Trung Văn, phường Đại Mỗ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "08974-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "08974",
+  "unit_name": "Quang Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nội Đồng, xã Quang Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Nội Đồng, xã Quang Minh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "08980-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "08980",
+  "unit_name": "Yên Lãng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 1 - Thạch Đà, xã Yên Lãng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn 1 - Thạch Đà, xã Yên Lãng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "08995-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "08995",
+  "unit_name": "Tiến Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Văn Lôi, xã Tiến Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Văn Lôi, xã Tiến Thắng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09022-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09022",
+  "unit_name": "Mê Linh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tráng Việt, xã Mê Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Tráng Việt, xã Mê Linh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09552-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09552",
+  "unit_name": "Kiến Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Lô C3, Khu đô thị Văn Phú, phường Kiến Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Lô C3, Khu đô thị Văn Phú, phường Kiến Hưng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09556-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09556",
+  "unit_name": "Hà Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 2, phố Hà Cầu, phường Hà Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 2, phố Hà Cầu, phường Hà Đông, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09562-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09562",
+  "unit_name": "Yên Nghĩa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố 10, phường Yên Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Tổ dân phố 10, phường Yên Nghĩa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09568-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09568",
+  "unit_name": "Phú Lương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố 4, phường Phú Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Tổ dân phố 4, phường Phú Lương, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09619-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09619",
+  "unit_name": "Quảng Oai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 252 đường Quảng Oai, xã Quảng Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 252 đường Quảng Oai, xã Quảng Oai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09634-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09634",
+  "unit_name": "Cổ Đô",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Mai Trai, xã Cổ Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Mai Trai, xã Cổ Đô, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09661-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09661",
+  "unit_name": "Minh Châu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Chu Chàng, xã Minh Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Chu Chàng, xã Minh Châu, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09664-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09664",
+  "unit_name": "Vật Lại",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vật Lai 3, xã Vật Lai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Vật Lai 3, xã Vật Lai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09676-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09676",
+  "unit_name": "Bất Bạt",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đan Thê, xã Bất Bạt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Đan Thê, xã Bất Bạt, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09694-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09694",
+  "unit_name": "Suối Hai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đức Thịnh, xã Suối Hai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Đức Thịnh, xã Suối Hai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09700-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09700",
+  "unit_name": "Ba Vì",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lặt, xã Ba Vì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Lặt, xã Ba Vì, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09706-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09706",
+  "unit_name": "Yên Bài",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bặn, xã Yên Bài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Bặn, xã Yên Bài, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09715-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09715",
+  "unit_name": "Phúc Thọ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 39 đường Lạc Trị, xã Phúc Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 39 đường Lạc Trị, xã Phúc Thọ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09739-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09739",
+  "unit_name": "Phúc Lộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 99 thôn Nam Võng, xã Phúc Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 99 thôn Nam Võng, xã Phúc Lộc, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09772-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09772",
+  "unit_name": "Hát Môn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 1 - Tam Thuấn, xã Hát Môn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn 1 - Tam Thuấn, xã Hát Môn, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09784-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09784",
+  "unit_name": "Đan Phượng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 105, phố Tây Sơn, xã Đan Phượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 105, phố Tây Sơn, xã Đan Phượng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09787-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09787",
+  "unit_name": "Liên Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 121, đường Nam Sông Hồng, thôn 7, xã Liên Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 121, đường Nam Sông Hồng, thôn 7, xã Liên Minh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09817-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09817",
+  "unit_name": "Ô Diên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 3, đường Phan Xích, xã Ô Diên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 3, đường Phan Xích, xã Ô Diên, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09832-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09832",
+  "unit_name": "Hoài Đức",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 125 Đường Tỉnh lộ 422, xã Hoài Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 125 Đường Tỉnh lộ 422, xã Hoài Đức, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09856-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09856",
+  "unit_name": "Dương Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 5, xã Dương Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn 5, xã Dương Hòa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09871-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09871",
+  "unit_name": "Sơn Đồng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 6 đường Tiền Yên, thôn Tiền Lệ, xã Sơn Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 6 đường Tiền Yên, thôn Tiền Lệ, xã Sơn Đồng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09877-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09877",
+  "unit_name": "An Khánh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lũng Vân, xã An Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Lũng Vân, xã An Khánh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09886-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09886",
+  "unit_name": "Dương Nội",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Lô HC01- khu A khu đô thị mới Dương Nội, phường Dương Nội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Lô HC01- khu A khu đô thị mới Dương Nội, phường Dương Nội, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09895-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09895",
+  "unit_name": "Quốc Oai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 10, đường 17/8, xã Quốc Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 10, đường 17/8, xã Quốc Oai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09910-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09910",
+  "unit_name": "Kiều Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Phú Mỹ, xã Kiều Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Phú Mỹ, xã Kiều Phú, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09931-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09931",
+  "unit_name": "Hưng Đạo",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thị Ngoại, xã Hưng Đạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Thị Ngoại, xã Hưng Đạo, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "09952-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "09952",
+  "unit_name": "Phú Cát",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đông Hạ, xã Phú Cát",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Đông Hạ, xã Phú Cát, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10114-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10114",
+  "unit_name": "Thanh Oai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 135 phố Kim Bài, xã Thanh Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 135 phố Kim Bài, xã Thanh Oai, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10126-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10126",
+  "unit_name": "Bình Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 01 đường Bích Hòa - Cao Viên, thôn Mùi, xã Bình Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 01 đường Bích Hòa - Cao Viên, thôn Mùi, xã Bình Minh, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10144-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10144",
+  "unit_name": "Tam Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 65 thôn Gia Vĩnh, xã Tam Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 65 thôn Gia Vĩnh, xã Tam Hưng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10180-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10180",
+  "unit_name": "Dân Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 45 khu trung tâm thôn Tảo Dương, xã Dân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 45 khu trung tâm thôn Tảo Dương, xã Dân Hòa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10273-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10273",
+  "unit_name": "Phú Xuyên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tiểu khu Thao Chính, xã Phú Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Tiểu khu Thao Chính, xã Phú Xuyên, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10279-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10279",
+  "unit_name": "Phượng Dực",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Phượng Vũ, xã Phượng Dực",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chung Đảng ủy - UBND",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Phượng Vũ, xã Phượng Dực, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10330-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10330",
+  "unit_name": "Chuyên Mỹ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Chính Vân, xã Chuyên Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Chính Vân, xã Chuyên Mỹ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "10342-ubnd-1",
+  "level": "xa",
+  "province_code": "01",
+  "unit_code": "10342",
+  "unit_name": "Đại Xuyên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hoà Thượng, xã Đại Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hn-729-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Thôn Hoà Thượng, xã Đại Xuyên, Thành phố Hà Nội"
+ }
+]

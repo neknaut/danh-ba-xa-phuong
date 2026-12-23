@@ -8,9 +8,9 @@ công, công an, trạm y tế ở các đơn vị mới đang nằm rải rác 
 chụp của từng tỉnh. Dự án gom chúng về **một bộ dữ liệu mở, theo mã số nhà nước, ghi nguồn
 cho từng ô**, tự thu thập từ văn bản và trang công khai của cơ quan nhà nước.
 
-> **Trạng thái:** đã có cấu trúc, công cụ kiểm tra và bản chép trụ sở UBND 85/126 phường,
-> xã Hà Nội. Danh mục mã tỉnh, mã xã chưa nạp (xem [data/reference](data/reference/README.md)).
-> Độ phủ: [COVERAGE.md](COVERAGE.md).
+> **Trạng thái:** đủ danh mục 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu kèm mã số
+> chính thức. Cơ quan: mới có trụ sở UBND 85/126 phường, xã của Hà Nội.
+> Độ phủ từng tỉnh, từng loại cơ quan: [COVERAGE.md](COVERAGE.md).
 
 ## Phạm vi
 
@@ -28,8 +28,8 @@ Công cụ kiểm tra từ chối địa chỉ còn "quận", "huyện", "thị 
 
 | File | Nội dung |
 |---|---|
-| `data/reference/provinces.csv` | 34 tỉnh, thành phố |
-| `data/reference/units.csv` | Xã, phường, đặc khu: mã, tên, loại, mã tỉnh, mã bưu chính |
+| `data/reference/provinces.csv` | 34 tỉnh, thành phố (6 thành phố, 28 tỉnh), mã theo Quyết định 19/2025/QĐ-TTg |
+| `data/reference/units.csv` | 3.321 xã, phường, đặc khu (2.621 xã, 687 phường, 13 đặc khu): mã, tên, loại, mã tỉnh; cột mã bưu chính chưa có dữ liệu |
 | `data/sources.csv` | Sổ nguồn: mỗi văn bản/trang một dòng, có số hiệu, ngày, đường dẫn |
 | `data/offices/<mã tỉnh>-<tên>.csv` | Cơ quan của từng tỉnh |
 | `data/raw/` | Bản chép nguyên văn văn bản nguồn |

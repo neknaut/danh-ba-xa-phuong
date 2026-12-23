@@ -2,7 +2,7 @@
 
     python scripts/build.py
 
-- dist/offices.json: mỗi cơ quan một bản ghi, kèm `address_full` theo địa chính 2 cấp
+- dist/offices.json: mỗi cơ quan một bản ghi, kèm `address_full` (địa chỉ + tên tỉnh)
   và `provenance` (nguồn, ngày đối chiếu, mức xác minh cho từng cột)
 - dist/offices.csv: bản phẳng của offices.json
 - dist/directory.json: tỉnh -> cơ quan cấp tỉnh + xã -> cơ quan cấp xã
@@ -22,16 +22,18 @@ FLAT_FIELDS = (["office_id", "level", "province_code", "province_name", "unit_co
 
 
 def address_full(o, prov, units):
-    parts = [o["address"]] if o["address"] else []
-    text = nfc(o["address"]).lower()
-    if o["level"] == "xa" and o["unit_code"] in units:
-        un = units[o["unit_code"]]["unit_full_name"]
-        if nfc(un).lower() not in text:
-            parts.append(un)
+    """Thêm tên tỉnh vào cuối địa chỉ nếu nguồn chưa ghi.
+
+    Không tự thêm tên xã/phường: trụ sở có thể nằm ở đơn vị khác (ví dụ hai phường
+    dùng chung một trụ sở), nên chỉ giữ tên xã/phường mà nguồn đã ghi.
+    """
+    if not o["address"]:
+        return ""
+    parts = [o["address"]]
     p = prov.get(o["province_code"], {}).get("province_full_name", "")
-    if p and nfc(p).lower() not in text:
+    if p and nfc(p).lower() not in nfc(o["address"]).lower():
         parts.append(p)
-    return ", ".join(parts) if o["address"] else ""
+    return ", ".join(parts)
 
 
 def main():

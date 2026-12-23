@@ -24,6 +24,7 @@ from vn_text import nfc, norm_name
 SOURCE_ID = "nso-1027-2025"
 UNIT_TYPES = ("Đặc khu", "Phường", "Xã")
 ROW = re.compile(r"^\s*(\d{1,4})\s+(\d{5})\s+(.+?)\s*$")
+TP_ABBR = re.compile(r"\s+(?:Tp|TP|T\.P)\.?\s+(?=[^\d]+$)")
 PROV_SPLIT = re.compile(r"\s+((?:Thành phố|Tỉnh)\s+\S.*)$")
 
 
@@ -38,7 +39,9 @@ def pdf_text(path: Path) -> str:
     return out.stdout.decode("utf-8")
 
 
-def parse(text: str):
+def parse(text: str, province_names=()):
+    """province_names: tên đầy đủ các tỉnh đã biết; dùng để tách cột tỉnh ở cuối dòng."""
+    suffixes = sorted(province_names, key=len, reverse=True)
     rows, problems = [], []
     for line in nfc(text).splitlines():
         m = ROW.match(line)
@@ -48,7 +51,12 @@ def parse(text: str):
         # Tách cột tỉnh: ưu tiên khoảng trắng >= 2, nếu không thì lấy lần xuất hiện
         # cuối cùng của "Thành phố"/"Tỉnh" đứng sau tên đơn vị.
         parts = re.split(r"\s{2,}", rest)
-        if len(parts) >= 2:
+        # Phụ lục viết tắt "Tp" cho một số thành phố, ví dụ "Tp Hải Phòng"
+        rest = TP_ABBR.sub(" Thành phố ", rest)
+        known = next((p for p in suffixes if rest.endswith(" " + p)), None)
+        if known:
+            unit, prov = rest[: -len(known)], known
+        elif len(parts) >= 2:
             unit, prov = parts[0], " ".join(parts[1:])
         else:
             pm = PROV_SPLIT.search(rest)
@@ -68,7 +76,8 @@ def parse(text: str):
 
 
 def main(path: str):
-    rows, problems = parse(pdf_text(Path(path)))
+    prov_rows = read_csv(PROVINCES_CSV) if PROVINCES_CSV.exists() else []
+    rows, problems = parse(pdf_text(Path(path)), [p["province_full_name"] for p in prov_rows])
     if problems:
         print(f"{len(problems)} dòng có số thứ tự và mã nhưng không tách được cột:")
         for p in problems[:20]:
@@ -77,9 +86,7 @@ def main(path: str):
     dup = {c for c in codes if codes.count(c) > 1}
     if dup:
         sys.exit(f"Mã bị lặp: {sorted(dup)[:10]}")
-    prov_by_name = {}
-    if PROVINCES_CSV.exists():
-        prov_by_name = {norm_name(p["province_full_name"]): p["province_code"] for p in read_csv(PROVINCES_CSV)}
+    prov_by_name = {norm_name(p["province_full_name"]): p["province_code"] for p in prov_rows}
     missing_prov = sorted({r["province_full_name"] for r in rows if norm_name(r["province_full_name"]) not in prov_by_name})
     out = [{
         "unit_code": r["unit_code"], "unit_name": r["unit_name"], "unit_full_name": r["unit_full_name"],

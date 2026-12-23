@@ -58,7 +58,7 @@
     },
     "address_full": {
       "type": "string",
-      "description": "Địa chỉ đủ 2 cấp: ..., xã/phường, tỉnh/thành phố"
+      "description": "Địa chỉ như nguồn ghi, thêm tên tỉnh/thành phố nếu nguồn chưa ghi (không tự thêm tên xã/phường)"
     },
     "latitude": {
       "type": "string",

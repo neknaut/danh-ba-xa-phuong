@@ -9,9 +9,9 @@ service center, police and commune health station are scattered across provincia
 PDFs and images. This project collects them, **from government documents and pages only**,
 into one open dataset keyed by official codes, with a source for every value.
 
-> **Status:** structure, validation tools and a transcription of 85 of 126 Hanoi ward/commune
-> People's Committee addresses. The official province and commune code lists are not loaded
-> yet (see [data/reference](data/reference/README.md)). Coverage: [COVERAGE.md](COVERAGE.md).
+> **Status:** all 34 provinces/cities and 3,321 communes, wards and special zones with official
+> codes. Offices: 85 of 126 Hanoi ward/commune People's Committee addresses so far.
+> Coverage: [COVERAGE.md](COVERAGE.md).
 
 Office types: `ubnd`, `hcc` (public administrative service center), `diem_tiep_nhan`
 (secondary intake point), `cong_an` (police), `tram_y_te` (commune health station, commune

@@ -8,8 +8,8 @@ phục vụ hành chính công; (2) báo chí đăng lại, có ghi số hiệu 
 
 | Tỉnh | Văn bản / trang | Nội dung | Ghi chú |
 |---|---|---|---|
-| Cả nước | Quyết định 19/2025/QĐ-TTg | Mã số 34 tỉnh, thành phố | Cần cho `provinces.csv` |
-| Cả nước | Phụ lục I kèm Công văn 1027/CTK-CSCL ngày 25/6/2025 (Cục Thống kê) | Mã số, tên 3.321 xã, phường, đặc khu | Cần cho `units.csv`; xem data/reference/README.md |
+| Cả nước | Văn bản của Bộ Khoa học và Công nghệ về mã bưu chính | Mã bưu chính từng xã | Cần cho cột `postal_code` |
+| Cả nước | Nghị quyết của Uỷ ban Thường vụ Quốc hội điều chỉnh địa giới sau 1/7/2025 | Thay đổi xã, phường | Cần để cập nhật `units.csv` |
 | Hà Nội | Thông báo 729/TB-UBND ngày 25/6/2025 | Trụ sở UBND 126 phường, xã | Còn thiếu STT 86–126 |
 | Hà Nội | Danh sách điểm phục vụ hành chính công 126 xã, phường từ 1/7/2025 | Địa chỉ | Năm 2026 Hà Nội chuyển các điểm này về Trung tâm Phục vụ HCC thành phố; cần nguồn mới nhất |
 | Nghệ An | Thông báo 513/TB-UBND ngày 27/6/2025 của UBND tỉnh, đăng trên hcc.nghean.gov.vn (mục Văn bản) | Địa chỉ và đường dây nóng Trung tâm Phục vụ HCC tỉnh và các xã, phường | File PDF đính kèm |
