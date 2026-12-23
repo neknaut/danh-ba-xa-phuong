@@ -9,8 +9,8 @@ Chỉ nhận địa chỉ theo địa giới sau 1/7/2025 (xem [CONTRIBUTING.md]
 |---|---|---|---|
 | Cả nước | Nghị quyết điều chỉnh địa giới sau 1/7/2025 chưa có trong `data/units/changes.csv` | Thay đổi tỉnh, xã | Đã ghi 4 nghị quyết năm 2026 |
 | Hà Nội | Thông báo 729/TB-UBND ngày 25/6/2025 | Trụ sở UBND 126 xã, phường | Còn thiếu STT 86–126 |
-| Thanh Hóa | Công văn 1179/VP-HCKSTTHC ngày 24/6/2025 của Văn phòng UBND tỉnh | Địa chỉ, đường dây nóng trung tâm phục vụ hành chính công 166 xã | Chưa tìm được bản đính kèm |
-| Hà Tĩnh | Thông báo 354/TB-UBND năm 2025, phụ lục | Trụ sở Đảng ủy, UBND 69 xã, phường | Chưa tải được phụ lục |
+| Thanh Hóa | Công văn 1179/VP-HCKSTTHC ngày 24/6/2025 của Văn phòng UBND tỉnh | Địa chỉ, đường dây nóng trung tâm phục vụ hành chính công 166 xã | Trang `thanhhoa.gov.vn/portal/Pages/2025-6-25/Cong-khai-dia-chi-duong-day-nong-cua-Trung-tam-Phuve9abt.aspx` đã gỡ (404); Internet Archive có bản lưu ngày 15/12/2025 |
+| Hà Tĩnh | Thông báo 354/TB-UBND năm 2025, phụ lục | Trụ sở Đảng ủy, UBND 69 xã, phường | Cổng hatinh.gov.vn báo "tạm thời gián đoạn" (12/2026); chỉ thấy bản chép trên trang luật, không dùng được |
 | Cao Bằng | Công văn 1826/UBND-KT ngày 20/6/2025 (Báo Cao Bằng đưa tin) | Trụ sở làm việc các xã, phường mới | Cần xem địa chỉ có theo địa giới mới không |
 | Tuyên Quang | Văn bản của tỉnh về các xã thuộc tỉnh Hà Giang cũ | Trung tâm phục vụ hành chính công | Thông báo 78/TB-UBND chỉ có 51 xã của Tuyên Quang cũ |
 | Thuế (nhiều tỉnh) | Trang "Địa chỉ cơ quan Thuế" trên `<tỉnh>.gdt.gov.vn` | Thuế cơ sở | 171/350 chưa có: trang còn ghi Chi cục Thuế (tổ chức cũ), địa chỉ cũ hoặc để trống. Lạng Sơn để trống cả Thuế tỉnh |
