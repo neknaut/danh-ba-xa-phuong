@@ -53,10 +53,12 @@ không cần khoá, có CORS. Dữ liệu cập nhật mỗi khi `main` thay đ�
 | `/provinces/{mã tỉnh}/offices.json` | Cơ quan cấp tỉnh |
 | `/communes.json`, `/communes/{mã xã}.json` | Mọi xã; một xã kèm tỉnh |
 | `/communes/{mã xã}/offices.json` | Cơ quan cấp xã, kèm nguồn |
+| `/communes/{mã xã}/villages.json`, `/provinces/{mã tỉnh}/villages.json`, `/villages.json` | Thôn, tổ dân phố: loại (thôn, tổ dân phố, ấp, khóm, bản...), tên, các thôn cũ hợp thành, nguồn. Trong `/communes/{mã xã}.json`, `villages.items` cũng có danh sách này |
+| `/village-types.json` | Các loại thôn, tổ dân phố |
 | `/offices.json`, `/offices/{mã cơ quan}.json` | Mọi cơ quan; một cơ quan |
 | `/office-types.json`, `/office-types/{loại}/offices.json` | Các loại cơ quan; mọi cơ quan một loại |
 | `/sources.json`, `/changes.json` | Nguồn dữ liệu; thay đổi địa giới sau 1/7/2025 |
-| `/search-index.json` | Tên tỉnh, xã, cơ quan có dấu và không dấu, để lọc phía client |
+| `/search-index.json` | Tên tỉnh, xã, thôn, cơ quan có dấu và không dấu, để lọc phía client |
 | `/export/units.json`, `.csv`, `/export/units-tree.json`, `/export/offices.json`, `.csv` | Tải toàn bộ |
 | `/geo/provinces.geojson`, `/geo/provinces/{mã tỉnh}.geojson`, `/geo/provinces/{mã tỉnh}/communes.geojson` | Ranh giới (OpenStreetMap, ODbL) |
 

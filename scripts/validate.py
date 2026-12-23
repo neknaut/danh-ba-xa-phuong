@@ -1,10 +1,10 @@
-"""Kiểm tra data/sources.csv, data/units/village-counts.csv và mọi file data/offices/*.csv. Thoát với mã 1 nếu có lỗi.
+"""Kiểm tra data/sources.csv, data/units/village-counts.csv, villages.csv và mọi file data/offices/*.csv. Thoát với mã 1 nếu có lỗi.
 
     python scripts/validate.py
 """
 import sys
 from common import (load_ref, read_csv, VILLAGE_COUNTS_CSV, VILLAGE_COUNT_FIELDS, VILLAGE_PROVINCE_CSV,
-                    VILLAGE_PROVINCE_FIELDS, VILLAGE_STATUS)
+                    VILLAGE_PROVINCE_FIELDS, VILLAGE_STATUS, VILLAGES_CSV, VILLAGE_FIELDS, VILLAGE_TYPES)
 from offices import _date_ok
 from offices import check_sources, read_rows, check_row, merge
 
@@ -35,6 +35,41 @@ def check_village_counts(units, srcs, errors):
             errors.append(f"{where}: thiếu count_after")
         if r["source_id"] not in srcs:
             errors.append(f"{where}: source_id '{r['source_id']}' chưa khai báo trong data/sources.csv")
+
+
+def check_villages(units, srcs, errors):
+    """Tên từng thôn, tổ dân phố: mã xã đúng danh mục, loại hợp lệ, không trùng tên trong xã,
+    và nếu xã có trong village-counts.csv thì số dòng phải bằng count_after."""
+    if not VILLAGES_CSV.exists():
+        return
+    rows = read_csv(VILLAGES_CSV)
+    if rows and list(rows[0]) != VILLAGE_FIELDS:
+        errors.append(f"villages.csv: tiêu đề cột phải là {','.join(VILLAGE_FIELDS)}")
+        return
+    counts = {r["unit_code"]: r["count_after"] for r in read_csv(VILLAGE_COUNTS_CSV)} if VILLAGE_COUNTS_CSV.exists() else {}
+    seen, per_unit = set(), {}
+    for r in rows:
+        where = f"villages.csv [{r['unit_code']} {r['village_name']}]"
+        u = units.get(r["unit_code"])
+        if u is None:
+            errors.append(f"{where}: không có mã xã này trong danh mục"); continue
+        if (u["unit_full_name"], u["province_code"]) != (r["unit_full_name"], r["province_code"]):
+            errors.append(f"{where}: danh mục ghi {u['unit_full_name']} ({u['province_code']})")
+        if r["village_type"] not in VILLAGE_TYPES:
+            errors.append(f"{where}: village_type phải thuộc {sorted(VILLAGE_TYPES)}")
+        if not r["village_name"].strip():
+            errors.append(f"{where}: thiếu village_name")
+        key = (r["unit_code"], r["village_type"], r["village_name"])
+        if key in seen:
+            errors.append(f"{where}: trùng dòng")
+        seen.add(key)
+        if r["source_id"] not in srcs:
+            errors.append(f"{where}: source_id '{r['source_id']}' chưa khai báo trong data/sources.csv")
+        per_unit[r["unit_code"]] = per_unit.get(r["unit_code"], 0) + 1
+    for code, n in per_unit.items():
+        want = counts.get(code)
+        if want and want.isdigit() and int(want) != n:
+            errors.append(f"villages.csv [{code}]: có {n} dòng nhưng village-counts.csv ghi {want}")
 
 
 def check_village_provinces(prov, srcs, errors):
@@ -76,6 +111,7 @@ def run():
     check_sources(srcs, errors)
     check_village_counts(units, srcs, errors)
     check_village_provinces(prov, srcs, errors)
+    check_villages(units, srcs, errors)
     rows = read_rows(errors)
     for fname, line, r in rows:
         check_row(fname, line, r, prov, units, srcs, errors)

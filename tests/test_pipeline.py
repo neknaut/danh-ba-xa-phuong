@@ -199,6 +199,18 @@ class Pipeline(unittest.TestCase):
         self.expect_error([self.office(office_id="99001-benh_vien-1", office_type="benh_vien", name="Bệnh viện A")],
                           "không dùng cho cấp")
 
+    def test_village_names_checked_against_count(self):
+        v = {"unit_code": "99001", "unit_full_name": "Phường Mẫu Một", "province_code": "99",
+             "village_type": "to_dan_pho", "village_name": "1", "formed_from": "", "source_id": "fake-src"}
+        write(self.tmp / "data/units/village-counts.csv", [{
+            "unit_code": "99001", "unit_full_name": "Phường Mẫu Một", "province_code": "99", "count_before": "3",
+            "count_after": "2", "source_id": "fake-src"}], self.c.VILLAGE_COUNT_FIELDS)
+        write(self.tmp / "data/units/villages.csv", [v], self.c.VILLAGE_FIELDS)
+        self.expect_error([self.office()], "village-counts.csv ghi 2")
+        write(self.tmp / "data/units/villages.csv", [v, v | {"village_name": "2", "village_type": "xx"}],
+              self.c.VILLAGE_FIELDS)
+        self.expect_error([self.office()], "village_type")
+
     def test_rejects_bad_links_and_unknown_source(self):
         self.expect_error([self.office(facebook="https://example.com/x")], "facebook")
         self.expect_error([self.office(source_id="khong-co")], "chưa khai báo")

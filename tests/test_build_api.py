@@ -57,6 +57,21 @@ class BuildApi(unittest.TestCase):
             self.assertTrue(o["sources"])
             self.assertEqual(self.load(o["links"]["self"])["id"], o["id"])
 
+    def test_villages_match_commune_and_province(self):
+        """Danh sách tên thôn của xã khớp số trong xã, có loại, nguồn, và nằm trong danh sách tỉnh."""
+        allv = self.load("villages.json")
+        types = {t["code"] for t in self.load("village-types.json")}
+        for v in allv:
+            self.assertIn(v["type"], types)
+            self.assertTrue(v["source"]["url"])
+            self.assertEqual(v["full_name"].split(" ", 1)[0], v["type_name"].split(" ", 1)[0])
+        for code in sorted({v["commune_code"] for v in allv}):
+            c = self.load(f"communes/{code}.json")
+            items = self.load(c["links"]["villages"])
+            self.assertEqual(len(items), c["villages"]["count"])
+            self.assertEqual(c["villages"]["items"], items)
+            self.assertTrue(all(v in self.load(f"provinces/{c['province_code']}/villages.json") for v in items))
+
     def test_openapi_lists_index_paths(self):
         spec = self.load("openapi.json")
         self.assertEqual(spec["openapi"], "3.1.0")

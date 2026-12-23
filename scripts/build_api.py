@@ -12,9 +12,13 @@
     GET provinces/{province}.json           một tỉnh
     GET provinces/{province}/communes.json  xã, phường, đặc khu của tỉnh (cho dropdown)
     GET provinces/{province}/offices.json   cơ quan cấp tỉnh
+    GET provinces/{province}/villages.json  thôn, tổ dân phố của tỉnh (các xã đã có danh sách tên)
     GET communes.json                       mọi xã, phường, đặc khu
     GET communes/{commune}.json             một xã, kèm tỉnh
     GET communes/{commune}/offices.json     cơ quan cấp xã
+    GET communes/{commune}/villages.json    thôn, tổ dân phố của xã (loại, tên, sắp xếp từ đâu, nguồn)
+    GET villages.json                       mọi thôn, tổ dân phố đã có tên
+    GET village-types.json                  các loại thôn, tổ dân phố (thôn, tổ dân phố, ấp, khóm, bản...)
     GET offices/{office}.json               một cơ quan
     GET office-types/{type}/offices.json    mọi cơ quan một loại
     GET offices.json                        mọi cơ quan
@@ -43,7 +47,8 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, VILLAGE_PROVINCE_CSV, load_ref, read_csv
+from common import (ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, VILLAGE_PROVINCE_CSV, VILLAGES_CSV,
+                    VILLAGE_TYPES, load_ref, read_csv)
 
 VERSION = "v1"
 LINKS = {
@@ -58,6 +63,8 @@ LINKS = {
     "export_offices": "export/offices.json", "export_offices_csv": "export/offices.csv",
     "geo_provinces": "geo/provinces.geojson", "geo_province": "geo/provinces/{province}.geojson",
     "geo_province_communes": "geo/provinces/{province}/communes.geojson",
+    "villages": "villages.json", "village_types": "village-types.json",
+    "province_villages": "provinces/{province}/villages.json", "commune_villages": "communes/{commune}/villages.json",
 }
 BASE_URL = f"https://neknaut.github.io/vietnam-administrative-database/api/{VERSION}"
 LEVEL = {"tinh": "province", "xa": "commune"}
@@ -70,7 +77,7 @@ def province_ref(p):
 
 def province_links(c):
     return {"self": f"provinces/{c}.json", "communes": f"provinces/{c}/communes.json",
-            "offices": f"provinces/{c}/offices.json"}
+            "offices": f"provinces/{c}/offices.json", "villages": f"provinces/{c}/villages.json"}
 
 
 def commune_ref(u):
@@ -79,7 +86,23 @@ def commune_ref(u):
 
 
 def commune_links(c, pc):
-    return {"self": f"communes/{c}.json", "offices": f"communes/{c}/offices.json", "province": f"provinces/{pc}.json"}
+    return {"self": f"communes/{c}.json", "offices": f"communes/{c}/offices.json",
+            "villages": f"communes/{c}/villages.json", "province": f"provinces/{pc}.json"}
+
+
+def village_record(r, srcs):
+    """Một thôn, tổ dân phố: loại, tên, các thôn cũ hợp thành (rỗng: giữ nguyên), nguồn."""
+    s = srcs.get(r["source_id"], {})
+    type_name = VILLAGE_TYPES[r["village_type"]]
+    return {"type": r["village_type"], "type_name": type_name, "name": r["village_name"],
+            "full_name": f"{type_name} {r['village_name']}", "commune_code": r["unit_code"],
+            "province_code": r["province_code"],
+            "formed_from": [x.strip() for x in r["formed_from"].split(";") if x.strip()],
+            "unchanged": not r["formed_from"].strip(),
+            "source": {"id": r["source_id"], "title": s.get("title", ""), "issuer": s.get("issuer", ""),
+                       "doc_number": s.get("doc_number", ""), "issued_date": s.get("issued_date", ""),
+                       "url": s.get("url", "")},
+            "links": {"commune": f"communes/{r['unit_code']}.json"}}
 
 
 def office_record(o, srcs):
@@ -149,7 +172,16 @@ def openapi(counts):
             "province": {"$ref": "#/components/schemas/Province"},
             "office_types": {"type": "array", "items": s},
             "villages": {"type": ["object", "null"], "description": "Số thôn, tổ dân phố (null: chưa có nguồn)",
-                         "properties": {"count": n, "count_before": {"type": ["integer", "null"]}, "source_id": s}}})]},
+                         "properties": {"count": n, "count_before": {"type": ["integer", "null"]}, "source_id": s,
+                                        "items": {"type": ["array", "null"],
+                                                  "items": {"$ref": "#/components/schemas/Village"},
+                                                  "description": "Danh sách tên (null: chưa chép)"}}}})]},
+        "Village": obj({"type": {"enum": list(VILLAGE_TYPES)}, "type_name": s, "name": s, "full_name": s,
+                        "commune_code": s, "province_code": s,
+                        "formed_from": {"type": "array", "items": s,
+                                        "description": "Thôn, tổ dân phố cũ hợp thành; rỗng nếu giữ nguyên"},
+                        "unchanged": {"type": "boolean"}, "source": {"type": "object"}, "links": links},
+                       ["type", "name", "full_name", "commune_code", "source"]),
         "Source": obj({"id": s, "title": s, "issuer": s, "doc_number": s, "url": s, "checked_date": s,
                        "verification": s}),
         "Office": obj({"id": s, "level": {"enum": ["province", "commune"]}, "type": s, "type_name": s,
@@ -188,6 +220,11 @@ def openapi(counts):
                                              "responses": resp("CommuneDetail")}},
         "/communes/{commune}/offices.json": {"get": {"summary": "Cơ quan cấp xã", "parameters": [cp],
                                                      "responses": resp("Office", True)}},
+        "/communes/{commune}/villages.json": {"get": {"summary": "Thôn, tổ dân phố của xã", "parameters": [cp],
+                                                      "responses": resp("Village", True)}},
+        "/provinces/{province}/villages.json": {"get": {"summary": "Thôn, tổ dân phố của tỉnh (xã đã có tên)",
+                                                        "parameters": [pp], "responses": resp("Village", True)}},
+        "/villages.json": {"get": {"summary": "Mọi thôn, tổ dân phố đã có tên", "responses": resp("Village", True)}},
         "/offices/{office}.json": {"get": {"summary": "Một cơ quan",
                                            "parameters": [param("office", "Mã cơ quan", "00004-cong_an-1")],
                                            "responses": resp("Office")}},
@@ -201,6 +238,7 @@ def openapi(counts):
         return {"get": {"summary": summary, "responses": {"200": {"description": "OK", "content": {
             media: {"schema": schema or {"type": "object"}}}}}}}
     paths |= {
+        "/village-types.json": plain("Các loại thôn, tổ dân phố", {"type": "array", "items": {"type": "object"}}),
         "/meta.json": plain("Phiên bản dữ liệu, ngày cập nhật, số bản ghi"),
         "/openapi.json": plain("Tài liệu OpenAPI này"),
         "/offices.json": plain("Mọi cơ quan", {"type": "array", "items": {"$ref": "#/components/schemas/Office"}}),
@@ -250,6 +288,16 @@ def build(out_dir):
                                           "count_before": int(r["count_before"]) if r["count_before"] else None,
                                           "status": r["status"], "as_of": r["as_of"], "source_id": r["source_id"]}
                      for r in (read_csv(VILLAGE_PROVINCE_CSV) if VILLAGE_PROVINCE_CSV.exists() else [])}
+    vrecs = [village_record(r, srcs) for r in (read_csv(VILLAGES_CSV) if VILLAGES_CSV.exists() else [])]
+    v_by_commune, v_by_prov = defaultdict(list), defaultdict(list)
+    for v in vrecs:
+        v_by_commune[v["commune_code"]].append(v)
+        v_by_prov[v["province_code"]].append(v)
+    for c, items in v_by_commune.items():
+        villages[c] = (villages.get(c) or {"count": len(items), "count_before": None,
+                                           "source_id": items[0]["source"]["id"]}) | {"items": items}
+    for v in villages.values():
+        v.setdefault("items", None)
     generated = max((s["checked_date"] for r in recs for s in r["sources"]), default="")
     counts = {"provinces": len(prov), "communes": len(units), "offices": len(recs)}
 
@@ -286,6 +334,12 @@ def build(out_dir):
             "province": province_item(u["province_code"], prov[u["province_code"]]),
             "office_types": sorted({r["type"] for r in mine}), "villages": villages.get(c)})
         write(root / "communes" / c / "offices.json", mine)
+        write(root / "communes" / c / "villages.json", v_by_commune.get(c, []))
+    for c in prov:
+        write(root / "provinces" / c / "villages.json", v_by_prov.get(c, []))
+    write(root / "villages.json", vrecs)
+    write(root / "village-types.json", [{"code": k, "name": v, "count": sum(x["type"] == k for x in vrecs)}
+                                        for k, v in VILLAGE_TYPES.items()])
     for r in recs:
         write(root / "offices" / f"{r['id']}.json", r)
     for t in OFFICE_TYPES:
@@ -295,6 +349,7 @@ def build(out_dir):
     used = {x["id"] for r in recs for x in r["sources"]}
     used |= {p["source_id"] for p in prov.values()} | {u["source_id"] for u in units.values()}
     used |= {v["source_id"] for v in villages.values()} | {v["source_id"] for v in prov_villages.values()}
+    used |= {v["source"]["id"] for v in vrecs}
     write(root / "sources.json", [{"id": sid, **{k: s.get(k, "") for k in (
         "kind", "issuer", "doc_number", "issued_date", "title", "url", "accessed_date", "notes")}}
         for sid, s in sorted(srcs.items()) if sid in used])
@@ -310,13 +365,17 @@ def build(out_dir):
     search += [{"kind": "office", "code": r["id"], "name": r["name"] or office_label(r, prov, units),
                 "ascii": fold(r["name"] or office_label(r, prov, units)), "province_code": r["province_code"],
                 "type": r["type"], "link": r["links"]["self"]} for r in recs]
+    search += [{"kind": "village", "code": f"{v['commune_code']}:{v['full_name']}", "name": v["full_name"],
+                "ascii": fold(v["full_name"]), "province_code": v["province_code"], "commune_code": v["commune_code"],
+                "link": f"communes/{v['commune_code']}/villages.json"} for v in vrecs]
     write(root / "search-index.json", search)
     meta = {"name": "Vietnam administrative database API", "version": VERSION, "base_url": BASE_URL,
             "generated": generated, "effective_from": "2025-07-01", "license": "CC-BY-4.0",
             "geo_license": "ODbL-1.0 (© OpenStreetMap contributors)",
             "counts": counts | {"sources": len(used), "changes": len(changes),
                                 "communes_with_village_count": len(villages),
-                                "provinces_with_village_count": len(prov_villages)},
+                                "provinces_with_village_count": len(prov_villages),
+                                "villages_named": len(vrecs), "communes_with_village_names": len(v_by_commune)},
             "office_counts": {t: len(by_type.get(t, [])) for t in OFFICE_TYPES},
             "repository": "https://github.com/neknaut/vietnam-administrative-database"}
     write(root / "meta.json", meta)

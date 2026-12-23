@@ -41,6 +41,7 @@ Base: `https://neknaut.github.io/vietnam-administrative-database/api/v1`. Full d
 | `/provinces.json`, `/provinces/{code}.json` | 34 provinces; one province |
 | `/provinces/{code}/communes.json`, `/provinces/{code}/offices.json` | Communes of a province; provincial offices |
 | `/communes.json`, `/communes/{code}.json`, `/communes/{code}/offices.json` | All communes; one commune; its offices |
+| `/communes/{code}/villages.json`, `/provinces/{code}/villages.json`, `/villages.json`, `/village-types.json` | Villages and residential groups (thôn, tổ dân phố, ấp, khóm, bản...): type, name, the old units they were formed from, source. Also embedded as `villages.items` in `/communes/{code}.json` |
 | `/offices.json`, `/offices/{id}.json` | All offices; one office |
 | `/office-types.json`, `/office-types/{type}/offices.json` | Office types; all offices of one type |
 | `/sources.json`, `/changes.json`, `/search-index.json` | Sources; boundary changes since 2025-07-01; client-side search index |
