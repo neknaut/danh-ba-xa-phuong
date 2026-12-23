@@ -12,6 +12,7 @@ Tỉnh, thành phố trực thuộc trung ương và xã, phường, đặc khu 
 | `postal-codes.csv` | Mã bưu chính 5 chữ số của từng xã theo Quyết định 2334/QĐ-BKHCN, điền cột `postal_code` của `communes.csv` |
 | `islands.csv` | Đơn vị cấp xã ở hải đảo (21 đơn vị theo Công văn 10996/BNV-CQĐP ngày 21/11/2025), điền cột `is_island` của `communes.csv` |
 | `village-counts.csv` | Số thôn, tổ dân phố từng xã trước (`count_before`) và sau (`count_after`) sắp xếp theo Nghị định 185/2026/NĐ-CP. Mới có Hà Tĩnh (69 xã, phường, theo Quyết định 1508/QĐ-UBND; tổng 827 khớp tin cổng tỉnh ngày 21/12/2026) |
+| `village-counts-provinces.csv` | Tổng thôn, tổ dân phố của tỉnh trước và sau sắp xếp. `status`: `done` (nguồn ghi đã hoàn thành) hoặc `plan` (theo phương án, chưa có tin hoàn thành); `as_of`: ngày của nguồn. Cả nước: 89.589 xuống 48.078 (họp báo Chính phủ tháng 7/2026). Tỉnh nào có đủ số từng xã thì tổng các xã phải bằng tổng tỉnh |
 | `provinces.csv` | **Danh mục tỉnh hiện hành** (sinh tự động từ base + changes) |
 | `communes.csv` | **Danh mục xã hiện hành** (sinh tự động từ base + changes) |
 

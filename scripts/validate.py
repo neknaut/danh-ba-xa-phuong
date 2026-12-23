@@ -3,7 +3,9 @@
     python scripts/validate.py
 """
 import sys
-from common import load_ref, read_csv, VILLAGE_COUNTS_CSV, VILLAGE_COUNT_FIELDS
+from common import (load_ref, read_csv, VILLAGE_COUNTS_CSV, VILLAGE_COUNT_FIELDS, VILLAGE_PROVINCE_CSV,
+                    VILLAGE_PROVINCE_FIELDS, VILLAGE_STATUS)
+from offices import _date_ok
 from offices import check_sources, read_rows, check_row, merge
 
 
@@ -35,11 +37,45 @@ def check_village_counts(units, srcs, errors):
             errors.append(f"{where}: source_id '{r['source_id']}' chưa khai báo trong data/sources.csv")
 
 
+def check_village_provinces(prov, srcs, errors):
+    """Tổng theo tỉnh; nếu có đủ số từng xã của tỉnh thì tổng các xã phải bằng tổng tỉnh."""
+    if not VILLAGE_PROVINCE_CSV.exists():
+        return
+    rows = read_csv(VILLAGE_PROVINCE_CSV)
+    if rows and list(rows[0]) != VILLAGE_PROVINCE_FIELDS:
+        errors.append(f"village-counts-provinces.csv: tiêu đề cột phải là {','.join(VILLAGE_PROVINCE_FIELDS)}")
+        return
+    by_prov = {}
+    if VILLAGE_COUNTS_CSV.exists():
+        for r in read_csv(VILLAGE_COUNTS_CSV):
+            by_prov.setdefault(r["province_code"], []).append(int(r["count_after"] or 0))
+    for r in rows:
+        where = f"village-counts-provinces.csv [{r['province_code']}]"
+        p = prov.get(r["province_code"])
+        if p is None:
+            errors.append(f"{where}: không có mã tỉnh này"); continue
+        if p["province_full_name"] != r["province_full_name"]:
+            errors.append(f"{where}: danh mục ghi {p['province_full_name']}")
+        for f in ("count_before", "count_after"):
+            if r[f] and not r[f].isdigit():
+                errors.append(f"{where}: {f} phải là số nguyên")
+        if r["status"] not in VILLAGE_STATUS:
+            errors.append(f"{where}: status phải thuộc {sorted(VILLAGE_STATUS)}")
+        if not _date_ok(r["as_of"]):
+            errors.append(f"{where}: as_of không hợp lệ")
+        if r["source_id"] not in srcs:
+            errors.append(f"{where}: source_id '{r['source_id']}' chưa khai báo trong data/sources.csv")
+        xs = by_prov.get(r["province_code"])
+        if xs and r["count_after"].isdigit() and sum(xs) != int(r["count_after"]):
+            errors.append(f"{where}: tổng các xã ({sum(xs)}) khác tổng tỉnh ({r['count_after']})")
+
+
 def run():
     errors = []
     prov, units, srcs = load_ref()
     check_sources(srcs, errors)
     check_village_counts(units, srcs, errors)
+    check_village_provinces(prov, srcs, errors)
     rows = read_rows(errors)
     for fname, line, r in rows:
         check_row(fname, line, r, prov, units, srcs, errors)

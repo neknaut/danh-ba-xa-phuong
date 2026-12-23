@@ -13,6 +13,7 @@ CHANGES_CSV = UNITS_DIR / "changes.csv"
 ISLANDS_CSV = UNITS_DIR / "islands.csv"
 POSTAL_CSV = UNITS_DIR / "postal-codes.csv"
 VILLAGE_COUNTS_CSV = UNITS_DIR / "village-counts.csv"  # số thôn, tổ dân phố từng xã
+VILLAGE_PROVINCE_CSV = UNITS_DIR / "village-counts-provinces.csv"  # tổng theo tỉnh
 PROVINCES_CSV = UNITS_DIR / "provinces.csv"   # hiện hành = base + changes (sinh bởi apply_changes.py)
 UNITS_CSV = UNITS_DIR / "communes.csv"
 SOURCES_CSV = DATA / "sources.csv"
@@ -28,6 +29,9 @@ UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "provinc
                "source_id", "updated_by"]
 ISLAND_FIELDS = ["unit_code", "unit_full_name", "province_code", "source_id"]
 VILLAGE_COUNT_FIELDS = ["unit_code", "unit_full_name", "province_code", "count_before", "count_after", "source_id"]
+VILLAGE_PROVINCE_FIELDS = ["province_code", "province_full_name", "count_before", "count_after", "status",
+                           "as_of", "source_id"]
+VILLAGE_STATUS = {"done": "Đã hoàn thành sắp xếp", "plan": "Theo phương án được duyệt, chưa có tin hoàn thành"}
 POSTAL_FIELDS = ["unit_code", "unit_full_name", "province_code", "postal_code", "source_id"]
 CHANGE_FIELDS = ["change_id", "effective_date", "level", "code", "field", "old_value", "new_value",
                  "source_id", "notes"]

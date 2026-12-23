@@ -43,7 +43,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, load_ref, read_csv
+from common import ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, VILLAGE_PROVINCE_CSV, load_ref, read_csv
 
 VERSION = "v1"
 LINKS = {
@@ -138,7 +138,10 @@ def openapi(counts):
              "description": "Đường dẫn tương đối với gốc v1"}
     schemas = {
         "Province": obj({"code": s, "name": s, "full_name": s, "type": s, "name_en": s, "full_name_en": s,
-                         "commune_count": n, "links": links}, ["code", "name", "full_name"]),
+                         "commune_count": n, "links": links,
+                         "villages": {"type": ["object", "null"],
+                                      "description": "Tổng thôn, tổ dân phố của tỉnh (status: done | plan)"}},
+                        ["code", "name", "full_name"]),
         "Commune": obj({"code": s, "name": s, "full_name": s, "type": s, "province_code": s, "links": links},
                        ["code", "name", "full_name", "province_code"]),
         "CommuneDetail": {"allOf": [{"$ref": "#/components/schemas/Commune"}, obj({
@@ -243,11 +246,16 @@ def build(out_dir):
                                  "count_before": int(r["count_before"]) if r["count_before"] else None,
                                  "source_id": r["source_id"]}
                 for r in (read_csv(VILLAGE_COUNTS_CSV) if VILLAGE_COUNTS_CSV.exists() else [])}
+    prov_villages = {r["province_code"]: {"count": int(r["count_after"]),
+                                          "count_before": int(r["count_before"]) if r["count_before"] else None,
+                                          "status": r["status"], "as_of": r["as_of"], "source_id": r["source_id"]}
+                     for r in (read_csv(VILLAGE_PROVINCE_CSV) if VILLAGE_PROVINCE_CSV.exists() else [])}
     generated = max((s["checked_date"] for r in recs for s in r["sources"]), default="")
     counts = {"provinces": len(prov), "communes": len(units), "offices": len(recs)}
 
     def province_item(c, p):
-        return province_ref(p) | {"commune_count": len(units_by_prov[c]), "links": province_links(c)}
+        return province_ref(p) | {"commune_count": len(units_by_prov[c]), "villages": prov_villages.get(c),
+                                  "links": province_links(c)}
 
     def commune_item(u):
         return commune_ref(u) | {"links": commune_links(u["unit_code"], u["province_code"])}
@@ -286,7 +294,7 @@ def build(out_dir):
 
     used = {x["id"] for r in recs for x in r["sources"]}
     used |= {p["source_id"] for p in prov.values()} | {u["source_id"] for u in units.values()}
-    used |= {v["source_id"] for v in villages.values()}
+    used |= {v["source_id"] for v in villages.values()} | {v["source_id"] for v in prov_villages.values()}
     write(root / "sources.json", [{"id": sid, **{k: s.get(k, "") for k in (
         "kind", "issuer", "doc_number", "issued_date", "title", "url", "accessed_date", "notes")}}
         for sid, s in sorted(srcs.items()) if sid in used])
@@ -307,7 +315,8 @@ def build(out_dir):
             "generated": generated, "effective_from": "2025-07-01", "license": "CC-BY-4.0",
             "geo_license": "ODbL-1.0 (© OpenStreetMap contributors)",
             "counts": counts | {"sources": len(used), "changes": len(changes),
-                                "communes_with_village_count": len(villages)},
+                                "communes_with_village_count": len(villages),
+                                "provinces_with_village_count": len(prov_villages)},
             "office_counts": {t: len(by_type.get(t, [])) for t in OFFICE_TYPES},
             "repository": "https://github.com/neknaut/vietnam-administrative-database"}
     write(root / "meta.json", meta)
