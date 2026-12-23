@@ -50,7 +50,7 @@ Cập nhật 23/12/2026.
 | Ranh giới, diện tích, GeoJSON | ⬜ Chưa có. Diện tích từng xã chưa thấy công bố; bản đồ của Bộ Nông nghiệp và Môi trường chưa ghi điều kiện dùng lại |
 | Trang xem theo tỉnh, xã, cơ quan | ✅ Trong `site/`, tự đăng lên GitHub Pages khi bật |
 | Đơn vị ở hải đảo (cột `is_island`) | ✅ 21 đơn vị (13 đặc khu, 8 xã) theo Công văn 10996/BNV-CQĐP của Bộ Nội vụ |
-| Cơ quan nhà nước | 🟡 Một phần, 4/34 tỉnh, thành phố: Hà Nội (UBND 85/126, công an 126/126), TP Hồ Chí Minh (công an 168/168), Đà Nẵng (UBND và trung tâm hành chính công 94/94), Đồng Nai (trung tâm hành chính công 92/95) |
+| Cơ quan nhà nước | 🟡 Một phần, 4/34 tỉnh, thành phố: Hà Nội (UBND 85/126, điểm phục vụ hành chính công 122/126, công an 126/126), TP Hồ Chí Minh (công an 168/168), Đà Nẵng (UBND và trung tâm hành chính công 94/94), Đồng Nai (trung tâm hành chính công 92/95) |
 
 Chi tiết theo tỉnh và loại cơ quan: [COVERAGE.md](COVERAGE.md).
 Ô trống nghĩa là **chưa có nguồn**, không phải "không có". Dự án không điền giá trị đoán.
