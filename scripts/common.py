@@ -37,7 +37,9 @@ VILLAGE_FIELDS = ["unit_code", "unit_full_name", "province_code", "village_type"
 # Loại thôn, tổ dân phố theo tên gọi ghi trong văn bản của địa phương
 VILLAGE_TYPES = {"thon": "Thôn", "to_dan_pho": "Tổ dân phố", "ap": "Ấp", "khom": "Khóm", "ban": "Bản",
                  "buon": "Buôn", "lang": "Làng", "khu_pho": "Khu phố", "khu": "Khu", "xom": "Xóm",
-                 "plei": "Plei", "soc": "Sóc", "khu_dan_cu": "Khu dân cư", "to": "Tổ"}
+                 "plei": "Plei", "soc": "Sóc", "khu_dan_cu": "Khu dân cư", "to": "Tổ",
+                 "khu_vuc": "Khu vực", "khoi": "Khối", "tieu_khu": "Tiểu khu", "bon": "Bon", "pho": "Phố",
+                 "bon_jrai": "Bôn", "ploi": "Plơi"}
 VILLAGE_STATUS = {"done": "Đã hoàn thành sắp xếp", "plan": "Theo phương án được duyệt, chưa có tin hoàn thành"}
 POSTAL_FIELDS = ["unit_code", "unit_full_name", "province_code", "postal_code", "source_id"]
 CHANGE_FIELDS = ["change_id", "effective_date", "level", "code", "field", "old_value", "new_value",
@@ -102,6 +104,7 @@ SOURCE_KINDS = {
     "field_check": "Người đóng góp xác nhận trực tiếp (gọi điện, đến tận nơi)",
     "map": "Định vị trên bản đồ (ghi rõ bản đồ ở notes)",
     "official_social": "Trang mạng xã hội chính thức của cơ quan",
+    "compiled_list": "Bảng tổng hợp do người đóng góp gửi; dùng tạm, chưa đối chiếu văn bản nhà nước",
 }
 
 

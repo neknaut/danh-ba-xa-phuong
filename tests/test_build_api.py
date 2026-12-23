@@ -65,12 +65,17 @@ class BuildApi(unittest.TestCase):
             self.assertIn(v["type"], types)
             self.assertTrue(v["source"]["url"])
             self.assertEqual(v["full_name"].split(" ", 1)[0], v["type_name"].split(" ", 1)[0])
+        key = lambda v: json.dumps(v, sort_keys=True, ensure_ascii=False)
+        prov = {}
         for code in sorted({v["commune_code"] for v in allv}):
             c = self.load(f"communes/{code}.json")
             items = self.load(c["links"]["villages"])
             self.assertEqual(len(items), c["villages"]["count"])
             self.assertEqual(c["villages"]["items"], items)
-            self.assertTrue(all(v in self.load(f"provinces/{c['province_code']}/villages.json") for v in items))
+            pc = c["province_code"]
+            if pc not in prov:
+                prov[pc] = {key(v) for v in self.load(f"provinces/{pc}/villages.json")}
+            self.assertTrue(all(key(v) in prov[pc] for v in items))
 
     def test_openapi_lists_index_paths(self):
         spec = self.load("openapi.json")

@@ -86,6 +86,7 @@ có nguồn**; dự án không điền giá trị đoán.
 | Mã bưu chính | ✅ 3.319/3.321 xã (Quyết định 2334/QĐ-BKHCN) |
 | Đơn vị hải đảo (`is_island`) | ✅ 21 đơn vị (Công văn 10996/BNV-CQĐP) |
 | Ranh giới, diện tích | 🟡 34/34 tỉnh, 3.318/3.321 xã từ OpenStreetMap; diện tích tính từ hình, không phải số chính thức |
+| Tên thôn, tổ dân phố | 🟡 47.966 thôn, tổ dân phố ở 3.318/3.321 xã (3 đặc khu Cồn Cỏ, Hoàng Sa, Trường Sa không có). Hà Tĩnh 66 xã theo văn bản, trang xã; còn lại **dùng tạm** bảng tổng hợp người dùng gửi (nguồn loại `compiled_list`), chưa đối chiếu văn bản nhà nước ([ghi chú](docs/nguon-da-biet.md)) |
 | Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 1.349 xã; công an 1.013; UBND 1.707 (chỉ tính địa chỉ có số nhà, đường, thôn, tổ hoặc khu) |
 | Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 162/350; trung tâm phục vụ hành chính công 19 tỉnh; Công an tỉnh 24; UBND tỉnh 29 |
 
