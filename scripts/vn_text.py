@@ -27,6 +27,7 @@ def norm_name(s: str) -> str:
     s = nfc(s).strip().lower()
     s = re.sub(r"\s+", " ", s)
     s = re.sub(r"\s*-\s*", " - ", s)
+    s = re.sub(r"[’‘ʼ`]", "'", s)
     for p in _PREFIXES:
         if s.startswith(p):
             s = s[len(p):]

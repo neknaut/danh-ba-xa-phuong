@@ -1,0 +1,12 @@
+{
+  "osm_data_timestamp": "2026-12-22T21:21:12Z",
+  "source_file": "vietnam-261222.osm.pbf",
+  "generated_at": "2026-12-23T13:49:39Z",
+  "simplify_tolerance_deg": 0.0002,
+  "coordinate_grid_deg": 1e-05,
+  "area_method": "pyproj Geod WGS84, hình gốc trước khi làm gọn",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "provinces_matched": 33,
+  "communes_matched": 3318
+}

@@ -194,6 +194,20 @@ def assign_province(communes, province_geoms):
         c["province_code"] = hits[0] if len(hits) == 1 else ""
 
 
+def assign_orphans(communes, units, missing_codes):
+    """Xã nằm ngoài mọi tỉnh đã có hình (quan hệ tỉnh trên OSM hỏng): gán tỉnh theo tên,
+    chỉ khi tên khớp đúng một tỉnh trong các tỉnh còn thiếu hình."""
+    names = defaultdict(set)
+    for u in units:
+        if u["province_code"] in missing_codes:
+            names[norm_name(u["unit_name"])].add(u["province_code"])
+    for c in communes:
+        if not c["province_code"]:
+            pcs = names.get(norm_name(c["name"]), set())
+            if len(pcs) == 1:
+                c["province_code"] = next(iter(pcs))
+
+
 def feature(geom, props, tolerance, grid):
     from shapely import set_precision
     from shapely.geometry import mapping
@@ -245,6 +259,8 @@ def main(argv=None):
 
     pmatch, pnotes = match_provinces(provinces, osm_prov)
     assign_province(osm_comm, {pc: c["geom"] for pc, c in pmatch.items()})
+    missing_codes = {p["province_code"] for p in provinces} - set(pmatch)
+    assign_orphans(osm_comm, units, missing_codes)
     cmatch, cnotes, unused = match_communes(units, osm_comm)
 
     geod = Geod(ellps="WGS84")
@@ -254,16 +270,29 @@ def main(argv=None):
     feats = []
     for p in provinces:
         c = pmatch.get(p["province_code"])
-        if not c:
-            continue
-        area, bbox = measure(c["geom"], geod)
+        if c:
+            geom, how = c["geom"], "tên"
+            rid, oname, olevel = c["id"], c["name"], c["admin_level"]
+        else:
+            # Quan hệ tỉnh trên OSM hỏng: ghép hình các xã đã khớp của tỉnh.
+            from shapely.ops import unary_union
+            parts = [m[0]["geom"] for code, m in cmatch.items()
+                     if any(u["unit_code"] == code and u["province_code"] == p["province_code"] for u in units)]
+            if not parts:
+                continue
+            geom, how = unary_union(parts).buffer(0), "ghép xã"
+            rid, oname, olevel = "", "", ""
+            pnotes.append(f"Tỉnh {p['province_name']}: quan hệ OSM không dựng được hình, "
+                          f"dùng hình ghép {len(parts)} xã đã khớp")
+        area, bbox = measure(geom, geod)
         props = {"province_code": p["province_code"], "province_name": p["province_name"],
-                 "province_full_name": p["province_full_name"], "osm_relation_id": c["id"],
-                 "osm_name": c["name"], "area_km2": area, "bbox": bbox, "area_note": AREA_NOTE}
-        feats.append(feature(c["geom"], props, a.tolerance, a.grid))
+                 "province_full_name": p["province_full_name"], "osm_relation_id": rid,
+                 "osm_name": oname, "area_km2": area, "bbox": bbox, "area_note": AREA_NOTE,
+                 "geometry_method": "quan hệ OSM" if c else "ghép hình các xã"}
+        feats.append(feature(geom, props, a.tolerance, a.grid))
         index.append(dict(zip(INDEX_FIELDS, ["tinh", p["province_code"], p["province_full_name"],
-                                             p["province_code"], c["id"], c["name"], c["admin_level"],
-                                             area, *bbox, "tên"])))
+                                             p["province_code"], rid, oname, olevel,
+                                             area, *bbox, how])))
     write_geojson(out / "provinces.geojson", feats, stamp)
 
     by_prov = defaultdict(list)
