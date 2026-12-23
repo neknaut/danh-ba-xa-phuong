@@ -24,6 +24,16 @@ unit_code,unit_full_name,province_code,village_type,village_name,formed_from,sou
 18115,Phường Bắc Hồng Lĩnh,42,to_dan_pho,Hồng Lam,3; 9; 10,nq-bachonglinh-21-2026
 18115,Phường Bắc Hồng Lĩnh,42,to_dan_pho,Bình Lãng,7; Đồng Thuận,nq-bachonglinh-21-2026
 18115,Phường Bắc Hồng Lĩnh,42,to_dan_pho,Bắc Hồng,4; 5; 8,nq-bachonglinh-21-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,1 Nam Hồng,1 Nam Hồng; 2 Nam Hồng,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,2 Nam Hồng,3 Nam Hồng; 4 Nam Hồng,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,3 Nam Hồng,5 Nam Hồng; 6 Nam Hồng,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,4 Nam Hồng,7 Nam Hồng; 8 Nam Hồng,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,5 Đậu Liêu,6 Đậu Liêu; 7 Đậu Liêu; một phần 5 Đậu Liêu,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,6 Đậu Liêu,8 Đậu Liêu; 4 Đậu Liêu; một phần 5 Đậu Liêu,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,7 Đậu Liêu,1 Đậu Liêu; 2 Đậu Liêu; 3 Đậu Liêu,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,8 Thuận Lộc,Hồng Lam; Hồng Nguyệt; Tân Hòa,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,9 Thuận Lộc,Thuận Sơn; Thuận Trung; Thuận Giang,bc-namhonglinh-198-2026
+18118,Phường Nam Hồng Lĩnh,42,to_dan_pho,10 Thuận Lộc,Chùa; Phúc Thuận; Đồi Cao,bc-namhonglinh-198-2026
 18202,Xã Tứ Mỹ,42,thon,Sơn Bình,,nq-tumy-15-2026
 18202,Xã Tứ Mỹ,42,thon,Đại Châu,,nq-tumy-15-2026
 18202,Xã Tứ Mỹ,42,thon,Sơn Châu,,nq-tumy-15-2026
