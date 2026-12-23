@@ -47,9 +47,9 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 29221-ubnd-1,xa,86,29221,Thạnh Hải,ubnd,,"Ấp Thạnh Thới A, xã Thạnh Hải",,,02753 886015,thanhhai@vinhlong.gov.vn,https://thanhhai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29224-ubnd-1,xa,86,29224,An Qui,ubnd,,"ấp An Hòa, xã An Qui",,,02753 889039,anqui@vinhlong.gov.vn,https://anqui.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29227-ubnd-1,xa,86,29227,Thạnh Phong,ubnd,,"ấp Giao Hòa A, xã Thạnh Phong",,,02753.876.107,,https://thanhphong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29242-ubnd-1,xa,86,29242,Trà Vinh,ubnd,,"Số 09 Lê Thánh Tôn, phường Trà Vinh",,,,travinh@vinhlong.gov.vn,https://travinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29254-ubnd-1,xa,86,29254,Nguyệt Hóa,ubnd,,"Số 25, đường Võ Nguyên Giáp, phường Nguyệt Hóa",,,02943862431,nguyethoa@vinhlong.gov.vn,https://nguyethoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29263-ubnd-1,xa,86,29263,Long Đức,ubnd,,"Số 62, Đường 30/4, khóm Vĩnh Hội, phường Long Đức",,,,longduc@vinhlong.gov.vn,https://longduc.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
-29266-ubnd-1,xa,86,29266,Càng Long,ubnd,,Xã Càng Long,,,,canglong@vinhlong.gov.vn,https://canglong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 29275-ubnd-1,xa,86,29275,An Trường,ubnd,,"ấp 7, xã An Trường",,,0294 357 5447,antruong@vinhlong.gov.vn,https://antruong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29278-ubnd-1,xa,86,29278,Tân An,ubnd,,"Ấp Lưu Tư, Xã Tân An",,,02943.552112,,https://tanan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29287-ubnd-1,xa,86,29287,Bình Phú,ubnd,,Ấp Nguyệt Lãng A xã Bình Phú tỉnh Vĩnh Long,,,02943.888.139,,https://binhphu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
@@ -70,6 +70,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 29413-ubnd-1,xa,86,29413,Long Hòa,ubnd,,"ấp Rạch Gốc, xã Long Hòa",,,02943799102,longhoa@vinhlong.gov.vn,https://longhoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29416-ubnd-1,xa,86,29416,Cầu Ngang,ubnd,,"Ấp Minh Thuận A, Xã Cầu Ngang",,,0294.3825.017,ubnd.caungang@vinhlong.gov.vn,https://caungang.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29419-ubnd-1,xa,86,29419,Mỹ Long,ubnd,,"Ấp Bến Đáy, xã Mỹ Long",,,02943.829.136,tvngoc.mylong@vinhlong.gov.vn,https://mylong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29431-ubnd-1,xa,86,29431,Vinh Kim,ubnd,,"Ấp Chà Và, xã Vinh Kim",,,0294.3827.141,vinhkim@vinhlong.gov.vn,https://vinhkim.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29446-ubnd-1,xa,86,29446,Nhị Trường,ubnd,,"Ấp Nô Lựa A, xã Nhị Trường",,,02943.720.666,nhitruong@vinhlong.gov.vn,https://nhitruong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29455-ubnd-1,xa,86,29455,Hiệp Mỹ,ubnd,,"Ấp Ô Lắc, Xã Hiệp Mỹ",,,02943820444,,https://hiepmy.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29467-ubnd-1,xa,86,29467,Tập Sơn,ubnd,,"ấp Ô, xã Tập Sơn",,,02943736789,tapson@vinhlong.gov.vn,https://tapson.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
@@ -99,6 +100,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 29659-ubnd-1,xa,86,29659,Trung Thành,ubnd,,"Ấp Trung Thành, xã Trung Thành",,,0270 3870207,trungthanh@vinhlong.gov.vn,https://trungthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29668-ubnd-1,xa,86,29668,Quới An,ubnd,,"ấp Vàm An, xã Quới An",,,02703 979 229,quoian@vinhlong.gov.vn,https://quoian.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29677-ubnd-1,xa,86,29677,Quới Thiện,ubnd,,ấp Thái Bình xã Quới Thiện tỉnh Vĩnh Long,,,02703 986 222,quoithien@vinhlong.gov.vn,https://quoithien.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29683-ubnd-1,xa,86,29683,Trung Hiệp,ubnd,,"Ấp Mướp Sát, xã Trung Hiệp",,,02703 870 503,trunghiep@vinhlong.gov.vn,https://trunghiep.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29698-ubnd-1,xa,86,29698,Trung Ngãi,ubnd,,"Ấp Giồng Ké, xã Trung Ngãi",,,,trungngai@vinhlong.gov.vn,https://trungngai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 29701-ubnd-1,xa,86,29701,Hiếu Phụng,ubnd,,ấp Phú Cường xã Hiếu Phụng tỉnh Vĩnh Long,,,02703.987.055,hieuphung@vinhlong.gov.vn,https://hieuphung.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29713-ubnd-1,xa,86,29713,Hiếu Thành,ubnd,,"ấp Hiếu Xuân, xã Hiếu Thành",,,02703.990151,hieuthanh@vinhlong.gov.vn,https://hieuthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 29719-ubnd-1,xa,86,29719,Tam Bình,ubnd,,"Đường Lưu Văn Liệt, Ấp 1, xã Tam Bình",,,02703.860712,ubnd.tambinh@vinhlong.gov.vn,https://tambinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
@@ -132,3 +135,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 86-thue-701,tinh,86,,,thue,Thuế cơ sở 7 tỉnh Vĩnh Long,"Số 89 Đường 3 tháng 2, Khóm 1, Phường Duyên Hải",,,0294.3833997,,https://vinhlong.gdt.gov.vn,,,,,gdt-dc-vinhlong-2026,2026-12-23,transcribed,
 86-thue-801,tinh,86,,,thue,Thuế cơ sở 8 tỉnh Vĩnh Long,"Quốc lộ 53, Khóm 3, Xã Càng Long",,,0294.3882018,,https://vinhlong.gdt.gov.vn,,,,,gdt-dc-vinhlong-2026,2026-12-23,transcribed,
 86-thue-901,tinh,86,,,thue,Thuế cơ sở 9 tỉnh Vĩnh Long,"Số 99A9 Đồng Văn Cống, Phường Bến Tre",,,0275.3816324,,https://vinhlong.gdt.gov.vn,,,,,gdt-dc-vinhlong-2026,2026-12-23,transcribed,
+86-ubnd-1,tinh,86,,,ubnd,Ủy ban nhân dân tỉnh Vĩnh Long,"Số 88 Võ Văn Kiệt, Phường Long Châu",,,0270 3825531,vpubnd@vinhlong.gov.vn,https://vinhlong.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

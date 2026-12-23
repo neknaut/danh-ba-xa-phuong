@@ -20,7 +20,10 @@ from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_ro
 from import_office_table import clean, phone_ok
 from new_province import slug
 from offices import OLD_LEVEL_RE
-from vn_text import norm_name
+from vn_text import address_lacks_detail, norm_name
+
+# Tên tỉnh có thể đứng trần ở cuối địa chỉ ("..., Nghệ An")
+PROVINCE_NAMES = {norm_name(p["province_name"]) for p in load_ref()[0].values()}
 
 FOOTER = ROOT / "data" / "raw" / "thue" / "thue-tinh-2026.csv"
 SRC = ROOT / "data" / "raw" / "thue" / "thue-2026.csv"
@@ -46,10 +49,10 @@ def new_address_problem(addr, names, cities):
     if not units:
         return "không ghi xã, phường"
     # Tên có gạch ngang ("Cam Ly - Đà Lạt") bị UNIT_RE cắt ở dấu gạch: so cả câu
-    if any(" - " in n and n in norm_name(addr) for n in names):
-        return ""
-    if not any(u in names for u in units):
+    if not any(" - " in n and n in norm_name(addr) for n in names) and not any(u in names for u in units):
         return "tên xã, phường không có trong danh mục của tỉnh"
+    if address_lacks_detail(addr, names | PROVINCE_NAMES):
+        return "chỉ ghi tên xã hoặc cơ quan, chưa có số nhà, đường, thôn"
     return ""
 
 

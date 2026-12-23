@@ -68,6 +68,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24620-hcc-1,xa,68,24620,Quảng Hòa,hcc,,"Thôn 8, xã Quảng Hòa",,,0976081313,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24620-ubnd-1,xa,68,24620,Quảng Hòa,ubnd,,"Thôn 8, Xã Quảng Hoà",,,02633.816.888,ubndquanghoa@lamdong.gov.vn,https://quanghoa.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24631-hcc-1,xa,68,24631,Quảng Khê,hcc,,"Bon Ka La Dơng, xã Quảng Khê",,,0975530428,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
+24631-ubnd-1,xa,68,24631,Quảng Khê,ubnd,,"bon Ka La Dơng, Xã Quảng Khê",,,,,https://quangkhe.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24637-hcc-1,xa,68,24637,Tà Đùng,hcc,,"Bon Păng So, xã Tà Đùng",,,0978144329,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24637-ubnd-1,xa,68,24637,Tà Đùng,ubnd,,"Thôn Đắk Som 1, xã Tà Đùng",,,,ubntadung@lamdong.gov.vn,https://tadung.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24640-hcc-1,xa,68,24640,Cư Jút,hcc,,"25A Nguyễn Đình Chiểu, xã Cư Jút",,,0905093345,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
@@ -85,8 +86,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24697-hcc-1,xa,68,24697,Nam Đà,hcc,,"Thôn Nam Cường, xã Nam Đà",,,0942254129,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24697-ubnd-1,xa,68,24697,Nam Đà,ubnd,,"Thôn Nam Cường, xã Nam Đà",,,,ubndnamda@lamdong.gov.vn,https://namda.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24703-hcc-1,xa,68,24703,Nâm Nung,hcc,,"Bon Đắk Prí, xã Nâm Nung",,,0328427427,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
+24703-ubnd-1,xa,68,24703,Nâm Nung,ubnd,,"Bon Đắk Prí, Xã Nâm Nung",,,,ubndnamnung@lamdong.gov.vn,https://namnung.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24712-hcc-1,xa,68,24712,Quảng Phú,hcc,,"Thôn Phú Xuân, xã Quảng Phú",,,0985015000,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
-24712-ubnd-1,xa,68,24712,Quảng Phú,ubnd,,Xã Quảng Phú,,,,ubndquangphu@lamdong.gov.vn,https://quangphu.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 24717-hcc-1,xa,68,24717,Đức An,hcc,,"Tổ dân phố 3, xã Đức An",,,0972721609,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24717-ubnd-1,xa,68,24717,Đức An,ubnd,,"Thôn 1, xã Đức An",,,,,https://ducan.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24718-hcc-1,xa,68,24718,Đắk Song,hcc,,"Bon Bu Jri, xã Đắk Song",,,0978524726,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
@@ -98,7 +99,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24739-hcc-1,xa,68,24739,Tuy Đức,hcc,,"Thôn 2, xã Tuy Đức",,,0982376009,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24739-ubnd-1,xa,68,24739,Tuy Đức,ubnd,,"Thôn 2, Xã Tuy Đức",,,,ubndtuyduc@lamdong.gov.vn,https://tuyduc.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24748-hcc-1,xa,68,24748,Quảng Tân,hcc,,"Thôn 10, xã Quảng Tân",,,0979281577,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
-24748-ubnd-1,xa,68,24748,Quảng Tân,ubnd,,Xã Quảng Tân,,,,ubndquangtan@lamdong.gov.vn,https://quangtan.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 24751-hcc-1,xa,68,24751,Nhân Cơ,hcc,,"Thôn 9, xã Nhân Cơ",,,0914200078,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24751-ubnd-1,xa,68,24751,Nhân Cơ,ubnd,,"Thôn 1, xã Nhân Cơ",,,,ubndnhanco@lamdong.gov.vn,https://nhanco.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24760-hcc-1,xa,68,24760,Quảng Tín,hcc,,"Thôn 4, xã Đắk Sin",,,0935820382,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đắk Sin, không có trong danh mục xã hiện hành"
@@ -110,6 +110,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24820-hcc-1,xa,68,24820,2 Bảo Lộc,hcc,,"357 Lý Thái Tổ, phường 2 Bảo Lộc",,,0848250676,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24823-hcc-1,xa,68,24823,1 Bảo Lộc,hcc,,"Số 02 Hồng Bàng, phường 1 Bảo Lộc",,,02633732999,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24829-hcc-1,xa,68,24829,B'Lao,hcc,,"289 Trần Phú, phường B'Lao",,,0965773738,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+24829-ubnd-1,xa,68,24829,B'Lao,ubnd,,"Số 289 Trần Phú, Phường B'lao",,,,,https://phuongblao.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24841-hcc-1,xa,68,24841,3 Bảo Lộc,hcc,,"1385 Trần Phú, phường 3 Bảo Lộc",,,0918810506,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 24846-hcc-1,xa,68,24846,Lang Biang - Đà Lạt,hcc,,"Số 36 Biđoup, tổ dân phố Đăng Lèn, phường Lang Biang - Đà Lạt",,,0919012912,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,
 24848-hcc-1,xa,68,24848,Lạc Dương,hcc,,"Thôn Đa Bla, xã Lạc Dương",,,0263.3988268,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở trường THCS-THPT Đa Nhim cũ
@@ -139,11 +140,9 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24958-hcc-1,xa,68,24958,Đức Trọng,hcc,,Quốc lộ 20 Đức Trọng,,,0919066757,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND huyện Đức Trọng cũ; Văn bản ghi thêm 1 số điện thoại khác
 24958-ubnd-1,xa,68,24958,Đức Trọng,ubnd,,Quốc Lộ 20 xã Đức Trọng,,,,ubndductrong@lamdong.gov.vn,https://ductrong.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24967-hcc-1,xa,68,24967,Hiệp Thạnh,hcc,,"Quốc lộ 20, Thôn Phi Nôm, xã Hiệp Thạnh",,,0938040999,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Hiệp Thạnh cũ; Văn bản ghi thêm 1 số điện thoại khác
-24967-ubnd-1,xa,68,24967,Hiệp Thạnh,ubnd,,UBND Xã Hiệp Thạnh,,,,,https://hiepthanh.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24976-hcc-1,xa,68,24976,Tân Hội,hcc,,"Thôn Tân Trung, xã Tân Hội",,,0839477776,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Tân Hội cũ; Văn bản ghi thêm 1 số điện thoại khác
 24976-ubnd-1,xa,68,24976,Tân Hội,ubnd,,"Thôn Tân Trung, xã Tân Hội",,,02633845003,ubndtanhoi@lamdong.gov.vn,https://tanhoi.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24985-hcc-1,xa,68,24985,Ninh Gia,hcc,,"Quốc lộ 20, thôn Ninh Hòa, xã Ninh Gia",,,0263.3504054,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-24985-ubnd-1,xa,68,24985,Ninh Gia,ubnd,,Xã Ninh Gia,,,0263.3846844,ubndninhgia@lamdong.gov.vn,https://ninhgia.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 24988-hcc-1,xa,68,24988,Tà Năng,hcc,,"Thôn Tà Nhiên, xã Tà Năng",,,0362004664,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Tà Năng cũ; Văn bản ghi thêm 1 số điện thoại khác
 24988-ubnd-1,xa,68,24988,Tà Năng,ubnd,,"Thôn Tou Neh, Xã Tà Năng",,,02633.683.014,ubndtanang@lamdong.gov.vn,https://tanang.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 24991-hcc-1,xa,68,24991,Tà Hine,hcc,,Thôn Tà Hine xã Tà Hine,,,0988790037,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Tà Hine cũ; Văn bản ghi thêm 1 số điện thoại khác
@@ -152,10 +151,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25000-ubnd-1,xa,68,25000,Di Linh,ubnd,,"Số 41 Trần Hưng Đạo, xã Di Linh",,,02633.870.365,ubnddilinh@lamdong.gov.vn,https://dilinh.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 25007-hcc-1,xa,68,25007,Đinh Trang Thượng,hcc,,"Thôn 6, xã Đinh Trang Thượng",,,0263.3744882,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Tân Lâm cũ
 25007-ubnd-1,xa,68,25007,Đinh Trang Thượng,ubnd,,"Thôn 6, xã Đinh Trang Thượng",,,02633.744.882,ubnddinhtrangthuong@lamdong.gov.vn,https://dinhtrangthuong.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
-25015-hcc-1,xa,68,25015,Gia Hiệp,hcc,,Xã Gia Hiệp,,,0946968753,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại trụ sở UBND xã Gia Hiệp cũ; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 25015-ubnd-1,xa,68,25015,Gia Hiệp,ubnd,,"QL20, Thôn 3, xã Gia Hiệp",,,,,https://giahiep.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 25018-hcc-1,xa,68,25018,Bảo Thuận,hcc,,"27 Đồng Lạc 2, xã Bảo Thuận",,,0909722129,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Đinh Lạc cũ
-25018-ubnd-1,xa,68,25018,Bảo Thuận,ubnd,,Xã Bảo Thuận,,,02633.870.349,,https://baothuan.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 25036-hcc-1,xa,68,25036,Hòa Ninh,hcc,,"Thôn 6, xã Hòa Ninh",,,0909840518,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở của UBND xã Hòa Ninh cũ
 25036-ubnd-1,xa,68,25036,Hòa Ninh,ubnd,,"Thôn 6, xã Hòa Ninh, tỉnh Lâm Đồng, Việt Nam",,,,,https://hoaninh.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 25042-hcc-1,xa,68,25042,Hòa Bắc,hcc,,"Thôn 4, xã Hòa Bắc",,,0919235086,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Hòa Nam cũ
@@ -185,6 +182,5 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25162-hcc-1,xa,68,25162,Cát Tiên 3,hcc,,"Thôn Hòa Thịnh, xã Cát Tiên 3",,,0977439597,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Gia Viễn cũ; Văn bản ghi thêm 1 số điện thoại khác
 25162-ubnd-1,xa,68,25162,Cát Tiên 3,ubnd,,"Thôn Hoà Thịnh, xã Cát Tiên 3",,,02633895789,ubndcattien3@lamdong.gov.vn,https://cattien3.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 25180-hcc-1,xa,68,25180,Cát Tiên 2,hcc,,"Đường DT721, tổ dân phố 5, xã Cát Tiên 2",,,0974330810,,,,,,,ld-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND thị trấn Phước Cát cũ; Văn bản ghi thêm 1 số điện thoại khác
-25180-ubnd-1,xa,68,25180,Cát Tiên 2,ubnd,,UBND Xã Cát Tiên 2,,,02633965579,ubndcattien2@lamdong.gov.vn,https://cattien2.lamdong.gov.vn,,,,,trang-xa-68-2026,2026-12-23,transcribed,
 68-cong_an-1,tinh,68,,,cong_an,Công an tỉnh Lâm Đồng,"Số 4 đường Trần Bình Trọng, phường Cam Ly - Đà Lạt",,,02633.822.043,ca@lamdong.gov.vn,https://congan.lamdong.gov.vn,,,,,congan-lamdong-2026,2026-12-23,transcribed,
 68-thue-1,tinh,68,,,thue,Thuế tỉnh Lâm Đồng,"Số 01 Đường Trần Phú, Phường Xuân Hương - Đà Lạt",,,,,https://lamdong.gdt.gov.vn,,,,,gdt-dc-lamdong-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

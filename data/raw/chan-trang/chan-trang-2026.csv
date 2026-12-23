@@ -1,25 +1,59 @@
-province_code,trang,office_type,ten,dia_chi,dien_thoai,email,ghi_chu
-04,congan.caobang.gov.vn,cong_an,Công an tỉnh Cao Bằng,Đường Tân An - Phường Tân Giang - Tỉnh Cao Bằng,069.2406.112,congan@caobang.gov.vn,
-11,congan.dienbien.gov.vn,cong_an,Công an tỉnh Điện Biên,"SỐ 312, ĐƯỜNG VÕ NGUYÊN GIÁP, PHƯỜNG ĐIỆN BIÊN PHỦ, TỈNH ĐIỆN BIÊN",0335.27.27.27,cadienbien@gmail.com,
-14,congan.sonla.gov.vn,cong_an,Công an tỉnh Sơn La,số 678 – đường Lê Duẩn – P.Chiềng Sinh – tỉnh Sơn La,,banbientap@congansonla.gov.vn,
-15,congan.laocai.gov.vn,cong_an,Công an tỉnh Lào Cai,"Số 506, đường Điện Biên, phường Yên Bái, tỉnh Lào Cai",069.2506.112,contact-sca@laocai.gov.vn,
-19,congan.thainguyen.gov.vn,cong_an,Công an tỉnh Thái Nguyên,"238/1, Đường Bắc Kạn, Phường Phan Đình Phùng Tỉnh Thái Nguyên",0692.666.109,congantinh@thainguyen.gov.vn,
-20,congan.langson.gov.vn,cong_an,Công an tỉnh Lạng Sơn,"Thôn Khòn Khuyên, Phường Đông Kinh, Tỉnh Lạng Sơn, Việt Nam",0692.566.112,congantinh@langson.gov.vn,
-22,congan.quangninh.gov.vn,cong_an,Công an thành phố Quảng Ninh,"Số 589, đường Nguyễn Văn Cừ, phường Hạ Long, thành phố Quảng Ninh",069.2808.100,catp@quangninh.gov.vn,
-31,congan.haiphong.gov.vn,cong_an,Công an thành phố Hải Phòng,"Số 2 Lê Đại Hành, phường Hồng Bàng, tp Hải Phòng",0225.3842298,conganthanhpho@haiphong.gov.vn,
-33,congan.hungyen.gov.vn,cong_an,Công an tỉnh Hưng Yên,"Số 45 đường Hải Thượng Lãn Ông, phường Phố Hiến, tỉnh Hưng Yên",02213.863.465,,Số điện thoại là trực ban Công an tỉnh
-37,congan.ninhbinh.gov.vn,cong_an,Công an tỉnh Ninh Bình,"Đường Đinh Tất Miễn, phường Hoa Lư, tỉnh Ninh Bình",0229.3871.097,,
-42,congan.hatinh.gov.vn,cong_an,Công an tỉnh Hà Tĩnh,"Số 04 Nguyễn Thiếp, phường Thành Sen, tỉnh Hà Tĩnh",,,
-68,congan.lamdong.gov.vn,cong_an,Công an tỉnh Lâm Đồng,"Số 4 đường Trần Bình Trọng, phường Cam Ly - Đà Lạt, tỉnh Lâm Đồng","02633.822.043, 0693.446.109",ca@lamdong.gov.vn,
-75,congan.dongnai.gov.vn,cong_an,Công an thành phố Đồng Nai,"Đường Trần Quốc Toản, phường Trấn Biên , Thành phố Đồng Nai",0693.480.100,congan@dongnai.gov.vn,
-86,congan.vinhlong.gov.vn,cong_an,Công an tỉnh Vĩnh Long,"71/22A, Phó Cơ Điều, Phường Phước Hậu, tỉnh Vĩnh Long",02703.823.328 - 069.3706.112,bientap.ca@vinhlong.gov.vn,
-91,congan.angiang.gov.vn,cong_an,Công an tỉnh An Giang,"Số 368 đường Trần Văn Giàu, phường Rạch Giá, tỉnh An Giang",069.3686.112,,"Trang ghi đây là cổng số 1; cổng số 2: Số 1075k đường Lâm Quang Ky, phường Rạch Giá"
-92,congan.cantho.gov.vn,cong_an,Công an thành phố Cần Thơ,"Số 9A, Trần Phú, Phường Cái Khế, Thành phố Cần Thơ",0693.672010,catp@cantho.gov.vn,
-20,langson.gov.vn,ubnd,Ủy ban nhân dân tỉnh Lạng Sơn,"Số 02 đường Hùng Vương, phường Lương Văn Tri, tỉnh Lạng Sơn",,,Chân trang ghi địa chỉ này cho cơ quan chủ quản UBND tỉnh
-14,sonla.gov.vn,ubnd,Ủy ban nhân dân tỉnh Sơn La,"Trụ sở HĐND - UBND - UBMTTQVN tỉnh và một số Sở, ban, ngành của tỉnh. Phường Chiềng Cơi, tỉnh Sơn La.",02123.852.011,,"Chân trang chỉ ghi phường, chưa có số nhà, đường; số điện thoại là bộ phận văn thư"
-08,congan.tuyenquang.gov.vn,cong_an,Công an tỉnh Tuyên Quang,"Tổ 11, Phường An Tường, Tỉnh Tuyên Quang.",069.2526.112 hoặc 02073.816.600,,
-12,congan.laichau.gov.vn,cong_an,Công an tỉnh Lai Châu,"Đường Nguyễn Hữu Thọ, Tổ 16, phường Tân Phong, tỉnh Lai Châu",069.2469.502,,Chân trang ghi địa chỉ không có nhãn
-24,congan.bacninh.gov.vn,cong_an,Công an thành phố Bắc Ninh,"Đường Hùng Vương, phường Tân Tiến, thành phố Bắc Ninh",02043.854.328,bbt.ca@bacninh.gov.vn,Số điện thoại là tổng đài
-51,congan.quangngai.gov.vn,cong_an,Công an tỉnh Quảng Ngãi,"Xã An Phú, Tỉnh Quảng Ngãi",069.4309.303,ca@quangngai.gov.vn,"Chân trang chỉ ghi xã, chưa có số nhà, đường"
-66,congan.daklak.gov.vn,cong_an,Công an tỉnh Đắk Lắk,"Số 58 Nguyễn Tất Thành, phường Buôn Ma Thuột, tỉnh Đắk Lắk",,congan@daklak.gov.vn,
-80,congan.tayninh.gov.vn,cong_an,Công an tỉnh Tây Ninh,"Số 599, Hùng Vương, phường Long An, tỉnh Tây Ninh",069.3609174,congan@tayninh.gov.vn,
+province_code,trang,office_type,ten,dia_chi,dien_thoai,email,ghi_chu,nguon
+04,congan.caobang.gov.vn,cong_an,Công an tỉnh Cao Bằng,Đường Tân An - Phường Tân Giang - Tỉnh Cao Bằng,069.2406.112,congan@caobang.gov.vn,,
+11,congan.dienbien.gov.vn,cong_an,Công an tỉnh Điện Biên,"SỐ 312, ĐƯỜNG VÕ NGUYÊN GIÁP, PHƯỜNG ĐIỆN BIÊN PHỦ, TỈNH ĐIỆN BIÊN",0335.27.27.27,cadienbien@gmail.com,,
+14,congan.sonla.gov.vn,cong_an,Công an tỉnh Sơn La,số 678 – đường Lê Duẩn – P.Chiềng Sinh – tỉnh Sơn La,,banbientap@congansonla.gov.vn,,
+15,congan.laocai.gov.vn,cong_an,Công an tỉnh Lào Cai,"Số 506, đường Điện Biên, phường Yên Bái, tỉnh Lào Cai",069.2506.112,contact-sca@laocai.gov.vn,,
+19,congan.thainguyen.gov.vn,cong_an,Công an tỉnh Thái Nguyên,"238/1, Đường Bắc Kạn, Phường Phan Đình Phùng Tỉnh Thái Nguyên",0692.666.109,congantinh@thainguyen.gov.vn,,
+20,congan.langson.gov.vn,cong_an,Công an tỉnh Lạng Sơn,"Thôn Khòn Khuyên, Phường Đông Kinh, Tỉnh Lạng Sơn, Việt Nam",0692.566.112,congantinh@langson.gov.vn,,
+22,congan.quangninh.gov.vn,cong_an,Công an thành phố Quảng Ninh,"Số 589, đường Nguyễn Văn Cừ, phường Hạ Long, thành phố Quảng Ninh",069.2808.100,catp@quangninh.gov.vn,,
+31,congan.haiphong.gov.vn,cong_an,Công an thành phố Hải Phòng,"Số 2 Lê Đại Hành, phường Hồng Bàng, tp Hải Phòng",0225.3842298,conganthanhpho@haiphong.gov.vn,,
+33,congan.hungyen.gov.vn,cong_an,Công an tỉnh Hưng Yên,"Số 45 đường Hải Thượng Lãn Ông, phường Phố Hiến, tỉnh Hưng Yên",02213.863.465,,Số điện thoại là trực ban Công an tỉnh,
+37,congan.ninhbinh.gov.vn,cong_an,Công an tỉnh Ninh Bình,"Đường Đinh Tất Miễn, phường Hoa Lư, tỉnh Ninh Bình",0229.3871.097,,,
+42,congan.hatinh.gov.vn,cong_an,Công an tỉnh Hà Tĩnh,"Số 04 Nguyễn Thiếp, phường Thành Sen, tỉnh Hà Tĩnh",,,,
+68,congan.lamdong.gov.vn,cong_an,Công an tỉnh Lâm Đồng,"Số 4 đường Trần Bình Trọng, phường Cam Ly - Đà Lạt, tỉnh Lâm Đồng","02633.822.043, 0693.446.109",ca@lamdong.gov.vn,,
+75,congan.dongnai.gov.vn,cong_an,Công an thành phố Đồng Nai,"Đường Trần Quốc Toản, phường Trấn Biên , Thành phố Đồng Nai",0693.480.100,congan@dongnai.gov.vn,,
+86,congan.vinhlong.gov.vn,cong_an,Công an tỉnh Vĩnh Long,"71/22A, Phó Cơ Điều, Phường Phước Hậu, tỉnh Vĩnh Long",02703.823.328 - 069.3706.112,bientap.ca@vinhlong.gov.vn,,
+91,congan.angiang.gov.vn,cong_an,Công an tỉnh An Giang,"Số 368 đường Trần Văn Giàu, phường Rạch Giá, tỉnh An Giang",069.3686.112,,"Trang ghi đây là cổng số 1; cổng số 2: Số 1075k đường Lâm Quang Ky, phường Rạch Giá",
+92,congan.cantho.gov.vn,cong_an,Công an thành phố Cần Thơ,"Số 9A, Trần Phú, Phường Cái Khế, Thành phố Cần Thơ",0693.672010,catp@cantho.gov.vn,,
+20,langson.gov.vn,ubnd,Ủy ban nhân dân tỉnh Lạng Sơn,"Số 02 đường Hùng Vương, phường Lương Văn Tri, tỉnh Lạng Sơn",,,Chân trang ghi địa chỉ này cho cơ quan chủ quản UBND tỉnh,
+08,congan.tuyenquang.gov.vn,cong_an,Công an tỉnh Tuyên Quang,"Tổ 11, Phường An Tường, Tỉnh Tuyên Quang.",069.2526.112 hoặc 02073.816.600,,,
+12,congan.laichau.gov.vn,cong_an,Công an tỉnh Lai Châu,"Đường Nguyễn Hữu Thọ, Tổ 16, phường Tân Phong, tỉnh Lai Châu",069.2469.502,,Chân trang ghi địa chỉ không có nhãn,
+24,congan.bacninh.gov.vn,cong_an,Công an thành phố Bắc Ninh,"Đường Hùng Vương, phường Tân Tiến, thành phố Bắc Ninh",02043.854.328,bbt.ca@bacninh.gov.vn,Số điện thoại là tổng đài,
+51,congan.quangngai.gov.vn,cong_an,Công an tỉnh Quảng Ngãi,"Xã An Phú, Tỉnh Quảng Ngãi",069.4309.303,ca@quangngai.gov.vn,"Chân trang chỉ ghi xã, chưa có số nhà, đường",
+66,congan.daklak.gov.vn,cong_an,Công an tỉnh Đắk Lắk,"Số 58 Nguyễn Tất Thành, phường Buôn Ma Thuột, tỉnh Đắk Lắk",,congan@daklak.gov.vn,,
+80,congan.tayninh.gov.vn,cong_an,Công an tỉnh Tây Ninh,"Số 599, Hùng Vương, phường Long An, tỉnh Tây Ninh",069.3609174,congan@tayninh.gov.vn,,
+42,hatinh.gov.vn,ubnd,Ủy ban nhân dân tỉnh Hà Tĩnh,Số 19 đường Nguyễn Tất Thành - phường Thành Sen - tỉnh Hà Tĩnh,02393.857.717,ubhatinh@hatinh.gov.vn,"Chép ở trang Cơ cấu tổ chức (mục Thông tin chung: Tên cơ quan, Địa chỉ)",
+37,ninhbinh.gov.vn,ubnd,Ủy ban nhân dân tỉnh Ninh Bình,"Số 3, Đường Lê Hồng Phong, phường Hoa Lư, tỉnh Ninh Bình",+84-(0229) 3871059,,Chép ở mục Thông tin liên hệ của cổng,
+56,congan.khanhhoa.gov.vn,cong_an,Công an tỉnh Khánh Hòa,"80 Trần Phú, phường Nha Trang, tỉnh Khánh Hòa",0694.401468,,"Địa chỉ chép từ thông báo đấu giá tài sản của Công an tỉnh đăng ngày 21/12/2026 (Tên đơn vị, Địa chỉ); số điện thoại ở chân trang",
+01,ttpvhcc.hanoi.gov.vn,hcc,Trung tâm Phục vụ hành chính công thành phố Hà Nội,"258 Đ. Võ Chí Công, phường Tây Hồ, Hà Nội",,vanthu_tthcc@hanoi.gov.vn,Chép ở mục Thông tin liên hệ của trang thông tin điện tử Trung tâm,
+44,hcc.quangtri.gov.vn,hcc,Trung tâm phục vụ hành chính công tỉnh Quảng Trị,Số 96 Phạm Văn Đồng - phường Đồng Hới - tỉnh Quảng Trị,02323.812.812,ttpvhcc.vpubnd@quangtri.gov.vn,Chép ở chân trang trang thông tin điện tử Trung tâm,
+48,hcc.danang.gov.vn,hcc,Trung tâm Phục vụ hành chính công thành phố Đà Nẵng,"03 Lý Tự Trọng, Phường Hải Châu, Thành phố Đà Nẵng",0236.3818.558,,Chép ở chân trang trang thông tin điện tử Trung tâm; trang ghi hai số: (0236) 3815.556 và 0236.3818.558,
+01,hanoi.gov.vn,ubnd,Ủy ban nhân dân thành phố Hà Nội,"Số 79 Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội",024 38253536,vanthu@hanoi.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+79,hochiminhcity.gov.vn,ubnd,Ủy ban nhân dân thành phố Hồ Chí Minh,"Số 86 đường Lê Thánh Tôn, phường Sài Gòn, TP Hồ Chí Minh",028 38296052,vpubndtp@tphcm.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+91,angiang.gov.vn,ubnd,Ủy ban nhân dân tỉnh An Giang,"Số 06 đường Nguyễn Công Trứ, phường Rạch Giá, tỉnh An Giang",0296 3854070,vpubnd@angiang.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+04,caobang.gov.vn,ubnd,Ủy ban nhân dân tỉnh Cao Bằng,"Khu đô thị mới, phường Đề Thám, thành phố Cao Bằng, tỉnh Cao Bằng",0206 3852139,portal@caobang.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+96,camau.gov.vn,ubnd,Ủy ban nhân dân tỉnh Cà Mau,"Số 02 đường Hùng Vương, phường Tân Thành, tỉnh Cà Mau",0290 3831352,ubndt@camau.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+92,cantho.gov.vn,ubnd,Ủy ban nhân dân thành phố Cần Thơ,"Số 2 đường Hòa Bình, phường Ninh Kiều, thành phố Cần Thơ",080 71162,vpubndtp@cantho.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+31,haiphong.gov.vn,ubnd,Ủy ban nhân dân thành phố Hải Phòng,"Tòa nhà B, Trung tâm Chính trị - Hành chính thành phố, phường Thủy Nguyên, thành phố Hải Phòng",0225 080.31253,ubnd@haiphong.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+48,danang.gov.vn,ubnd,Ủy ban nhân dân thành phố Đà Nẵng,"Số 24 Trần Phú, phường Hải Châu, thành phố Đà Nẵng",0236 3821293,vpub@danang.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+33,hungyen.gov.vn,ubnd,Ủy ban nhân dân tỉnh Hưng Yên,"Số 10 đường Chùa Chuông - Phường Phố Hiến, tỉnh Hưng Yên",0221 3863823,hungyen@chinhphu.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+11,dienbien.gov.vn,ubnd,Ủy ban nhân dân tỉnh Điện Biên,Số 851 - Đường Võ Nguyên Giáp - Phường Điện Biên Phủ - Tỉnh Điện Biên,0215 3827726,vpubnd@dienbien.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+66,daklak.gov.vn,ubnd,Ủy ban nhân dân tỉnh Đắk Lắk,Số 09 Lê Duẩn - phường Buôn Ma Thuột - tỉnh Đắk Lắk,0262 08050557,,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+82,dongthap.gov.vn,ubnd,Ủy ban nhân dân tỉnh Đồng Tháp,"Số 23, đường 30/4, phường Mỹ Tho, tỉnh Đồng Tháp",0273 3873153,vp-ubnd@dongthap.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+56,khanhhoa.gov.vn,ubnd,Ủy ban nhân dân tỉnh Khánh Hòa,"Số 46, đường Trần Phú, phường Nha Trang, tỉnh Khánh Hòa",0258 3822661,vp.ubnd@khanhhoa.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+12,laichau.gov.vn,ubnd,Ủy ban nhân dân tỉnh Lai Châu,"Nhà B, Tầng 1, 2, 3, Trung tâm Hành chính, Đại lộ Lê Lợi, Phường Tân Phong, tỉnh Lai Châu",0213 3876337,laichau@chinhphu.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+15,laocai.gov.vn,ubnd,Ủy ban nhân dân tỉnh Lào Cai,"Số 1227 đường Yên Ninh, phường Yên Bái, tỉnh Lào Cai",0216 3.852.808,contact-ubnd@laocai.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+68,lamdong.gov.vn,ubnd,Ủy ban nhân dân tỉnh Lâm Đồng,"Số 4 , Trần Hưng Đạo, phường Xuân Hương, Đà Lạt, tỉnh Lâm Đồng",0263 3822307,vpubnd@lamdong.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+40,nghean.gov.vn,ubnd,Ủy ban nhân dân tỉnh Nghệ An,"Số 3 đường Trường Thi, Phường Trường Vinh, tỉnh Nghệ An",0238 3844522,banbientap@nghean.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+25,phutho.gov.vn,ubnd,Ủy ban nhân dân tỉnh Phú Thọ,"Đường Trần Phú, phường Việt Trì, tỉnh Phú Thọ",0210 3846647,vpub@phutho.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+51,quangngai.gov.vn,ubnd,Ủy ban nhân dân tỉnh Quảng Ngãi,"Số 52 Hùng Vương, phường Cẩm Thành, tỉnh Quảng Ngãi",0255 3822855,ubnd@quangngai.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+44,quangtri.gov.vn,ubnd,Ủy ban nhân dân tỉnh Quảng Trị,"06 Hùng Vương, phường Đồng Hới, tỉnh Quảng Trị",0233 3852501,vpubndt@quangtri.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+38,thanhhoa.gov.vn,ubnd,Ủy ban nhân dân tỉnh Thanh Hóa,"35 Đại lộ Lê Lợi, phường Hạc Thành, tỉnh Thanh Hóa",0237 3852246,vanphongub@thanhhoa.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+19,thainguyen.gov.vn,ubnd,Ủy ban nhân dân tỉnh Thái Nguyên,"Số 18 đường Nha Trang, phường Phan Đình Phùng, tỉnh Thái Nguyên",0208 3858543,vpubndt@thainguyen.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+08,tuyenquang.gov.vn,ubnd,Ủy ban nhân dân tỉnh Tuyên Quang,"Số 160, đường Trần Hưng Đạo, phường Minh Xuân, tỉnh Tuyên Quang",0207 3822484,tuyenquang@chinhphu.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+80,tayninh.gov.vn,ubnd,Ủy ban nhân dân tỉnh Tây Ninh,"61 Nguyễn Huệ, phường Long An, tỉnh Tây Ninh",02723 838454,vpubnd@tayninh.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+86,vinhlong.gov.vn,ubnd,Ủy ban nhân dân tỉnh Vĩnh Long,"Số 88 Võ Văn Kiệt, Phường Long Châu, tỉnh Vĩnh Long",0270 3825531,vpubnd@vinhlong.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+46,hue.gov.vn,ubnd,Ủy ban nhân dân thành phố Huế,"Số 16 Lê Lợi, phường Thuận Hóa, thành phố Huế",0234 3822584,,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+75,dongnai.gov.vn,ubnd,Ủy ban nhân dân thành phố Đồng Nai,"Số 02, đường Nguyễn Văn Trị, phường Trần Biên, thành phố Đồng Nai",0251 3822501,ubnd-vpubnd@dongnai.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+22,quangninh.gov.vn,ubnd,Ủy ban nhân dân thành phố Quảng Ninh,"Phường Hồng Hà, Thành phố Hạ Long, Quảng Ninh",0203 3835852,vpubnd@quangninh.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn
+14,sonla.gov.vn,ubnd,Ủy ban nhân dân tỉnh Sơn La,"Khu quảng trường Tây Bắc, Phường Chiềng Cơi, Tỉnh Sơn La",0212 3852010,ubnd@sonla.gov.vn,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ",chinhphu.vn

@@ -14,6 +14,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25837-cong_an-1,xa,79,25837,Chánh Phú Hòa,cong_an,,"Đường 2/9, Tổ 2, KP. 1A, phường Chánh Phú Hòa",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 25840-cong_an-1,xa,79,25840,Long Nguyên,cong_an,,"Tổ 16, KP. Kiến An, phường Long Nguyên",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 25843-cong_an-1,xa,79,25843,Tây Nam,cong_an,,"DT744, KP. Lồ Ồ, phường Tây Nam",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+25843-ubnd-1,xa,79,25843,Tây Nam,ubnd,,"Đường ĐT 744, Khu Phố An Tây, Phường Tây Nam, TP Hồ Chí Minh, Việt Nam",,,0274 3562 177,taynam@tphcm.gov.vn,https://taynam.hochiminhcity.gov.vn,,,,,trang-xa-79-2026,2026-12-23,transcribed,
 25846-cong_an-1,xa,79,25846,Thới Hòa,cong_an,,"Quốc lộ 13, KP. 3A, phường Thới Hòa",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 25849-cong_an-1,xa,79,25849,Hòa Lợi,cong_an,,"DT741, KP. An Hòa, phường Hòa Lợi",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 25858-cong_an-1,xa,79,25858,Phú Giáo,cong_an,,"14 đường Trần Quang Diệu, xã Phú Giáo",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
@@ -169,3 +170,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 27673-cong_an-1,xa,79,27673,An Thới Đông,cong_an,,"Đường An Thới Đông, ấp An Hòa 1, xã An Thới Đông",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 27676-cong_an-1,xa,79,27676,Thạnh An,cong_an,,"Ấp Thạnh Bình, xã Thạnh An",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 79-thue-1,tinh,79,,,thue,Thuế thành phố Hồ Chí Minh,"63 Vũ Tông Phan, phường Bình Trưng",,,,,https://tphcm.gdt.gov.vn,,,,,gdt-tphcm-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+79-ubnd-1,tinh,79,,,ubnd,Ủy ban nhân dân thành phố Hồ Chí Minh,"Số 86 đường Lê Thánh Tôn, phường Sài Gòn",,,028 38296052,vpubndtp@tphcm.gov.vn,https://hochiminhcity.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

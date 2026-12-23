@@ -34,10 +34,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25267-ubnd-1,xa,75,25267,Phú Nghĩa,ubnd,,"UBND Phú Nghĩa, thôn Khắc Khoan, xã Phú Nghĩa",,,,ubnd-pn@dongnai.gov.vn,https://phunghia.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25270-cong_an-1,xa,75,25270,Lộc Ninh,cong_an,,"Khu phố Ninh Thành, xã Lộc Ninh",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25270-hcc-1,xa,75,25270,Lộc Ninh,hcc,,"số 1, đường 3/2, KP. Ninh Thịnh, xã Lộc Ninh",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25270-ubnd-1,xa,75,25270,Lộc Ninh,ubnd,,Phường Lộc Ninh,,,02513.568.920,ubnd-locninh@dongnai.gov.vn,https://locninh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 25279-cong_an-1,xa,75,25279,Lộc Tấn,cong_an,,"Ấp 1, xã Lộc Tấn",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25279-hcc-1,xa,75,25279,Lộc Tấn,hcc,,"ấp 5A, xã Lộc Tấn",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25279-ubnd-1,xa,75,25279,Lộc Tấn,ubnd,,UBND xã Lộc Tấn,,,02713 547 194,vphdnd-ubnd.loctan@dongnai.gov.vn,https://loctan.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25280-cong_an-1,xa,75,25280,Lộc Thạnh,cong_an,,"Ấp 8C, xã Lộc Thạnh",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25280-hcc-1,xa,75,25280,Lộc Thạnh,hcc,,"ấp Thạnh Trung, xã Lộc Thạnh",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 25292-cong_an-1,xa,75,25292,Lộc Quang,cong_an,,"Ấp Bồn Xăng, xã Lộc Quang",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
@@ -49,7 +47,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25303-ubnd-1,xa,75,25303,Lộc Hưng,ubnd,,"ấp Hưng Chiến, xã Lộc Hưng",,,02713568265,ubnd-lochung@dongnai.gov.vn,https://lochung.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25308-cong_an-1,xa,75,25308,Thiện Hưng,cong_an,,"56 Nguyễn Huệ, khu phố Thanh Bình, xã Thiện Hưng",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25308-hcc-1,xa,75,25308,Thiện Hưng,hcc,,"đường Lê Hồng Phong, ấp Thanh Xuân, xã Thiện Hưng",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25308-ubnd-1,xa,75,25308,Thiện Hưng,ubnd,,UBND xã Thiện Hưng,,,02513.564150,ubnd-th@dongnai.gov.vn,https://thienhung.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25309-cong_an-1,xa,75,25309,Hưng Phước,cong_an,,"Ấp 4, xã Hưng Phước",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25309-hcc-1,xa,75,25309,Hưng Phước,hcc,,"ấp 4, xã Hưng Phước",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 25309-ubnd-1,xa,75,25309,Hưng Phước,ubnd,,"Ấp Bù Tam, xã Hưng Phước",,,,ubnd-hp@dongnai.gov.vn,https://hungphuoc.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
@@ -58,22 +55,17 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25318-ubnd-1,xa,75,25318,Tân Tiến,ubnd,,"Đường ĐT 759B, ấp Tân Hiệp, xã Tân Tiến",,,,ubnd-tt@dongnai.gov.vn,https://tantien.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25326-cong_an-1,xa,75,25326,Bình Long,cong_an,,"1 Phạm Ngọc Thạch, tổ 2, khu phố Phú Trung, phường Bình Long",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25326-hcc-1,xa,75,25326,Bình Long,hcc,,"đường Lê Quý Đôn, phường Bình Long",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25326-ubnd-1,xa,75,25326,Bình Long,ubnd,,phường Bình Long,,,02713666786,ubnd-binhlong@dongnai.gov.vn,https://binhlong.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 25333-cong_an-1,xa,75,25333,An Lộc,cong_an,,"Tổ 3 Thanh Hòa, phường An Lộc",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25333-hcc-1,xa,75,25333,An Lộc,hcc,,"ấp Vườn Rau, phường Bình Long",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25333-ubnd-1,xa,75,25333,An Lộc,ubnd,,Phường An Lộc,,,,ubnd-al@dongnai.gov.vn,https://anloc.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 25345-cong_an-1,xa,75,25345,Tân Hưng,cong_an,,"Đường ĐT756, tổ 4, ấp Hưng Lập B, xã Tân Hưng",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25345-hcc-1,xa,75,25345,Tân Hưng,hcc,,"đường ĐT756, xã Tân Hưng",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 25345-ubnd-1,xa,75,25345,Tân Hưng,ubnd,,"Đường ĐT 756, ấp Hưng Phát, xã Tân Hưng",,,,ubnd-tanhung@dongnai.gov.vn,https://tanhung.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25349-cong_an-1,xa,75,25349,Minh Đức,cong_an,,"Tổ 5, ấp 1A, xã Minh Đức",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25349-hcc-1,xa,75,25349,Minh Đức,hcc,,"đường ĐT752, tổ 6 ấp 2, xã Minh Đức",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25349-ubnd-1,xa,75,25349,Minh Đức,ubnd,,xã Minh Đức,,,,ubnd-md@dongnai.gov.vn,https://minhduc.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 25351-cong_an-1,xa,75,25351,Tân Quan,cong_an,,"Đường 756C, tổ 2, ấp Xạc Lây, xã Tân Quan",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25351-hcc-1,xa,75,25351,Tân Quan,hcc,,"ấp Văn Hiên 2, xã Tân Quán",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25351-ubnd-1,xa,75,25351,Tân Quan,ubnd,,xã Tân Quan,,,,ubnd-tanquan@dongnai.gov.vn,https://tanquan.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 25357-cong_an-1,xa,75,25357,Tân Khai,cong_an,,"Tổ 8, ấp 1, xã Tân Khai",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25357-hcc-1,xa,75,25357,Tân Khai,hcc,,"khu phố 1, xã Tân Khai",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25357-ubnd-1,xa,75,25357,Tân Khai,ubnd,,Phường Tân Khai,,,,ubnd-tk@dongnai.gov.vn,https://tankhai.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 25363-cong_an-1,xa,75,25363,Đồng Phú,cong_an,,"Đường Phú Riềng Đỏ, khu phố Tân An, xã Đồng Phú",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25363-hcc-1,xa,75,25363,Đồng Phú,hcc,,"đường Trần Phú, khu phố Tân An, xã Đồng Phú",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 25363-ubnd-1,xa,75,25363,Đồng Phú,ubnd,,"Đường Trần Phú, Khu phố Tân Phú, phường Đồng Phú",,,,ubnd-dongphu@dongnai.gov.vn,https://dongphu.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
@@ -85,7 +77,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25387-ubnd-1,xa,75,25387,Thuận Lợi,ubnd,,"Đường ĐT741, Ấp Làng 3, xã Thuận Lợi",,,02713819179,ubndthuanloi@dongnai.gov.vn,https://thuanloi.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25390-cong_an-1,xa,75,25390,Đồng Tâm,cong_an,,"Ấp 3, xã Đồng Tâm",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25390-hcc-1,xa,75,25390,Đồng Tâm,hcc,,"Quốc lộ 14, ấp 3, xã Đồng Tâm",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25390-ubnd-1,xa,75,25390,Đồng Tâm,ubnd,,UBND xã Đồng Tâm,,,,ubnd-dongtam@dongnai.gov.vn,https://dongtam.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25396-cong_an-1,xa,75,25396,Bù Đăng,cong_an,,"Khu phố Đức Lập, xã Bù Đăng",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25396-hcc-1,xa,75,25396,Bù Đăng,hcc,,"Quốc lộ 14, khu phố Hòa Đồng, xã Bù Đăng",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 25396-ubnd-1,xa,75,25396,Bù Đăng,ubnd,,"Quốc lộ 14, thôn Hòa Đồng, xã Bù Đăng",,,,budang@dongnai.gov.vn,https://budang.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
@@ -132,10 +123,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26068-ubnd-1,xa,75,26068,Biên Hòa,ubnd,,"2429, Nguyễn Ái Quốc, khu phố Hoá An, phường Biên Hoà",,,02513.810.222,ubnd-bienhoa@dongnai.gov.vn,https://bienhoa.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26080-cong_an-1,xa,75,26080,Long Khánh,cong_an,,"Quốc lộ 1A, phường Long Khánh",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26080-hcc-1,xa,75,26080,Long Khánh,hcc,,"đường Cách Mạng Tháng Tám, phường Long Khánh",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26080-ubnd-1,xa,75,26080,Long Khánh,ubnd,,Phường Long Khánh,,,02513.877.328,ubnd-longkhanh@dongnai.gov.vn,https://longkhanh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26089-cong_an-1,xa,75,26089,Bình Lộc,cong_an,,"366 ấp Tín Nghĩa, phường Bình Lộc",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26089-hcc-1,xa,75,26089,Bình Lộc,hcc,,"đường N5, phường Bình Lộc",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26089-ubnd-1,xa,75,26089,Bình Lộc,ubnd,,Phường Bình Lộc,,,02513788290,ubnd-binhloc@dongnai.gov.vn,https://binhloc.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26098-cong_an-1,xa,75,26098,Bảo Vinh,cong_an,,"Tổ 6B, khu phố Ruộng Hời, phường Bảo Vinh",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26098-hcc-1,xa,75,26098,Bảo Vinh,hcc,,"đường Duy Tân, khu phố Ruộng Hời, phường Bảo Vinh",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26098-ubnd-1,xa,75,26098,Bảo Vinh,ubnd,,"Số 197 đường Duy Tân, Khu phố 1, phường Bảo Vinh",,,,,https://baovinh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
@@ -150,27 +139,22 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26116-ubnd-1,xa,75,26116,Tân Phú,ubnd,,"Số 175, đường Nguyễn Tất Thành, Khu 7, Phường Tân Phú",,,02513.856050,ubnd-tp@dongnai.gov.vn,https://tanphu.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26119-cong_an-1,xa,75,26119,Đak Lua,cong_an,,"Ấp 5, xã Đak Lua",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26119-hcc-1,xa,75,26119,Đak Lua,hcc,,"tổ 5, ấp 5, xã Đak Lúa",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26119-ubnd-1,xa,75,26119,Đak Lua,ubnd,,Xã Đak Lua,,,,ubnd-dl@dongnai.gov.vn,https://daklua.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26122-cong_an-1,xa,75,26122,Nam Cát Tiên,cong_an,,"Ấp 1, xã Nam Cát Tiên",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26122-hcc-1,xa,75,26122,Nam Cát Tiên,hcc,,"đường 774B Trà Cổ - Tà Lài, ấp 1, xã Nam Cát Tiên",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26122-ubnd-1,xa,75,26122,Nam Cát Tiên,ubnd,,Xã Nam Cát Tiên - Thành Phố Đồng Nai,,,,xanamcattien-tp@dongnai.gov.vn,https://namcattien.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26134-cong_an-1,xa,75,26134,Tà Lài,cong_an,,"Đường Tà Lài, tổ 9, ấp 2, xã Tà Lài",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26134-hcc-1,xa,75,26134,Tà Lài,hcc,,"ấp 4, xã Tà Lài",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26134-ubnd-1,xa,75,26134,Tà Lài,ubnd,,"Km số 27+500, Đường ĐT774B, Xã Tà Lài",,,02513.791.334,ubnd-tl@dongnai.gov.vn,https://talai.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26158-cong_an-1,xa,75,26158,Phú Lâm,cong_an,,"Ấp Đa Tôn, xã Phú Lâm",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26158-hcc-1,xa,75,26158,Phú Lâm,hcc,,"số 2713 Quốc lộ 20, ấp Phú Tân, xã Phú Lâm",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26158-ubnd-1,xa,75,26158,Phú Lâm,ubnd,,Xã Phú Lâm,,,02513 858 270,phulam@dongnai.gov.vn,https://phulam.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26170-cong_an-1,xa,75,26170,Trị An,cong_an,,"Khu phố 2, xã Trị An",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26170-ubnd-1,xa,75,26170,Trị An,ubnd,,"Số 224, đường Nguyễn Tất Thành, KP Vĩnh An 2, phường Trị An",,,,ubnd-trian@dongnai.gov.vn,https://trian.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 26173-cong_an-1,xa,75,26173,Phú Lý,cong_an,,"ĐT 761, ấp 1, xã Phú Lý",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26173-hcc-1,xa,75,26173,Phú Lý,hcc,,"đường 761, ấp 1 xã Phú Lý",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26173-ubnd-1,xa,75,26173,Phú Lý,ubnd,,Xã Phú Lý,,,,ubnd-pl@dongnai.gov.vn,https://phuly.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26179-cong_an-1,xa,75,26179,Tân An,cong_an,,"Ấp 1, xã Tân An",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26179-hcc-1,xa,75,26179,Tân An,hcc,,"ấp 2, xã Tân An",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26179-ubnd-1,xa,75,26179,Tân An,ubnd,,Xã Tân An - Thành Phố Đồng Nai,,,,ubnd-ta@dongnai.gov.vn,https://tanan.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26188-cong_an-1,xa,75,26188,Tân Triều,cong_an,,"Đường ĐT768, ấp Bình Phước, phường Tân Triều",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26188-hcc-1,xa,75,26188,Tân Triều,hcc,,"đường 768, ấp 2, xã Thạnh Phú",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26188-ubnd-1,xa,75,26188,Tân Triều,ubnd,,Phường Tân Triều,,,02513.861.555,ubnd-tt@dongnai.gov.vn,https://tantrieu.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+26188-ubnd-1,xa,75,26188,Tân Triều,ubnd,,"Số 657, Đường tỉnh 768, Khu phố Bình Thạnh, phường Tân Triều",,,0251.3616.555,ubnd-tt@dongnai.gov.vn,https://tantrieu.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26206-cong_an-1,xa,75,26206,Định Quán,cong_an,,"Khu phố Hiệp Lợi, xã Định Quán",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26206-ubnd-1,xa,75,26206,Định Quán,ubnd,,"đường Nguyễn Ái Quốc, ấp Hiệp Tâm 1, xã Định Quán",,,,ubnd-dinhquan@dongnai.gov.vn,https://dinhquan.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26209-cong_an-1,xa,75,26209,Thanh Sơn,cong_an,,"Tổ 11, ấp 2, xã Thanh Sơn",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
@@ -190,33 +174,27 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26248-ubnd-1,xa,75,26248,Trảng Bom,ubnd,,"Đường Nguyễn Hữu Cảnh, Khu phố Trảng Bom 1, phường Trảng Bom",,,02513.866259,,https://trangbom.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26254-cong_an-1,xa,75,26254,Bàu Hàm,cong_an,,"Đường 3/2, xã Bàu Hàm",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26254-hcc-1,xa,75,26254,Bàu Hàm,hcc,,"đường Trảng Bom - Cây Gáo, ấp Tân Lập 1, xã Bàu Hàm",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26254-ubnd-1,xa,75,26254,Bàu Hàm,ubnd,,xã Bàu Hàm,,,,bauham@dongnai.gov.vn,https://bauham.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26278-cong_an-1,xa,75,26278,Bình Minh,cong_an,,"2037 Quốc lộ 1A, ấp Tân Thành, xã Bình Minh",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26278-hcc-1,xa,75,26278,Bình Minh,hcc,,"đường 65, ấp Tân Bắc, xã Bình Minh",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26278-ubnd-1,xa,75,26278,Bình Minh,ubnd,,xã Bình Minh,,,,ubnd-binhminh@dongnai.gov.vn,https://binhminh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26281-cong_an-1,xa,75,26281,Hưng Thịnh,cong_an,,"Ấp Hưng Bình, xã Hưng Thịnh",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26281-hcc-1,xa,75,26281,Hưng Thịnh,hcc,,"Quốc lộ 1A, khu 6, ấp Bàu Cá, xã Hưng Thịnh",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26281-ubnd-1,xa,75,26281,Hưng Thịnh,ubnd,,"Ấp Trung Hòa, xã Hưng Thịnh",,,0251.386.8298,hdnd_ubnd.ht@dongnai.gov.vn,https://hungthinh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26296-cong_an-1,xa,75,26296,An Viễn,cong_an,,"Tổ 15, ấp Tân Phát, xã An Viễn",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26296-hcc-1,xa,75,26296,An Viễn,hcc,,"đường ĐT777, ấp 3, xã An Viễn",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26296-ubnd-1,xa,75,26296,An Viễn,ubnd,,xã An Viễn,,,,ubnd-anvien@dongnai.gov.vn,https://anvien.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26299-cong_an-1,xa,75,26299,Thống Nhất,cong_an,,"Khu dân cư 5, ấp Cây Xăng, xã Thống Nhất",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26299-hcc-1,xa,75,26299,Thống Nhất,hcc,,"Quốc lộ 20, ấp Đức Long 2, xã Thống Nhất",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26299-ubnd-1,xa,75,26299,Thống Nhất,ubnd,,"ấp Đức Long 2, xã Thống Nhất",,,,ubnd-thongnhat@dongnai.gov.vn,https://thongnhat.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26311-cong_an-1,xa,75,26311,Gia Kiệm,cong_an,,"Quốc lộ 20, ấp Đông Bắc, xã Gia Kiệm",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26311-hcc-1,xa,75,26311,Gia Kiệm,hcc,,"ấp Nam Sơn, xã Gia Kiệm",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26311-ubnd-1,xa,75,26311,Gia Kiệm,ubnd,,Xã Gia Kiệm,,,,ubnd-giakiem@dongnai.gov.vn,https://giakiem.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26326-cong_an-1,xa,75,26326,Dầu Giây,cong_an,,"Khu phố Lập Thành, xã Thống Nhất",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ ở xã Thống Nhất
 26326-hcc-1,xa,75,26326,Dầu Giây,hcc,,"ấp Lập Thành, xã Dầu Giây",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26326-ubnd-1,xa,75,26326,Dầu Giây,ubnd,,"Trung tâm Hành chính phường Dầu Giây,khu phố Lập Thành, phường Dầu Giây",,,02513.771168,ubnd-daugiay@dongnai.gov.vn,https://daugiay.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26332-cong_an-1,xa,75,26332,Xuân Quế,cong_an,,"Ấp 2, xã Xuân Quế",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26332-hcc-1,xa,75,26332,Xuân Quế,hcc,,"ấp 2, xã Xuân Quế",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26332-ubnd-1,xa,75,26332,Xuân Quế,ubnd,,Xã Xuân Quế,,,02513.720.116,ubnd-xuanque@dongnai.gov.vn,https://xuanque.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26341-cong_an-1,xa,75,26341,Cẩm Mỹ,cong_an,,"Khu phố Suối Cả, xã Cẩm Mỹ",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26341-ubnd-1,xa,75,26341,Cẩm Mỹ,ubnd,,"Ấp Suối Cả, xã Cẩm Mỹ",,,0251.3878.566,ubnd-cammy@dongnai.gov.vn,https://cammy.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26347-cong_an-1,xa,75,26347,Xuân Đường,cong_an,,"Tổ 7, ấp Cẩm Đường, xã Xuân Đường",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26347-hcc-1,xa,75,26347,Xuân Đường,hcc,,"ấp 3, xã Thừa Đức",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26347-ubnd-1,xa,75,26347,Xuân Đường,ubnd,,Xã Xuân Đường,,,,ubnd-xuanduong@dongnai.gov.vn,https://xuanduong.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26359-cong_an-1,xa,75,26359,Xuân Đông,cong_an,,"Đường Xuân Phú, ấp 1, xã Xuân Đông",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26359-hcc-1,xa,75,26359,Xuân Đông,hcc,,"ấp Bể Bạc , Xã Xuân Đông",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26359-ubnd-1,xa,75,26359,Xuân Đông,ubnd,,"Đường Xuân Tâm - Xuân Đông, Xã Xuân Đông",,,,ubnd-xd@dongnai.gov.vn,https://xuandong.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
@@ -225,23 +203,20 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26362-ubnd-1,xa,75,26362,Sông Ray,ubnd,,"Ấp 1, Xã Sông Ray",,,,ubnd-songray@dongnai.gov.vn,https://songray.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26368-cong_an-1,xa,75,26368,Long Thành,cong_an,,"80 Tôn Đức Thắng, khu Phước Hải, xã Long Thành",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26368-hcc-1,xa,75,26368,Long Thành,hcc,,"số 01 đường Trần Quốc Toản, xã Long Thành",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26368-ubnd-1,xa,75,26368,Long Thành,ubnd,,phường Long Thành,,,02513844298,ubnd-longthanh@dongnai.gov.vn,https://longthanh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26374-cong_an-1,xa,75,26374,Tam Phước,cong_an,,"16 đường số 2, Khu Công nghiệp Tam Phước, phường Tam Phước",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26374-hcc-1,xa,75,26374,Tam Phước,hcc,,"Quốc lộ 51, khu phố Long Đức 3, phường Tam Phước",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26374-ubnd-1,xa,75,26374,Tam Phước,ubnd,,Phường Tam Phước,,,,ubnd-tph@dongnai.gov.vn,https://tamphuoc.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26377-cong_an-1,xa,75,26377,Phước Tân,cong_an,,"KDC An Hưng Phát, Tổ 1, khu phố Đồng, phường Phước Tân",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26377-hcc-1,xa,75,26377,Phước Tân,hcc,,"số 1393, quốc lộ 51, khu phố Hương Phước, phường Phước Tân",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26377-ubnd-1,xa,75,26377,Phước Tân,ubnd,,Phường Phước Tân,,,,ubnd-pt@dongnai.gov.vn,https://phuoctan.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 26380-cong_an-1,xa,75,26380,Long Hưng,cong_an,,"558A Quốc lộ 51, phường Long Hưng",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26380-hcc-1,xa,75,26380,Long Hưng,hcc,,"đường Nguyễn Văn Tỏ, khu phố Thái Hoà, phường Long Hưng",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
+26380-ubnd-1,xa,75,26380,Long Hưng,ubnd,,"188-190 Nguyễn Văn Tỏ, khu phố Long Điềm, phường Long Hưng",,,,ubnd-lh@dongnai.gov.vn,https://longhung.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26383-cong_an-1,xa,75,26383,An Phước,cong_an,,"Tổ 52, ấp 4, xã An Phước",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26383-hcc-1,xa,75,26383,An Phước,hcc,,"ấp 7, xã An Phước",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
+26383-ubnd-1,xa,75,26383,An Phước,ubnd,,"Trụ sở UBND , tổ 11, Ấp 7, xã An Phước",,,02513.844062,ubnd-anphuoc@dongnai.gov.vn,https://anphuoc.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26389-cong_an-1,xa,75,26389,Bình An,cong_an,,"Ấp An Viễng, xã Bình An",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26389-hcc-1,xa,75,26389,Bình An,hcc,,"đường Nguyễn Thi Giờ, khu 13, xã Bình an",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26389-ubnd-1,xa,75,26389,Bình An,ubnd,,xã Bình An,,,,ubnd-ba@dongnai.gov.vn,https://binhan.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26413-cong_an-1,xa,75,26413,Long Phước,cong_an,,"Quốc lộ 51, ấp Phước Hòa, xã Long Phước",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26413-hcc-1,xa,75,26413,Long Phước,hcc,,"ấp Phước Hòa, xã Long Phước",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26413-ubnd-1,xa,75,26413,Long Phước,ubnd,,xã Long Phước - Đồng Nai,,,,ubnd-lph@dongnai.gov.vn,https://longphuoc.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26422-cong_an-1,xa,75,26422,Phước Thái,cong_an,,"Ấp Long Phú, xã Phước Thái",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26422-hcc-1,xa,75,26422,Phước Thái,hcc,,"ấp Long Phú, xã Phước Thái",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26422-ubnd-1,xa,75,26422,Phước Thái,ubnd,,"Ấp 3, xã Phước Thái",,,,ubndxpt-lt@dongnai.gov.vn,https://phuocthai.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
@@ -256,10 +231,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26434-ubnd-1,xa,75,26434,Xuân Thành,ubnd,,"TL 766, ấp Tân Hòa, Xã Xuân Thành",,,,ubnd-xt@dongnai.gov.vn,https://xuanthanh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26446-cong_an-1,xa,75,26446,Xuân Hòa,cong_an,,"Ấp 3, xã Xuân Hòa",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26446-hcc-1,xa,75,26446,Xuân Hòa,hcc,,"tổ 1, ấp 3, đường Quốc lộ 1A, xã Xuân Hòa",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26446-ubnd-1,xa,75,26446,Xuân Hòa,ubnd,,UBND Xã Xuân Hoà,,,,ubndxxh1-xl@dongnai.gov.vn,https://xuanhoa.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26458-cong_an-1,xa,75,26458,Xuân Phú,cong_an,,"Quốc lộ 1A, ấp Bình Tân, xã Xuân Phú",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26458-hcc-1,xa,75,26458,Xuân Phú,hcc,,"Quốc lộ 1A, ấp Bình Tân, xã Xuân Phú",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26458-ubnd-1,xa,75,26458,Xuân Phú,ubnd,,Xã Xuân Phú,,,02513.715.022,ubnd-xp@dongnai.gov.vn,https://xuanphu.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 26461-cong_an-1,xa,75,26461,Xuân Định,cong_an,,"Ấp Tân Mỹ, xã Xuân Định",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26461-hcc-1,xa,75,26461,Xuân Định,hcc,,"Quốc lộ 1A, ấp Bảo Định, xã Xuân Định",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26461-ubnd-1,xa,75,26461,Xuân Định,ubnd,,"Ấp Bảo Định, Xã Xuân Định",,,02513714010,ubnd-xd@dongnai.gov.vn,https://xuandinh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,

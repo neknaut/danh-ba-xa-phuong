@@ -1,116 +1,69 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 16681-hcc-1,xa,40,16681,Thành Vinh,hcc,,"Số 152 đường Đinh Công Tráng, phường Thành Vinh",,,02383.587.038,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16681-ubnd-1,xa,40,16681,Thành Vinh,ubnd,,Phường Thành Vinh,,,,,https://thanhvinh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16690-hcc-1,xa,40,16690,Trường Vinh,hcc,,"Số 88, đường Lý Nhật Quang, Phường Trường Vinh",,,02383757788,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16690-ubnd-1,xa,40,16690,Trường Vinh,ubnd,,"Số 80, đường Trần Phú, phường Trường Vinh",,,,truongvinh@nghean.gov.vn,https://truongvinh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16702-hcc-1,xa,40,16702,Vinh Phú,hcc,,"Đường Trương Văn Lĩnh (giao nhau đường Hoàng Phan Thái), phường Vinh Phú",,,0912221182,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16702-ubnd-1,xa,40,16702,Vinh Phú,ubnd,,Phường Vinh Phú,,,,vinhphu@nghean.gov.vn,https://vinhphu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16708-hcc-1,xa,40,16708,Vinh Lộc,hcc,,"Số 05, đường Lộc Đa, phường Vinh Lộc",,,0879858999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16708-ubnd-1,xa,40,16708,Vinh Lộc,ubnd,,phường Vinh Lộc,,,,vinhloc@nghean.gov.vn,https://vinhloc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16732-hcc-1,xa,40,16732,Cửa Lò,hcc,,"Số 19 A, đường Hoàng Văn Tâm, phường Cửa Lò",,,0888681188,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16732-ubnd-1,xa,40,16732,Cửa Lò,ubnd,,phường Cửa Lò,,,,cualo@nghean.gov.vn,https://cualo.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16738-hcc-1,xa,40,16738,Quế Phong,hcc,,"Khối Tây Sơn, xã Quế Phong",,,02383886860,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Quế Phong
-16738-ubnd-1,xa,40,16738,Quế Phong,ubnd,,Xã Quế Phong,,,,quephong@nghean.gov.vn,https://quephong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+16738-ubnd-1,xa,40,16738,Quế Phong,ubnd,,xóm Kim Sơn xã Quế Phong,,,,quephong@nghean.gov.vn,https://quephong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16744-hcc-1,xa,40,16744,Thông Thụ,hcc,,"Bản Đồng Mới, xã Thông Thụ",,,0377118596,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16744-ubnd-1,xa,40,16744,Thông Thụ,ubnd,,Xã Thông Thụ - Nghệ An,,,,,https://thongthu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16750-hcc-1,xa,40,16750,Tiền Phong,hcc,,"bản Long Quang, xã Tiền Phong",,,0972570874,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tiền Phong
 16750-ubnd-1,xa,40,16750,Tiền Phong,ubnd,,"Bản Vinh Tiến, xã Tiền Phong",,,,tienphong@nghean.gov.vn,https://tienphong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16756-hcc-1,xa,40,16756,Tri Lễ,hcc,,"bản Liên Hợp, xã Tri Lễ",,,0985625235,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tri Lễ
-16756-ubnd-1,xa,40,16756,Tri Lễ,ubnd,,Xã Tri Lễ,,,,trile@nghean.gov.vn,https://trile.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16774-hcc-1,xa,40,16774,Mường Quàng,hcc,,"Bản Mòng 1, xã Cắm Muộn",,,0968166636,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Cắm Muộn, không có trong danh mục xã hiện hành"
 16777-hcc-1,xa,40,16777,Quỳ Châu,hcc,,"khối 3, xã Quỳ Châu",,,0989689606,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Quỳ Châu
 16777-ubnd-1,xa,40,16777,Quỳ Châu,ubnd,,"Thôn 3, xã Quỳ Châu",,,,xaquychau@nghean.gov.vn,https://quychau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16792-hcc-1,xa,40,16792,Châu Tiến,hcc,,Bản Hợp Tiến xã Châu tiến,,,0989689606,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16792-ubnd-1,xa,40,16792,Châu Tiến,ubnd,,xã Châu Tiến,,,,chautien@nghean.gov.vn,https://chautien.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16801-hcc-1,xa,40,16801,Hùng Chân,hcc,,"bản mới, xã Hùng Chân",,,0398888471,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Châu Tiến
-16801-ubnd-1,xa,40,16801,Hùng Chân,ubnd,,xã Hùng Chân,,,,hungchan@nghean.gov.vn,https://hungchan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16804-hcc-1,xa,40,16804,Châu Bình,hcc,,"bản Đồng Phầu, xã Châu Bình",,,0969924646,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Châu Bình
 16804-ubnd-1,xa,40,16804,Châu Bình,ubnd,,"Bản Đồng Phầu, Xã Châu Bình",,,02383.575555,,https://chaubinh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16813-hcc-1,xa,40,16813,Mường Xén,hcc,,"Khối 1, Xã Mường Xén",,,0982474024,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại trụ sở Huyện uỷ, UBND, MTTQ huyện Kỳ Sơn (cũ)"
 16813-ubnd-1,xa,40,16813,Mường Xén,ubnd,,"Bản Hoà Sơn, xã Mường Xén",,,02383752999,muongxen@nghean.gov.vn,https://muongxen.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16816-hcc-1,xa,40,16816,Mỹ Lý,hcc,,"bản Xiềng Tắm, xã Mỹ Lý",,,0948658234,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Mỹ Lý
-16816-ubnd-1,xa,40,16816,Mỹ Lý,ubnd,,xã Mỹ Lý,,,,myly@nghean.gov.vn,https://myly.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16819-hcc-1,xa,40,16819,Bắc Lý,hcc,,"bản Huồi Cáng 1, xã Bắc Lý",,,0888125987,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Bắc Lý
-16819-ubnd-1,xa,40,16819,Bắc Lý,ubnd,,xã Bắc Lý,,,,bacly@nghean.gov.vn,https://bacly.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-16822-hcc-1,xa,40,16822,Keng Đu,hcc,,xã Keeng Đu,,,083 4145888,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã keng Đu; Văn bản ghi địa chỉ ở xã Keeng Đu, không có trong danh mục xã hiện hành"
-16822-ubnd-1,xa,40,16822,Keng Đu,ubnd,,xã Keng Đu,,,,kengdu@nghean.gov.vn,https://kengdu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16828-hcc-1,xa,40,16828,Huồi Tụ,hcc,,"bản Huồi Lê, xã Huồi Tụ",,,083 5541999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Huồi Tụ; văn bản ghi thêm huyện Kỳ Sơn trong địa chỉ
-16828-ubnd-1,xa,40,16828,Huồi Tụ,ubnd,,xã Huồi Tụ,,,,huoitu@nghean.gov.vn,https://huoitu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16831-hcc-1,xa,40,16831,Mường Lống,hcc,,"bản Trung Tâm, xã Mường Lống",,,0838986776,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Mường Lống
-16831-ubnd-1,xa,40,16831,Mường Lống,ubnd,,xã Mường Lống,,,,muonglong@nghean.gov.vn,https://muonglong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-16834-hcc-1,xa,40,16834,Na Loi,hcc,,xã Na Loi,,,0942261211,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Na loi; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-16834-ubnd-1,xa,40,16834,Na Loi,ubnd,,xã Na Loi,,,,nanloi@nghean.gov.vn,https://naloi.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16837-hcc-1,xa,40,16837,Nậm Cắn,hcc,,"bản Trường Sơn, xã Nậm Cắn",,,0942515727,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nậm Cắn
 16837-ubnd-1,xa,40,16837,Nậm Cắn,ubnd,,"Bản Trường Sơn, xã Nậm Cắn",,,,namcan@nghean.gov.vn,https://namcan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16849-hcc-1,xa,40,16849,Hữu Kiệm,hcc,,"bản Xốp Thạng, xã Hữu Kiệm",,,0857937866,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Hữu Lập (cũ)
-16849-ubnd-1,xa,40,16849,Hữu Kiệm,ubnd,,Xã Hữu Kiệm,,,,,https://huukiem.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16855-hcc-1,xa,40,16855,Chiêu Lưu,hcc,,"bản cù, xã Chiêu lưu",,,0919694947,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Chiêu Lưu
-16855-ubnd-1,xa,40,16855,Chiêu Lưu,ubnd,,xã Chiêu Lưu,,,,chieuluu@nghean.gov.vn,https://chieuluu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-16858-hcc-1,xa,40,16858,Mường Típ,hcc,,xã Mường Típ,,,0987284823,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Mường Tip; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 16858-ubnd-1,xa,40,16858,Mường Típ,ubnd,,"Bản Xốp Lau, Xã Mường Típ",,,,muongtip@nghean.gov.vn,https://muongtip.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16870-hcc-1,xa,40,16870,Na Ngoi,hcc,,"bản Tổng Khư, xã Na Ngoi",,,082 3952576,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Na Ngoi
-16870-ubnd-1,xa,40,16870,Na Ngoi,ubnd,,xã Na Ngoi,,,,nangoi@nghean.gov.vn,https://nangoi.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16876-hcc-1,xa,40,16876,Tương Dương,hcc,,"Số 296, Khối Hòa Bắc, Xã Tương Dương",,,0919547696,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16876-ubnd-1,xa,40,16876,Tương Dương,ubnd,,"Xã Tương Dương, Tỉnh Nhệ An",,,0238 3 874 115,tuongduong@nghean.gov.vn,https://tuongduong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16882-hcc-1,xa,40,16882,Nhôn Mai,hcc,,"Bản Nhôn Mai, xã Nhôn Mai",,,0947179472,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16882-ubnd-1,xa,40,16882,Nhôn Mai,ubnd,,Xã Nhôn Mai,,,,nhonmai@nghean.gov.vn,https://nhonmai.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16885-hcc-1,xa,40,16885,Hữu Khuông,hcc,,"Bản Pủng Bón, xã Hữu Khuông",,,0916392622,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16885-ubnd-1,xa,40,16885,Hữu Khuông,ubnd,,xã Hữu Khuông,,,,huukhuong@nghean.gov.vn,https://huukhuong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16903-hcc-1,xa,40,16903,Nga My,hcc,,"bản Bay, xã Nga My",,,0915126216,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nga My
-16903-ubnd-1,xa,40,16903,Nga My,ubnd,,Xã Nga My,,,,,https://ngamy.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16906-hcc-1,xa,40,16906,Lượng Minh,hcc,,"Bản Lạ, xã Lượng Minh",,,0383889909,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16906-ubnd-1,xa,40,16906,Lượng Minh,ubnd,,Xã Lượng Minh,,,,,https://luongminh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16909-hcc-1,xa,40,16909,Yên Hòa,hcc,,"Bản Coọc, xã Yên Hòa",,,0383779215,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16912-hcc-1,xa,40,16912,Yên Na,hcc,,"Bản Xiêng Nứa, xã Yên Na",,,0916870686,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16912-ubnd-1,xa,40,16912,Yên Na,ubnd,,Xã Yên Na,,,,,https://yenna.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 16933-hcc-1,xa,40,16933,Tam Quang,hcc,,"Bản Sơn Hà, xã Tam Quang",,,02383879159,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16933-ubnd-1,xa,40,16933,Tam Quang,ubnd,,Xã Tam Quang,,,,,https://tamquang.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16936-hcc-1,xa,40,16936,Tam Thái,hcc,,"Bản Lũng, xã Tam Thái",,,0981757195,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16939-hcc-1,xa,40,16939,Thái Hòa,hcc,,"Số 70, đường Chu Huy Mân, phường Hoa Hiếu",,,0982440506,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Hoa Hiếu, không có trong danh mục xã hiện hành"
-16939-ubnd-1,xa,40,16939,Thái Hòa,ubnd,,xã Thái Hòa,,,0238 3 881 402,thaihoa@nghean.gov.vn,https://thaihoa.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16941-hcc-1,xa,40,16941,Nghĩa Đàn,hcc,,"Khối Tân Hồng, xã Nghĩa Đàn",,,,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND huyện Nghĩa Đàn cũ; Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi"
 16941-ubnd-1,xa,40,16941,Nghĩa Đàn,ubnd,,"xóm Tân Hồng, xã Nghĩa Đàn",,,,nghiadan@nghean.gov.vn,https://nghiadan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16951-hcc-1,xa,40,16951,Nghĩa Lâm,hcc,,"làng Yên Phú, xã Nghĩa Lâm",,,0948119028,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Lâm
-16951-ubnd-1,xa,40,16951,Nghĩa Lâm,ubnd,,Xã Nghĩa Lâm,,,,,https://nghialam.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16969-hcc-1,xa,40,16969,Nghĩa Thọ,hcc,,"xóm Trống, xã Nghĩa Thọ",,,0978161091,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Nghĩa Thọ; Văn bản ghi thêm 3 điểm tiếp nhận khác
-16969-ubnd-1,xa,40,16969,Nghĩa Thọ,ubnd,,Xã Nghĩa Thọ,,,,,https://nghiatho.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 16972-hcc-1,xa,40,16972,Nghĩa Hưng,hcc,,"xóm Tân Thịnh, xã Nghĩa Hưng",,,0386060363,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Hưng
-16972-ubnd-1,xa,40,16972,Nghĩa Hưng,ubnd,,Xã Nghĩa Hưng,,,,,https://nghiahung.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-16975-hcc-1,xa,40,16975,Nghĩa Mai,hcc,,xã Nghĩa Hồng,,,0985096220,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Hồng; Văn bản ghi địa chỉ ở xã Nghĩa Hồng, không có trong danh mục xã hiện hành"
-16975-ubnd-1,xa,40,16975,Nghĩa Mai,ubnd,,Xã Nghĩa Mai,,,,nghiamai@nghean.gov.vn,https://nghiamai.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17011-hcc-1,xa,40,17011,Tây Hiếu,hcc,,"Xóm Tân An, xã Tây Hiếu",,,0983643620,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17017-hcc-1,xa,40,17017,Đông Hiếu,hcc,,xã Đông Hiếu,,,0949078999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Đông Hiếu; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-17017-ubnd-1,xa,40,17017,Đông Hiếu,ubnd,,Xã Đông Hiếu - Nghệ An,,,,donghieu@nghean.gov.vn,https://donghieu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
-17029-hcc-1,xa,40,17029,Nghĩa Lộc,hcc,,xã Nghĩa Lộc,,,0972948405,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Giai Xuân (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-17029-ubnd-1,xa,40,17029,Nghĩa Lộc,ubnd,,Xã Nghĩa Lộc,,,,nghialoc@nghean.gov.vn,https://nghialoc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17032-hcc-1,xa,40,17032,Nghĩa Khánh,hcc,,"xóm Hợp Khánh, xã Nghĩa Khánh",,,0988665757,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND xã Nghĩa Khánh
 17035-hcc-1,xa,40,17035,Quỳ Hợp,hcc,,"khối 11, xã Quỳ Hợp",,,02383 883 884,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sỏ UBND huyện Quỳ Hợp
 17044-hcc-1,xa,40,17044,Châu Hồng,hcc,,"bản Na Hiêng, xã Châu Hồng",,,0916006598,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND Xã Châu Hồng (cũ)
-17044-ubnd-1,xa,40,17044,Châu Hồng,ubnd,,xã Châu Hồng,,,,chauhong@nghean.gov.vn,https://chauhong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17056-hcc-1,xa,40,17056,Châu Lộc,hcc,,"xóm Khục, xã Châu Lộc",,,0964176368,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND Xã Châu Lộc
-17056-ubnd-1,xa,40,17056,Châu Lộc,ubnd,,xã Châu Lộc,,,,chauloc@nghean.gov.vn,https://chauloc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17059-hcc-1,xa,40,17059,Tam Hợp,hcc,,"xóm Quyết Tiến, xã Tam Hợp",,,0375205666,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND Xã Tam Hợp
-17059-ubnd-1,xa,40,17059,Tam Hợp,ubnd,,xã Tam Hợp,,,,tamhop@nghean.gov.vn,https://tamhop.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17071-hcc-1,xa,40,17071,Minh Hợp,hcc,,"xóm Xuân Lợi, xã Minh Hợp",,,0986112189,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở xã Văn Lợi (cũ)
-17071-ubnd-1,xa,40,17071,Minh Hợp,ubnd,,Xã Minh Hợp - Nghệ An,,,,minhhop@nghean.gov.vn,https://minhhop.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17077-hcc-1,xa,40,17077,Mường Ham,hcc,,"bản Nhọi, xã Mường Ham",,,0989689606,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND Xã Châu Cường (cũ)
-17077-ubnd-1,xa,40,17077,Mường Ham,ubnd,,xã Mường Ham,,,,muongham@nghean.gov.vn,https://muongham.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17089-hcc-1,xa,40,17089,Mường Chọng,hcc,,"xóm Pục Nháo, xã Mường Chọng",,,02383883983,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND Xã Bắc Sơn (cũ)
-17089-ubnd-1,xa,40,17089,Mường Chọng,ubnd,,xã Mường Chọng,,,,muongchong@nghean.gov.vn,https://muongchong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17110-hcc-1,xa,40,17110,Hoàng Mai,hcc,,"Thôn 14, phường Hoàng Mai",,,02383.666.456,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND xã Quỳnh Vinh (cũ); Văn bản ghi thêm 2 điểm tiếp nhận khác
 17110-ubnd-1,xa,40,17110,Hoàng Mai,ubnd,,"Khối 14, Phường Hoàng Mai",,,02383.666.456,,https://hoangmai.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17125-hcc-1,xa,40,17125,Quỳnh Mai,hcc,,"tổ Dân phố Toàn Thắng, phường Quỳnh Mai",,,0982828679,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND Phường Mai Hùng (cũ); Văn bản ghi thêm 3 điểm tiếp nhận khác
-17125-ubnd-1,xa,40,17125,Quỳnh Mai,ubnd,,Phường Quỳnh Mai,,,,,https://quynhmai.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17128-hcc-1,xa,40,17128,Tân Mai,hcc,,"đường Lê Hồng Phong, khối Sỹ Tân, phường Tân Mai",,,0917155828,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND thị xã Hoàng Mai (cũ)
-17128-ubnd-1,xa,40,17128,Tân Mai,ubnd,,Phường Tân Mai,,,,tanmai@nghean.gov.vn,https://tanmai.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17143-hcc-1,xa,40,17143,Quỳnh Văn,hcc,,"thôn 8, xã Quỳnh Văn",,,0962975486,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Quỳnh Văn (cũ)
 17143-ubnd-1,xa,40,17143,Quỳnh Văn,ubnd,,"Xóm 8, xã Quỳnh Văn",,,,quynhvan@nghean.gov.vn,https://quynhvan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17149-hcc-1,xa,40,17149,Quỳnh Tam,hcc,,"Xóm 3, xã Quỳnh Tam",,,0988818542,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17149-ubnd-1,xa,40,17149,Quỳnh Tam,ubnd,,"Thôn 7, xã Quỳnh Tam",,,,quynhtam@nghean.gov.vn,https://quynhtam.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17170-hcc-1,xa,40,17170,Quỳnh Sơn,hcc,,"Xóm 3, Quỳnh Lâm (cũ), xã Quỳnh Sơn",,,0975189738,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17170-ubnd-1,xa,40,17170,Quỳnh Sơn,ubnd,,xã Quỳnh Sơn,,,,quynhson@nghean.gov.vn,https://quynhson.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17176-hcc-1,xa,40,17176,Quỳnh Anh,hcc,,"(Xóm 2, xã Minh Lương cũ), xã Quỳnh Anh",,,0984897877,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17176-ubnd-1,xa,40,17176,Quỳnh Anh,ubnd,,xã Quỳnh Anh,,,,quynhanh@nghean.gov.vn,https://quynhanh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17179-hcc-1,xa,40,17179,Quỳnh Lưu,hcc,,"Khối 3, xã Quỳnh Lưu",,,0973681822,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi thêm thị trấn Cầu Giát (cũ) trong địa chỉ
 17179-ubnd-1,xa,40,17179,Quỳnh Lưu,ubnd,,"Thôn 2 Quỳnh Hồng, xã Quỳnh Lưu",,,,,https://quynhluu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17212-hcc-1,xa,40,17212,Quỳnh Phú,hcc,,"Thôn Trường Thịnh, xã Thuận Long (cũ), Xã Quỳnh Phú",,,0915441060,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
@@ -118,132 +71,75 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17224-hcc-1,xa,40,17224,Quỳnh Thắng,hcc,,"Xóm 5, xã Quỳnh Thắng",,,0914434788,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17224-ubnd-1,xa,40,17224,Quỳnh Thắng,ubnd,,"thôn Quyết Thắng, xã Quỳnh Thắng",,,,,https://quynhthang.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17230-hcc-1,xa,40,17230,Bình Chuẩn,hcc,,"bản Tông, xã Bình Chuẩn",,,0972304707,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Bình Chuẩn (cũ)
-17230-ubnd-1,xa,40,17230,Bình Chuẩn,ubnd,,Xã Bình Chuẩn,,,,,https://binhchuan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17239-hcc-1,xa,40,17239,Mậu Thạch,hcc,,"Bản Đồng Tâm, xã Mậu Thạch",,,0915797289,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Thạch Ngàn (cũ)
-17239-ubnd-1,xa,40,17239,Mậu Thạch,ubnd,,Xã Mậu Thạch - Nghệ An,,,,,https://mauthach.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17242-hcc-1,xa,40,17242,Cam Phục,hcc,,"Bản Phục, xã Cam Phục",,,0854880388,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Đôn Phục (cũ)
-17242-ubnd-1,xa,40,17242,Cam Phục,ubnd,,Xã Cam Phục,,,,,https://camphuc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17248-hcc-1,xa,40,17248,Châu Khê,hcc,,"thôn Khe Choang, xã châu khê",,,0943862726,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Châu Khê
-17248-ubnd-1,xa,40,17248,Châu Khê,ubnd,,Xã Châu Khê,,,,,https://chaukhe.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17254-hcc-1,xa,40,17254,Con Cuông,hcc,,"Khối 2, xã Con Cuông",,,0869884688,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Con Cuông (cũ)
-17254-ubnd-1,xa,40,17254,Con Cuông,ubnd,,Xã Con Cuông,,,,xaconcuong@nghean.gov.vn,https://concuong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17263-hcc-1,xa,40,17263,Môn Sơn,hcc,,"bản Thái Sơn 1, xã Môn Sơn",,,0985727366,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Môn Sơn (cũ)
-17263-ubnd-1,xa,40,17263,Môn Sơn,ubnd,,Xã Môn Sơn - Nghệ An,,,,,https://monson.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17266-hcc-1,xa,40,17266,Tân Kỳ,hcc,,"Số 02, đường Lý Nhật Quang, xã Tân Kỳ",,,0945736567,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17266-ubnd-1,xa,40,17266,Tân Kỳ,ubnd,,Xã Tân Kỳ,,,,tanky@nghean.gov.vn,https://tanky.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17272-hcc-1,xa,40,17272,Tân Phú,hcc,,"xóm Tân Thái, xã Tân Phú",,,0978662099,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17272-ubnd-1,xa,40,17272,Tân Phú,ubnd,,"Xóm Tân Thái, xã Tân Phú",,,,tanphu@nghean.gov.vn,https://tanphu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
-17278-hcc-1,xa,40,17278,Giai Xuân,hcc,,xã Giai Xuân,,,091 9525628,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Giai Xuân (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-17278-ubnd-1,xa,40,17278,Giai Xuân,ubnd,,Xã Giai Xuân,,,,giaixuan@nghean.gov.vn,https://giaixuan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17284-hcc-1,xa,40,17284,Nghĩa Đồng,hcc,,"xóm 06, xã Nghĩa Đồng",,,0986230237,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17284-ubnd-1,xa,40,17284,Nghĩa Đồng,ubnd,,xã Nghĩa Đồng,,,,nghiadong@nghean.gov.vn,https://nghiadong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17287-hcc-1,xa,40,17287,Tiên Đồng,hcc,,"Xóm Tiến Đồng, xã Đồng Văn",,,0941189777,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đồng Văn, không có trong danh mục xã hiện hành"
-17287-ubnd-1,xa,40,17287,Tiên Đồng,ubnd,,xã Tiên Đồng,,,,tiendong@nghean.gov.vn,https://tiendong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17305-hcc-1,xa,40,17305,Tân An,hcc,,"xóm Thị Tứ, xã Tân An",,,0919525037,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17305-ubnd-1,xa,40,17305,Tân An,ubnd,,xã Tân An,,,,tanan@nghean.gov.vn,https://tanan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-17326-hcc-1,xa,40,17326,Nghĩa Hành,hcc,,xã Nghĩa Hành,,,0912686823,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Hành (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-17326-ubnd-1,xa,40,17326,Nghĩa Hành,ubnd,,xã Nghĩa Hành,,,,nghiahanh@nghean.gov.vn,https://nghiahanh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17329-hcc-1,xa,40,17329,Anh Sơn,hcc,,Tổ dân phố 3 xã Anh Sơn,,,0852487892,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi thêm: Tổ dân phố 3 thị trấn Kim Nhan (cũ), huyện Anh Sơn"
 17329-ubnd-1,xa,40,17329,Anh Sơn,ubnd,,"Thôn Kim Nhan 3, xã Anh Sơn",,,,anhson@nghean.gov.vn,https://anhson.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17335-hcc-1,xa,40,17335,Thành Bình Thọ,hcc,,"thôn Cầu Đất, xã Thành Bình Thọ",,,0914210228,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Thành Sơn (cũ)
 17344-hcc-1,xa,40,17344,Nhân Hòa,hcc,,"thôn Đỉnh Hùng, xã nhân Hoà",,,0917550581,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tam Đỉnh (cũ)
-17357-hcc-1,xa,40,17357,Vĩnh Tường,hcc,,Xã Vĩnh Tường,,,0948421678,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại trụ sở UBND xã Hoa Sơn (thôn 6 cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-17357-ubnd-1,xa,40,17357,Vĩnh Tường,ubnd,,Xã Vĩnh Tường,,,,,https://vinhtuong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17365-hcc-1,xa,40,17365,Anh Sơn Đông,hcc,,"thôn 6, xã anh Sơn Đông",,,0987439090,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Lạng Sơn (cũ)
-17365-ubnd-1,xa,40,17365,Anh Sơn Đông,ubnd,,Xã Anh Sơn Đông,,,,,https://anhsondong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17380-hcc-1,xa,40,17380,Yên Xuân,hcc,,"Thôn 4, xã Yên Xuân",,,0888984569,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Khai Sơn (cũ)
 17380-ubnd-1,xa,40,17380,Yên Xuân,ubnd,,"Thôn Mỹ Xuân, xã Yên Xuân",,,,yenxuan@nghean.gov.vn,https://yenxuan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17395-hcc-1,xa,40,17395,Hùng Châu,hcc,,"xóm Đại Đồng, xã Hùng Châu",,,0915121722,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND Diễn Đoài (cũ)
-17395-ubnd-1,xa,40,17395,Hùng Châu,ubnd,,Xã Hùng Châu - Nghệ An,,,,,https://hungchau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17416-hcc-1,xa,40,17416,Đức Châu,hcc,,"xóm Nha Nghi, xã Đức Châu",,,0974869859,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diễn Phong (cũ)
-17416-ubnd-1,xa,40,17416,Đức Châu,ubnd,,Xã Đức Châu,,,,ducchau@nghean.gov.vn,https://ducchau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17419-hcc-1,xa,40,17419,Hải Châu,hcc,,xóm 2 xã Hải Châu,,,0979076319,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diễn Hải (cũ)
-17419-ubnd-1,xa,40,17419,Hải Châu,ubnd,,xã Hải Châu,,,,haichau@nghean.gov.vn,https://haichau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17443-hcc-1,xa,40,17443,Quảng Châu,hcc,,"xóm 3, xã Quảng Châu",,,0979076319,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diễn Đồng (cũ)
-17443-ubnd-1,xa,40,17443,Quảng Châu,ubnd,,xã Quảng Châu,,,,quangchau@nghean.gov.vn,https://quangchau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17464-hcc-1,xa,40,17464,Diễn Châu,hcc,,"khối 3, xã Diễn Châu",,,0346978868,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Trụ sở Khối cơ quan huyện uỷ Diễn Châu (cũ)
-17464-ubnd-1,xa,40,17464,Diễn Châu,ubnd,,Xã Diễn Châu,,,,xadienchau@nghean.gov.vn,https://dienchau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17476-hcc-1,xa,40,17476,Minh Châu,hcc,,xóm 5 Minh Châu,,,096 4600767,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại trụ sở UBND xã Diễn Cát (cũ), UBND xã Minh Châu (cũ)"
-17476-ubnd-1,xa,40,17476,Minh Châu,ubnd,,Xã Minh Châu,,,,xaminhchau@nghean.gov.vn,https://minhchau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17479-hcc-1,xa,40,17479,An Châu,hcc,,"xóm Tân Phúc, xã An Châu",,,0986470919,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diễn Thịnh (cũ)
-17479-ubnd-1,xa,40,17479,An Châu,ubnd,,xã An Châu,,,,anchau@nghean.gov.vn,https://anchau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17488-hcc-1,xa,40,17488,Tân Châu,hcc,,"xóm 2, xã Tân Châu",,,0941183866,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diễn Thọ (cũ)
 17488-ubnd-1,xa,40,17488,Tân Châu,ubnd,,"xóm Tùng Lâm, xã Tân Châu",,,,tanchau@nghean.gov.vn,https://tanchau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17506-hcc-1,xa,40,17506,Yên Thành,hcc,,"Khối 1, xã Yên Thành",,,0915832489,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17506-ubnd-1,xa,40,17506,Yên Thành,ubnd,,Xã Yên Thành,,,0238.3 863 121,yenthanh@nghean.gov.vn,https://yenthanh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17515-hcc-1,xa,40,17515,Bình Minh,hcc,,"Xóm Thị Tứ, xã Bình Minh",,,0984351109,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17515-ubnd-1,xa,40,17515,Bình Minh,ubnd,,xã Bình Minh,,,,binhminh@nghean.gov.vn,https://binhminh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17521-hcc-1,xa,40,17521,Quang Đồng,hcc,,xóm Đồng Bản xã Quang Đồng,,,0365477838,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17521-ubnd-1,xa,40,17521,Quang Đồng,ubnd,,xã Quang Đồng,,,,quandong@nghean.gov.vn,https://quangdong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17524-hcc-1,xa,40,17524,Giai Lạc,hcc,,"Xóm Chợ Mõ, xã Giai Lạc",,,0983968368,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17524-ubnd-1,xa,40,17524,Giai Lạc,ubnd,,xã Giai Lạc,,,,giailac@nghean.gov.vn,https://giailac.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17530-hcc-1,xa,40,17530,Đông Thành,hcc,,"Xóm 9 (Tâm Hợp), xã Đông Thành",,,0976339102,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17530-ubnd-1,xa,40,17530,Đông Thành,ubnd,,"Xóm Tâm Hợp, Xã Đông Thành",,,,dongthanh@nghean.gov.vn,https://dongthanh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17560-hcc-1,xa,40,17560,Vân Du,hcc,,"Xóm Tam Thịnh, xã Vân Du",,,0987987284,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17560-ubnd-1,xa,40,17560,Vân Du,ubnd,,"xóm Yên Thịnh, xã Vân Du",,,,vandu@nghean.gov.vn,https://vandu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17569-hcc-1,xa,40,17569,Quan Thành,hcc,,"Xóm 3, xã Quan Thành",,,0985601677,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17569-ubnd-1,xa,40,17569,Quan Thành,ubnd,,xã Quan Thành,,,,quanthanh@nghean.gov.vn,https://quanthanh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-17605-hcc-1,xa,40,17605,Hợp Minh,hcc,,xã Hợp Minh,,,0967110283,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại UBND xã Bảo Thành (cũ); Văn bản ghi thêm 1 điểm tiếp nhận khác; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-17605-ubnd-1,xa,40,17605,Hợp Minh,ubnd,,xã Hợp Minh,,,,hopminh@nghean.gov.vn,https://hopminh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17611-hcc-1,xa,40,17611,Vân Tụ,hcc,,"Xóm 2, xã Vân Tụ",,,0976964696,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17611-ubnd-1,xa,40,17611,Vân Tụ,ubnd,,xã Vân Tụ,,,,vantu@nghean.gov.vn,https://vantu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-17623-hcc-1,xa,40,17623,Bạch Ngọc,hcc,,xã Bạch Ngọc,,,0989792379,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Bạch Ngọc; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-17623-ubnd-1,xa,40,17623,Bạch Ngọc,ubnd,,UBND xã Bạch Ngọc,,,,,https://bachngoc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
+17623-ubnd-1,xa,40,17623,Bạch Ngọc,ubnd,,"Xóm Lam Sơn 2, xã Bạch Ngọc",,,,,https://bachngoc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17641-hcc-1,xa,40,17641,Lương Sơn,hcc,,"xóm 4, xã Lương Sơn",,,0989456670,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tràng Sơn (cũ)
-17641-ubnd-1,xa,40,17641,Lương Sơn,ubnd,,xã Lương Sơn,,,,luongson@nghean.gov.vn,https://luongson.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17662-hcc-1,xa,40,17662,Đô Lương,hcc,,"xóm Minh Hòa, xã Đô Lương",,,0384582825,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở cơ quan Chính quyền huyện Đô Lương (cũ)
 17662-ubnd-1,xa,40,17662,Đô Lương,ubnd,,"Xóm Yên Sơn 1, Xã Đô Lương",,,,,https://doluong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
-17677-ubnd-1,xa,40,17677,Văn Hiến,ubnd,,xã Văn Hiến,,,,vanhien@nghean.gov.vn,https://vanhien.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-17689-hcc-1,xa,40,17689,Thuần Trung,hcc,,xã Thuần Trung,,,0963511113,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Xuân Sơn (cũ); Văn bản ghi thêm 1 trụ sở khác: trụ sở UBND xã Minh Sơn (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17689-ubnd-1,xa,40,17689,Thuần Trung,ubnd,,xãThuần Trung,,,,thuantrung@nghean.gov.vn,https://thuantrung.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
-17707-ubnd-1,xa,40,17707,Bạch Hà,ubnd,,Xã Bạch Hà,,,,,https://bachha.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-17713-hcc-1,xa,40,17713,Đại Đồng,hcc,,xã Thanh Mai,,,0983932190,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND huyện Thanh Chương (cũ); Văn bản ghi địa chỉ ở xã Thanh Mai, không có trong danh mục xã hiện hành"
 17713-ubnd-1,xa,40,17713,Đại Đồng,ubnd,,"Số 02, đường Nguyễn Sỹ Sách, Khối 1A, Xã Đại Đồng",,,,daidong@nghean.gov.vn,https://daidong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17728-hcc-1,xa,40,17728,Cát Ngạn,hcc,,"Xóm Liên Chung, xã Cát Ngạn",,,0983643620,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17728-ubnd-1,xa,40,17728,Cát Ngạn,ubnd,,xã Cát Ngạn,,,,catngan@nghean.gov.vn,https://catngan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17743-hcc-1,xa,40,17743,Tam Đồng,hcc,,"xóm Liên Đức, xã Tam Đồng",,,02383989008,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Thanh Liên
-17743-ubnd-1,xa,40,17743,Tam Đồng,ubnd,,Xã Tam Đồng,,,,,https://tamdong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17759-hcc-1,xa,40,17759,Sơn Lâm,hcc,,"bản Mà, xã Sơn Lâm",,,02383989001,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Ngọc Lâm
-17759-ubnd-1,xa,40,17759,Sơn Lâm,ubnd,,xã Sơn Lâm,,,,sonlam@nghean.gov.vn,https://sonlam.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17770-hcc-1,xa,40,17770,Hoa Quân,hcc,,"Thôn Trung Thịnh, xã Hoa Quân",,,0334452459,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17779-hcc-1,xa,40,17779,Xuân Lâm,hcc,,"Xóm Xuân Tường, xã Xuân Lâm",,,0989655036,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17779-ubnd-1,xa,40,17779,Xuân Lâm,ubnd,,Xã Xuân Lâm,,,,thanhnc@nghean.gov.vn,https://xuanlam.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17791-hcc-1,xa,40,17791,Kim Bảng,hcc,,"Thôn Hà Lương, xã Kim Bảng",,,02383989022,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17791-ubnd-1,xa,40,17791,Kim Bảng,ubnd,,"Thôn Võ Liệt, Xã Kim Bảng",,,,kimbang@nghean.gov.vn,https://kimbang.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
-17818-hcc-1,xa,40,17818,Bích Hào,hcc,,xã Bích Hào,,,02383989019,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Mai Giang (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-17818-ubnd-1,xa,40,17818,Bích Hào,ubnd,,Xã Bích Hào - Nghệ An,,,,thanhnk3@nghean.gov.vn,https://bichhao.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17827-hcc-1,xa,40,17827,Nghi Lộc,hcc,,"khối 4, xã Nghi Lộc",,,0912516524,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Nghi Lộc
-17827-ubnd-1,xa,40,17827,Nghi Lộc,ubnd,,Xã Nghi Lộc,,,,,https://nghiloc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+17827-ubnd-1,xa,40,17827,Nghi Lộc,ubnd,,"Xóm Quán Hành 3, xã Nghi Lộc",,,,,https://nghiloc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17833-hcc-1,xa,40,17833,Hải Lộc,hcc,,"xóm Trung Sơn, xã Hải Lộc",,,0915149507,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Yên
 17833-ubnd-1,xa,40,17833,Hải Lộc,ubnd,,"xóm Trung Sơn, xã Hải Lộc",,,,hailoc@nghean.gov.vn,https://hailoc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17842-hcc-1,xa,40,17842,Thần Lĩnh,hcc,,"xóm 7, xã Thần Lĩnh",,,0989689606,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Đồng
-17842-ubnd-1,xa,40,17842,Thần Lĩnh,ubnd,,Xã Thần Lĩnh,,,,thanlinh@nghean.gov.vn,https://thanlinh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17854-hcc-1,xa,40,17854,Văn Kiều,hcc,,"Xóm 5, xã Văn Kiều",,,0962007890,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Kiều; Văn bản ghi đặt tại xã Nghi Kiều cũ
-17854-ubnd-1,xa,40,17854,Văn Kiều,ubnd,,Xã Văn Kiều,,,,vankieu@nghean.gov.vn,https://vankieu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17857-hcc-1,xa,40,17857,Phúc Lộc,hcc,,"xóm 2, xã Phúc Lộc",,,,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Nghi Mỹ; Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi"
-17857-ubnd-1,xa,40,17857,Phúc Lộc,ubnd,,Xã Phúc Lộc,,,,,https://phucloc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17866-hcc-1,xa,40,17866,Trung Lộc,hcc,,"xóm Mỹ Giang, xã Trung Lộc",,,0983433757,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Long
-17866-ubnd-1,xa,40,17866,Trung Lộc,ubnd,,Xã Trung Lộc,,,,trungloc@nghean.gov.vn,https://trungloc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17878-hcc-1,xa,40,17878,Đông Lộc,hcc,,"xóm Hoàng Tâm, xã Đông Lộc",,,0914227978,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Khánh Hợp
-17878-ubnd-1,xa,40,17878,Đông Lộc,ubnd,,Xã Đông Lộc,,,,dongloc@nghean.gov.vn,https://dongloc.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17920-hcc-1,xa,40,17920,Vinh Hưng,hcc,,"Số 136, đường Xuân Lộc, phường Vinh Hưng",,,0912342007,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17920-ubnd-1,xa,40,17920,Vinh Hưng,ubnd,,Phường Vinh Hưng,,,,vinhhung@nghean.gov.vn,https://vinhhung.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17935-hcc-1,xa,40,17935,Nam Đàn,hcc,,"xóm 3, xã Nam Đàn",,,0979481413,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Thái
 17944-hcc-1,xa,40,17944,Đại Huệ,hcc,,"xóm Xuân Mai, xã Đại Huệ",,,0844868999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ Sở UBND xã Nam Xuân
-17944-ubnd-1,xa,40,17944,Đại Huệ,ubnd,,Xã Đại Huệ,,,,daihue@nghean.gov.vn,https://daihue.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17950-hcc-1,xa,40,17950,Vạn An,hcc,,"số 7, Phan Bội Châu, xã Vạn An",,,0964886768,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Nam Đàn
-17950-ubnd-1,xa,40,17950,Vạn An,ubnd,,Xã Vạn An,,,,vanan@nghean.gov.vn,https://vanan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17971-hcc-1,xa,40,17971,Kim Liên,hcc,,"xóm Liên Hồng , xã Kim Liên",,,0976234296,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Kim Liên
-17971-ubnd-1,xa,40,17971,Kim Liên,ubnd,,Xã Kim Liên,,,,kimlien@nghean.gov.vn,https://kimlien.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 17989-hcc-1,xa,40,17989,Thiên Nhẫn,hcc,,"xóm Tân Hoa, xã Thiên Nhẫn",,,0355188999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Trung Phúc Cường
-17989-ubnd-1,xa,40,17989,Thiên Nhẫn,ubnd,,Xã Thiên Nhẫn,,,,thiennhan@nghean.gov.vn,https://thiennhan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 18001-hcc-1,xa,40,18001,Hưng Nguyên,hcc,,"khối 4, xã Hưng Nguyên",,,0975475322,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại trụ sở Huyện uỷ, UBND huyện Hưng Nguyên (cũ)"
-18001-ubnd-1,xa,40,18001,Hưng Nguyên,ubnd,,Xã Hưng Nguyên - Nghệ An,,,,,https://hungnguyen.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 18007-hcc-1,xa,40,18007,Yên Trung,hcc,,"xóm 4, xã Yên Trung",,,0374503261,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Hưng Yên Bắc (cũ)
-18007-ubnd-1,xa,40,18007,Yên Trung,ubnd,,xã Yên Trung,,,,yentrungyentrung@nghean.gov.vn,https://yentrung.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 18028-hcc-1,xa,40,18028,Hưng Nguyên Nam,hcc,,"xóm Hồng Lĩnh, xã Hưng Nguyên Nam",,,0976040979,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Thông Tân (cũ)
-18028-ubnd-1,xa,40,18028,Hưng Nguyên Nam,ubnd,,Xã Hưng Nguyên Nam - Nghệ An,,,,,https://hungnguyennam.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 18040-hcc-1,xa,40,18040,Lam Thành,hcc,,"xóm 2, xã Lam Thành",,,0982932196,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Phúc Lợi
-18040-ubnd-1,xa,40,18040,Lam Thành,ubnd,,xã Lam Thành,,,,lamthanh@nghean.gov.vn,https://lamthanh.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 40-hcc-1,tinh,40,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Nghệ An,"Số 16 đường Trường Thi, phường Trường Vinh",,,088 939 1818,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 40-thue-1,tinh,40,,,thue,Thuế tỉnh Nghệ An,"366, Đại lộ Lê Nin, phường Trường Vinh",,,02383557558,,https://nghean.gdt.gov.vn,,,,,gdt-nghean-2026,2026-12-23,transcribed,
+40-ubnd-1,tinh,40,,,ubnd,Ủy ban nhân dân tỉnh Nghệ An,"Số 3 đường Trường Thi, Phường Trường Vinh",,,0238 3844522,banbientap@nghean.gov.vn,https://nghean.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

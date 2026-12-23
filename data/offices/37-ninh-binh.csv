@@ -1,62 +1,49 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+13456-ubnd-1,xa,37,13456,Liêm Hà,ubnd,,"Thôn Tam Tứ, xã Liêm Hà",,,02263967986,,https://liemha.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+13474-ubnd-1,xa,37,13474,Tân Thanh,ubnd,,"Thôn Bói, xã Tân Thanh",,,,,https://tanthanh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+13531-ubnd-1,xa,37,13531,Bình Giang,ubnd,,"Thôn 2, Bồ Đề xã Bình Giang",,,,,https://binhgiang.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 13579-ubnd-1,xa,37,13579,Bắc Lý,ubnd,,"Thôn 3 Trạm Khê, xã Bắc Lý",,,,,https://bacly.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 13669-ubnd-1,xa,37,13669,Nam Định,ubnd,,"57 đường Vị Hoàng, Phường Nam Định",,,,ubndpnamdinh@ninhbinh.gov.vn,https://namdinh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 13684-ubnd-1,xa,37,13684,Thiên Trường,ubnd,,"66 đường Hoàng Sâm, phường Thiên Trường",,,,,https://thientruong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 13708-ubnd-1,xa,37,13708,Mỹ Lộc,ubnd,,"TDP Đồng Lực, phường Mỹ Lộc",,,,,https://myloc.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+13741-ubnd-1,xa,37,13741,Vụ Bản,ubnd,,"thôn Non Côi, xã Vụ Bản",,,,,https://vuban.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 13795-ubnd-1,xa,37,13795,Ý Yên,ubnd,,Đường Nguyễn Minh Không xã Ý Yên,,,,,https://yyen.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-13894-ubnd-1,xa,37,13894,Rạng Đông,ubnd,,Xã Rạng Đông,,,,,https://rangdong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-13900-ubnd-1,xa,37,13900,Đồng Thịnh,ubnd,,Xã Đồng Thịnh,,,,ubndxdongthinh@ninhbinh.gov.vn,https://dongthinh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+13900-ubnd-1,xa,37,13900,Đồng Thịnh,ubnd,,"Thôn Hải Lạng, xã Đồng Thịnh",,,,ubndxdongthinh@ninhbinh.gov.vn,https://dongthinh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 13939-ubnd-1,xa,37,13939,Quỹ Nhất,ubnd,,"Thôn Giáo Lạc, xã Quỹ Nhất",,,,ubndxquynhat@ninhbinh.gov.vn,https://quynhat.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 13957-ubnd-1,xa,37,13957,Nghĩa Lâm,ubnd,,"Thôn Nghĩa Hải, Xã Nghĩa Lâm",,,,,https://nghialam.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-13966-ubnd-1,xa,37,13966,Nam Trực,ubnd,,Xã Nam Trực,,,,ubndxnamtruc@ninhbinh.gov.vn,https://namtruc.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-14011-ubnd-1,xa,37,14011,Nam Minh,ubnd,,Xã Nam Minh,,,,ubndxnamminh@ninhbinh.gov.vn,https://namminh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-14026-ubnd-1,xa,37,14026,Cổ Lễ,ubnd,,xã Cổ Lễ,,,0228.388.1882,ubndxcole@ninhbinh.gov.vn,https://cole.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-14038-ubnd-1,xa,37,14038,Ninh Giang,ubnd,,Xã Ninh Giang,,,,ubndxninhgiang@ninhbinh.gov.vn,https://ninhgiang.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-14053-ubnd-1,xa,37,14053,Trực Ninh,ubnd,,xã Trực Ninh,,,,ubndxatrucninh@ninhbinh.gov.vn,https://trucninh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-14056-ubnd-1,xa,37,14056,Cát Thành,ubnd,,Xã Cát Thành,,,,ubndxcatthanh@ninhbinh.gov.vn,https://catthanh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-14062-ubnd-1,xa,37,14062,Quang Hưng,ubnd,,xã Quang Hưng,,,,ubndxquanghung@ninhbinh.gov.vn,https://quanghung.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+14014-ubnd-1,xa,37,14014,Nam Đồng,ubnd,,"Thôn Giao Cù, xã Nam Đồng",,,,,https://namdong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14071-ubnd-1,xa,37,14071,Minh Thái,ubnd,,"Thôn Cát Hạ, xã Minh Thái",,,,ubndxminhthai@ninhbinh.gov.vn,https://minhthai.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14077-ubnd-1,xa,37,14077,Ninh Cường,ubnd,,"thôn Trực Phú, xã Ninh Cường",,,,ubndxninhcuong@ninhbinh.gov.vn,https://ninhcuong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14104-ubnd-1,xa,37,14104,Xuân Giang,ubnd,,"Thôn Thọ Vực, xã Xuân Giang",,,,xaxuangiang@ninhbinh.gov.vn,https://xuangiang.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14122-ubnd-1,xa,37,14122,Xuân Hưng,ubnd,,"Thôn Phú Nhai, Xã Xuân Hưng",,,,ubndxxuanhung@ninhbinh.gov.vn,https://xuanhung.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14161-ubnd-1,xa,37,14161,Giao Minh,ubnd,,xã Giao Minh,,,,,https://giaominh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
-14182-ubnd-1,xa,37,14182,Giao Hòa,ubnd,,xã Giao Hòa,,,,,https://giaohoa.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 14215-ubnd-1,xa,37,14215,Hải Hậu,ubnd,,"Thôn 5 Yên Định , xã Hải Hậu",,,,,https://haihau.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14218-ubnd-1,xa,37,14218,Hải Tiến,ubnd,,"Thôn 9, xã Hải Tiến tỉnh Ninh Bình",,,,ubndxhaitien@ninhbinh.gov.vn,https://haitien.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14221-ubnd-1,xa,37,14221,Hải Thịnh,ubnd,,Xã Hải Thịnh,,,,,https://haithinh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 14236-ubnd-1,xa,37,14236,Hải Anh,ubnd,,"Thôn 11, xã Hải Anh",,,,,https://haianh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14248-ubnd-1,xa,37,14248,Hải Hưng,ubnd,,"Thôn Trung Tự, xã Hải Hưng",,,,ubndxhaihung@ninhbinh.gov.vn,https://haihung.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+14281-ubnd-1,xa,37,14281,Hải An,ubnd,,"Thôn An Phong, xã Hải An",,,,ubndxhaian@ninhbinh.gov.vn,https://haian.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14287-ubnd-1,xa,37,14287,Hải Quang,ubnd,,"Xóm 6, Xã Hải Quang",,,,ubndxhaiquang@ninhbinh.gov.vn,https://haiquang.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+14308-ubnd-1,xa,37,14308,Hải Xuân,ubnd,,"Thôn 9, xã Hải Xuân",,,,,https://haixuan.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14359-ubnd-1,xa,37,14359,Nam Hoa Lư,ubnd,,"Đường Lê Duẩn, Phố Phúc Lộc, Phường Nam Hoa Lư",,,,,https://namhoalu.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14362-ubnd-1,xa,37,14362,Tam Điệp,ubnd,,"Tổ 5, phường Tam Điệp",,,,,https://tamdiep.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14365-ubnd-1,xa,37,14365,Trung Sơn,ubnd,,Phường Trung Sơn,,,,ubndptrungson@ninhbinh.gov.vn,https://trungson.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 14371-ubnd-1,xa,37,14371,Yên Sơn,ubnd,,"Tổ dân phố Vĩnh Khương, phường Yên Sơn",,,,,https://yenson.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14389-ubnd-1,xa,37,14389,Gia Lâm,ubnd,,UBND Xã Gia Lâm,,,,,https://gialam.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14401-ubnd-1,xa,37,14401,Gia Tường,ubnd,,"Thôn Minh Thành, xã Gia Tường",,,,thuatnv.xagiatuong@ninhbinh.gov.vn,https://giatuong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14404-ubnd-1,xa,37,14404,Cúc Phương,ubnd,,"thôn Nga 2, UBND Xã Cúc Phương",,,,ubndxacucphuong.nq@ninhbinh.gov.vn,https://cucphuong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14428-ubnd-1,xa,37,14428,Nho Quan,ubnd,,"Số 50, đường Lương Văn Tụy, phố Phong Lạc, xã Nho Quan",,,,huonglt.nhoquan@ninhbinh.gov.vn,https://nhoquan.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14434-ubnd-1,xa,37,14434,Thanh Sơn,ubnd,,UBND Xã Thanh Sơn,,,,,https://thanhson.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14452-ubnd-1,xa,37,14452,Quỳnh Lưu,ubnd,,UBND XÃ QUỲNH LƯU - TỈNH NINH BÌNH,,,02293866000,,https://quynhluu.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+14458-ubnd-1,xa,37,14458,Phú Long,ubnd,,"UBND xã Phú Long, tỉnh Ninh Bình (bản Mét, xã Phú Long, tỉnh Ninh Bình)",,,,,https://phulong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14464-ubnd-1,xa,37,14464,Gia Viễn,ubnd,,"Thôn Me, xã Gia Viễn",,,02293.868.025,xagiavien@ninhbinh.gov.vn,https://giavien.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14482-ubnd-1,xa,37,14482,Gia Hưng,ubnd,,"Đường 477, Xã Gia Hưng",,,,,https://giahung.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14488-ubnd-1,xa,37,14488,Gia Vân,ubnd,,"Thôn Tân Long Mỹ, xã Gia Vân",,,,vt.xagiavan@ninhbinh.gov.vn,https://giavan.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14494-ubnd-1,xa,37,14494,Gia Trấn,ubnd,,UBND Xã Gia Trấn,,,,ngapth.xagiatran@ninhbinh.gov.vn,https://giatran.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14500-ubnd-1,xa,37,14500,Đại Hoàng,ubnd,,"Thôn Đào Lâm, xã Đại Hoàng",,,,ubndxdaihoang@ninhbinh.gov.vn,https://daihoang.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14524-ubnd-1,xa,37,14524,Gia Phong,ubnd,,"Xóm 4 Ngọc Động, UBND Xã Gia Phong",,,,muiat.giaphong@ninhbinh.gov.vn,https://giaphong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14533-ubnd-1,xa,37,14533,Tây Hoa Lư,ubnd,,"Tổ dân phố Ngô Thượng, phường Tây Hoa Lư",,,,thachpt.phuongtayhoalu@ninhbinh.gov.vn,https://tayhoalu.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14560-ubnd-1,xa,37,14560,Yên Khánh,ubnd,,"Số 298 - Thôn Hoà Bình, Xã Yên Khánh",,,02293.841231,ubndxayenkhanh@ninhbinh.gov.vn,https://yenkhanh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14563-ubnd-1,xa,37,14563,Khánh Thiện,ubnd,,"Thôn Phùng Thiện, xã Khánh Thiện",,,02293841315,,https://khanhthien.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14566-ubnd-1,xa,37,14566,Đông Hoa Lư,ubnd,,"Phố Quán Trung, phường Đông Hoa Lư",,,,,https://donghoalu.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14608-ubnd-1,xa,37,14608,Khánh Trung,ubnd,,UBND Xã Khánh Trung,,,,ubndxkhanhtrung@ninhbinh.gov.vn,https://khanhtrung.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14611-ubnd-1,xa,37,14611,Khánh Nhạc,ubnd,,"xóm 3B, xã Khánh Nhạc",,,,,https://khanhnhac.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14614-ubnd-1,xa,37,14614,Khánh Hội,ubnd,,Văn phòng HĐND và UBND xã Khánh Hội,,,02293843026,lamdt.xakhanhhoi@ninhbinh.gov.vn,https://khanhhoi.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14620-ubnd-1,xa,37,14620,Phát Diệm,ubnd,,UBND xã Phát Diệm,,,,ubndxphatdiem@ninhbinh.gov.vn,https://phatdiem.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14623-ubnd-1,xa,37,14623,Bình Minh,ubnd,,UBND Xã Bình Minh,,,,,https://binhminh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14638-ubnd-1,xa,37,14638,Kim Sơn,ubnd,,UBND Xã Kim Sơn,,,0229.3862.024,,https://kimson.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14653-ubnd-1,xa,37,14653,Chất Bình,ubnd,,UBND xã Chất Bình Tỉnh Ninh Bình,,,,,https://chatbinh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14674-ubnd-1,xa,37,14674,Lai Thành,ubnd,,UBND Xã Lai Thành,,,,,https://laithanh.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+14614-ubnd-1,xa,37,14614,Khánh Hội,ubnd,,"Thôn Minh Khai, xã Khánh Hội",,,02293843026,ubndxakhanhhoi@ninhbinh.gov.vn,https://khanhhoi.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+14647-ubnd-1,xa,37,14647,Quang Thiện,ubnd,,"Xóm 16, xã Quang Thiện",,,,,https://quangthien.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14677-ubnd-1,xa,37,14677,Định Hóa,ubnd,,"Xóm 5, Xã Định Hóa,Xã tỉnh Ninh Bình",,,,,https://dinhhoa.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
-14698-ubnd-1,xa,37,14698,Kim Đông,ubnd,,UBND xã Kim Đông,,,,,https://kimdong.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
+14701-ubnd-1,xa,37,14701,Yên Mô,ubnd,,"Thôn Trung Yên, xã Yên Mô",,,,hapt.xayenmo@ninhbinh.gov.vn,https://xayenmo.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14725-ubnd-1,xa,37,14725,Yên Thắng,ubnd,,"Tổ dân phố Vân Du, phường Yên Thắng",,,,ubndpyenthang@ninhbinh.gov.vn,https://yenthang.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14728-ubnd-1,xa,37,14728,Yên Từ,ubnd,,"Thôn Quảng Từ, xã Yên Từ",,,,yentu_vanthu@ninhbinh.gov.vn,https://yentu.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
 14743-ubnd-1,xa,37,14743,Yên Mạc,ubnd,,"Xóm 3 Đông Sơn, xã Yên Mạc",,,0229.38.36.686,,https://yenmac.ninhbinh.gov.vn,,,,,trang-xa-37-2026,2026-12-23,transcribed,
@@ -65,11 +52,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 37-thue-1001,tinh,37,,,thue,Thuế cơ sở 10 tỉnh Ninh Bình,"Số 37 Biên Hoà, phường Phủ Lý",,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-1101,tinh,37,,,thue,Thuế cơ sở 11 tỉnh Ninh Bình,"Đường Lê Hoàn, xã Tân Thanh",,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-1201,tinh,37,,,thue,Thuế cơ sở 12 tỉnh Ninh Bình,"Tổ dân phố số 1, phường Duy Tiên",,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
-37-thue-201,tinh,37,,,thue,Thuế cơ sở 2 tỉnh Ninh Bình,Phường Tam Điệp,,,0303.776.899,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
-37-thue-301,tinh,37,,,thue,Thuế cơ sở 3 tỉnh Ninh Bình,xã Phát Diệm,,,0303.862.017,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
-37-thue-401,tinh,37,,,thue,Thuế cơ sở 4 tỉnh Ninh Bình,xã Nho Quan,,,0303.866.050,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-501,tinh,37,,,thue,Thuế cơ sở 5 tỉnh Ninh Bình,"Số 48 Trần Khắc Chung, phường Nam Định",,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
-37-thue-601,tinh,37,,,thue,Thuế cơ sở 6 tỉnh Ninh Bình,Xã Nam Trực,,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-701,tinh,37,,,thue,Thuế cơ sở 7 tỉnh Ninh Bình,"Đường Trần Quang Khải, tổ 8, xã Ý Yên",,,02283823048,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-801,tinh,37,,,thue,Thuế cơ sở 8 tỉnh Ninh Bình,"Tổ 3, Xã Xuân Trường",,,02283 886 282,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
 37-thue-901,tinh,37,,,thue,Thuế cơ sở 9 tỉnh Ninh Bình,"Số 213, TDP số 3, xã Hải Hậu",,,,,https://ninhbinh.gdt.gov.vn,,,,,gdt-dc-ninhbinh-2026,2026-12-23,transcribed,
+37-ubnd-1,tinh,37,,,ubnd,Ủy ban nhân dân tỉnh Ninh Bình,"Số 3, Đường Lê Hồng Phong, phường Hoa Lư",,,,,https://ninhbinh.gov.vn,,,,,ninhbinh-2026,2026-12-23,transcribed,"Chép ở mục Thông tin liên hệ của cổng; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

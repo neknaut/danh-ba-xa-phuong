@@ -1,13 +1,14 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
-03203-ubnd-1,xa,11,03203,Na Son,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Na Son,,,,,https://nason.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03166-ubnd-1,xa,11,03166,Mường Chà,ubnd,,"Bản Mới 2, xã Mường Chà",,,,banbientap.xmc@dienbien.gov.vn,https://muongcha.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03202-ubnd-1,xa,11,03202,Mường Pồn,ubnd,,"Bản Huổi Vang, xã Mường Pồn",,,,,https://muongpon.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03208-ubnd-1,xa,11,03208,Xa Dung,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Xa Dung - Bản Phì Nhừ B xã Xa Dung,,,,,https://xadung.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
-03358-ubnd-1,xa,11,03358,Núa Ngam,ubnd,,Xã Núa Ngam,,,0215 3900 696,,https://nuangam.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
+03241-ubnd-1,xa,11,03241,Sính Phình,ubnd,,"Thôn Tà Là Cáo, xã Sính Phình",,,,,https://sinhphinh.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03253-ubnd-1,xa,11,03253,Tuần Giáo,ubnd,,"Khối Tân Giang, Xã Tuần Giáo",,,,ubndtuangiao@dienbien.gov.vn,https://tuangiao.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03283-ubnd-1,xa,11,03283,Chiềng Sinh,ubnd,,UBND xã Chiềng Sinh - Bản Nà Sáy 1 xã Chiềng Sinh tỉnh Điện Biên,,,,,https://chiengsinh.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03295-ubnd-1,xa,11,03295,Quài Tở,ubnd,,"Bản Lé Xôm, xã Quài Tở",,,0215. 386.8123,ubndquaito@dienbien.gov.vn,https://quaito.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03325-ubnd-1,xa,11,03325,Mường Phăng,ubnd,,"Bản Bản bua, xã Mường Phăng",,,,,https://muongphang.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
+03352-ubnd-1,xa,11,03352,Thanh An,ubnd,,"Thôn Hoàng Công Chất, xã Thanh An",,,0215.3.726.666,,https://thanhan.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03368-ubnd-1,xa,11,03368,Mường Nhà,ubnd,,"Bản Xẻ, xã Mường Nhà",,,,,https://muongnha.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
-03370-ubnd-1,xa,11,03370,Pu Nhi,ubnd,,Trụ sở Đảng ủy - HĐND & UBND xã Pu Nhi,,,,,https://punhi.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 11-cong_an-1,tinh,11,,,cong_an,Công an tỉnh Điện Biên,"SỐ 312, ĐƯỜNG VÕ NGUYÊN GIÁP, PHƯỜNG ĐIỆN BIÊN PHỦ",,,0335.27.27.27,cadienbien@gmail.com,https://congan.dienbien.gov.vn,,,,,congan-dienbien-2026,2026-12-23,transcribed,
 11-thue-1,tinh,11,,,thue,Thuế tỉnh Điện Biên,"Đường 7/5, tổ dân phố 7 tháng 5, phường Điện Biên Phủ",,,021.53 837266,,https://dienbien.gdt.gov.vn,,,,,gdt-dienbien-2026,2026-12-23,transcribed,
-11-thue-101,tinh,11,,,thue,Thuế cơ sở 1 tỉnh Điện Biên,Phường Điện Biên Phủ,,,02153.810.514,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
-11-thue-201,tinh,11,,,thue,Thuế cơ sở 2 tỉnh Điện Biên,Phường Mường Thanh,,,02153.925.698,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
-11-thue-301,tinh,11,,,thue,Thuế cơ sở 3 tỉnh Điện Biên,Xã Tuần Giáo,,,02153.862.343,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
-11-thue-401,tinh,11,,,thue,Thuế cơ sở 4 tỉnh Điện Biên,Xã Na Sang,,,,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
-11-thue-501,tinh,11,,,thue,Thuế cơ sở 5 tỉnh Điện Biên,Xã Mường Nhé,,,02153.740.201,,https://dienbien.gdt.gov.vn,,,,,gdt-dc-dienbien-2026,2026-12-23,transcribed,
+11-ubnd-1,tinh,11,,,ubnd,Ủy ban nhân dân tỉnh Điện Biên,"Số 851, Đường Võ Nguyên Giáp, Phường Điện Biên Phủ",,,0215 3827726,vpubnd@dienbien.gov.vn,https://dienbien.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

@@ -26,21 +26,17 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31217-ubnd-1,xa,92,31217,Trung Nhứt,ubnd,,"Khu vực Thạnh Phước 1, phường Trung Nhứt",,,02923612131,vphdnd.phuongtrungnhut@cantho.gov.vn,https://trungnhut.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31228-hcc-1,xa,92,31228,Thuận Hưng,hcc,,"Quốc lộ 91, Phụng Thạnh, phường Thuận Hưng",,,0292.3644724,phuongthuanhung@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31228-ubnd-1,xa,92,31228,Thuận Hưng,ubnd,,"QL91 Khu vực Phụng Thạnh 1, phường Thuận Hưng",,,,vphdnd.phuongthuanhung@cantho.gov.vn,https://thuanhung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31231-hcc-1,xa,92,31231,Thạnh An,hcc,,Xã Thạnh An,,,0292.3651909,xathanhan@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
+31231-ubnd-1,xa,92,31231,Thạnh An,ubnd,,"Ấp Phụng Quới A, xã Thạnh An",,,02923.858.108,xathanhan@cantho.gov.vn,https://thanhan.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31232-hcc-1,xa,92,31232,Vĩnh Thạnh,hcc,,"Vĩnh Tiến, xã Vĩnh Thạnh",,,0292.3858929,xavinhthanh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31232-ubnd-1,xa,92,31232,Vĩnh Thạnh,ubnd,,"ấp Vĩnh Tiến, xã Vĩnh Thạnh",,,02923858929,xavinhthanh@cantho.gov.vn,https://vinhthanh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31237-hcc-1,xa,92,31237,Vĩnh Trinh,hcc,,Xã Vĩnh Trinh,,,0292.3859109,xavinhtrinh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31237-ubnd-1,xa,92,31237,Vĩnh Trinh,ubnd,,"Ấp Vĩnh Thành, xã Vĩnh Trinh",,,02923.828.919,bbtxavinhtrinh@cantho.gov.vn,https://vinhtrinh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31246-hcc-1,xa,92,31246,Thạnh Quới,hcc,,Xã Thạnh Quới,,,0292.3858173,xathanhquoi@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31246-ubnd-1,xa,92,31246,Thạnh Quới,ubnd,,"ấp Qui Lân 6, xã Thạnh Quới",,,02923.907.040,xathanhquoi@cantho.gov.vn,https://thanhquoi.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31249-hcc-1,xa,92,31249,Thạnh Phú,hcc,,"Phước Lộc, xã Thạnh Phú",,,0292.3694642,xathanhphu@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
-31255-hcc-1,xa,92,31255,Trung Hưng,hcc,,"Thạnh Quới, xã Trung Hưng",,,0292.3857223,xatrunghung@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31255-ubnd-1,xa,92,31255,Trung Hưng,ubnd,,"Số 256, ấp Thạnh Quới 1, xã Trung Hưng",,,02923.857.357,xatrunghung@cantho.gov.vn,https://trunghung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31258-hcc-1,xa,92,31258,Thới Lai,hcc,,"Thới Thuận B, Xã Thới Lai",,,0292.3689129,xathoilai@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31258-ubnd-1,xa,92,31258,Thới Lai,ubnd,,"ấp Thới Thuận B, xã Thới Lai",,,02923689129,xathoilai@cantho.gov.vn,https://thoilai.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31261-hcc-1,xa,92,31261,Cờ Đỏ,hcc,,"Thới Hòa, xã Cờ Đỏ",,,0292.3695324,xacodo@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31261-ubnd-1,xa,92,31261,Cờ Đỏ,ubnd,,"ấp Thới Hòa, xã Cờ Đỏ",,,02923 695 302,xacodo@cantho.gov.vn,https://codo.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31264-hcc-1,xa,92,31264,Thới Hưng,hcc,,Xã Thới Hưng,,,0292.3690212,xathoihung@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31264-ubnd-1,xa,92,31264,Thới Hưng,ubnd,,"Ấp 2, Xã Thới Hưng",,,02923690212,xathoihung@cantho.gov.vn,https://thoihung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31273-hcc-1,xa,92,31273,Đông Hiệp,hcc,,"Thới Hữu, xã Đông Hiệp",,,0292.3689040,xadonghiep@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31273-ubnd-1,xa,92,31273,Đông Hiệp,ubnd,,"Trụ sở Đảng ủy - UBND xã Đông Hiệp, ấp Thới Hữu, xã Đông Hiệp",,,,xadonghiep@cantho.gov.vn,https://donghiep.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
@@ -51,60 +47,31 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31294-ubnd-1,xa,92,31294,Trường Xuân,ubnd,,"ấp Phú Thọ, xã Trường Xuân",,,02923864445,xatruongxuan@cantho.gov.vn,https://truongxuan.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31299-hcc-1,xa,92,31299,Phong Điền,hcc,,"Nhơn Lộc 2, Xã Phong Điền",,,0292.3941979,xaphongdien@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31299-ubnd-1,xa,92,31299,Phong Điền,ubnd,,"Ấp Nhơn Lộc 2, xã Phong Điền",,,,,https://phongdien.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31309-hcc-1,xa,92,31309,Trường Long,hcc,,Xã Trường Long,,,0292.3850135,xatruonglong@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31309-ubnd-1,xa,92,31309,Trường Long,ubnd,,"số 450, Ấp Trường Thuận, xã Trường Long",,,02923.850.135,,https://truonglong.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31315-hcc-1,xa,92,31315,Nhơn Ái,hcc,,Xã Nhơn Ái,,,0292.3944393,xanhonai@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-31321-hcc-1,xa,92,31321,Vị Thanh,hcc,,Phường Vị Thanh,,,0293.3387631,phuongvithanh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31321-ubnd-1,xa,92,31321,Vị Thanh,ubnd,,"Số 01, Quốc lộ 61C, Phường Vị Thanh",,,02933.876.315,phuongvithanh@cantho.gov.vn,https://vithanh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31333-hcc-1,xa,92,31333,Vị Tân,hcc,,Phường Vị Tân,,,0293.3876410,phuongvitan@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31333-ubnd-1,xa,92,31333,Vị Tân,ubnd,,"Số: 255 Đường Lê Hồng Phong, Phường Vị Tân",,,0293.3867410,phuongvitan@cantho.gov.vn,https://vitan.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31338-hcc-1,xa,92,31338,Hỏa Lựu,hcc,,Xã Hỏa Lựu,,,0293.3879511,xahoaluu@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-31340-hcc-1,xa,92,31340,Ngã Bảy,hcc,,Phường Ngã Bảy,,,0293.3867571,phuongngabay@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
+31338-ubnd-1,xa,92,31338,Hỏa Lựu,ubnd,,"số 83A QL61 ấp mỹ Hiệp 1, xã Hoả Lựu",,,02944879511,xahoaluu@cantho.gov.vn,https://hoaluu.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31340-ubnd-1,xa,92,31340,Ngã Bảy,ubnd,,"Số 01 Phạm Hùng, phường Ngã Bảy",,,02933900299,dnnguyen4@cantho.gov.vn,https://ngabay.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31342-hcc-1,xa,92,31342,Tân Hòa,hcc,,Xã Tân Hòa,,,0293.3946389,xatanhoa@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-31348-hcc-1,xa,92,31348,Trường Long Tây,hcc,,Xã Trường Long Tây,,,0293.3931200,xatruonglongtay@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31348-ubnd-1,xa,92,31348,Trường Long Tây,ubnd,,"Ấp Trường Thọ, xã Trường Long Tây",,,02933947705,,https://truonglongtay.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31360-hcc-1,xa,92,31360,Thạnh Xuân,hcc,,Xã Thạnh Xuân,,,0293.3936399,xathanhxuan@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31360-ubnd-1,xa,92,31360,Thạnh Xuân,ubnd,,"Đường Nguyễn Việt Hồng, Xã Thạnh Xuân",,,02933.936399,xathanhxuan@cantho.gov.vn,https://thanhxuan.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31366-hcc-1,xa,92,31366,Châu Thành,hcc,,Xã Châu Thành,,,0293.3948558,xachauthanh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31366-ubnd-1,xa,92,31366,Châu Thành,ubnd,,"ấp Ngã Sáu, xã Châu Thành",,,02933900279,xachauthanh@cantho.gov.vn,https://chauthanh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31369-hcc-1,xa,92,31369,Đông Phước,hcc,,Xã Đông Phước,,,0293.3609069,xadongphuoc@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31369-ubnd-1,xa,92,31369,Đông Phước,ubnd,,"Ấp Phước Thạnh, xã Đông Phước",,,,xadongphuoc@cantho.gov.vn,https://dongphuoc.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31378-hcc-1,xa,92,31378,Phú Hữu,hcc,,Xã Phú Hữu,,,0977.594869,xaphuhuu@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-31393-hcc-1,xa,92,31393,Hòa An,hcc,,Xã Hòa An,,,0293.3869300,xahoaan@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31393-ubnd-1,xa,92,31393,Hòa An,ubnd,,"ấp Hòa Phụng B, xã Hòa An",,,02933 869 300,xahoaan@cantho.gov.vn,https://hoaan.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31396-hcc-1,xa,92,31396,Hiệp Hưng,hcc,,Xã Hiệp Hưng,,,0293.3961138,xahiephung@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31396-ubnd-1,xa,92,31396,Hiệp Hưng,ubnd,,"Ấp Mỹ Lợi, xã Hiệp Hưng",,,02933994004,xahiephung@cantho.gov.vn,https://hiephung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31399-hcc-1,xa,92,31399,Tân Bình,hcc,,Xã Tân Bình,,,0293.3849262,xatanbinh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31399-ubnd-1,xa,92,31399,Tân Bình,ubnd,,"Ấp Tân Phú, xã Tân Bình",,,,xatanbinh@cantho.gov.vn,https://tanbinh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31408-hcc-1,xa,92,31408,Thạnh Hòa,hcc,,Xã Thạnh Hòa,,,0293.3868211,xathanhhoa@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31408-ubnd-1,xa,92,31408,Thạnh Hòa,ubnd,,"Số 12, ấp Trường Khánh, xã Thạnh Hòa",,,02933868211,xathanhhoa@cantho.gov.vn,https://thanhhoa.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31411-hcc-1,xa,92,31411,Đại Thành,hcc,,Phường Đại Thành,,,0293.3866738,phuongdaithanh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31411-ubnd-1,xa,92,31411,Đại Thành,ubnd,,"Số 9 đường 3 tháng 2, phường Đại Thành",,,02933866738,phuongdaithanh@cantho.gov.vn,https://daithanh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31420-hcc-1,xa,92,31420,Phụng Hiệp,hcc,,Xã Phụng Hiệp,,,0293.3996389,xaphunghiep@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31420-ubnd-1,xa,92,31420,Phụng Hiệp,ubnd,,"Số 359, tỉnh lộ 928, ấp Mỹ Thành, xã Phụng Hiệp",,,,xaphunghiep@cantho.gov.vn,https://phunghiep.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31426-hcc-1,xa,92,31426,Phương Bình,hcc,,Xã Phương Bình,,,0293.3993175,xaphuongbinh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31426-ubnd-1,xa,92,31426,Phương Bình,ubnd,,"Ấp Phương Lạc, xã Phương Bình",,,02933 995199,xaphuongbinh@cantho.gov.vn,https://phuongbinh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31432-hcc-1,xa,92,31432,Tân Phước Hưng,hcc,,Xã Tân Phước Hưng,,,0293.3900059,xatanphuochung@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31432-ubnd-1,xa,92,31432,Tân Phước Hưng,ubnd,,"Ấp Mỹ Thạnh, Xã Tân Phước Hưng",,,02933900059,xatanphuochung@cantho.gov.vn,https://tanphuochung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31441-hcc-1,xa,92,31441,Vị Thủy,hcc,,Xã Vị Thủy,,,0293.3571292,xavithuy@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31441-ubnd-1,xa,92,31441,Vị Thủy,ubnd,,"số 1 Đường Ngô Quốc Trị, xã Vị Thủy",,,02933571292,vphdnd.xavithuy@cantho.gov.vn,https://vithuy.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31453-hcc-1,xa,92,31453,Vĩnh Thuận Đông,hcc,,Xã Vĩnh Thuận Đông,,,0293.3568614,xavinhthuandong@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31453-ubnd-1,xa,92,31453,Vĩnh Thuận Đông,ubnd,,ấp 11 xã Vĩnh Thuận Đông,,,02933.568 614,vphdnd.xavinhthuandong@cantho.gov.vn,https://vinhthuandong.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31459-hcc-1,xa,92,31459,Vĩnh Tường,hcc,,Xã Vĩnh Tường,,,0293.3569002,xavinhtuong@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31459-ubnd-1,xa,92,31459,Vĩnh Tường,ubnd,,"ấp Vĩnh Thuận, xã Vĩnh Tường",,,,lvson5@cantho.gov.vn,https://vinhtuong.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31465-hcc-1,xa,92,31465,Vị Thanh 1,hcc,,Xã Vị Thanh 1,,,0293.3566003,xavithanh1@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
-31471-hcc-1,xa,92,31471,Long Mỹ,hcc,,Phường Long Mỹ,,,0293.3872203,phuonglongmy@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31471-ubnd-1,xa,92,31471,Long Mỹ,ubnd,,"Đường 3/2, Khu vực 2, Phường Long Mỹ",,,02933872203,phuonglongmy@cantho.gov.vn,https://longmy.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31473-hcc-1,xa,92,31473,Long Bình,hcc,,Phường Long Bình,,,0293.3871368,phuonglongbinh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31473-ubnd-1,xa,92,31473,Long Bình,ubnd,,"Quốc lộ 61B, khu vực Bình An, phường Long Bình",,,02933871247,phuonglongbinh@cantho.gov.vn,https://longbinh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31480-hcc-1,xa,92,31480,Long Phú 1,hcc,,Phường Long Phú 1,,,0293.3248022,phuonglongphu1@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31480-ubnd-1,xa,92,31480,Long Phú 1,ubnd,,"Khu vực Long Hòa, phường Long Phú 1",,,02933.511.567,phuonglongphu1@cantho.gov.vn,https://longphu1.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31489-hcc-1,xa,92,31489,Vĩnh Viễn,hcc,,Xã Vĩnh Viễn,,,0293.3874567,xavinhvien@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31489-ubnd-1,xa,92,31489,Vĩnh Viễn,ubnd,,"Ấp 1, xã Vĩnh Viễn",,,02933.874.567,vphdnd.xavinhvien@cantho.gov.vn,https://vinhvien.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31492-hcc-1,xa,92,31492,Lương Tâm,hcc,,Xã Lương Tâm,,,0293.3556111,xaluongtam@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31492-ubnd-1,xa,92,31492,Lương Tâm,ubnd,,"Ấp 3, xã Lương Tâm",,,02933556668,xaluongtam@cantho.gov.vn,https://luongtam.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
-31495-hcc-1,xa,92,31495,Xà Phiên,hcc,,Xã Xà Phiên,,,0293.3559727,xaxaphien@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 31495-ubnd-1,xa,92,31495,Xà Phiên,ubnd,,"ấp Ngã Cạy, xã Xà Phiên",,,0293.3559727,xaxaphien@cantho.gov.vn,https://xaphien.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31507-hcc-1,xa,92,31507,Sóc Trăng,hcc,,"Số 01, Kênh 30/4, khóm 6, Phường Sóc Trăng",,,0299.3821600,phuongsoctrang@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,Văn bản viết số điện thoại có dấu cách giữa các chữ số
 31507-ubnd-1,xa,92,31507,Sóc Trăng,ubnd,,"Trụ sở HĐND và UBND Phường Sóc Trăng; đường Kênh 30/4, Phường Sóc Trăng",,,02993.821600,,https://soctrang.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
@@ -125,7 +92,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31569-hcc-1,xa,92,31569,Phú Tâm,hcc,,"Ấp Xây Cáp, xã Phú Tâm",,,0299.3834570,xaphutam@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31569-ubnd-1,xa,92,31569,Phú Tâm,ubnd,,"Đường Hùng Vương, ấp Xây Cáp, xã Phú Tâm",,,0299.3838.303,xaphutam@cantho.gov.vn,https://phutam.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31570-hcc-1,xa,92,31570,Hồ Đắc Kiện,hcc,,"Ấp Đắc Thắng, xã Hồ Đắc Kiện",,,0299.3875789,xahodackien@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
-31570-ubnd-1,xa,92,31570,Hồ Đắc Kiện,ubnd,,xã Hồ Đắc Kiện,,,,xahodackien@cantho.gov.vn,https://hodackien.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,"Chân trang chỉ ghi tên xã, chưa có số nhà, thôn"
 31579-hcc-1,xa,92,31579,Long Hưng,hcc,,"Ấp Mỹ Khánh A, xã Long Hưng",,,0299.3873055,xalonghung@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31579-ubnd-1,xa,92,31579,Long Hưng,ubnd,,"Trụ sở UBND xã Long Hưng, ấp Mỹ Khánh A, xã Long Hưng",,,02993873055,xalong@cantho.gov.vn,https://longhung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31582-hcc-1,xa,92,31582,Thuận Hòa,hcc,,"Ấp Phước Hòa, xã Thuận Hòa",,,0299.3833491,xathuanhoa@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
@@ -136,7 +102,6 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31603-hcc-1,xa,92,31603,Mỹ Phước,hcc,,"Ấp Phước An B, xã Mỹ Phước",,,0299.3830400,xamyphuoc@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31603-ubnd-1,xa,92,31603,Mỹ Phước,ubnd,,"ấp Phước An, xã Mỹ Phước",,,,,https://myphuoc.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31615-hcc-1,xa,92,31615,An Thạnh,hcc,,"Ấp Phước Hòa B, xã An Thạnh",,,0299.3860323,xaanthanh@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
-31615-ubnd-1,xa,92,31615,An Thạnh,ubnd,,"Trụ sở Đảng ủy - UBND xã An Thạnh tại ấp Phước Hòa B, xã An Thạnh",,,,,https://anthanh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31633-hcc-1,xa,92,31633,Cù Lao Dung,hcc,,"Ấp An Hưng, xã An Thạnh 3",,,0299.3860025,xaculaodung@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã An Thạnh 3, không có trong danh mục xã hiện hành"
 31633-ubnd-1,xa,92,31633,Cù Lao Dung,ubnd,,"Ấp An Hưng, xã Cù Lao Dung",,,02993.860.323,xaculaodung@cantho.gov.vn,https://culaodung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31639-hcc-1,xa,92,31639,Long Phú,hcc,,"Ấp 4, xã Long Phú",,,0299.3857430,xalongphu@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
@@ -193,3 +158,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 92-diem_tiep_nhan-2,tinh,92,,,diem_tiep_nhan,Trung tâm Phục vụ hành chính công thành phố Cần Thơ - Điểm tiếp nhận và trả kết quả số 02,"Số 438, đường Võ Văn Kiệt, phường Vị Thanh",,,02933.554567,ttpvhcctpct@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 92-hcc-1,tinh,92,,,hcc,Trung tâm Phục vụ hành chính công thành phố Cần Thơ,"Số 109, đường Nguyễn Trãi, phường Ninh Kiều",,,0292.3817696,ttpvhcctpct@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi số điện thoại là đường dây nóng
 92-thue-1,tinh,92,,,thue,Thuế thành phố Cần Thơ,"Số 379 Nguyễn Văn Cừ, Phường Tân An",,,,,https://cantho.gdt.gov.vn,,,,,gdt-cantho-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+92-ubnd-1,tinh,92,,,ubnd,Ủy ban nhân dân thành phố Cần Thơ,"Số 2 đường Hòa Bình, phường Ninh Kiều",,,,vpubndtp@cantho.gov.vn,https://cantho.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

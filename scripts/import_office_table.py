@@ -22,7 +22,7 @@ import re
 import sys
 from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_rows, load_ref
 from offices import PHONE_RE, OLD_LEVEL_RE, EMAIL_RE
-from vn_text import norm_name
+from vn_text import address_lacks_detail, norm_name
 
 CHECKED = "2026-12-23"
 SAME = "cùng địa chỉ"
@@ -117,7 +117,7 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
     ghi chú}) chỉ nạp dòng có giá trị đó; phone_note = ghi chú thêm cho dòng có số điện thoại."""
     prov = provinces[code]
     by_name = {norm_name(u["unit_name"]): u for u in units.values() if u["province_code"] == code}
-    rows, problems, skipped = [], [], []
+    rows, problems, skipped, thin = [], [], [], []
     seq = {}
     pname = prov["province_name"]
     cols, keep = opts.get("cols", {}), opts.get("keep")
@@ -180,8 +180,9 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
             if OLD_LEVEL_RE.search(addr) or re.search(r"\bTT\b", addr):
                 skipped.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
-            if not top and norm_name(addr) == norm_name(u["unit_name"]):
-                row_notes = "; ".join(filter(None, [row_notes, "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"]))
+            if address_lacks_detail(addr, set(by_name) | {norm_name(pname)}):
+                thin.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
+                continue
             owner = code if top else u["unit_code"]
             name = r.get("ten_co_quan", "").strip()
             if top and not name:
@@ -195,6 +196,8 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
     print(f"{raw}: ghi {len(rows)} dòng vào data/offices/{out_name}")
     for s in skipped:
         print(f"  chưa nạp vì địa chỉ còn cấp cũ: {s}")
+    for s in thin:
+        print(f"  chưa nạp vì chỉ ghi tên xã hoặc cơ quan, chưa có số nhà, đường, thôn: {s}")
 
 
 def main(argv):

@@ -1,4 +1,6 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+30982-ubnd-1,xa,91,30982,Vĩnh Tuy,ubnd,,"ấp Thắng Lợi, xã Vĩnh Tuy",,,,,https://vinhtuy.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-23,transcribed,
+31108-ubnd-1,xa,91,31108,Kiên Hải,ubnd,,"Ấp I, đặc khu Kiên Hải",,,02973.830045,,https://kienhai.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-23,transcribed,
 91-cong_an-1,tinh,91,,,cong_an,Công an tỉnh An Giang,"Số 368 đường Trần Văn Giàu, phường Rạch Giá",,,069.3686.112,,https://congan.angiang.gov.vn,,,,,congan-angiang-2026,2026-12-23,transcribed,"Trang ghi đây là cổng số 1; cổng số 2: Số 1075k đường Lâm Quang Ky, phường Rạch Giá"
 91-thue-1,tinh,91,,,thue,Thuế tỉnh An Giang,"G15-1, đường 3/2, phường Rạch Giá",,,,,https://angiang.gdt.gov.vn,,,,,gdt-angiang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 91-thue-1001,tinh,91,,,thue,Thuế cơ sở 10 tỉnh An Giang,"Đường Nguyễn Cư Trinh, phường Long Phú",,,02963.822.261,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
@@ -12,3 +14,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 91-thue-701,tinh,91,,,thue,Thuế cơ sở 7 tỉnh An Giang,"Số 03 Bùi Văn Danh, phường Long Xuyên",,,02963.846.807,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
 91-thue-801,tinh,91,,,thue,Thuế cơ sở 8 tỉnh An Giang,"Số 50, đường Phan Đình Phùng, phường Châu Đốc",,,02963.869.093,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
 91-thue-901,tinh,91,,,thue,Thuế cơ sở 9 tỉnh An Giang,"Số 2, đường Nguyễn Huệ, xã Chợ Mới",,,02963.887.166,,https://angiang.gdt.gov.vn,,,,,gdt-dc-angiang-2026,2026-12-23,transcribed,
+91-ubnd-1,tinh,91,,,ubnd,Ủy ban nhân dân tỉnh An Giang,"Số 06 đường Nguyễn Công Trứ, phường Rạch Giá",,,0296 3854070,vpubnd@angiang.gov.vn,https://angiang.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

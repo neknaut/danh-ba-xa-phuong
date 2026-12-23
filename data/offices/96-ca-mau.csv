@@ -53,6 +53,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31951-ubnd-1,xa,96,31951,Láng Tròn,ubnd,,"Khóm 02, phường Láng Tròn",,,,,https://langtron.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 31957-cong_an-1,xa,96,31957,Phong Thạnh,cong_an,,"Ấp Khúc Tréo A, xã Phong Thạnh",,,0291.3853455,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31957-hcc-1,xa,96,31957,Phong Thạnh,hcc,,"Ấp Khúc Tréo A, xã Phong Thạnh",,,0916200400,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
+31957-ubnd-1,xa,96,31957,Phong Thạnh,ubnd,,"Ấp Khúc Tréo A, xã Phong Thạnh",,,,,https://phongthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 31972-cong_an-1,xa,96,31972,Gành Hào,cong_an,,"Ấp 4, xã Gành Hào",,,0291.3845115,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31972-hcc-1,xa,96,31972,Gành Hào,hcc,,"Ấp 4, xã Gành Hào",,,0943676822,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 31972-ubnd-1,xa,96,31972,Gành Hào,ubnd,,"Đường 19/5, ấp 4, xã Gành Hào",,,,,https://ganhhao.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
@@ -87,6 +88,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 32047-ubnd-1,xa,96,32047,U Minh,ubnd,,"Ấp 05, xã U Minh",,,,,https://uminh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32059-cong_an-1,xa,96,32059,Khánh An,cong_an,,"Ấp 1, xã Khánh An",,,0941.539852,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh An cũ
 32059-hcc-1,xa,96,32059,Khánh An,hcc,,"Ấp 01, Xã Khánh An",,,0290.3868222,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
+32059-ubnd-1,xa,96,32059,Khánh An,ubnd,,Ấp 01 xã Khánh An,,,,,https://khanhan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32062-cong_an-1,xa,96,32062,Khánh Lâm,cong_an,,"Ấp 3, xã Khánh Lâm",,,0290.386.5113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh Hội cũ
 32062-hcc-1,xa,96,32062,Khánh Lâm,hcc,,"Ấp 03, xã Khánh Lâm",,,0290.3865794,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32062-ubnd-1,xa,96,32062,Khánh Lâm,ubnd,,"Ấp 3, xã Khánh Lâm",,,,,https://khanhlam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
@@ -185,3 +187,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 96-thue-501,tinh,96,,,thue,Thuế cơ sở 5 tỉnh Cà Mau,"Số 79, Lê Công Nhân, Khóm 3, xã Thới Bình",,,0290 3860023,,https://camau.gdt.gov.vn,,,,,gdt-dc-camau-2026,2026-12-23,transcribed,
 96-thue-701,tinh,96,,,thue,Thuế cơ sở 7 tỉnh Cà Mau,"QL1A, Khóm 1, Phường Giá Rai",,,,,https://camau.gdt.gov.vn,,,,,gdt-dc-camau-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 96-thue-801,tinh,96,,,thue,Thuế cơ sở 8 tỉnh Cà Mau,"Ấp Hành Chính, xã Phước Long",,,0291 3864278,,https://camau.gdt.gov.vn,,,,,gdt-dc-camau-2026,2026-12-23,transcribed,
+96-ubnd-1,tinh,96,,,ubnd,Ủy ban nhân dân tỉnh Cà Mau,"Số 02 đường Hùng Vương, phường Tân Thành",,,0290 3831352,ubndt@camau.gov.vn,https://camau.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

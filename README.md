@@ -36,6 +36,28 @@ UBND xa, trung tam hanh chinh cong)*
 | [`boundaries/`](boundaries/README.md) | Ranh giới GeoJSON (OpenStreetMap, ODbL) |
 | [`datapackage.json`](datapackage.json) | Mô tả mọi tệp và cột ([Frictionless Data](https://datapackage.org/)) |
 
+## API cho dropdown tỉnh → xã → cơ quan
+
+API JSON tĩnh, đăng cùng trang xem trên GitHub Pages. Gọi `GET` thẳng từ trình duyệt hay máy chủ,
+không cần khoá. Dữ liệu cập nhật mỗi khi `main` thay đổi.
+
+| Đường dẫn | Trả về |
+|---|---|
+| [`https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json) | 34 tỉnh, thành phố (`code`, `name`, `full_name`, `commune_count`) |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces/{mã tỉnh}.json` | Một tỉnh: cơ quan cấp tỉnh và danh sách xã (`communes`) |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes/{mã xã}.json` | Một xã: tỉnh, cơ quan cấp xã (`offices`) kèm nguồn |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes.json` | Toàn bộ 3.321 xã, phường, đặc khu (gọn, để tìm kiếm) |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/offices/{loại}.json` | Mọi cơ quan một loại: `ubnd`, `hcc`, `cong_an`, `thue`, ... |
+
+```js
+const API = "https://neknaut.github.io/vietnam-administrative-database/api/v1";
+const provinces = await (await fetch(`${API}/provinces.json`)).json();            // dropdown tỉnh
+const { communes } = await (await fetch(`${API}/provinces/42.json`)).json();       // dropdown xã của tỉnh 42
+const { offices } = await (await fetch(`${API}/communes/${communes[0].code}.json`)).json(); // cơ quan của xã
+```
+
+Dựng trên máy: `python scripts/build.py && python scripts/build_api.py` (ra `dist/api/v1`).
+
 ## Hiện có gì
 
 Cập nhật 23/12/2026. Chi tiết theo tỉnh: [COVERAGE.md](COVERAGE.md). Ô trống nghĩa là **chưa
@@ -48,8 +70,8 @@ có nguồn**; dự án không điền giá trị đoán.
 | Mã bưu chính | ✅ 3.319/3.321 xã (Quyết định 2334/QĐ-BKHCN) |
 | Đơn vị hải đảo (`is_island`) | ✅ 21 đơn vị (Công văn 10996/BNV-CQĐP) |
 | Ranh giới, diện tích | 🟡 34/34 tỉnh, 3.318/3.321 xã từ OpenStreetMap; diện tích tính từ hình, không phải số chính thức |
-| Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 1.442 xã; công an 1.042; UBND 1.839 |
-| Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 179/350; trung tâm phục vụ hành chính công 16 tỉnh; Công an tỉnh 24; UBND tỉnh 4 |
+| Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 1.349 xã; công an 1.013; UBND 1.707 (chỉ tính địa chỉ có số nhà, đường, thôn, tổ hoặc khu) |
+| Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 162/350; trung tâm phục vụ hành chính công 19 tỉnh; Công an tỉnh 24; UBND tỉnh 29 |
 
 Chỉ nạp địa chỉ ghi theo địa giới sau 1/7/2025. Nguồn còn ghi quận, huyện, thị trấn thì dòng đó
 để trống, chờ nguồn mới.

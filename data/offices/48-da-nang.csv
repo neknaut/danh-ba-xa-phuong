@@ -186,8 +186,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 20992-ubnd-1,xa,48,20992,Tam Hải,ubnd,,"thôn Tân Lập, xã Tam Hải",,,0966604455,,,,,,,dn-ubnd-94-2025,2026-12-23,transcribed,"Số điện thoại công bố cho đơn vị, văn bản không ghi riêng của UBND hay của trung tâm"
 21004-hcc-1,xa,48,21004,Tam Mỹ,hcc,,"thôn Tịnh Sơn, xã Tam Mỹ",,,0982090704,,,,,,,dn-ubnd-94-2025,2026-12-23,transcribed,"Số điện thoại công bố cho đơn vị, văn bản không ghi riêng của UBND hay của trung tâm"
 21004-ubnd-1,xa,48,21004,Tam Mỹ,ubnd,,"thôn Tịnh Sơn, xã Tam Mỹ",,,0982090704,,,,,,,dn-ubnd-94-2025,2026-12-23,transcribed,"Số điện thoại công bố cho đơn vị, văn bản không ghi riêng của UBND hay của trung tâm"
+48-hcc-1,tinh,48,,,hcc,Trung tâm Phục vụ hành chính công thành phố Đà Nẵng,"03 Lý Tự Trọng, Phường Hải Châu",,,0236.3818.558,,https://hcc.danang.gov.vn,,,,,hcc-danang-2026,2026-12-23,transcribed,Chép ở chân trang trang thông tin điện tử Trung tâm; trang ghi hai số: (0236) 3815.556 và 0236.3818.558
 48-thue-1,tinh,48,,,thue,Thuế thành phố Đà Nẵng,"190 Phan Đăng Lưu, Phường Hòa Cường",,,,,https://danang.gdt.gov.vn,,,,,gdt-danang-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
-48-thue-1001,tinh,48,,,thue,Thuế cơ sở 10 thành phố Đà Nẵng,Xã Trà My,,,02353.882.235,,https://danang.gdt.gov.vn,,,,,gdt-dc-danang-2026,2026-12-23,transcribed,
 48-thue-101,tinh,48,,,thue,Thuế cơ sở 1 thành phố Đà Nẵng,"273 - 275 Hải Phòng, Phường Thanh Khê",,,0236.3.533.042,,https://danang.gdt.gov.vn,,,,,gdt-dc-danang-2026,2026-12-23,transcribed,
 48-thue-201,tinh,48,,,thue,Thuế cơ sở 2 thành phố Đà Nẵng,"08 Trần Phú, Phường Hải Châu",,,0236.3.561789,,https://danang.gdt.gov.vn,,,,,gdt-dc-danang-2026,2026-12-23,transcribed,
 48-thue-301,tinh,48,,,thue,Thuế cơ sở 3 thành phố Đà Nẵng,"32 Triệu Việt Vương, Phường An Hải",,,0236.3.945368,,https://danang.gdt.gov.vn,,,,,gdt-dc-danang-2026,2026-12-23,transcribed,
@@ -197,3 +197,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 48-thue-701,tinh,48,,,thue,Thuế cơ sở 7 thành phố Đà Nẵng,"162 Lê Quý Đôn, Phường Điện Bàn",,,02353.867.411,,https://danang.gdt.gov.vn,,,,,gdt-dc-danang-2026,2026-12-23,transcribed,
 48-thue-801,tinh,48,,,thue,Thuế cơ sở 8 thành phố Đà Nẵng,"296 Tiểu La, Xã Thăng Bình",,,02353.874.463,,https://danang.gdt.gov.vn,,,,,gdt-dc-danang-2026,2026-12-23,transcribed,
 48-thue-901,tinh,48,,,thue,Thuế cơ sở 9 thành phố Đà Nẵng,"64 Hùng Vương, Phường Bàn Thạch",,,0235.3.810.173,,https://danang.gdt.gov.vn,,,,,gdt-dc-danang-2026,2026-12-23,transcribed,
+48-ubnd-1,tinh,48,,,ubnd,Ủy ban nhân dân thành phố Đà Nẵng,"Số 24 Trần Phú, phường Hải Châu",,,0236 3821293,vpub@danang.gov.vn,https://danang.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

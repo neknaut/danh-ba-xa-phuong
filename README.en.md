@@ -29,6 +29,20 @@ commune police and tax offices.
 | [`boundaries/`](boundaries/README.md) | GeoJSON boundaries (OpenStreetMap, ODbL) |
 | [`datapackage.json`](datapackage.json) | Every file and column ([Frictionless Data](https://datapackage.org/)) |
 
+## API for province → commune → office dropdowns
+
+A static JSON API published with the viewer on GitHub Pages: plain `GET`, no key needed.
+
+| Path | Returns |
+|---|---|
+| [`https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json) | 34 provinces |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces/{province_code}.json` | One province: provincial offices and its communes |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes/{commune_code}.json` | One commune: its province and offices, with sources |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes.json` | All 3,321 communes (compact) |
+| `https://neknaut.github.io/vietnam-administrative-database/api/v1/offices/{type}.json` | All offices of one type (`ubnd`, `hcc`, `cong_an`, `thue`, ...) |
+
+Build locally: `python scripts/build.py && python scripts/build_api.py` (writes `dist/api/v1`).
+
 ## Coverage
 
 As of 23 December 2026. Per province: [COVERAGE.md](COVERAGE.md). An empty cell means **no
@@ -41,8 +55,8 @@ source yet**; nothing is guessed.
 | Postal codes | ✅ 3,319 of 3,321 communes (Decision 2334/QĐ-BKHCN) |
 | Island units (`is_island`) | ✅ 21 units |
 | Boundaries, area | 🟡 34/34 provinces, 3,318/3,321 communes from OpenStreetMap; area computed from shapes, not official |
-| Commune offices | 🟡 Public service centers 1,442 communes; police 1,042; People's Committees 1,839 |
-| Province offices | 🟡 Provincial tax 31/34; local tax units (Thuế cơ sở) 179/350; public service centers in 16 provinces; provincial police 24; provincial People's Committee 4 |
+| Commune offices | 🟡 Public service centers 1,349 communes; police 1,013; People's Committees 1,707 (only addresses with a house number, street, hamlet or block) |
+| Province offices | 🟡 Provincial tax 31/34; local tax units (Thuế cơ sở) 162/350; public service centers in 19 provinces; provincial police 24; provincial People's Committee 29 |
 
 Only addresses written in the post-1 July 2025 divisions are loaded.
 

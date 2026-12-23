@@ -1,12 +1,20 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+21553-ubnd-1,xa,52,21553,Quy Nhơn Bắc,ubnd,,"Số 09 Thuận Ninh, phường Quy Nhơn Bắc",,,,,https://quynhonbac.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 21616-ubnd-1,xa,52,21616,An Vinh,ubnd,,"Thôn 3, xã An Vinh",,,,hopthucongvu@anvinh.gialai.gov.vn,https://anvinh.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21664-ubnd-1,xa,52,21664,Hoài Nhơn,ubnd,,"Tổ dân phố Tài Lương, phường Hoài Nhơn",,,02563903799,ubnd@hoainhon.gialai.gov.vn,https://hoainhon.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21673-ubnd-1,xa,52,21673,Hoài Nhơn Nam,ubnd,,"Số 2376 Quang Trung, phường Hoài Nhơn Nam",,,,ubnd@hoainhonnam.gialai.gov.vn,https://hoainhonnam.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 21859-ubnd-1,xa,52,21859,Đề Gi,ubnd,,"Thôn Gia Thạnh, xã Đề Gi",,,,,https://degi.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21871-ubnd-1,xa,52,21871,Hòa Hội,ubnd,,"thôn Cát Hanh, xã Hòa Hội",,,,tun@hoahoi.gialai.gov.vn,https://hoahoi.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 21934-ubnd-1,xa,52,21934,An Nhơn Đông,ubnd,,"244 Trường Chinh, phường An Nhơn Đông",,,,,https://annhondong.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 22006-ubnd-1,xa,52,22006,Canh Vinh,ubnd,,"Thôn Hiệp Vinh 1, xã Canh Vinh",,,,ubnd@canhvinh.gialai.gov.vn,https://canhvinh.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+23575-ubnd-1,xa,52,23575,Pleiku,ubnd,,"81 Hùng Vương, phường Pleiku",,,,ubnd@pleiku.gialai.gov.vn,https://pleiku.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+23584-ubnd-1,xa,52,23584,Thống Nhất,ubnd,,"811 Phạm Văn Đồng, Phường Thống Nhất",,,,,https://thongnhat.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 23617-ubnd-1,xa,52,23617,An Khê,ubnd,,"1356 Quang Trung, phường An Khê",,,,ubnd@ankhe.gialai.gov.vn,https://ankhe.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+23638-ubnd-1,xa,52,23638,Kbang,ubnd,,"Số 48, đường Trần Hưng Đạo, thôn 7, xã Kbang",,,02693834812,,https://kbang.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 23788-ubnd-1,xa,52,23788,Ia Chia,ubnd,,"Làng Lang, xã Ia Chia",,,,,https://iachia.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 23833-ubnd-1,xa,52,23833,Ya Ma,ubnd,,"Làng Hưnh Dơng, xã Ya Ma",,,,vanphong@yama.gialai.gov.vn,https://yama.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 23954-ubnd-1,xa,52,23954,Al Bá,ubnd,,"Làng Ser Dơ Mó, Xã Al Bá",,,02693506868,ubnd@alba.gialai.gov.vn,https://alba.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+24061-ubnd-1,xa,52,24061,Ia Hiao,ubnd,,"thôn Sô Ma Lơng, xã Ia Hiao",,,,iahiao@iahiao.gialai.gov.vn,https://iahiao.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 52-thue-1,tinh,52,,,thue,Thuế tỉnh Gia Lai,"Lô số CC - 02, Khu Đô thị - Du lịch - Văn hóa - Thể thao hồ Phú Hòa, phường Quy Nhơn Nam",,,0256.3821936,,https://gialai.gdt.gov.vn,,,,,gdt-gialai-2026,2026-12-23,transcribed,Trang ghi thêm 1 số điện thoại khác
 52-thue-1001,tinh,52,,,thue,Thuế cơ sở 10 tỉnh Gia Lai,"807 Hùng Vương, xã Chư Sê",,,0269.3506009,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
 52-thue-101,tinh,52,,,thue,Thuế cơ sở 1 tỉnh Gia Lai,"đường Điện Biên Phủ, phường Quy Nhơn Đông",,,,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
