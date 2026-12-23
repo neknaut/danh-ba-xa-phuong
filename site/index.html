@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cơ sở dữ liệu hành chính Việt Nam</title>
+  <meta name="claude:search" content="Trang tra cứu đơn vị hành chính Việt Nam theo địa chính 2 cấp: 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu. Người xem chọn tỉnh, chọn xã rồi xem địa chỉ trụ sở các cơ quan kèm nguồn văn bản, hoặc tìm theo tên có dấu, không dấu. Giao diện trắng, chữ đậm, dải đầu trang màu xanh lam. Giống một danh bạ cơ quan nhà nước hay sổ tra cứu địa giới.">
+  <meta name="description" content="Tra cứu 34 tỉnh, thành phố, 3.321 xã, phường, đặc khu và trụ sở cơ quan nhà nước theo địa chính 2 cấp. Dữ liệu mở, có nguồn văn bản.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#">Cơ sở dữ liệu hành chính Việt Nam</a>
+      <p class="sub">34 tỉnh, thành phố · 3.321 xã, phường, đặc khu · trụ sở cơ quan nhà nước, có nguồn văn bản</p>
+      <div class="searchbox">
+        <label for="q" class="visually-hidden">Tìm tỉnh, xã, phường</label>
+        <input id="q" type="search" placeholder="Tìm tỉnh, xã, phường: gõ có dấu, không dấu hoặc mã số" autocomplete="off">
+        <ul id="results" class="results" hidden></ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav id="crumbs" class="crumbs" aria-label="Đường dẫn"></nav>
+    <section id="view" aria-live="polite"><p class="muted">Đang tải dữ liệu…</p></section>
+  </main>
+
+  <footer class="foot wrap">
+    <p><strong>Lưu ý:</strong> dự án cộng đồng, không phải ấn phẩm chính thức của cơ quan nhà nước.
+      Dữ liệu có thể chưa đầy đủ hoặc đã cũ, và văn bản gốc luôn có giá trị cao hơn.
+      Trước khi đến làm thủ tục, hãy gọi điện hoặc xem
+      <a href="https://dichvucong.gov.vn" rel="noopener">Cổng dịch vụ công quốc gia</a>.</p>
+    <p><a href="https://github.com/neknaut/vietnam-administrative-database">Mã nguồn và dữ liệu trên GitHub</a> ·
+      Dữ liệu CC BY 4.0 · <span id="updated"></span></p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

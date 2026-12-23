@@ -6,6 +6,7 @@
   và `provenance` (nguồn, ngày đối chiếu, mức xác minh cho từng cột)
 - dist/offices.csv: bản phẳng của offices.json
 - dist/directory.json: tỉnh -> cơ quan cấp tỉnh + xã -> cơ quan cấp xã
+- dist/site-data.json: dữ liệu gọn cho trang xem (site/)
 - COVERAGE.md: độ phủ theo tỉnh
 """
 import json
@@ -41,7 +42,7 @@ def main():
     if errors:
         print("\n".join(errors))
         sys.exit(f"Còn {len(errors)} lỗi, chạy scripts/validate.py để xem. Chưa build.")
-    prov, units, _ = load_ref()
+    prov, units, srcs = load_ref()
     offices = merge(rows, [])
     for o in offices:
         o["province_name"] = prov.get(o["province_code"], {}).get("province_name", "")
@@ -68,6 +69,19 @@ def main():
                       for uc, u in sorted(units.items()) if u["province_code"] == pc],
         })
     (DIST / "directory.json").write_text(json.dumps(directory, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    site = {
+        "generated": max([o["provenance"][k]["checked_date"] for o in offices for k in o["provenance"]] or [""]),
+        "office_types": {k: v[0] for k, v in OFFICE_TYPES.items()},
+        "provinces": [{"code": c, "name": p["province_name"], "full": p["province_full_name"], "type": p["province_type"]}
+                      for c, p in sorted(prov.items())],
+        "communes": [{"code": c, "name": u["unit_name"], "full": u["unit_full_name"], "type": u["unit_type"],
+                      "p": u["province_code"]} for c, u in sorted(units.items())],
+        "offices": [{k: v for k, v in o.items() if v not in ("", None, {})} for o in offices],
+        "sources": {sid: {k: s[k] for k in ("issuer", "doc_number", "issued_date", "title", "url", "kind") if s[k]}
+                    for sid, s in srcs.items()},
+    }
+    (DIST / "site-data.json").write_text(json.dumps(site, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
     cov = defaultdict(lambda: defaultdict(set))
     for o in offices:

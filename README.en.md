@@ -24,8 +24,9 @@ every value.
 | 34 provinces/cities: code, name, type, English name | Complete (26 provinces, 8 cities) |
 | 3,321 communes/wards/special zones | Complete (2,599 communes, 709 wards, 13 special zones) |
 | Change log after 1 July 2025 with resolution numbers | 4 resolutions from 2026 |
-| Postal codes | Not yet |
-| Boundaries, area, GeoJSON | Not yet |
+| Postal codes | Not yet: the official list is the appendix to Decision 2334/QĐ-BKHCN (24 Aug 2025), not yet publicly available to transcribe |
+| Boundaries, area, GeoJSON | Not yet: commune areas not yet published; the ministry's maps state no reuse terms |
+| Browse site (province → commune → offices) | Ready in `site/`, deploys to GitHub Pages once enabled |
 | Offices | 85 Hanoi ward/commune People's Committees so far |
 
 English names are generated ASCII transliterations plus unit type, not official names.
@@ -34,7 +35,9 @@ An empty value means "no source yet", never "none". Nothing is guessed.
 Layout: `data/units/` (base list of 1 July 2025, `changes.csv`, generated current
 `provinces.csv` and `communes.csv`), `data/offices/<province>.csv` (one file per province),
 `data/sources.csv` (source registry), `dist/` (merged outputs with per-field provenance),
-`schema/`, `scripts/` (Python 3.9+, stdlib only), `tests/`.
+`schema/`, `scripts/` (Python 3.9+, stdlib only), `tests/`, `site/` (static browse site that reads
+`dist/site-data.json`; `.github/workflows/pages.yml` publishes it once Settings → Pages → Source is set
+to GitHub Actions). The site is read-only; corrections go through issues and pull requests.
 
 ## Usage
 

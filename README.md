@@ -11,7 +11,7 @@
 ![Tỉnh: 34](https://img.shields.io/badge/t%E1%BB%89nh-34-success)
 ![Xã: 3.321](https://img.shields.io/badge/x%C3%A3%2C%20ph%C6%B0%E1%BB%9Dng-3.321-success)
 
-[English](README.en.md) · [Đóng góp](CONTRIBUTING.md) · [Độ phủ](COVERAGE.md) · [Lịch sử thay đổi địa giới](docs/lich-su-thay-doi.md) · [Nguồn đã biết](docs/nguon-da-biet.md)
+[English](README.en.md) · [Trang xem](#trang-xem-dữ-liệu) · [Đóng góp](CONTRIBUTING.md) · [Độ phủ](COVERAGE.md) · [Lịch sử thay đổi địa giới](docs/lich-su-thay-doi.md) · [Nguồn đã biết](docs/nguon-da-biet.md)
 
 > **Lưu ý:** đây là dự án cộng đồng, **không phải ấn phẩm chính thức** của cơ quan nhà nước.
 > Dữ liệu có thể chưa đầy đủ hoặc đã cũ. Trước khi đến làm thủ tục, hãy gọi điện hoặc kiểm tra
@@ -21,6 +21,7 @@
 
 - [Vì sao có dự án này](#vì-sao-có-dự-án-này)
 - [Hiện có gì](#hiện-có-gì)
+- [Trang xem dữ liệu](#trang-xem-dữ-liệu)
 - [Cấu trúc thư mục](#cấu-trúc-thư-mục)
 - [Mô tả dữ liệu](#mô-tả-dữ-liệu)
 - [Cách dùng](#cách-dùng)
@@ -45,12 +46,31 @@ Cập nhật 23/12/2026.
 | Tỉnh, thành phố: mã, tên, loại, tên tiếng Anh | ✅ 34/34 (26 tỉnh, 8 thành phố) |
 | Xã, phường, đặc khu: mã, tên, loại, tỉnh, tên tiếng Anh | ✅ 3.321/3.321 (2.599 xã, 709 phường, 13 đặc khu) |
 | Nhật ký thay đổi địa giới sau 1/7/2025 | 🟡 4 nghị quyết năm 2026 đã ghi; có thể còn thiếu |
-| Mã bưu chính | ⬜ Chưa có |
-| Ranh giới, diện tích, GeoJSON | ⬜ Chưa có |
+| Mã bưu chính | ⬜ Chưa có. Nguồn chính thức là phụ lục Quyết định 2334/QĐ-BKHCN ngày 24/8/2025, chưa có bản công khai để chép |
+| Ranh giới, diện tích, GeoJSON | ⬜ Chưa có. Diện tích từng xã chưa thấy công bố; bản đồ của Bộ Nông nghiệp và Môi trường chưa ghi điều kiện dùng lại |
+| Trang xem theo tỉnh, xã, cơ quan | ✅ Trong `site/`, tự đăng lên GitHub Pages khi bật |
 | Cơ quan nhà nước | 🟡 85 trụ sở UBND phường, xã ở Hà Nội; tỉnh khác chưa có |
 
 Chi tiết theo tỉnh và loại cơ quan: [COVERAGE.md](COVERAGE.md).
 Ô trống nghĩa là **chưa có nguồn**, không phải "không có". Dự án không điền giá trị đoán.
+
+## Trang xem dữ liệu
+
+Trang tĩnh trong `site/`, đọc `dist/site-data.json`: chọn tỉnh, xem danh sách xã, phường, đặc khu,
+bấm vào một đơn vị để xem trụ sở cơ quan kèm nguồn văn bản. Ô tìm kiếm nhận chữ có dấu,
+không dấu và mã số. Trang chỉ để xem; góp ý và sửa dữ liệu đi qua issue và pull request.
+
+Xem trên máy:
+
+```bash
+python scripts/build.py
+mkdir -p /tmp/site && cp site/* dist/site-data.json /tmp/site/
+python -m http.server -d /tmp/site 8000   # mở http://localhost:8000
+```
+
+Quy trình `.github/workflows/pages.yml` dựng lại và đăng trang mỗi khi `data/`, `scripts/`
+hoặc `site/` đổi trên `main`. Quy trình chỉ đăng khi chủ repo đã bật
+**Settings → Pages → Source: GitHub Actions**; chưa bật thì nó bỏ qua.
 
 ## Cấu trúc thư mục
 
@@ -68,11 +88,13 @@ data/
 dist/                        Bản gộp để dùng               (sinh tự động)
 ├── offices.json             Cơ quan, kèm nguồn từng cột
 ├── offices.csv              Bản phẳng
-└── directory.json           Tỉnh → cơ quan tỉnh, xã → cơ quan xã
+├── directory.json           Tỉnh → cơ quan tỉnh, xã → cơ quan xã
+└── site-data.json           Dữ liệu gọn cho trang xem
+site/                        Trang xem tĩnh (HTML, JS, CSS)
 schema/office.schema.json    JSON Schema cho dist/offices.json
 datapackage.json             Mô tả theo chuẩn Frictionless Data
 scripts/                     Công cụ, Python 3.9+, không cần thư viện ngoài
-tests/                       Kiểm thử bằng dữ liệu giả
+tests/                       Kiểm thử bằng dữ liệu giả (Python, và tests/js cho trang xem)
 docs/                        Lịch sử thay đổi, nguồn đã biết
 ```
 
