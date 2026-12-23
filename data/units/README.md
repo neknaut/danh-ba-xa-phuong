@@ -9,6 +9,7 @@ Tỉnh, thành phố trực thuộc trung ương và xã, phường, đặc khu 
 | `base/provinces-2025-07-01.csv` | 34 tỉnh, thành phố ngày 1/7/2025, mã theo Quyết định 19/2025/QĐ-TTg |
 | `base/communes-2025-07-01.csv` | 3.321 xã, phường, đặc khu ngày 1/7/2025 (2.621 xã, 687 phường, 13 đặc khu), từ Phụ lục I kèm Công văn 1027/CTK-CSCL ngày 25/6/2025 của Cục Thống kê |
 | `changes.csv` | Nhật ký thay đổi sau 1/7/2025, mỗi dòng một cột thay đổi, có số hiệu nghị quyết |
+| `postal-codes.csv` | Mã bưu chính 5 chữ số của từng xã theo Quyết định 2334/QĐ-BKHCN, điền cột `postal_code` của `communes.csv` |
 | `islands.csv` | Đơn vị cấp xã ở hải đảo (21 đơn vị theo Công văn 10996/BNV-CQĐP ngày 21/11/2025), điền cột `is_island` của `communes.csv` |
 | `provinces.csv` | **Danh mục tỉnh hiện hành** (sinh tự động từ base + changes) |
 | `communes.csv` | **Danh mục xã hiện hành** (sinh tự động từ base + changes) |
@@ -27,8 +28,10 @@ Lịch sử thay đổi dễ đọc: [docs/lich-su-thay-doi.md](../../docs/lich-
 - **Tên tiếng Anh** (`name_en`, `full_name_en`) là tên phiên âm bỏ dấu kèm loại đơn vị
   (`Commune`, `Ward`, `Special Zone`, `Province`, `City`), do script sinh ra, **không phải tên
   chính thức**.
-- **Mã bưu chính** (`postal_code`) chưa có dữ liệu: chưa tìm được bản công bố chính thức
-  tải được trong môi trường dựng repo.
+- **Mã bưu chính** (`postal_code`) lấy từ `postal-codes.csv`, do `scripts/import_postal_codes.py`
+  sinh từ bản chép danh mục kèm Quyết định 2334/QĐ-BKHCN ngày 24/8/2025
+  (`data/raw/00-ca-nuoc/qd-2334-2025-ma-buu-chinh.csv`). Còn trống 2 xã vì văn bản ghi lỗi:
+  Tam Dương Bắc (Phú Thọ) mã 6 chữ số; một dòng ở Hải Phòng ghi #VALUE! thay cho tên Nghi Dương.
 - **Ranh giới, toạ độ, diện tích** chưa có: chưa tìm được nguồn bản đồ chính thức vừa tải
   được vừa cho phép phân phối lại.
 

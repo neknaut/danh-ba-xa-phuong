@@ -76,7 +76,8 @@ def main():
         "provinces": [{"code": c, "name": p["province_name"], "full": p["province_full_name"], "type": p["province_type"]}
                       for c, p in sorted(prov.items())],
         "communes": [{"code": c, "name": u["unit_name"], "full": u["unit_full_name"], "type": u["unit_type"],
-                      "p": u["province_code"], **({"island": True} if u.get("is_island") == "true" else {})}
+                      "p": u["province_code"], **({"island": True} if u.get("is_island") == "true" else {}),
+                      **({"postal": u["postal_code"]} if u.get("postal_code") else {})}
                      for c, u in sorted(units.items())],
         "offices": [{k: v for k, v in o.items() if v not in ("", None, {})} for o in offices],
         "sources": {sid: {k: s[k] for k in ("issuer", "doc_number", "issued_date", "title", "url", "kind") if s[k]}

@@ -24,8 +24,8 @@ every value.
 | 34 provinces/cities: code, name, type, English name | Complete (26 provinces, 8 cities) |
 | 3,321 communes/wards/special zones | Complete (2,599 communes, 709 wards, 13 special zones) |
 | Change log after 1 July 2025 with resolution numbers | 4 resolutions from 2026 |
-| Postal codes | Not yet: the official list is the appendix to Decision 2334/QĐ-BKHCN (24 Aug 2025), not yet publicly available to transcribe |
-| Boundaries, area, GeoJSON | Not yet: commune areas not yet published; the ministry's maps state no reuse terms |
+| Postal codes | Done for 3,319 of 3,321 communes, from the list attached to Decision 2334/QĐ-BKHCN (24 Aug 2025) on the Ministry of Science and Technology portal. Two rows in the source are faulty (Tam Dương Bắc has a 6-digit code; one Hải Phòng row shows #VALUE! instead of the name Nghi Dương) |
+| Boundaries, area, GeoJSON | Not yet: the 2025 rearrangement resolutions give no per-commune area and leave it to the Government, whose 34 area resolutions were not yet found as of 23 Dec 2026; the ministry's maps state no reuse terms |
 | Browse site (province → commune → offices) | Ready in `site/`, deploys to GitHub Pages once enabled |
 | Island units (`is_island`) | 21 (13 special zones, 8 communes), per Ministry of Home Affairs letter 10996/BNV-CQĐP |
 | Offices | Partial, in 25 of 34 provinces. Commune level: police 1,042/3,321 (Hanoi, Ho Chi Minh City, Thanh Hoa, Khanh Hoa, Bac Ninh, Tay Ninh, Dak Lak, Dong Nai, Lang Son, Ca Mau), People's Committees 356, public service centers or points 563. Province level: provincial tax offices 20/34, People's Committees 2, service centers 4, provincial police 2. Local tax units (Thuế cơ sở) not yet |

@@ -11,6 +11,7 @@ BASE_PROVINCES_CSV = BASE_DIR / "provinces-2025-07-01.csv"
 BASE_UNITS_CSV = BASE_DIR / "communes-2025-07-01.csv"
 CHANGES_CSV = UNITS_DIR / "changes.csv"
 ISLANDS_CSV = UNITS_DIR / "islands.csv"
+POSTAL_CSV = UNITS_DIR / "postal-codes.csv"
 PROVINCES_CSV = UNITS_DIR / "provinces.csv"   # hiện hành = base + changes (sinh bởi apply_changes.py)
 UNITS_CSV = UNITS_DIR / "communes.csv"
 SOURCES_CSV = DATA / "sources.csv"
@@ -25,6 +26,7 @@ UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "provinc
                "name_en", "full_name_en", "is_island", "island_source_id", "postal_code", "postal_source_id",
                "source_id", "updated_by"]
 ISLAND_FIELDS = ["unit_code", "unit_full_name", "province_code", "source_id"]
+POSTAL_FIELDS = ["unit_code", "unit_full_name", "province_code", "postal_code", "source_id"]
 CHANGE_FIELDS = ["change_id", "effective_date", "level", "code", "field", "old_value", "new_value",
                  "source_id", "notes"]
 SOURCE_FIELDS = ["source_id", "kind", "issuer", "doc_number", "issued_date", "title", "url",

@@ -163,7 +163,7 @@ function commune(view, p, c) {
   document.title = `${c.full}, ${p.full} · Cơ sở dữ liệu hành chính Việt Nam`;
   view.append(
     el("h1", {}, c.full),
-    el("p", { class: "lead" }, `${c.type} thuộc ${p.full}${c.island ? ", ở hải đảo" : ""} · mã đơn vị ${c.code}`),
+    el("p", { class: "lead" }, `${c.type} thuộc ${p.full}${c.island ? ", ở hải đảo" : ""} · mã đơn vị ${c.code}${c.postal ? ` · mã bưu chính ${c.postal}` : ""}`),
   );
   const offices = D.oByUnit.get(c.code) || [];
   if (!offices.length) {

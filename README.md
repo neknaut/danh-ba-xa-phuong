@@ -46,8 +46,8 @@ Cập nhật 23/12/2026.
 | Tỉnh, thành phố: mã, tên, loại, tên tiếng Anh | ✅ 34/34 (26 tỉnh, 8 thành phố) |
 | Xã, phường, đặc khu: mã, tên, loại, tỉnh, tên tiếng Anh | ✅ 3.321/3.321 (2.599 xã, 709 phường, 13 đặc khu) |
 | Nhật ký thay đổi địa giới sau 1/7/2025 | 🟡 4 nghị quyết năm 2026 đã ghi; có thể còn thiếu |
-| Mã bưu chính | ⬜ Chưa có. Nguồn chính thức là phụ lục Quyết định 2334/QĐ-BKHCN ngày 24/8/2025, chưa có bản công khai để chép |
-| Ranh giới, diện tích, GeoJSON | ⬜ Chưa có. Diện tích từng xã chưa thấy công bố; bản đồ của Bộ Nông nghiệp và Môi trường chưa ghi điều kiện dùng lại |
+| Mã bưu chính | ✅ 3.319/3.321 xã, theo danh mục kèm Quyết định 2334/QĐ-BKHCN ngày 24/8/2025 (đăng trên Cổng thông tin Bộ KH&CN). Còn trống xã Tam Dương Bắc (Phú Thọ, văn bản ghi mã 6 chữ số) và xã Nghi Dương (Hải Phòng, văn bản ghi lỗi #VALUE! thay cho tên) |
+| Ranh giới, diện tích, GeoJSON | ⬜ Chưa có. Các nghị quyết sắp xếp năm 2025 không ghi diện tích từng xã mà giao Chính phủ công bố; đến 23/12/2026 chưa thấy 34 nghị quyết công bố diện tích của Chính phủ. Bản đồ của Bộ Nông nghiệp và Môi trường chưa ghi điều kiện dùng lại |
 | Trang xem theo tỉnh, xã, cơ quan | ✅ Trong `site/`, tự đăng lên GitHub Pages khi bật |
 | Đơn vị ở hải đảo (cột `is_island`) | ✅ 21 đơn vị (13 đặc khu, 8 xã) theo Công văn 10996/BNV-CQĐP của Bộ Nội vụ |
 | Cơ quan nhà nước | 🟡 Một phần, có ở 25/34 tỉnh, thành phố. Cấp xã: công an 1.042/3.321 (Hà Nội, TP Hồ Chí Minh, Thanh Hóa, Khánh Hòa, Bắc Ninh, Tây Ninh, Đắk Lắk, Đồng Nai, Lạng Sơn, Cà Mau), UBND 356 (Hà Nội 85, Đà Nẵng, Lai Châu, Sơn La, Lạng Sơn), trung tâm hoặc điểm phục vụ hành chính công 563 (Hà Nội, Đà Nẵng, Đồng Nai, Lai Châu, Sơn La, Phú Thọ). Cấp tỉnh: Thuế tỉnh, thành phố 20/34; UBND tỉnh 2; trung tâm hành chính công tỉnh 4; Công an tỉnh 2. Thuế cơ sở chưa có |
@@ -122,7 +122,7 @@ docs/                        Lịch sử thay đổi, nguồn đã biết
 | `unit_type` | `Phường` | `Xã`, `Phường` hoặc `Đặc khu` |
 | `province_code` | `01` | Tỉnh |
 | `name_en`, `full_name_en` | `Ba Dinh`, `Ba Dinh Ward` | Phiên âm bỏ dấu |
-| `postal_code`, `postal_source_id` | | Mã bưu chính (chưa có) |
+| `postal_code`, `postal_source_id` | | Mã bưu chính 5 chữ số theo Quyết định 2334/QĐ-BKHCN |
 | `source_id`, `updated_by` | `nso-1027-2025` | Nguồn, thay đổi gần nhất |
 
 ### `data/offices/<mã tỉnh>-<tên>.csv`
