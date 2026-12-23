@@ -37,3 +37,4 @@ Mỗi thư mục con `<mã tỉnh>-<tên>/` chứa bản chép **giữ nguyên c
 | `20-lang-son/ttpvhcc-lang-son-2025.csv` | Địa chỉ, số điện thoại Trung tâm Phục vụ hành chính công tỉnh và 65 xã, phường Lạng Sơn (Báo Lạng Sơn đăng 30/6/2025) | 2 dòng còn ghi thị trấn cũ nên chưa nạp |
 | `80-tay-ninh/ttpvhcc-tay-ninh-2025.csv` | Địa chỉ Trung tâm hành chính công tỉnh Tây Ninh (2 trụ sở) và 96 xã, phường (Báo Tây Ninh đăng 30/6/2025) | Gò Dầu còn ghi thị trấn cũ nên chưa nạp |
 | `68-lam-dong/ttpvhcc-lam-dong-2025.csv` | Địa chỉ, số điện thoại Trung tâm Phục vụ hành chính công 124 xã, phường, đặc khu Lâm Đồng (thông báo của UBND tỉnh, Báo Lâm Đồng đăng 4/7/2025) | Không có trung tâm cấp tỉnh trong bài |
+| `51-quang-ngai/ttpvhcc-quang-ngai-391-2025.csv` | Thông báo 391/TB-UBND của Chủ tịch UBND tỉnh Quảng Ngãi: địa điểm, số điện thoại Trung tâm Phục vụ hành chính công tỉnh và 96 xã, phường, đặc khu (cổng tỉnh đăng 2/7/2025) | Đủ 96 đơn vị |

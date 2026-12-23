@@ -51886,6 +51886,1910 @@
   "address_full": "thôn Tịnh Sơn, xã Tam Mỹ, Thành phố Đà Nẵng"
  },
  {
+  "office_id": "21025-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21025",
+  "unit_name": "Cẩm Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 310 đường Nguyễn Nghiêm, phường Cẩm Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 2226789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 310 đường Nguyễn Nghiêm, phường Cẩm Thành, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21028-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21028",
+  "unit_name": "Nghĩa Lộ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 334 Nguyễn Công Phương, phường Nghĩa Lộ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3814878",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 334 Nguyễn Công Phương, phường Nghĩa Lộ, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21034-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21034",
+  "unit_name": "An Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 284 đường Trần Nhân Tông, xã An Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 8556605",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 284 đường Trần Nhân Tông, xã An Phú, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21040-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21040",
+  "unit_name": "Bình Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 395 Phạm Văn Đồng, xã Bình Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0905 595228",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 395 Phạm Văn Đồng, xã Bình Sơn, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21061-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21061",
+  "unit_name": "Vạn Tường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn An Lộc Bắc, xã Vạn Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3622357",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn An Lộc Bắc, xã Vạn Tường, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21085-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21085",
+  "unit_name": "Bình Minh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tân Phước, xã Bình Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0964 604979",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Tân Phước, xã Bình Minh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21100-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21100",
+  "unit_name": "Bình Chương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn An Điềm 1, xã Bình Chương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0972 284044",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn An Điềm 1, xã Bình Chương, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21109-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21109",
+  "unit_name": "Đông Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phú Nhiêu 2, xã Đông Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0385 938051",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Phú Nhiêu 2, xã Đông Sơn, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21115-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21115",
+  "unit_name": "Trà Bồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 413 đường Trà Bồng Khởi Nghĩa, xã Trà Bồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0393 642466",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 413 đường Trà Bồng Khởi Nghĩa, xã Trà Bồng, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21124-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21124",
+  "unit_name": "Thanh Bồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 1, thôn Nguyên, xã Thanh Bồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986 806532",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Tổ 1, thôn Nguyên, xã Thanh Bồng, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21127-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21127",
+  "unit_name": "Đông Trà Bồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bình Tân, xã Đông Trà Bồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0916 860704",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Bình Tân, xã Đông Trà Bồng, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21136-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21136",
+  "unit_name": "Cà Đam",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trường Giang, xã Trà Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0867 468699",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Trà Tân, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Trường Giang, xã Trà Tân, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21154-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21154",
+  "unit_name": "Tây Trà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Gò Rô, xã Tây Trà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0988 484966",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Gò Rô, xã Tây Trà, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21157-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21157",
+  "unit_name": "Tây Trà Bồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 1, thôn Trà Linh, xã Tây Trà Bồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3510196",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Tổ 1, thôn Trà Linh, xã Tây Trà Bồng, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21172-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21172",
+  "unit_name": "Trương Quang Trọng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 453, đường Nguyễn Văn Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3671476",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 453, đường Nguyễn Văn Linh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21181-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21181",
+  "unit_name": "Thọ Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thế Long, xã Thọ Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0971 417489",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Thế Long, xã Thọ Phong, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21196-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21196",
+  "unit_name": "Trường Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đồng Nhơn Bắc, xã Trường Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0974 581140",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Đồng Nhơn Bắc, xã Trường Giang, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21205-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21205",
+  "unit_name": "Ba Gia",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mỹ Danh, xã Ba Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977 309229",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Mỹ Danh, xã Ba Gia, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21211-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21211",
+  "unit_name": "Tịnh Khê",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mỹ Lại, xã Tịnh Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917 579515",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Mỹ Lại, xã Tịnh Khê, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21220-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21220",
+  "unit_name": "Sơn Tịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Hà Tây, xã Sơn Tịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3868988",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Hà Tây, xã Sơn Tịnh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21235-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21235",
+  "unit_name": "Tư Nghĩa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 486 Nguyễn Huệ, xã Tư Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0942 479156",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 486 Nguyễn Huệ, xã Tư Nghĩa, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21238-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21238",
+  "unit_name": "Vệ Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 02A Phạm Khoa, xã Vệ Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0981 275571",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 02A Phạm Khoa, xã Vệ Giang, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21244-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21244",
+  "unit_name": "Trà Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn An Hòa Nam, xã Trà Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0702 594679",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn An Hòa Nam, xã Trà Giang, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21250-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21250",
+  "unit_name": "Nghĩa Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn An Bình, xã Nghĩa Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3919455",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn An Bình, xã Nghĩa Giang, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21289-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21289",
+  "unit_name": "Sơn Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 08 đường Tương Dương, xã Sơn Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983 595468",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 08 đường Tương Dương, xã Sơn Hà, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21292-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21292",
+  "unit_name": "Sơn Hạ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trường Khay, xã Sơn Hạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0946 228521",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Trường Khay, xã Sơn Hạ, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21307-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21307",
+  "unit_name": "Sơn Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Gò Đồn, xã Sơn Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918 263923",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Gò Đồn, xã Sơn Linh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21319-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21319",
+  "unit_name": "Sơn Thủy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Gò Sim, xã Sơn Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0386 023033",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Gò Sim, xã Sơn Thủy, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21325-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21325",
+  "unit_name": "Sơn Kỳ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Rút, xã Sơn Kỳ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0869 689043",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Làng Rút, xã Sơn Kỳ, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21334-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21334",
+  "unit_name": "Sơn Tây Thượng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Huy Em, xã Sơn Tây Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0985 171354",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Huy Em, xã Sơn Tây Thượng, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21340-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21340",
+  "unit_name": "Sơn Tây",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tan Via, xã Sơn Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0965 661828",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Tan Via, xã Sơn Tây, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21343-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21343",
+  "unit_name": "Sơn Tây Hạ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Xà Ruông, xã Sơn Tinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0333 150019",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi địa chỉ ở xã Sơn Tinh, không có trong danh mục xã hiện hành",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Xà Ruông, xã Sơn Tinh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21349-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21349",
+  "unit_name": "Sơn Mai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Diên Sơn, xã Sơn Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0965 082727",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Diên Sơn, xã Sơn Mai, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21361-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21361",
+  "unit_name": "Minh Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, xã Minh Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914 434737",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn 3, xã Minh Long, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21364-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21364",
+  "unit_name": "Nghĩa Hành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 503 Phạm Văn Đồng, xã Nghĩa Hành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3861111",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 503 Phạm Văn Đồng, xã Nghĩa Hành, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21370-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21370",
+  "unit_name": "Phước Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn An Hòa, xã Phước Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0357 157228",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn An Hòa, xã Phước Giang, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21385-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21385",
+  "unit_name": "Đình Cương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hòa Vinh, xã Đình Cương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0975 364350",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Hòa Vinh, xã Đình Cương, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21388-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21388",
+  "unit_name": "Thiện Tín",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bàn Thới, xã Thiện Tín",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986 005047",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Bàn Thới, xã Thiện Tín, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21400-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21400",
+  "unit_name": "Mộ Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 26, đường 23/3, xã Mộ Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0945 914789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 26, đường 23/3, xã Mộ Đức, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21409-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21409",
+  "unit_name": "Long Phụng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 4, xã Long Phụng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914 050517",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn 4, xã Long Phụng, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21421-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21421",
+  "unit_name": "Mỏ Cày",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lương Nông Bắc, xã Mỏ Cày",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0988 110882",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Lương Nông Bắc, xã Mỏ Cày, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21433-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21433",
+  "unit_name": "Lân Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Văn Hà, xã Lân Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914 671179",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Văn Hà, xã Lân Phong, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21439-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21439",
+  "unit_name": "Đức Phổ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 114 Trương Quang Giao, phường Đức Phổ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3979567",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 114 Trương Quang Giao, phường Đức Phổ, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21451-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21451",
+  "unit_name": "Trà Câu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Đông Quang, phường Trà Câu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3972122",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Tổ dân phố Đông Quang, phường Trà Câu, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21457-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21457",
+  "unit_name": "Nguyễn Nghiêm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phước Lợi, xã Nguyễn Nghiêm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3859169",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Phước Lợi, xã Nguyễn Nghiêm, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21472-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21472",
+  "unit_name": "Khánh Cường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nga Mân, xã Khánh Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977 623265",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Nga Mân, xã Khánh Cường, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21478-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21478",
+  "unit_name": "Sa Huỳnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Tân Diêm, phường Sa Huỳnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917 843879",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Tổ dân phố Tân Diêm, phường Sa Huỳnh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21484-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21484",
+  "unit_name": "Ba Tơ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 32 tháng 2, xã Ba Tơ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3863257",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Đường 32 tháng 2, xã Ba Tơ, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21490-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21490",
+  "unit_name": "Ba Vinh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nước Y, xã Ba Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3863959",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Nước Y, xã Ba Vinh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21496-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21496",
+  "unit_name": "Ba Động",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trường An 1, xã Ba Động",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977 611826",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Trường An 1, xã Ba Động, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21499-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21499",
+  "unit_name": "Ba Dinh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nước Lang, xã Ba Dinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984 135065",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Nước Lang, xã Ba Dinh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21520-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21520",
+  "unit_name": "Đặng Thùy Trâm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Kon Dóc, xã Đặng Thùy Trâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3863013",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Kon Dóc, xã Đặng Thùy Trâm, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21523-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21523",
+  "unit_name": "Ba Tô",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Mạ, xã Ba Tô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978 585458",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Làng Mạ, xã Ba Tô, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21529-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21529",
+  "unit_name": "Ba Vì",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Giá Vực, xã Ba Vì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3890313",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Giá Vực, xã Ba Vì, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21538-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21538",
+  "unit_name": "Ba Xa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nước Như, xã Ba Xa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 8599333",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Nước Như, xã Ba Xa, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21548-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21548",
+  "unit_name": "Lý Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đông An Vĩnh, đặc khu Lý Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3867908",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Đông An Vĩnh, đặc khu Lý Sơn, Tỉnh Quảng Ngãi"
+ },
+ {
   "office_id": "22015-cong_an-1",
   "level": "xa",
   "province_code": "66",
@@ -56546,6 +58450,1366 @@
   },
   "province_name": "Lâm Đồng",
   "address_full": "Số 237 đường Hùng Vương, đặc khu Phú Quý, Tỉnh Lâm Đồng"
+ },
+ {
+  "office_id": "23284-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23284",
+  "unit_name": "Đăk Cấm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 385 Trần Khánh Dư, phường Đăk Cấm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986 241633",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 385 Trần Khánh Dư, phường Đăk Cấm, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23293-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23293",
+  "unit_name": "Kon Tum",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 280 Lê Hồng Phong, phường Kon Tum",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982 035016",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 280 Lê Hồng Phong, phường Kon Tum, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23302-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23302",
+  "unit_name": "Đăk Bla",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 54 Đặng Tiến Đông, phường Đăk Bla",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0971 111069",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 54 Đặng Tiến Đông, phường Đăk Bla, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23317-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23317",
+  "unit_name": "Ngọk Bay",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Măng La, xã Ngọk Bay",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984 553131",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Măng La, xã Ngọk Bay, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23326-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23326",
+  "unit_name": "Ia Chim",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nghĩa An, xã Ia Chim",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0935 372989",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Nghĩa An, xã Ia Chim, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23332-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23332",
+  "unit_name": "Đăk Rơ Wa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đắk Prông, xã Đăk Rơ Wa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0905 836209",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Đắk Prông, xã Đăk Rơ Wa, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23341-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23341",
+  "unit_name": "Đăk Pék",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 16/5, xã Đăk Pek",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0376 485208",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản viết tên xã là Đăk Pek; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn 16/5, xã Đăk Pek, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23344-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23344",
+  "unit_name": "Đăk Plô",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bung Koong, xã Đăk Plô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0923 082468",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Bung Koong, xã Đăk Plô, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23356-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23356",
+  "unit_name": "Xốp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mô Mam xã Xốp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0366 028368",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Mô Mam xã Xốp, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23365-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23365",
+  "unit_name": "Ngọc Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Mới, xã Ngọc Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977 237636",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Làng Mới, xã Ngọc Linh, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23368-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23368",
+  "unit_name": "Đăk Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pêng Blong, xã Đăk Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983 614363",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Pêng Blong, xã Đăk Long, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23374-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23374",
+  "unit_name": "Đăk Môn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Broong Mỹ, xã Đắk Môn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982 890245",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản viết địa chỉ là xã Đắk Môn",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Broong Mỹ, xã Đắk Môn, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23377-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23377",
+  "unit_name": "Bờ Y",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Nguyễn Văn Linh, thôn 6 xã Bờ Y",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914 102418",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Đường Nguyễn Văn Linh, thôn 6 xã Bờ Y, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23383-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23383",
+  "unit_name": "Dục Nông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ngọc Hiệp, xã Dục Nông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0979 012014",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Ngọc Hiệp, xã Dục Nông, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23392-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23392",
+  "unit_name": "Sa Loong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tân Bình, xã Sa Loong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0773 425635",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Tân Bình, xã Sa Loong, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23401-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23401",
+  "unit_name": "Đăk Tô",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 22 Trần Hưng Đạo, xã Đăk Tô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978 514547",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 22 Trần Hưng Đạo, xã Đăk Tô, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23416-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23416",
+  "unit_name": "Đăk Sao",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đăk Riếp 2, xã Đăk Sao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0347 097453",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Đăk Riếp 2, xã Đăk Sao, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23419-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23419",
+  "unit_name": "Đăk Tờ Kan",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Măng Lỡ, xã Đăk Tờ Kan",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984 427015",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Măng Lỡ, xã Đăk Tờ Kan, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23425-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23425",
+  "unit_name": "Tu Mơ Rông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Xã Tu Mơ Rông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978 703957",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Xã Tu Mơ Rông, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23428-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23428",
+  "unit_name": "Ngọk Tụ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đăk Nu, xã Ngọk Tụ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984 412445",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Đăk Nu, xã Ngọk Tụ, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23430-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23430",
+  "unit_name": "Kon Đào",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đăk Trăm, xã Kon Đào",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989 364343",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Đăk Trăm, xã Kon Đào, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23446-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23446",
+  "unit_name": "Măng Ri",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tân Ba, xã Măng Ri",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0965 726699",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Tân Ba, xã Măng Ri, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23455-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23455",
+  "unit_name": "Măng Bút",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Vác Y Nhông, xã Măng Bút",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0378 968581",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Vác Y Nhông, xã Măng Bút, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23473-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23473",
+  "unit_name": "Măng Đen",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01 Nguyễn Huệ, xã Măng Đen",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0979 191851",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 01 Nguyễn Huệ, xã Măng Đen, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23476-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23476",
+  "unit_name": "Kon Plông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Vi Chring, xã Kon Plông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0867 108099",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Vi Chring, xã Kon Plông, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23479-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23479",
+  "unit_name": "Đăk Rve",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 2, xã Đăk Rve",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914 157767",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn 2, xã Đăk Rve, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23485-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23485",
+  "unit_name": "Đăk Kôi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 4, xã Đăk Kôi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0329 612990",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn 4, xã Đăk Kôi, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23497-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23497",
+  "unit_name": "Kon Braih",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 1, xã Kon Braih",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0915 333758",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn 1, xã Kon Braih, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23500-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23500",
+  "unit_name": "Đăk Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 42 đường Hùng Vương, thôn 1, xã Đăk Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0971 532579",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản viết \"đường Hùng Vường\"",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 42 đường Hùng Vương, thôn 1, xã Đăk Hà, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23504-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23504",
+  "unit_name": "Đăk Pxi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pa Cheng xã Đăk Pxi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0978 484667",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Pa Cheng xã Đăk Pxi, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23510-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23510",
+  "unit_name": "Đăk Ui",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đăk Bình, xã Đăk Ui",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0905 982051",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Đăk Bình, xã Đăk Ui, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23512-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23512",
+  "unit_name": "Đăk Mar",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, xã Đăk Mar",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0905 088166",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn 3, xã Đăk Mar, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23515-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23515",
+  "unit_name": "Ngọk Réo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Kon Stiu II, xã Ngọk Réo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0935 255504",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Kon Stiu II, xã Ngọk Réo, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23527-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23527",
+  "unit_name": "Sa Thầy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 02 Nguyễn Văn Cừ, Thôn 2, xã Sa Thầy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989 893227",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 02 Nguyễn Văn Cừ, Thôn 2, xã Sa Thầy, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23530-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23530",
+  "unit_name": "Rờ Kơi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Rờ Kơi, xã Rờ Kơi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0869 795793",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Rờ Kơi, xã Rờ Kơi, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23534-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23534",
+  "unit_name": "Sa Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đăk Wớk, xã Sa Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0989 632914",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Đăk Wớk, xã Sa Bình, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23535-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23535",
+  "unit_name": "Ia Đal",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ia Đal, xã Ia Đal",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0866 470579",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Ia Đal, xã Ia Đal, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23536-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23536",
+  "unit_name": "Mô Rai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Làng Kđin, xã Mô Rai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0375 396 439",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Làng Kđin, xã Mô Rai, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23538-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23538",
+  "unit_name": "Ia Tơi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 1, xã Ia Tơi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0333 991994",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn 1, xã Ia Tơi, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "23548-hcc-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "23548",
+  "unit_name": "Ya Ly",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ya De, xã Ya Ly",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0397 053273",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Thôn Ya De, xã Ya Ly, Tỉnh Quảng Ngãi"
  },
  {
   "office_id": "24-hcc-1",
@@ -86923,6 +90187,45 @@
   },
   "province_name": "Đà Nẵng",
   "address_full": "190 Phan Đăng Lưu, Phường Hòa Cường, Thành phố Đà Nẵng"
+ },
+ {
+  "office_id": "51-hcc-1",
+  "level": "tinh",
+  "province_code": "51",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Quảng Ngãi",
+  "address": "Số 54 Hùng Vương, phường Cẩm Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0255 3718200",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm điểm tiếp nhận hồ sơ thứ hai tại phường Kon Tum, không ghi số nhà; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "name": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "qng-ttpvhcc-391-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "Số 54 Hùng Vương, phường Cẩm Thành, Tỉnh Quảng Ngãi"
  },
  {
   "office_id": "52-thue-1",
