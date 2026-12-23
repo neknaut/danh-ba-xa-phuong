@@ -39,21 +39,35 @@ UBND xa, trung tam hanh chinh cong)*
 ## API cho dropdown tỉnh → xã → cơ quan
 
 API JSON tĩnh, đăng cùng trang xem trên GitHub Pages. Gọi `GET` thẳng từ trình duyệt hay máy chủ,
-không cần khoá. Dữ liệu cập nhật mỗi khi `main` thay đổi.
+không cần khoá, có CORS. Dữ liệu cập nhật mỗi khi `main` thay đổi. Gốc:
+`https://neknaut.github.io/vietnam-administrative-database/api/v1`. Mô tả đầy đủ trong
+[`openapi.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json)
+(cũng có `openapi.yaml`).
 
-| Đường dẫn | Trả về |
+| Đường dẫn (sau gốc v1) | Trả về |
 |---|---|
-| [`https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces.json) | 34 tỉnh, thành phố (`code`, `name`, `full_name`, `commune_count`) |
-| `https://neknaut.github.io/vietnam-administrative-database/api/v1/provinces/{mã tỉnh}.json` | Một tỉnh: cơ quan cấp tỉnh và danh sách xã (`communes`) |
-| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes/{mã xã}.json` | Một xã: tỉnh, cơ quan cấp xã (`offices`) kèm nguồn |
-| `https://neknaut.github.io/vietnam-administrative-database/api/v1/communes.json` | Toàn bộ 3.321 xã, phường, đặc khu (gọn, để tìm kiếm) |
-| `https://neknaut.github.io/vietnam-administrative-database/api/v1/offices/{loại}.json` | Mọi cơ quan một loại: `ubnd`, `hcc`, `cong_an`, `thue`, ... |
+| `/meta.json` | Phiên bản, ngày cập nhật, số bản ghi |
+| `/provinces.json` | 34 tỉnh, thành phố |
+| `/provinces/{mã tỉnh}.json` | Một tỉnh |
+| `/provinces/{mã tỉnh}/communes.json` | Xã, phường, đặc khu của tỉnh (cho dropdown) |
+| `/provinces/{mã tỉnh}/offices.json` | Cơ quan cấp tỉnh |
+| `/communes.json`, `/communes/{mã xã}.json` | Mọi xã; một xã kèm tỉnh |
+| `/communes/{mã xã}/offices.json` | Cơ quan cấp xã, kèm nguồn |
+| `/offices.json`, `/offices/{mã cơ quan}.json` | Mọi cơ quan; một cơ quan |
+| `/office-types.json`, `/office-types/{loại}/offices.json` | Các loại cơ quan; mọi cơ quan một loại |
+| `/sources.json`, `/changes.json` | Nguồn dữ liệu; thay đổi địa giới sau 1/7/2025 |
+| `/search-index.json` | Tên tỉnh, xã, cơ quan có dấu và không dấu, để lọc phía client |
+| `/export/units.json`, `.csv`, `/export/units-tree.json`, `/export/offices.json`, `.csv` | Tải toàn bộ |
+| `/geo/provinces.geojson`, `/geo/provinces/{mã tỉnh}.geojson`, `/geo/provinces/{mã tỉnh}/communes.geojson` | Ranh giới (OpenStreetMap, ODbL) |
+
+Mỗi bản ghi có `links` trỏ tới tài nguyên liên quan. Đây là tệp tĩnh nên không có tham số truy
+vấn (`q`, `page`, `limit`...): tải danh sách hay `search-index.json` rồi lọc phía client.
 
 ```js
 const API = "https://neknaut.github.io/vietnam-administrative-database/api/v1";
-const provinces = await (await fetch(`${API}/provinces.json`)).json();            // dropdown tỉnh
-const { communes } = await (await fetch(`${API}/provinces/42.json`)).json();       // dropdown xã của tỉnh 42
-const { offices } = await (await fetch(`${API}/communes/${communes[0].code}.json`)).json(); // cơ quan của xã
+const provinces = await (await fetch(`${API}/provinces.json`)).json();                // dropdown tỉnh
+const communes = await (await fetch(`${API}/provinces/42/communes.json`)).json();     // dropdown xã của tỉnh 42
+const offices = await (await fetch(`${API}/communes/${communes[0].code}/offices.json`)).json(); // cơ quan của xã
 ```
 
 Dựng trên máy: `python scripts/build.py && python scripts/build_api.py` (ra `dist/api/v1`).
