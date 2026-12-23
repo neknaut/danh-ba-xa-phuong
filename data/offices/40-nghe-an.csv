@@ -19,11 +19,11 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 16822-hcc-1,xa,40,16822,Keng Đu,hcc,,xã Keeng Đu,,,083 4145888,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã keng Đu; Văn bản ghi địa chỉ ở xã Keeng Đu, không có trong danh mục xã hiện hành"
 16828-hcc-1,xa,40,16828,Huồi Tụ,hcc,,"bản Huồi Lê, xã Huồi Tụ",,,083 5541999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Huồi Tụ; văn bản ghi thêm huyện Kỳ Sơn trong địa chỉ
 16831-hcc-1,xa,40,16831,Mường Lống,hcc,,"bản Trung Tâm, xã Mường Lống",,,0838986776,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Mường Lống
-16834-hcc-1,xa,40,16834,Na Loi,hcc,,xã Na Loi,,,0942261211,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Na loi
+16834-hcc-1,xa,40,16834,Na Loi,hcc,,xã Na Loi,,,0942261211,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Na loi; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 16837-hcc-1,xa,40,16837,Nậm Cắn,hcc,,"bản Trường Sơn, xã Nậm Cắn",,,0942515727,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nậm Cắn
 16849-hcc-1,xa,40,16849,Hữu Kiệm,hcc,,"bản Xốp Thạng, xã Hữu Kiệm",,,0857937866,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Hữu Lập (cũ)
 16855-hcc-1,xa,40,16855,Chiêu Lưu,hcc,,"bản cù, xã Chiêu lưu",,,0919694947,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Chiêu Lưu
-16858-hcc-1,xa,40,16858,Mường Típ,hcc,,xã Mường Típ,,,0987284823,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Mường Tip
+16858-hcc-1,xa,40,16858,Mường Típ,hcc,,xã Mường Típ,,,0987284823,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Mường Tip; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 16870-hcc-1,xa,40,16870,Na Ngoi,hcc,,"bản Tổng Khư, xã Na Ngoi",,,082 3952576,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Na Ngoi
 16876-hcc-1,xa,40,16876,Tương Dương,hcc,,"Số 296, Khối Hòa Bắc, Xã Tương Dương",,,0919547696,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16882-hcc-1,xa,40,16882,Nhôn Mai,hcc,,"Bản Nhôn Mai, xã Nhôn Mai",,,0947179472,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
@@ -41,8 +41,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 16972-hcc-1,xa,40,16972,Nghĩa Hưng,hcc,,"xóm Tân Thịnh, xã Nghĩa Hưng",,,0386060363,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Hưng
 16975-hcc-1,xa,40,16975,Nghĩa Mai,hcc,,xã Nghĩa Hồng,,,0985096220,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Hồng; Văn bản ghi địa chỉ ở xã Nghĩa Hồng, không có trong danh mục xã hiện hành"
 17011-hcc-1,xa,40,17011,Tây Hiếu,hcc,,"Xóm Tân An, xã Tây Hiếu",,,0983643620,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17017-hcc-1,xa,40,17017,Đông Hiếu,hcc,,xã Đông Hiếu,,,0949078999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Đông Hiếu
-17029-hcc-1,xa,40,17029,Nghĩa Lộc,hcc,,xã Nghĩa Lộc,,,0972948405,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Giai Xuân (cũ)
+17017-hcc-1,xa,40,17017,Đông Hiếu,hcc,,xã Đông Hiếu,,,0949078999,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Đông Hiếu; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
+17029-hcc-1,xa,40,17029,Nghĩa Lộc,hcc,,xã Nghĩa Lộc,,,0972948405,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Giai Xuân (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17032-hcc-1,xa,40,17032,Nghĩa Khánh,hcc,,"xóm Hợp Khánh, xã Nghĩa Khánh",,,0988665757,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND xã Nghĩa Khánh
 17035-hcc-1,xa,40,17035,Quỳ Hợp,hcc,,"khối 11, xã Quỳ Hợp",,,02383 883 884,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sỏ UBND huyện Quỳ Hợp
 17044-hcc-1,xa,40,17044,Châu Hồng,hcc,,"bản Na Hiêng, xã Châu Hồng",,,0916006598,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND Xã Châu Hồng (cũ)
@@ -69,15 +69,15 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17263-hcc-1,xa,40,17263,Môn Sơn,hcc,,"bản Thái Sơn 1, xã Môn Sơn",,,0985727366,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Môn Sơn (cũ)
 17266-hcc-1,xa,40,17266,Tân Kỳ,hcc,,"Số 02, đường Lý Nhật Quang, xã Tân Kỳ",,,0945736567,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17272-hcc-1,xa,40,17272,Tân Phú,hcc,,"xóm Tân Thái, xã Tân Phú",,,0978662099,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17278-hcc-1,xa,40,17278,Giai Xuân,hcc,,xã Giai Xuân,,,091 9525628,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Giai Xuân (cũ)
+17278-hcc-1,xa,40,17278,Giai Xuân,hcc,,xã Giai Xuân,,,091 9525628,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Giai Xuân (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17284-hcc-1,xa,40,17284,Nghĩa Đồng,hcc,,"xóm 06, xã Nghĩa Đồng",,,0986230237,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17287-hcc-1,xa,40,17287,Tiên Đồng,hcc,,"Xóm Tiến Đồng, xã Đồng Văn",,,0941189777,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đồng Văn, không có trong danh mục xã hiện hành"
 17305-hcc-1,xa,40,17305,Tân An,hcc,,"xóm Thị Tứ, xã Tân An",,,0919525037,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17326-hcc-1,xa,40,17326,Nghĩa Hành,hcc,,xã Nghĩa Hành,,,0912686823,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Hành (cũ)
+17326-hcc-1,xa,40,17326,Nghĩa Hành,hcc,,xã Nghĩa Hành,,,0912686823,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Hành (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17329-hcc-1,xa,40,17329,Anh Sơn,hcc,,Tổ dân phố 3 xã Anh Sơn,,,0852487892,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi thêm: Tổ dân phố 3 thị trấn Kim Nhan (cũ), huyện Anh Sơn"
 17335-hcc-1,xa,40,17335,Thành Bình Thọ,hcc,,"thôn Cầu Đất, xã Thành Bình Thọ",,,0914210228,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Thành Sơn (cũ)
 17344-hcc-1,xa,40,17344,Nhân Hòa,hcc,,"thôn Đỉnh Hùng, xã nhân Hoà",,,0917550581,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tam Đỉnh (cũ)
-17357-hcc-1,xa,40,17357,Vĩnh Tường,hcc,,Xã Vĩnh Tường,,,0948421678,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở UBND xã Hoa Sơn (thôn 6 cũ)
+17357-hcc-1,xa,40,17357,Vĩnh Tường,hcc,,Xã Vĩnh Tường,,,0948421678,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại trụ sở UBND xã Hoa Sơn (thôn 6 cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17365-hcc-1,xa,40,17365,Anh Sơn Đông,hcc,,"thôn 6, xã anh Sơn Đông",,,0987439090,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Lạng Sơn (cũ)
 17380-hcc-1,xa,40,17380,Yên Xuân,hcc,,"Thôn 4, xã Yên Xuân",,,0888984569,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Khai Sơn (cũ)
 17395-hcc-1,xa,40,17395,Hùng Châu,hcc,,"xóm Đại Đồng, xã Hùng Châu",,,0915121722,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND Diễn Đoài (cũ)
@@ -95,12 +95,12 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17530-hcc-1,xa,40,17530,Đông Thành,hcc,,"Xóm 9 (Tâm Hợp), xã Đông Thành",,,0976339102,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17560-hcc-1,xa,40,17560,Vân Du,hcc,,"Xóm Tam Thịnh, xã Vân Du",,,0987987284,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17569-hcc-1,xa,40,17569,Quan Thành,hcc,,"Xóm 3, xã Quan Thành",,,0985601677,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17605-hcc-1,xa,40,17605,Hợp Minh,hcc,,xã Hợp Minh,,,0967110283,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND xã Bảo Thành (cũ); Văn bản ghi thêm 1 điểm tiếp nhận khác
+17605-hcc-1,xa,40,17605,Hợp Minh,hcc,,xã Hợp Minh,,,0967110283,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại UBND xã Bảo Thành (cũ); Văn bản ghi thêm 1 điểm tiếp nhận khác; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17611-hcc-1,xa,40,17611,Vân Tụ,hcc,,"Xóm 2, xã Vân Tụ",,,0976964696,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17623-hcc-1,xa,40,17623,Bạch Ngọc,hcc,,xã Bạch Ngọc,,,0989792379,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Bạch Ngọc
+17623-hcc-1,xa,40,17623,Bạch Ngọc,hcc,,xã Bạch Ngọc,,,0989792379,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Bạch Ngọc; Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17641-hcc-1,xa,40,17641,Lương Sơn,hcc,,"xóm 4, xã Lương Sơn",,,0989456670,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tràng Sơn (cũ)
 17662-hcc-1,xa,40,17662,Đô Lương,hcc,,"xóm Minh Hòa, xã Đô Lương",,,0384582825,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở cơ quan Chính quyền huyện Đô Lương (cũ)
-17689-hcc-1,xa,40,17689,Thuần Trung,hcc,,xã Thuần Trung,,,0963511113,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Xuân Sơn (cũ); Văn bản ghi thêm 1 trụ sở khác: trụ sở UBND xã Minh Sơn (cũ)
+17689-hcc-1,xa,40,17689,Thuần Trung,hcc,,xã Thuần Trung,,,0963511113,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Xuân Sơn (cũ); Văn bản ghi thêm 1 trụ sở khác: trụ sở UBND xã Minh Sơn (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17713-hcc-1,xa,40,17713,Đại Đồng,hcc,,xã Thanh Mai,,,0983932190,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND huyện Thanh Chương (cũ); Văn bản ghi địa chỉ ở xã Thanh Mai, không có trong danh mục xã hiện hành"
 17728-hcc-1,xa,40,17728,Cát Ngạn,hcc,,"Xóm Liên Chung, xã Cát Ngạn",,,0983643620,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17743-hcc-1,xa,40,17743,Tam Đồng,hcc,,"xóm Liên Đức, xã Tam Đồng",,,02383989008,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Thanh Liên
@@ -108,7 +108,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17770-hcc-1,xa,40,17770,Hoa Quân,hcc,,"Thôn Trung Thịnh, xã Hoa Quân",,,0334452459,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17779-hcc-1,xa,40,17779,Xuân Lâm,hcc,,"Xóm Xuân Tường, xã Xuân Lâm",,,0989655036,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17791-hcc-1,xa,40,17791,Kim Bảng,hcc,,"Thôn Hà Lương, xã Kim Bảng",,,02383989022,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17818-hcc-1,xa,40,17818,Bích Hào,hcc,,xã Bích Hào,,,02383989019,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Mai Giang (cũ)
+17818-hcc-1,xa,40,17818,Bích Hào,hcc,,xã Bích Hào,,,02383989019,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND xã Mai Giang (cũ); Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 17827-hcc-1,xa,40,17827,Nghi Lộc,hcc,,"khối 4, xã Nghi Lộc",,,0912516524,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Nghi Lộc
 17833-hcc-1,xa,40,17833,Hải Lộc,hcc,,"xóm Trung Sơn, xã Hải Lộc",,,0915149507,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Yên
 17842-hcc-1,xa,40,17842,Thần Lĩnh,hcc,,"xóm 7, xã Thần Lĩnh",,,0989689606,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Đồng

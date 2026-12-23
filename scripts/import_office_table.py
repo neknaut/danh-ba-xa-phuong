@@ -43,7 +43,7 @@ TABLES = [
     ("14", "14-son-la.csv", "14-son-la/ubnd-hcc-son-la-2025.csv", "sl-tru-so-75-2025", {}),
     ("52", "52-gia-lai.csv", "52-gia-lai/co-quan-cap-tinh-2025.csv", "gl-tru-so-2025", {}),
     ("66", "66-dak-lak.csv", "66-dak-lak/ca-dak-lak-2025.csv", "dlk-ca-102-2025",
-     {"m’đrắk": "m’drắk", "ea m’dróh": "ea m’droh"}),
+     {"m'đrắk": "m'drắk", "ea m'dróh": "ea m'droh"}),
     ("75", "75-dong-nai.csv", "75-dong-nai/ca-dong-nai-2025.csv", "dni-ca-95-2025", {}),
     ("20", "20-lang-son.csv", "20-lang-son/ca-lang-son-2025.csv", "ls-ca-65-2025", {}),
     ("20", "20-lang-son.csv", "20-lang-son/ubnd-lang-son-2025.csv", "ls-ubnd-65-2025", {}),
@@ -59,21 +59,41 @@ TABLES = [
     ("80", "80-tay-ninh.csv", "80-tay-ninh/ttpvhcc-tay-ninh-2025.csv", "tn-ttpvhcc-2025", {}),
     ("92", "92-can-tho.csv", "92-can-tho/ttpvhcc-can-tho-2025.csv", "ct-ttpvhcc-2025", {}),
     ("08", "08-tuyen-quang.csv", "08-tuyen-quang/ttpvhcc-tuyen-quang-78-2025.csv", "tq-ttpvhcc-78-2025", {}),
+    # Các bảng dưới chép theo cột của văn bản; opts đổi tên cột và thêm quy tắc riêng (xem run)
+    ("01", "01-ha-noi.csv", "01-ha-noi/729-TB-UBND-2025.csv", "hn-729-2025", {},
+     {"cols": {"dia_chi_hien_nay": "tru_so_ubnd"},
+      "keep": ("tru_so", {"ubnd": "", "chung": "Trụ sở chung Đảng ủy - UBND"})}),
+    ("01", "01-ha-noi.csv", "01-ha-noi/ca-tp-ha-noi-126-tru-so-2025.csv", "hn-ca-126-2025", {},
+     {"cols": {"ten_cong_an": "ten_don_vi", "tru_so_chinh": "cong_an"}}),
+    ("01", "01-ha-noi.csv", "01-ha-noi/ttpvhcc-ha-noi-phu-luc-I-2025.csv", "hn-ttpvhcc-2025", {},
+     {"cols": {"xa_phuong": "ten_don_vi", "diem_phuc_vu_hanh_chinh_cong": "trung_tam_hcc",
+               "duong_day_nong": "dien_thoai"}}),
+    ("48", "48-da-nang.csv", "48-da-nang/ubnd-da-nang-tru-so-2025.csv", "dn-ubnd-94-2025", {},
+     {"phone_note": "Số điện thoại công bố cho đơn vị, văn bản không ghi riêng của UBND hay của trung tâm"}),
+    ("75", "75-dong-nai.csv", "75-dong-nai/ttpvhcc-dong-nai-2025.csv", "dni-hcc-95-2025", {"đăk nhau": "đak nhau"},
+     {"cols": {"dia_chi_ttpvhcc": "trung_tam_hcc"}}),
+    ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ca-tphcm-tru-so-2025.csv", "hcm-ca-168-2025", {},
+     {"cols": {"ten_cong_an": "ten_don_vi", "tru_so_chinh": "cong_an"}}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
-MULTI_RE = re.compile(r"^(?:trụ sở chính|cơ sở 1)\s*:\s*([^;]+)(.*)$", re.I)
+MULTI_RE = re.compile(r"(?:^|:\s*)(?:trụ sở chính(?: tại)?|trụ sở 1|điểm số 1|cơ sở 1)\s*[:\-]\s*([^;]+)(.*)$", re.I)
 # "(trụ sở UBND huyện X cũ)": văn bản tả nơi đặt trụ sở theo tòa nhà cũ, không phải địa chỉ
-OLD_PLACE_RE = re.compile(r"\s*\(([^()]*\bcũ)\)\s*$", re.I)
+OLD_PLACE_RE = re.compile(r"\s*\(([^()]*\b(?:cũ|huyện)\b[^()]*)\)\s*$", re.I)
+# Tên trong bảng công an: "Công an phường X", "CAP X" (công an phường), "CAX X" (công an xã)
+CA_RE = re.compile(r"^(?:công an|CA[PX])\s+", re.I)
+DESC_RE = re.compile(r"\.?\s*\((?=Tiếp nhận|Bộ phận|Trụ sở)")
+TEMP_RE = re.compile(r"\s*\(tạm thời\)", re.I)
 PREFIX_RE = re.compile(r"^(xã|phường|đặc khu)\s+", re.I)
 
 
 def main_site(addr):
     """Văn bản ghi nhiều cơ sở thì lấy trụ sở chính (hoặc cơ sở 1); trả về (địa chỉ, số cơ sở khác)."""
-    m = MULTI_RE.match(addr.strip())
+    m = MULTI_RE.search(re.sub(r"^\d+\.\s*", "", addr.strip()))  # danh sách đánh số "1. Trụ sở chính: ..."
     if not m:
         return addr, 0
-    return m.group(1), m.group(2).count(";")
+    # bỏ phần tả việc tiếp nhận trong ngoặc sau địa chỉ: "... (Tiếp nhận hồ sơ ...)"
+    return DESC_RE.split(m.group(1))[0], m.group(2).count(";")
 
 
 def phone_ok(phone):
@@ -82,7 +102,7 @@ def phone_ok(phone):
     return bool(PHONE_RE.match(phone)) and len(digits) == (11 if digits.startswith("02") else 10)
 
 
-OTHER_SPELLINGS = {"Đắk Lắk": ["Đăk Lăk", "Đắk Lắc"]}
+OTHER_SPELLINGS = {"Đắk Lắk": ["Đăk Lăk", "Đắk Lắc"], "Hồ Chí Minh": ["Hồ Chí"], "Hà Nội": ["HN"]}
 
 
 def clean(addr, province_name):
@@ -92,25 +112,36 @@ def clean(addr, province_name):
     return re.sub(r"\s*,\s*,", ",", addr).strip(" ,.")
 
 
-def run(code, out_name, raw, source_id, alias, provinces, units):
+def run(code, out_name, raw, source_id, alias, opts, provinces, units):
+    """opts (không bắt buộc): cols = đổi tên cột của bản chép sang cột chuẩn; keep = (cột, {giá trị:
+    ghi chú}) chỉ nạp dòng có giá trị đó; phone_note = ghi chú thêm cho dòng có số điện thoại."""
     prov = provinces[code]
     by_name = {norm_name(u["unit_name"]): u for u in units.values() if u["province_code"] == code}
     rows, problems, skipped = [], [], []
     seq = {}
     pname = prov["province_name"]
+    cols, keep = opts.get("cols", {}), opts.get("keep")
     for r in read_csv(ROOT / "data" / "raw" / raw):
+        r = {cols.get(k, k): v for k, v in r.items()}
+        if keep and r[keep[0]] not in keep[1]:
+            continue
         top = r["ten_don_vi"].strip().lower() == PROVINCE_ROW
         if not top:
-            key = norm_name(PREFIX_RE.sub("", re.sub(r"^công an\s+", "", r["ten_don_vi"].strip(), flags=re.I)))
-            # danh mục có tỉnh viết dấu nháy cong, có tỉnh viết dấu nháy thẳng
-            u = None
-            for k in (key.replace("'", "’"), key.replace("’", "'")):
-                u = u or by_name.get(alias.get(k, k))
+            key = norm_name(PREFIX_RE.sub("", CA_RE.sub("", r["ten_don_vi"].strip())))
+            u = by_name.get(alias.get(key, key))  # norm_name đã đổi dấu nháy cong thành thẳng
             if not u:
-                problems.append(f"{raw} STT {r['stt']}: không khớp '{r['ten_don_vi']}'")
+                problems.append(f"{raw} STT {r.get('stt', '')}: không khớp '{r['ten_don_vi']}'")
                 continue
-        phones = [p.strip() for p in re.split(r"[;/]", r.get("dien_thoai", "")) if p.strip()]
         notes = [r["ghi_chu"].strip()] if r.get("ghi_chu", "").strip() else []
+        if keep and keep[1][r[keep[0]]]:
+            notes.append(keep[1][r[keep[0]]])
+        raw_phone = r.get("dien_thoai", "")
+        if TEMP_RE.search(raw_phone):
+            raw_phone = TEMP_RE.sub("", raw_phone)
+            notes.append("Đường dây nóng ghi là tạm thời")
+        phones = [p.strip() for p in re.split(r"[;/]", raw_phone) if p.strip()]
+        if phones and opts.get("phone_note"):
+            notes.append(opts["phone_note"])
         phone = phones[0] if phones else ""
         if phone and not phone_ok(phone):
             notes.append("Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi")
@@ -146,9 +177,11 @@ def run(code, out_name, raw, source_id, alias, provinces, units):
                 row_notes = "; ".join(filter(None, [row_notes, f"Văn bản ghi thêm {extra} cơ sở khác"]))
             if m:
                 row_notes = "; ".join(filter(None, [row_notes, f"Văn bản ghi đặt tại {m.group(1)}"]))
-            if OLD_LEVEL_RE.search(addr):
-                skipped.append(f"STT {r['stt']} {r['ten_don_vi']} ({typ}): {addr}")
+            if OLD_LEVEL_RE.search(addr) or re.search(r"\bTT\b", addr):
+                skipped.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
+            if not top and norm_name(addr) == norm_name(u["unit_name"]):
+                row_notes = "; ".join(filter(None, [row_notes, "Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"]))
             owner = code if top else u["unit_code"]
             name = r.get("ten_co_quan", "").strip()
             if top and not name:
@@ -168,7 +201,7 @@ def main(argv):
     provinces, units, _ = load_ref()
     for t in TABLES:
         if not argv or t[0] in argv:
-            run(*t, provinces, units)
+            run(*t[:5], t[5] if len(t) > 5 else {}, provinces, units)
 
 
 if __name__ == "__main__":

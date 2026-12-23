@@ -25,7 +25,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10744-hcc-1,xa,31,10744,Nguyễn Đại Năng,hcc,,"Số 1 Phố Nguyễn Du, phường Nguyễn Đại Năng",,,0962.623.345,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10750-hcc-1,xa,31,10750,Phú Thái,hcc,,"Số 66, đường Trần Hưng Đạo, xã Phú Thái",,,02203.724.111,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10756-hcc-1,xa,31,10756,Lai Khê,hcc,,"Thôn Thanh Liên, xã Lai Khê",,,0867.031.275,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-10792-hcc-1,xa,31,10792,An Thành,hcc,,xã An Thành,,,0965.791.020,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+10792-hcc-1,xa,31,10792,An Thành,hcc,,xã An Thành,,,0965.791.020,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 10804-hcc-1,xa,31,10804,Kim Thành,hcc,,"Thôn Đồng Xá Bắc, xã Kim Thành",,,0966.799.232,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10813-hcc-1,xa,31,10813,Thanh Hà,hcc,,"Khu 7, xã Thanh Hà",,,0915.368.995,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10816-hcc-1,xa,31,10816,Hà Bắc,hcc,,"Thôn Nam, xã Hà Bắc",,,0979.415.798,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
@@ -52,7 +52,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11113-hcc-1,xa,31,11113,Tân Kỳ,hcc,,"Thôn Ngọc Lâm, xã Tân Kỳ",,,0376.402.638,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11131-hcc-1,xa,31,11131,Chí Minh,hcc,,"Thôn Mỹ Ân, xã Chí Minh",,,0987.542.228,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11140-hcc-1,xa,31,11140,Lạc Phượng,hcc,,"Thôn Hàm Hy, xã Lạc Phượng",,,02203.749.128,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
-11146-hcc-1,xa,31,11146,Nguyên Giáp,hcc,,Xã Nguyên Giáp,,,0912.417.727,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11146-hcc-1,xa,31,11146,Nguyên Giáp,hcc,,Xã Nguyên Giáp,,,0912.417.727,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản chỉ ghi tên xã, chưa có số nhà, thôn"
 11167-hcc-1,xa,31,11167,Tân An,hcc,,"Thôn Đồng Lạc, xã Tân An",,,0978.358.573,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11218-hcc-1,xa,31,11218,Hồng Châu,hcc,,"Thôn Tuy Lai, xã Hồng Châu",,,0907.280.888,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11224-hcc-1,xa,31,11224,Khúc Thừa Dụ,hcc,,"Thôn Động Trạch, xã Khúc Thừa Dụ",,,0387.662.999,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
