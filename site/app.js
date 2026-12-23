@@ -72,7 +72,7 @@ function fmtDate(s) {
 function typesOf(unitCode) { return new Set((D.oByUnit.get(unitCode) || []).map((o) => o.office_type)); }
 
 function route() {
-  // Đường dẫn dạng #01 (tỉnh), #01/tinh (cơ quan cấp tỉnh) và #01-00004 (xã).
+  // Đường dẫn dạng #01 (tỉnh), #01/cong_an (một loại cơ quan trong tỉnh) và #01-00004 (xã).
   const raw = location.hash.replace(/^#/, "");
   const [path, tab] = raw.split("/");
   const parts = path.split("-").filter(Boolean);
@@ -82,7 +82,7 @@ function route() {
   if (parts.length === 0) return home(view);
   const p = D.pByCode.get(parts[0]);
   if (!p) return notFound(view);
-  if (parts.length === 1) return province(view, p, tab === "tinh" ? "tinh" : "xa");
+  if (parts.length === 1) return province(view, p, tab === "tinh" ? "ubnd" : tab);
   const c = D.cByCode.get(parts[1]);
   if (!c || c.p !== p.code) return notFound(view);
   commune(view, p, c);
@@ -143,13 +143,31 @@ function stat(n, label) { return el("li", {}, el("strong", {}, nf(n)), el("span"
 
 /* ---------- Trang tỉnh ---------- */
 
+// Các mục cơ quan, xếp theo nhu cầu tra cứu. "group" gộp nhiều loại vào một mục.
+const SECTIONS = [
+  { key: "ubnd", label: "UBND", title: "Uỷ ban nhân dân", types: ["ubnd"] },
+  { key: "hcc", label: "Hành chính công", title: "Trung tâm phục vụ hành chính công", types: ["hcc", "diem_tiep_nhan"] },
+  { key: "cong_an", label: "Công an", title: "Công an", types: ["cong_an"] },
+  { key: "thue", label: "Thuế", title: "Cơ quan thuế", types: ["thue"] },
+  { key: "tram_y_te", label: "Y tế", title: "Trạm y tế", types: ["tram_y_te"] },
+  { key: "khac", label: "Khác", title: "Cơ quan khác", types: ["khac"] },
+];
+// Mục luôn hiện ở trang xã, kể cả khi chưa có dữ liệu
+const CORE = ["ubnd", "hcc", "cong_an", "thue"];
+
+function provinceOffices(code, sec) {
+  const all = [...(D.oByProv.get(code) || [])];
+  for (const c of D.cByProv.get(code) || []) all.push(...(D.oByUnit.get(c.code) || []));
+  return groupOffices(all.filter((o) => sec.types.includes(o.office_type)), TYPE_ORDER)
+    .sort((a, b) => (a.level === "tinh" ? 0 : 1) - (b.level === "tinh" ? 0 : 1));
+}
+
 function province(view, p, tab) {
   crumbs({ label: "Toàn quốc", href: "#" }, { label: p.full });
   document.title = p.full + " · Cơ sở dữ liệu hành chính Việt Nam";
   const list = D.cByProv.get(p.code) || [];
   const counts = {};
   for (const c of list) counts[c.type] = (counts[c.type] || 0) + 1;
-  const provOffices = D.oByProv.get(p.code) || [];
   const withData = list.filter((c) => D.oByUnit.has(c.code)).length;
 
   view.append(
@@ -160,16 +178,16 @@ function province(view, p, tab) {
       el("li", {}, el("b", {}, withData), `/${list.length} xã có địa chỉ cơ quan`)),
   );
 
+  const secs = SECTIONS.map((s) => ({ ...s, offices: provinceOffices(p.code, s) }))
+    .filter((s) => s.offices.length || CORE.includes(s.key));
+  const cur = secs.find((s) => s.key === tab);
   const tabs = el("div", { class: "tabs", role: "tablist" },
-    el("a", { role: "tab", href: `#${p.code}`, "aria-selected": String(tab === "xa") }, `Xã, phường (${list.length})`),
-    el("a", { role: "tab", href: `#${p.code}/tinh`, "aria-selected": String(tab === "tinh") }, `Cơ quan cấp tỉnh (${groupOffices(provOffices, TYPE_ORDER).length})`));
+    el("a", { role: "tab", href: `#${p.code}`, "aria-selected": String(!cur) }, "Xã, phường ", el("span", { class: "n" }, list.length)),
+    ...secs.map((s) => el("a", { role: "tab", href: `#${p.code}/${s.key}`, "aria-selected": String(cur === s) },
+      s.label, " ", el("span", { class: "n" }, s.offices.length))));
   view.append(tabs);
 
-  if (tab === "tinh") {
-    if (!provOffices.length) view.append(empty("Chưa có địa chỉ cơ quan cấp tỉnh."));
-    for (const o of groupOffices(provOffices, TYPE_ORDER)) view.append(officeCard(o));
-    return;
-  }
+  if (cur) return officeList(view, p, cur);
 
   const input = el("input", { type: "search", class: "filter", placeholder: `Lọc ${list.length} xã, phường…`, "aria-label": "Lọc xã, phường" });
   let kind = "";
@@ -198,6 +216,61 @@ function province(view, p, tab) {
   draw();
 }
 
+// Danh sách một loại cơ quan trong tỉnh: cấp tỉnh trước (thẻ đầy đủ), cấp xã sau (dòng gọn, lọc được).
+function officeList(view, p, sec) {
+  const top = sec.offices.filter((o) => o.level === "tinh");
+  const xa = sec.offices.filter((o) => o.level === "xa");
+  if (!sec.offices.length) {
+    view.append(empty(`Chưa có địa chỉ ${sec.title.toLowerCase()} nào ở ${p.full}.`, true));
+    return;
+  }
+  if (top.length) {
+    view.append(el("h2", { class: "section" }, sec.key === "thue" ? "Thuế tỉnh và Thuế cơ sở" : "Cấp tỉnh"));
+    if (sec.key === "thue") view.append(el("p", { class: "hint" }, "Mỗi Thuế cơ sở phụ trách nhiều xã, phường. Xem phạm vi trên trang của Thuế tỉnh."));
+    const ol = el("ul", { class: "olist" });
+    for (const o of top) ol.append(officeRow(o));
+    view.append(ol);
+  }
+  if (xa.length) {
+    const total = D.cByProv.get(p.code).length;
+    view.append(el("h2", { class: "section" }, `Cấp xã · ${xa.length}/${total} xã, phường đã có địa chỉ`));
+    const input = el("input", { type: "search", class: "filter", placeholder: "Lọc theo tên xã, phường hoặc địa chỉ…", "aria-label": "Lọc" });
+    const ol = el("ul", { class: "olist" });
+    const draw = () => {
+      const q = fold(input.value);
+      ol.replaceChildren();
+      for (const o of xa) {
+        const c = D.cByCode.get(o.unit_code);
+        if (q && !fold((c ? c.full : "") + " " + (o.address || "")).includes(q)) continue;
+        ol.append(officeRow(o, c));
+      }
+      if (!ol.children.length) ol.append(el("li", { class: "none" }, "Không có kết quả."));
+    };
+    input.addEventListener("input", draw);
+    view.append(el("div", { class: "toolbar" }, input), ol);
+    draw();
+  }
+}
+
+// Một dòng gọn: tên, địa chỉ, nút gọi và chỉ đường.
+function officeRow(o, c) {
+  const title = c ? c.full : (o.name || SECTIONS.find((s) => s.types.includes(o.office_type)).title);
+  const addr = o.address_full || o.address;
+  const phone = (o.phone || "").split(/\s*[;,]\s*/).filter(Boolean)[0];
+  return el("li", {},
+    el("div", { class: "otext" },
+      c ? el("a", { href: `#${c.p}-${c.code}`, class: "oname" }, title) : el("strong", { class: "oname" }, title),
+      el("span", { class: addr ? "" : "muted" }, addr || "Chưa có địa chỉ")),
+    el("div", { class: "oacts" },
+      phone ? el("a", { class: "btn sm", href: "tel:" + phone.replace(/[^\d+]/g, ""), title: "Gọi " + phone }, "Gọi") : null,
+      addr ? el("a", { class: "btn sm", href: mapUrl(o), target: "_blank", rel: "noopener" }, "Chỉ đường") : null));
+}
+
+function mapUrl(o) {
+  const q = o.latitude && o.longitude ? `${o.latitude},${o.longitude}` : (o.address_full || o.address);
+  return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+}
+
 function unitRow(c, prov) {
   const t = typesOf(c.code);
   return el("li", {}, el("a", { href: `#${c.p}-${c.code}` },
@@ -220,21 +293,33 @@ function commune(view, p, c) {
       c.postal ? el("li", {}, "Mã bưu chính ", el("b", {}, c.postal)) : null,
       c.island ? el("li", {}, "Hải đảo") : null),
   );
-  const offices = groupOffices(D.oByUnit.get(c.code) || [], TYPE_ORDER);
-  if (!offices.length) {
-    view.append(empty("Chưa có địa chỉ cơ quan cho đơn vị này.", true));
-  } else {
-    const missing = TAG_TYPES.filter((k) => !offices.some((o) => o.office_type === k));
-    for (const o of offices) view.append(officeCard(o));
-    if (missing.length) view.append(el("p", { class: "hint" },
-      `Chưa có: ${missing.map((k) => SHORT[k][0].toLowerCase()).join(", ")}. `,
-      el("a", { href: ISSUE_URL, rel: "noopener" }, "Báo địa chỉ có nguồn")));
-  }
-  const provOffices = groupOffices(D.oByProv.get(p.code) || [], TYPE_ORDER);
-  if (provOffices.length) {
-    view.append(el("details", { class: "more" },
-      el("summary", {}, `Cơ quan cấp tỉnh (${provOffices.length})`),
-      ...provOffices.map(officeCard)));
+  const own = D.oByUnit.get(c.code) || [];
+  const provOffices = D.oByProv.get(p.code) || [];
+  const secs = SECTIONS.map((s) => {
+    const mine = groupOffices(own.filter((o) => s.types.includes(o.office_type)), TYPE_ORDER);
+    // Thuế không chia theo xã: hiện Thuế tỉnh và dẫn sang danh sách Thuế cơ sở
+    const fromProv = s.key === "thue" ? provOffices.filter((o) => o.office_type === "thue" && /^Thuế (tỉnh|thành phố)/i.test(o.name || "")) : [];
+    return { ...s, list: [...mine, ...fromProv] };
+  }).filter((s) => s.list.length || CORE.includes(s.key));
+
+  view.append(el("nav", { class: "jump", "aria-label": "Chuyển nhanh" },
+    ...secs.map((s) => el("a", { href: `#${p.code}-${c.code}`, class: s.list.length ? "" : "off",
+      onclick: (e) => { e.preventDefault(); document.getElementById("s-" + s.key).scrollIntoView({ behavior: "smooth" }); } }, s.label))));
+
+  for (const s of secs) {
+    const box = el("section", { class: "osec", id: "s-" + s.key }, el("h2", { class: "section" }, s.title));
+    if (!s.list.length) {
+      box.append(el("div", { class: "empty" }, el("p", {}, "Chưa có. ",
+        el("a", { href: ISSUE_URL, rel: "noopener" }, "Báo địa chỉ có nguồn"))));
+    } else {
+      for (const o of s.list) box.append(officeCard(o));
+    }
+    if (s.key === "thue") {
+      const n = provOffices.filter((o) => o.office_type === "thue").length;
+      box.append(el("p", { class: "hint" }, "Thuế cơ sở phụ trách theo khu vực nhiều xã. ",
+        el("a", { href: `#${p.code}/thue` }, `Xem ${n} cơ quan thuế của ${p.full}`)));
+    }
+    view.append(box);
   }
 }
 
@@ -249,10 +334,7 @@ function officeCard(o) {
   const actions = el("div", { class: "actions" });
   const phones = (o.phone || "").split(/\s*[;,]\s*/).filter(Boolean);
   for (const ph of phones) actions.append(el("a", { class: "btn primary", href: "tel:" + ph.replace(/[^\d+]/g, "") }, "Gọi " + ph));
-  if (addr) {
-    const q = o.latitude && o.longitude ? `${o.latitude},${o.longitude}` : addr;
-    actions.append(el("a", { class: "btn", href: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q), target: "_blank", rel: "noopener" }, "Chỉ đường"));
-  }
+  if (addr) actions.append(el("a", { class: "btn", href: mapUrl(o), target: "_blank", rel: "noopener" }, "Chỉ đường"));
   const web = o.website && safeUrl(o.website);
   if (web) actions.append(el("a", { class: "btn", href: web, target: "_blank", rel: "noopener nofollow" }, "Trang web"));
 

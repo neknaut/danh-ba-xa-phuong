@@ -120,3 +120,25 @@ h2.section { font-size: 18px; margin: 32px 0 0; }
   .card dt { margin-top: 6px; }
   .results small { display: none; }
 }
+
+/* Danh sách một loại cơ quan */
+.tabs .n { font-size: 12px; font-weight: 500; color: var(--muted); background: var(--soft); border-radius: 99px; padding: 1px 7px; margin-left: 2px; }
+.tabs a[aria-selected=true] .n { background: var(--accent-soft); color: var(--accent); }
+.olist { display: grid; gap: 6px; padding: 0; margin: 8px 0 0; list-style: none; max-width: 900px; }
+.olist > li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.olist .none { color: var(--muted); background: transparent; border: 0; padding: 8px 2px; }
+.otext { display: grid; gap: 1px; }
+.oname { font-weight: 600; color: var(--ink); text-decoration: none; }
+a.oname:hover { color: var(--accent); }
+.otext span { font-size: 14px; color: var(--muted); }
+.oacts { display: flex; gap: 6px; flex-shrink: 0; }
+.btn.sm { height: 32px; padding: 0 10px; font-size: 13px; }
+@media (max-width: 560px) { .olist > li { flex-direction: column; align-items: stretch; } .oacts .btn { flex: 1; justify-content: center; } }
+
+/* Trang xã: mục theo loại cơ quan */
+.jump { position: sticky; top: 64px; z-index: 5; display: flex; gap: 6px; overflow-x: auto; padding: 8px 0; margin-bottom: 4px; background: var(--bg); }
+.jump a { flex-shrink: 0; padding: 6px 12px; border: 1px solid var(--line); border-radius: 99px; background: var(--card); color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; }
+.jump a:hover { border-color: var(--accent); color: var(--accent); }
+.jump a.off { color: var(--muted); border-style: dashed; }
+.osec { scroll-margin-top: 120px; max-width: 760px; }
+.osec h2.section { margin: 22px 0 10px; }
