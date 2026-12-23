@@ -193,6 +193,12 @@ class Pipeline(unittest.TestCase):
         self.expect_error([self.office(office_id="99-tram_y_te-1", level="tinh", unit_code="", unit_name="",
                                        office_type="tram_y_te")], "không dùng cho cấp")
 
+    def test_hospital_needs_name_and_province_level(self):
+        hosp = dict(office_id="99-benh_vien-1", level="tinh", unit_code="", unit_name="", office_type="benh_vien")
+        self.expect_error([self.office(**hosp)], "cần ghi tên cơ quan")
+        self.expect_error([self.office(office_id="99001-benh_vien-1", office_type="benh_vien", name="Bệnh viện A")],
+                          "không dùng cho cấp")
+
     def test_rejects_bad_links_and_unknown_source(self):
         self.expect_error([self.office(facebook="https://example.com/x")], "facebook")
         self.expect_error([self.office(source_id="khong-co")], "chưa khai báo")

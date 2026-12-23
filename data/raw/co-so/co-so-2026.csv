@@ -1,0 +1,11 @@
+province_code,office_type,unit_code,ten,dia_chi,dien_thoai,email,trang,ghi_chu,nguon
+42,benh_vien,,Bệnh viện Đa khoa tỉnh Hà Tĩnh,Số 75 - đường Hải Thượng Lãn Ông - phường Thành Sen - tỉnh Hà Tĩnh,02393 855569,Bvdkhatinh@gmail.com,bvdkht.vn,,
+42,benh_vien,,Bệnh viện Phổi Hà Tĩnh,"Số 06, đường Đồng Môn, Phường Thành Sen, Tỉnh Hà Tĩnh",,,benhvienphoi.hatinh.gov.vn,"Chân trang ghi email, đường dây nóng trùng của Bệnh viện Đa khoa tỉnh, chưa chép",
+42,benh_vien,,Bệnh viện Y học cổ truyền Hà Tĩnh,Đường Hà Hoàng - Đoài Thịnh - Thạch Trung - Tp Hà Tĩnh,02393.856.663,,bvyhoccotruyenhatinh.vn,,
+42,benh_vien,,Bệnh viện Phục hồi chức năng Hà Tĩnh,Số 223 - Nguyễn Công Trứ - Phường Thành Sen - Tỉnh Hà Tĩnh,02393.856.657,bvphcnht@gmail.com,bvphcnhatinh.vn,,
+42,benh_vien,,Bệnh viện Sức khỏe tâm thần Hà Tĩnh,"Số 08 đường Đồng Môn, phường Thành Sen, tỉnh Hà Tĩnh",0239 3856 690,bvtamthan@hatinh.gov.vn,benhviensuckhoetamthanhatinh.vn,,
+42,benh_vien,,Bệnh viện Mắt Hà Tĩnh,"Số 95 Đường vũ Quang, Thành Phố Hà Tĩnh, tỉnh Hà Tĩnh",,,benhvienmathatinh.vn,,
+42,trung_tam_y_te,,Trung tâm Y tế Tiên Điền,"Số 68, đường Nguyễn Du, xã Tiên Điền, tỉnh Hà Tĩnh",,bvdknghixuan@hatinh.gov.vn,trungtamytenghixuan.vn,,
+42,trung_tam_y_te,,Trung tâm Y tế Thạch Hà,"Xã Thạch Hà, tỉnh Hà Tĩnh",086.201.3121,benhvienthachha@gmail.com,trungtamytethachha.vn,,
+12,benh_vien,,Bệnh viện Đa khoa tỉnh Lai Châu,Số 098 - Đường 30/4 - Phường Tân Phong - Tỉnh Lai Châu,02133.875.185,benhviendklc@gmail.com,benhviendklaichau.vn,,
+12,trung_tam_y_te,,Bệnh viện đa khoa Phong Thổ,"xã Phong Thổ, Tỉnh Lai Châu",02133896115,ttytpt.soyt@laichau.gov.vn,soyte.laichau.gov.vn/ttytphongtho,,
