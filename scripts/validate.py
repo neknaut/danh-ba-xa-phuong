@@ -13,7 +13,7 @@ def run():
     prov, units, srcs = load_ref()
     check_sources(srcs, errors)
     check_village_counts(units, srcs, errors)
-    check_village_provinces(prov, srcs, errors)
+    check_village_provinces(prov, units, srcs, errors)
     check_villages(units, srcs, errors)
     rows = read_rows(errors)
     for fname, line, r in rows:

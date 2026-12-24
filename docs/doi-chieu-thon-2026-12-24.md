@@ -1,0 +1,23 @@
+# Kết quả đối chiếu tên thôn ngày 24/12/2026
+
+Đã thay nguồn tạm cho 4.451 dòng, bổ sung 17 tên và sửa hai cách ghi. Tổng số tăng từ 47.966 lên 47.983. Có 42.688 dòng còn dùng bảng tổng hợp. Đối chiếu `source_id` của từng tên với [danh mục nguồn](../data/sources.csv). [Bảng theo tỉnh](../data/villages/audit.csv) phân biệt số dòng tạm với chênh lệch tổng.
+
+## 17 tên bổ sung
+
+| Mã xã | Xã | Tên và căn cứ |
+|---|---|---|
+| 30112 | Mỹ Hiệp, Đồng Tháp | [UBND xã liệt kê 15 ấp](https://myhiep.dongthap.gov.vn/gi%E1%BB%9Bi-thi%E1%BB%87u). Ngoài ấp 1 đến 4 đã có, bổ sung Bình Phú Lợi, Bình Hòa, Bình Linh, Bình Mỹ A, Bình Mỹ B, Bình Tân, Bình Hưng và Mỹ Long 1 đến 4. |
+| 01327 | Cô Ba, Cao Bằng | [Thông báo 39/TB-UBND](https://coba.caobang.gov.vn/thoi-su/thong-bao-sap-xep-sap-nhap-xom-tren-dia-ban-xa-co-ba-1064147), mục 1–4, ghi xóm Khuổi Giào. Đối chiếu cả 15 xóm và ghi các xóm cũ hợp thành. |
+| 01456 | Quang Hán, Cao Bằng | [Nghị quyết 16/NQ-HĐND](https://quanghan.caobang.gov.vn/hoat-dong-hdnd-ubnd/nghi-quyet-ve-viec-sap-xep-sap-nhap-dat-ten-cac-xom-tren-dia-ban-xa-quang-han-1063816), phụ lục trang 3–4, STT 14 ghi xóm Minh Khai. Xã còn 16 xóm. |
+| 01774 | Tam Kim, Cao Bằng | [Trang thông tin xã Tam Kim](https://tamkim.caobang.gov.vn/trang-chu/xom-phai-khat-ngay-hoi-dai-doan-ket-toan-dan-toc-gan-voi-ngay-van-hoa-viet-nam-nam-2026-1083791) xác nhận xóm Phai Khắt. Còn 11 tên khác của xã cần đối chiếu. |
+| 15229 | Thành Vinh, Thanh Hóa | [Thông tin công bố nghị quyết của xã](https://thanhvinh.thanhhoa.gov.vn/kinh-te-chinh-tri-132446/xa-thanh-vinh-to-chuc-le-cong-bo-nghi-quyet-quyet-dinh-ve-sap-xep-sap-nhap-thon-va-cong-tac-to-chuc-can-bo-767135) ghi thôn Thành Mỹ hợp thành từ Tây Hương, Lệ Cẩm 1 và Lệ Cẩm 2. Ghi lại nguồn gốc 10 thôn mới và 2 thôn giữ nguyên. |
+| 15976 | Hoằng Châu, Thanh Hóa | [Danh mục của Sở Nội vụ](https://i.baothanhhoa.vn/news/2631/245d1162335t09395l1-thong-ke-thong7.docx) ghi Phượng Ngô ở STT 6, thiếu tiền tố. [Trang xã xác nhận 14/14 thôn](https://hoangchau.thanhhoa.gov.vn/mttq-va-cac-doan-the/hoang-chau-soi-noi-cac-hoat-dong-ngay-hoi-dai-doan-ket-toan-dan-toc-lan-toa-suc-manh-doan-ket-tu-moi-khu-dan-cu-840023). Hai nguồn kết hợp xác định tên và loại. |
+| 23149 | Tánh Linh, Lâm Đồng | [Thông báo 2424/TB-UBND](https://tanhlinh.lamdong.gov.vn/thong-bao/thong-bao-ve-viec-cong-bo-so-lieu-so-ho-cua-cac-thon-tren-dia-ban-xa-tanh-linh-nam-2026-1103572) ngày 17/12, mục 1 ghi 12 thôn. Bổ sung Biển Lạc theo STT 1 và sửa Lạc thuận thành Lạc Thuận theo STT 7. |
+
+## Cách đối chiếu các phụ lục
+
+- **Thanh Hóa.** [Báo Thanh Hóa đăng lại danh mục theo Công văn 5487/SNV-XDCQ&CTTN](https://baothanhhoa.vn/danh-sach-ten-goi-thon-to-dan-pho-thuoc-cac-xa-phuong-tren-dia-ban-tinh-thanh-hoa-296782.htm) của Sở Nội vụ, số liệu ngày 20/07. So theo 166 xã, phường và 1.933 tên. Ở Thạch Quảng, phụ lục viết “Thông Quảng Phong”. [Quyết định 1717/QĐ-UBND](https://qppl.thanhhoa.gov.vn/vbpq_thanhhoa.nsf/str/471B920A378DBC8C47258E13000D51EC/$file/DT-VBDTPT541646293-6-20261781012315384_anhnh_09-06-2026-23-39-26_signed.pdf) trang 83, STT 5, cùng số hộ và diện tích, ghi “Thôn Quảng Phong”. Sửa tên bị tách nhầm “g Quảng Phong” thành “Quảng Phong”.
+- **Đắk Lắk.** Điều 3 [Quyết định 131/2026/QĐ-UBND](https://congbao.daklak.gov.vn/FileCongBao/3045_13871.pdf) có hiệu lực ngày 06/11 xác nhận 1.546 đơn vị, thay mốc dự kiến 1.556. Có 1.332 tên khớp theo xã, loại và tên. Thêm 168 tên có căn cứ ở [phụ lục 1 Quyết định 2545/QĐ-UBND](https://vpubnd.daklak.gov.vn/Documents/Detail/11829) về địa bàn dân tộc thiểu số và miền núi. Phụ lục chuyên đề chỉ chứng minh cách ghi tại thời điểm ban hành. Cần tiếp tục so các tên khác nhau giữa hai quyết định với nghị quyết đặt tên của xã. Giữ nguồn tạm cho 46 dòng, gồm 30 ở Phú Hòa 1 và 2 do phụ lục 131 ghi cả hai nhóm là “Xã Phú Hòa”, 16 ở Tuy Hòa, Bình Kiến, Xuân Thọ, Hòa Hiệp và Hòa Xuân.
+- **Tây Ninh.** Đối chiếu cột tên ấp, khu phố theo từng xã, phường của [Quyết định 158/2026/QĐ-UBND](https://congbao.tayninh.gov.vn/index.php/laws/detail/158-2026-QD-UBND-78973/?download=1&id=0), Công báo số 44, từ trang 52. 976 dòng khớp. Ba trường hợp còn chờ là ấp Bến Cầu ở Hòa Hội, khu phố Thọ Phú ở Long An và khu phố Lợi Bình Nhơn ở Khánh Hậu. Phụ lục lần lượt ghi Bền Cầu, Đạo Thạnh và Xuân Cầu. Chưa xác định đây có phải các cặp đổi tên.
+
+Giữ mã xã và tên hiện có khi chỉ khác Unicode, viết hoa, vị trí dấu thanh Hòa/Hoà, Hóa/Hoá, dấu nháy, tiền tố loại hình viết tắt hoặc cách ghi “tổ dân phố số”. Không tự thay tên theo thứ tự dòng. Các tổng theo xã trong [village-counts.csv](../data/units/village-counts.csv) gồm cả địa phương đã có số lượng nhưng còn tên tạm. Chỉ so bằng tổng cấp tỉnh khi đủ mã xã. Nếu mới có một phần thì kiểm tra tổng đã nhập không vượt mốc đã công bố.

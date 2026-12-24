@@ -23,7 +23,7 @@ province_code,province_full_name,count_before,count_after,status,as_of,source_id
 51,Tỉnh Quảng Ngãi,1710,1098,done,2026-07-07,bvh-quangngai-thon-2026
 52,Tỉnh Gia Lai,2693,1400,done,2026-07-02,vov-gialai-thon-2026
 56,Tỉnh Khánh Hòa,1233,880,done,2026-06-26,vnp-khanhhoa-thon-2026
-66,Tỉnh Đắk Lắk,2801,1556,plan,2026-07-02,vov-daklak-thon-2026
+66,Tỉnh Đắk Lắk,2801,1546,done,2026-11-06,dl-131-2026
 68,Tỉnh Lâm Đồng,2773,1376,done,2026-07-26,bld-lamdong-baucu-2026
 75,Thành phố Đồng Nai,1771,599,plan,2026-06-22,vov-dongnai-ap-2026
 79,Thành phố Hồ Chí Minh,5947,3925,done,2026-07-13,dbnd-hcm-khupho-2026

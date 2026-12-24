@@ -1,6 +1,6 @@
 province_code,rows,compiled_list,reference_count,difference,status,as_of,source_id
 01,2766,2766,2755,11,done,2026-07-01,ct-hanoi-thon-2026
-04,914,914,917,-3,done,2026-07-24,tp-caobang-thon-2026
+04,917,885,917,0,done,2026-07-24,tp-caobang-thon-2026
 08,1803,1803,1890,-87,plan,2026-06-13,nd-tuyenquang-thon-2026
 11,888,888,888,0,done,2026-09-11,vnp-dienbien-thon-2026
 12,616,616,616,0,plan,2026-06-10,lc-1169-2026
@@ -14,7 +14,7 @@ province_code,rows,compiled_list,reference_count,difference,status,as_of,source_
 31,1723,1723,1723,0,plan,2026-06-13,tp-haiphong-thon-2026
 33,1313,1313,1322,-9,plan,2026-06-29,vnp-thon-tdp-2026-06-29
 37,1754,1754,1753,1,plan,2026-06-29,vnp-ninhbinh-thon-2026
-38,1931,1931,1933,-2,done,2026-06-27,xdcs-thanhhoa-thon-2026
+38,1933,0,1933,0,done,2026-06-27,xdcs-thanhhoa-thon-2026
 40,2014,2014,2026,-12,plan,2026-06-06,nd-nghean-thon-2026
 42,827,0,827,0,done,2026-12-21,ht-bau-cu-thon-2026
 44,916,916,916,0,done,2026-06-30,vov-quangtri-thon-2026
@@ -23,12 +23,12 @@ province_code,rows,compiled_list,reference_count,difference,status,as_of,source_
 51,1097,1097,1098,-1,done,2026-07-07,bvh-quangngai-thon-2026
 52,1400,1400,1400,0,done,2026-07-02,vov-gialai-thon-2026
 56,876,876,880,-4,done,2026-06-26,vnp-khanhhoa-thon-2026
-66,1546,1546,1556,-10,plan,2026-07-02,vov-daklak-thon-2026
-68,1375,1375,1376,-1,done,2026-07-26,bld-lamdong-baucu-2026
+66,1546,46,1546,0,done,2026-11-06,dl-131-2026
+68,1376,1364,1376,0,done,2026-07-26,bld-lamdong-baucu-2026
 75,601,601,599,2,plan,2026-06-22,vov-dongnai-ap-2026
 79,3922,3922,3925,-3,done,2026-07-13,dbnd-hcm-khupho-2026
-80,979,979,979,0,done,2026-07-08,tp-tayninh-ap-2026
-82,1282,1282,1293,-11,done,2026-06-25,vov-dongthap-ap-2026
+80,979,3,979,0,done,2026-07-08,tp-tayninh-ap-2026
+82,1293,1278,1293,0,done,2026-06-25,vov-dongthap-ap-2026
 86,1496,1496,,,,,
 91,1484,1484,1492,-8,done,2026-07-24,snv-angiang-ap-2026
 92,1229,1229,1230,-1,done,2026-09-29,dt-cantho-ap-2026

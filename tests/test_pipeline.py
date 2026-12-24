@@ -193,6 +193,30 @@ class Pipeline(unittest.TestCase):
         self.expect_error([self.office(office_id="99-tram_y_te-1", level="tinh", unit_code="", unit_name="",
                                        office_type="tram_y_te")], "không dùng cho cấp")
 
+    def test_partial_village_counts(self):
+        self.import_units()
+        directory = self.tmp / "data/units"
+        counts = [dict(unit_code=code, unit_full_name=name, province_code="99",
+                       count_after="1", source_id="fake-src")
+                  for code, name in [("99001", "Phường Mẫu Một"), ("99002", "Xã Mẫu Hai"),
+                                     ("99003", "Đặc khu Mẫu Ba")]]
+        names = [dict(unit_code=c["unit_code"], unit_full_name=c["unit_full_name"],
+                      province_code="99", village_type="thon", village_name="A", source_id="fake-src")
+                 for c in counts]
+        def validate(n, target, rows):
+            write(directory / "village-counts-provinces.csv", [
+                dict(province_code="99", province_full_name="Tỉnh Thử Nghiệm", count_after=str(target),
+                     status="done", as_of="2026-01-01", source_id="fake-src")], self.c.VILLAGE_PROVINCE_FIELDS)
+            write(directory / "village-counts.csv", counts[:n], self.c.VILLAGE_COUNT_FIELDS)
+            write(directory / "villages.csv", names[:rows], self.c.VILLAGE_FIELDS)
+            return self.run_script("validate.py")
+        for n in (1, 3):
+            result = validate(n, 3, n)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("vượt tổng tỉnh", validate(2, 1, 2).stdout)
+        self.assertIn("khác tổng tỉnh", validate(3, 4, 3).stdout)
+        self.assertIn("có 0 dòng", validate(2, 3, 1).stdout)
+
     def test_village_names_checked_against_count(self):
         v = {"unit_code": "99001", "unit_full_name": "Phường Mẫu Một", "province_code": "99",
              "village_type": "to_dan_pho", "village_name": "1", "formed_from": "", "source_id": "fake-src"}

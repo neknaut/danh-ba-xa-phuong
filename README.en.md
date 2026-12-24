@@ -57,7 +57,7 @@ Run `python scripts/serve.py` with Python 3.12 and open [localhost](http://127.0
 | [`data/units/provinces.csv`](data/units/provinces.csv) | 34 provinces and cities |
 | [`data/units/communes.csv`](data/units/communes.csv) | 3,321 communes, wards and special zones, with postal codes |
 | [`dist/offices.csv`](dist/offices.csv), [`dist/offices.json`](dist/offices.json) | Government offices, sourced per column |
-| [Villages](data/units/villages.csv) · [Audit by province](data/villages/audit.csv) | 47,966 names, including 47,139 provisional records from compiled lists |
+| [Villages](data/units/villages.csv) · [Audit by province](data/villages/audit.csv) | 47,983 names, including 42,688 provisional records from compiled lists |
 | [Province mapping](data/address_mapping/provinces-2025-07-01.csv) | 63 former names to 34 codes. Province level only |
 | [Population and area](data/demographics/provinces-2025-07-01.csv) | 23 merged units on 1 July 2025 under [Resolution 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) |
 | [`boundaries/`](boundaries/README.md) | GeoJSON boundaries (OpenStreetMap, ODbL) |
@@ -112,7 +112,7 @@ Build locally: `python scripts/build.py && python scripts/build_api.py` (writes 
 
 ## Coverage
 
-As of 23 December 2026. Per province: [COVERAGE.md](COVERAGE.md). An empty cell means **no
+As of 24 December 2026. Per province: [COVERAGE.md](COVERAGE.md). An empty cell means **no
 source yet**; nothing is guessed.
 
 | Part | Status |
