@@ -1,12 +1,18 @@
 # Kết quả đối chiếu tên thôn ngày 24/12/2026
 
-Sau hai đợt, [danh mục](../data/units/villages.csv) có **47.983 dòng**. Trong đó 16.710 dòng có nguồn ngoài bảng tổng hợp, 31.273 dòng ở 31 tỉnh, thành còn chờ đối chiếu. Tra `source_id` trong [danh mục nguồn](../data/sources.csv) để xem loại nguồn, ngày, đường dẫn và phạm vi sử dụng. [Bảng theo tỉnh](../data/villages/audit.csv) tách số dòng còn chờ khỏi chênh lệch với tổng tham chiếu.
+Sau ba đợt, [danh mục](../data/units/villages.csv) có **47.983 dòng**. Trong đó 18.203 dòng có nguồn ngoài bảng tổng hợp, 29.780 dòng ở 31 tỉnh, thành còn chờ đối chiếu. Tra `source_id` trong [danh mục nguồn](../data/sources.csv) để xem loại nguồn, ngày, đường dẫn và phạm vi sử dụng. [Bảng theo tỉnh](../data/villages/audit.csv) tách số dòng còn chờ khỏi chênh lệch với tổng tham chiếu.
+
+## Đợt 3 · Vĩnh Long
+
+[Phụ lục Quyết định 4834/QĐ-UBND ngày 03/08/2026](https://cdn.thuvienphapluat.vn/uploads/laodongtienluong/20230301/NPKP/03082026/PL-QD-4834.pdf) của UBND tỉnh được đăng lại trên Thư Viện Pháp Luật. Có **1.496 dòng** thuộc 124 xã, phường. Đã thay nguồn cho **1.493 tên**, giữ nguyên các tên trong CSV và nâng số đơn vị có số lượng lên **842**. Đếm riêng các dòng địa bàn dưới từng tiêu đề, đối chiếu với số tổ của xã, phường và số tên trong CSV. Chưa gán trạng thái hoàn thành cấp tỉnh từ phụ lục về an ninh, trật tự.
+
+Ba dòng còn chờ gồm ấp Phú Mỹ tại Châu Thành (29374), STT 34.15 ghi “Áp Phú Mỹ”, cùng ấp Long Hậu và ấp Bến Ngự tại Mỹ Long (29419). Trang 16 ghi hai dòng cuối dưới tiêu đề 46 với STT 47, trùng số của xã Vinh Kim ở trang 17. Giữ mã hiện có, chờ văn bản xác nhận của xã.
 
 ## Đợt 2 · 10 tỉnh, thành
 
 Đợt này thay nguồn cho **11.415 dòng**, gồm 7.561 dòng từ văn bản trên cổng nhà nước, 5 từ bài của xã và 3.849 từ bản đăng lại một phụ lục của UBND TP.HCM. Không thêm hoặc xóa dòng tên. Bổ sung số lượng cho 283 đơn vị cấp xã, nâng tổng lên [718 đơn vị](../data/units/village-counts.csv).
 
-| Tỉnh, thành | Thay nguồn | Còn tạm | Căn cứ và giới hạn |
+| Tỉnh, thành | Thay nguồn | Còn tạm sau đợt 2 | Căn cứ và giới hạn |
 |---|---:|---:|---|
 | Tuyên Quang | 1.700 | 103 | [QĐ 2103/QĐ-UBND](https://sodantocvatongiao.tuyenquang.gov.vn/vi/tin-bai/bo-dan-toc-va-ton-giao-cong-bo-danh-sach-thon-vung-dtts-mien-nui-giai-doan-2026-2030?type=NEWS&id=259560), [phần 1](https://khodulieu.sohoa.tuyenquang.gov.vn/congthongtin/media/ba2627e01d31c31e8c2a47f626654ffc.pdf) và [phần 2](https://khodulieu.sohoa.tuyenquang.gov.vn/congthongtin/media/89943966d3bd5a024836cfd37f3be385.pdf). Có 1.730 dòng thuộc phạm vi chuyên đề. Giữ riêng các trường hợp khác tên, khác số hoặc thiếu thành phần tên. Mốc 1.890 là kế hoạch. |
 | Hải Phòng | 1.723 | 0 | [QĐ 4337/QĐ-UBND](https://cdn.haiphong.gov.vn/gov-hpg/1/steeringdocument/2026/10/quyet-dinh-so-4337-so-luong-to-bao-ve-an-ninh-trat-tu-tren-dia-ban-thanh-pho639279964044306294.pdf), phụ lục II, 114 đơn vị cấp xã. Bỏ chữ g bị tách nhầm từ “Thông” trong ba tên ở bảng dưới. Mốc kế hoạch cấp thành phố được giữ riêng. |

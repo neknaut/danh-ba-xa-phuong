@@ -62,7 +62,7 @@ Dùng Python 3.12 chạy `python scripts/serve.py`, rồi mở [localhost](http:
 | [`data/units/provinces.csv`](data/units/provinces.csv) | 34 tỉnh, thành phố |
 | [`data/units/communes.csv`](data/units/communes.csv) | 3.321 xã, phường, đặc khu, kèm mã bưu chính |
 | [`dist/offices.csv`](dist/offices.csv), [`dist/offices.json`](dist/offices.json) | Cơ quan nhà nước, có nguồn cho từng cột |
-| [Tên thôn, tổ dân phố](data/units/villages.csv) | 47.983 tên, trong đó 31.273 tên còn chờ đối chiếu |
+| [Tên thôn, tổ dân phố](data/units/villages.csv) | 47.983 tên, trong đó 29.780 tên còn chờ đối chiếu |
 | [Mã bưu chính](data/units/postal-codes.csv) | Ghép với danh mục xã bằng `unit_code` |
 | [`boundaries/`](boundaries/README.md) | Ranh giới GeoJSON (OpenStreetMap, ODbL) |
 | [`datapackage.json`](datapackage.json) | Đường dẫn và schema theo nhóm ([Frictionless Data](https://datapackage.org/)) |
@@ -142,7 +142,7 @@ có nguồn**; dự án không điền giá trị đoán.
 | Mã bưu chính | 🟡 3.319/3.321 xã (Quyết định 2334/QĐ-BKHCN) |
 | Đơn vị hải đảo (`is_island`) | ✅ 21 đơn vị (Công văn 10996/BNV-CQĐP) |
 | Ranh giới, diện tích | 🟡 34/34 tỉnh, 3.318/3.321 xã từ OpenStreetMap; diện tích tính từ hình, không phải số chính thức |
-| Tên thôn, tổ dân phố | 🟡 47.983 tên ở 3.318/3.321 đơn vị cấp xã. 16.710 dòng có nguồn ngoài bảng tổng hợp. Hà Tĩnh, Thanh Hóa và Hải Phòng không còn tên dùng nguồn tạm. Còn 31.273 dòng `compiled_list` ở 31 tỉnh, thành. Cồn Cỏ không tổ chức thôn, tổ dân phố theo Quyết định 3972/QĐ-UBND. Hoàng Sa và Trường Sa chưa có dòng tên trong repo. [Đối chiếu ngày 24/12/2026](docs/doi-chieu-thon-2026-12-24.md) |
+| Tên thôn, tổ dân phố | 🟡 47.983 tên ở 3.318/3.321 đơn vị cấp xã. 18.203 dòng có nguồn ngoài bảng tổng hợp. Hà Tĩnh, Thanh Hóa và Hải Phòng không còn tên dùng nguồn tạm. Còn 29.780 dòng `compiled_list` ở 31 tỉnh, thành. Cồn Cỏ không tổ chức thôn, tổ dân phố theo Quyết định 3972/QĐ-UBND. Hoàng Sa và Trường Sa chưa có dòng tên trong repo. [Đối chiếu ngày 24/12/2026](docs/doi-chieu-thon-2026-12-24.md) |
 | Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 1.349 xã; công an 1.013; UBND 1.707 (chỉ tính địa chỉ có số nhà, đường, thôn, tổ hoặc khu) |
 | Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 162/350; trung tâm phục vụ hành chính công 19 tỉnh; Công an tỉnh 24; UBND tỉnh 30 |
 

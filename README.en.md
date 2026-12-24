@@ -57,7 +57,7 @@ Run `python scripts/serve.py` with Python 3.12 and open [localhost](http://127.0
 | [`data/units/provinces.csv`](data/units/provinces.csv) | 34 provinces and cities |
 | [`data/units/communes.csv`](data/units/communes.csv) | 3,321 communes, wards and special zones, with postal codes |
 | [`dist/offices.csv`](dist/offices.csv), [`dist/offices.json`](dist/offices.json) | Government offices, sourced per column |
-| [Villages](data/units/villages.csv) · [Audit by province](data/villages/audit.csv) | 47,983 names, including 31,273 provisional records from compiled lists across 31 provinces and cities. [Review notes in Vietnamese](docs/doi-chieu-thon-2026-12-24.md) |
+| [Villages](data/units/villages.csv) · [Audit by province](data/villages/audit.csv) | 47,983 names, including 29,780 provisional records from compiled lists across 31 provinces and cities. [Review notes in Vietnamese](docs/doi-chieu-thon-2026-12-24.md) |
 | [Province mapping](data/address_mapping/provinces-2025-07-01.csv) | 63 former names to 34 codes. Province level only |
 | [Population and area](data/demographics/provinces-2025-07-01.csv) | 23 merged units on 1 July 2025 under [Resolution 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) |
 | [`boundaries/`](boundaries/README.md) | GeoJSON boundaries (OpenStreetMap, ODbL) |
