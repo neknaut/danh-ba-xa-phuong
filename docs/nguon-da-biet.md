@@ -167,6 +167,7 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Thanh Hóa | Tên gọi, địa chỉ trụ sở 166 xã, phường (25/6/2025) | 0 | Danh sách là ảnh, không có chữ |
 | Đắk Lắk | Bài Tuổi Trẻ tên gọi xã phường mới (25/6/2025); thông báo UBND TP Buôn Ma Thuột 27/6/2025 (PLO) | 3 TTPVHCC phường (Buôn Ma Thuột, Tân Lập, Thành Nhất) | Bài tỉnh không ghi trụ sở xã; Ea Kao ghi "thôn 3, xã Ea Kao" trong khi đơn vị mới là phường; Tân An, Hòa Phú tả theo xã cũ |
 | Quảng Trị | Danh sách kèm Công văn 72/TTPVHCC ngày 28/6/2025 (ảnh trên báo Đại biểu Nhân dân 3/7/2025) | 14 TTPVHCC xã, phường | Phần lớn xã chỉ ghi "Trụ sở UBND xã X"; Ba Đồn ghi "Phường Bồn"; số điện thoại là số di động của lãnh đạo kèm tên |
+| Đồng Tháp | Đồ họa "Địa chỉ, đường dây nóng 103 Trung tâm Phục vụ hành chính công" (báo Đại biểu Nhân dân 7/7/2025) | TTPVHCC tỉnh (2 cơ sở), 89 xã, phường | 8 dòng ghi tên xã cũ hoặc viết sai ("Thưởng Lạc", "xã Tân Bình", "xã Mỹ Tân"...); 4 dòng ghi "Phường 1/2", thị trấn, huyện; Bình Xuân ghi "Huyện Lộ 98" (tên đường, validator coi là huyện) |
 | An Giang | Báo Đại biểu Nhân dân "Chi tiết địa chỉ 102 xã, phường và 3 đặc khu" (2/7/2025) | 0 | Gần như mọi dòng ghi "trụ sở UBND xã X (cũ/hiện nay)"; vài phường có số nhà nhưng tả theo trụ sở cũ |
 | Khánh Hòa | Phụ lục Thông báo 253/TB-UBND ngày 27/6/2025 (ảnh trong bài Tuổi Trẻ 28/6/2025) | 0 | Mọi ô ghi "Trụ sở UBND phường/xã X cũ (địa chỉ theo địa giới cũ)" |
 | An Giang, Hà Tĩnh | Bài Tuổi Trẻ 25–30/6/2025 | 0 | Chỉ ghi "trụ sở đặt tại xã X hiện nay" |
