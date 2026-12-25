@@ -187,6 +187,10 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Huế (rà lại 25/12/2026) | Thông báo địa điểm trụ sở 40 phường, xã trên hue.gov.vn; Tạp chí Sông Hương | 0 | Nội dung trang hue.gov.vn không có trong HTML; ảnh trên Tạp chí Sông Hương là danh sách cán bộ (đã xóa, không chép) |
 | Lào Cai | Báo Lào Cai 2/7/2025 "Bộ máy - trụ sở làm việc 99 xã, phường" (ảnh bảng) | 39 UBND, 88 TTPVHCC xã | Không chép tên lãnh đạo. Bỏ: Khánh Yên (ghi xã Khánh Yên Hạ cũ), Mường Khương UBND (ô trống), Trạm Tấu/Phình Hồ/Mường Lai (ghi tên xã khác: Pá Lau, Làng Nhì, Vĩnh Lạc), Phong Dụ Thượng ("Thông Làng Chạng"). Xã đã có UBND từ nguồn nhà nước giữ nguyên; lệch rõ: Hợp Thành, Tằng Loỏng, Bắc Hà, Bản Xèo, Y Tý, Bảo Yên, Bảo Hà, Dương Quỳ, Minh Lương, Văn Chấn, Gia Hội, Khánh Hòa, Yên Bái (báo ghi thôn/tổ khác) |
 | Quảng Ngãi, Thái Nguyên, Lào Cai (công an xã) | Tìm thông báo trụ sở công an xã (25/12/2026) | 0 | Chỉ thấy trên trang công ty luật; bài Người Quan sát về trụ sở 96 xã Quảng Ngãi trả 403 |
+| Quảng Ngãi (rà lại 25/12/2026) | Người Quan sát 28/6/2025 (theo VietNamNet) "Chi tiết tên gọi, trụ sở 96 xã, phường, đặc khu" | 0 | Cột trụ sở chỉ tả tòa nhà cũ ("UBND xã Phổ Văn", "Huyện ủy Tư Nghĩa (cũ)") |
+| Quảng Ninh | Thông báo 166/TB-UBND ngày 10/7/2025 về trụ sở 54 xã, phường, đặc khu (phụ lục có cả trụ sở công an xã) | 0 | Chỉ thấy trên trang tổng hợp; cổng quangninh.gov.vn không truy cập được, công báo tỉnh không đăng thông báo |
+| An Giang | Danh bạ công an cấp xã `congan.angiang.gov.vn/cong-an-cap-xa` | 0 | Trả 403 (cả curl và công cụ đọc web) |
+| Quảng Trị | Danh sách trụ sở công an cấp xã | 0 | Chỉ thấy trên thuviennhadat.vn; chưa tìm được bản gốc trên trang nhà nước |
 | An Giang | Báo Đại biểu Nhân dân "Chi tiết địa chỉ 102 xã, phường và 3 đặc khu" (2/7/2025) | 0 | Gần như mọi dòng ghi "trụ sở UBND xã X (cũ/hiện nay)"; vài phường có số nhà nhưng tả theo trụ sở cũ |
 | Khánh Hòa | Phụ lục Thông báo 253/TB-UBND ngày 27/6/2025 (ảnh trong bài Tuổi Trẻ 28/6/2025) | 0 | Mọi ô ghi "Trụ sở UBND phường/xã X cũ (địa chỉ theo địa giới cũ)" |
 | An Giang, Hà Tĩnh | Bài Tuổi Trẻ 25–30/6/2025 | 0 | Chỉ ghi "trụ sở đặt tại xã X hiện nay" |
