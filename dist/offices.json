@@ -76372,6 +76372,35 @@
   "address_full": "xóm 2, xã Lam Thành, Tỉnh Nghệ An"
  },
  {
+  "office_id": "18073-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18073",
+  "unit_name": "Thành Sen",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 254, đường Vũ Quang, tổ dân phố Linh Tiến, phường Thành Sen",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở chính: Trụ sở Ủy ban nhân dân phường Trần Phú (cũ). Trụ sở 2: đối diện số 106, đường La Sơn Phu Tử, phường Thành Sen\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 254, đường Vũ Quang, tổ dân phố Linh Tiến, phường Thành Sen, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18073-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76409,6 +76438,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 172, đường Phan Đình Phùng, phường Thành Sen, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18100-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18100",
+  "unit_name": "Trần Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 26A, ngõ 627, đường Dương Chấp Trung, tổ dân phố Đồng Thanh, phường Trần Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an phường Đồng Môn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 26A, ngõ 627, đường Dương Chấp Trung, tổ dân phố Đồng Thanh, phường Trần Phú, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18100-ubnd-1",
@@ -76450,6 +76508,35 @@
   "address_full": "Số 546 đường Quang Trung, phường Trần Phú, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18115-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18115",
+  "unit_name": "Bắc Hồng Lĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố 5, phường Bắc Hồng Lĩnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an phường Bắc Hồng (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố 5, phường Bắc Hồng Lĩnh, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18115-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76484,6 +76571,35 @@
   "address_full": "Số 102, đường Nguyễn Ái Quốc, phường Bắc Hồng Lĩnh, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18118-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18118",
+  "unit_name": "Nam Hồng Lĩnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 02, Ngõ 28, Đường Lê Duẩn, tổ dân phố 5, phường Nam Hồng Lĩnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an phường Nam Hồng (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 02, Ngõ 28, Đường Lê Duẩn, tổ dân phố 5, phường Nam Hồng Lĩnh, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18118-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76516,6 +76632,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 92, đường Nguyễn Xuân Linh, phường Nam Hồng Lĩnh, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18133-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18133",
+  "unit_name": "Hương Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 199 đường Lê Lợi, TDP 5, xã Hương Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Phố Châu (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 199 đường Lê Lợi, TDP 5, xã Hương Sơn, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18133-ubnd-1",
@@ -76562,6 +76707,35 @@
   "address_full": "Thôn Hương Phố, xã Hương Sơn, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18160-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18160",
+  "unit_name": "Sơn Hồng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 4, xã Sơn Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Sơn Hồng (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 4, xã Sơn Hồng, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18160-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76599,6 +76773,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn 14, xã Sơn Hồng, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18163-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18163",
+  "unit_name": "Sơn Tiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đức Vừ, xã Sơn Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Sơn Lễ (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Đức Vừ, xã Sơn Tiến, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18163-ubnd-1",
@@ -76640,6 +76843,35 @@
   "address_full": "UBND xã Sơn Tiến, thôn Bình Hòa, xã Sơn Tiến, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18172-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18172",
+  "unit_name": "Sơn Tây",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 48, đường Trung tâm, tổ dân phố 2, xã Sơn Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Tây Sơn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 48, đường Trung tâm, tổ dân phố 2, xã Sơn Tây, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18172-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76677,6 +76909,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "UBND xã Sơn Tây, thôn Hoàng Nam, xã Sơn Tây, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18184-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18184",
+  "unit_name": "Sơn Giang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 2, xã Sơn Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Sơn Giang (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 2, xã Sơn Giang, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18184-ubnd-1",
@@ -76718,6 +76979,35 @@
   "address_full": "Thôn Đông Hà, xã Sơn Giang, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18196-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18196",
+  "unit_name": "Sơn Kim 1",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn An Sú, xã Sơn Kim 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Sơn Kim 1\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn An Sú, xã Sơn Kim 1, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18196-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76750,6 +77040,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Khe Sú, xã Sơn Kim 1, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18199-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18199",
+  "unit_name": "Sơn Kim 2",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Chế Biến, xã Sơn Kim 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Sơn Kim 2\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Chế Biến, xã Sơn Kim 2, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18199-ubnd-1",
@@ -76791,6 +77110,35 @@
   "address_full": "Thôn Chế Biến, xã Sơn Kim 2, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18202-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18202",
+  "unit_name": "Tứ Mỹ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 3, xã Tứ Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Mỹ Long (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 3, xã Tứ Mỹ, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18202-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76828,6 +77176,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Trà Mỹ, xã Tứ Mỹ, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18223-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18223",
+  "unit_name": "Kim Hoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 9, xã Kim Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Hàm Trường (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 9, xã Kim Hoa, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18223-ubnd-1",
@@ -76869,6 +77246,35 @@
   "address_full": "Thôn Sơn Trường, xã Kim Hoa, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18229-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18229",
+  "unit_name": "Đức Thọ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 80, đường Yên Trung, xã Đức Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Đức Thọ (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 80, đường Yên Trung, xã Đức Thọ, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18229-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76903,6 +77309,35 @@
   "address_full": "Số 72 đường Yên Trung, xã Đức Thọ, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18244-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18244",
+  "unit_name": "Đức Minh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thọ Ninh, xã Đức Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Liên Minh (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Thọ Ninh, xã Đức Minh, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18244-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -76935,6 +77370,64 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Trường Sơn, xã Đức Minh, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18262-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18262",
+  "unit_name": "Đức Quang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Hậu, xã Đức Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở 1: Công an xã Yên Hồ (cũ). Trụ sở 2: Công an xã Bùi La Nhân (cũ), Thôn Hạ Tứ, xã Đức Quang\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Trung Hậu, xã Đức Quang, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18277-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18277",
+  "unit_name": "Đức Thịnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quang Chiêm, xã Đức Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Thanh Bình Thịnh (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Quang Chiêm, xã Đức Thịnh, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18277-ubnd-1",
@@ -76976,6 +77469,35 @@
   "address_full": "Thôn Đức Hương Quang, xã Đức Thịnh, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18304-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18304",
+  "unit_name": "Đức Đồng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Sơn Quang, xã Đức Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Đức Lạng (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Sơn Quang, xã Đức Đồng, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18304-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77013,6 +77535,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Hồng Hoa, xã Đức Đồng, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18313-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18313",
+  "unit_name": "Vũ Quang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố 4, xã Vũ Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Vũ Quang (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố 4, xã Vũ Quang, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18313-ubnd-1",
@@ -77054,6 +77605,35 @@
   "address_full": "Thôn Hợp Trí, xã Vũ Quang, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18322-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18322",
+  "unit_name": "Mai Hoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 4, xã Mai Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Ân Phú (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 4, xã Mai Hoa, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18322-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77091,6 +77671,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn 1 Văn Giang, xã Mai Hoa, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18328-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18328",
+  "unit_name": "Thượng Đức",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đồn Thượng, xã Thượng Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Đức Liên (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Đồn Thượng, xã Thượng Đức, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18328-ubnd-1",
@@ -77132,6 +77741,35 @@
   "address_full": "Thôn Hương Phố, xã Thượng Đức, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18352-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18352",
+  "unit_name": "Nghi Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hồng Tiến, xã Nghi Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Xuân Giang (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Hồng Tiến, xã Nghi Xuân, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18352-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77171,6 +77809,35 @@
   "address_full": "Thôn An Hòa, xã Nghi Xuân, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18364-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18364",
+  "unit_name": "Đan Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Vân, xã Đan Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở chính: Ủy ban nhân dân xã Xuân Hải (cũ). Trụ sở 2: Công an xã Xuân Hải (cũ), thôn Lam Long, xã Đan Hải\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Trung Vân, xã Đan Hải, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18364-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77208,6 +77875,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Quý Hoa, xã Đan Hải, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18373-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18373",
+  "unit_name": "Tiên Điền",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 196, đường Nguyễn Du, tổ dân phố Giang Thuỷ, xã Tiên Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Tiên Điền (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 196, đường Nguyễn Du, tổ dân phố Giang Thuỷ, xã Tiên Điền, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18373-ubnd-1",
@@ -77254,6 +77950,35 @@
   "address_full": "Thôn Giang Thuỷ, Xã Tiên Điền, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18394-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18394",
+  "unit_name": "Cổ Đạm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nam Sơn, xã Cổ Đạm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Cương Gián (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Nam Sơn, xã Cổ Đạm, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18394-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77286,6 +78011,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Lâm Vượng, xã Cổ Đạm, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18406-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18406",
+  "unit_name": "Can Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 01, đường Nguyễn Huy Tự, tổ dân phố 1, xã Can Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Công an thị trấn Nghèn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 01, đường Nguyễn Huy Tự, tổ dân phố 1, xã Can Lộc, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18406-ubnd-1",
@@ -77327,6 +78081,35 @@
   "address_full": "Số 09 Đường Nguyễn Huy Tự, xã Can Lộc, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18409-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18409",
+  "unit_name": "Hồng Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Thượng, xã Hồng Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Tân Lộc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Tân Thượng, xã Hồng Lộc, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18409-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77364,6 +78147,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Tân Thượng, xã Hồng Lộc, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18418-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18418",
+  "unit_name": "Tùng Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Minh Tiến, xã Tùng Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở tiếp dân Ủy ban nhân dân xã Tùng Lộc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Minh Tiến, xã Tùng Lộc, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18418-ubnd-1",
@@ -77405,6 +78217,64 @@
   "address_full": "Thôn Phúc Tiến, xã Tùng Lộc, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18436-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18436",
+  "unit_name": "Trường Lưu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Hòa, xã Trường Lưu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Thường Nga (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Trung Hòa, xã Trường Lưu, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18466-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18466",
+  "unit_name": "Gia Hanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hoà Bình, xã Gia Hanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Thanh Lộc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Hoà Bình, xã Gia Hanh, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18466-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77442,6 +78312,93 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "thôn Đại Bản, xã Gia Hanh, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18481-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18481",
+  "unit_name": "Xuân Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Khánh Sơn, xã Xuân Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Sơn Lộc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Khánh Sơn, xã Xuân Lộc, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18484-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18484",
+  "unit_name": "Đồng Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Bình Minh, xã Đồng Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Đồng Lộc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố Bình Minh, xã Đồng Lộc, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18496-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18496",
+  "unit_name": "Hương Khê",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố 7, xã Hương Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Hương Khê (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố 7, xã Hương Khê, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18496-ubnd-1",
@@ -77483,6 +78440,35 @@
   "address_full": "Thôn Bình Sơn, xã Hương Khê, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18502-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18502",
+  "unit_name": "Hà Linh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 3, xã Hà Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Hà Linh (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 3, xã Hà Linh, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18502-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77520,6 +78506,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Hương Hà, xã Hà Linh, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18523-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18523",
+  "unit_name": "Hương Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 7, xã Hương Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Hoà Hải (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 7, xã Hương Bình, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18523-ubnd-1",
@@ -77561,6 +78576,35 @@
   "address_full": "Thôn Trung Hà, xã Hương Bình, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18532-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18532",
+  "unit_name": "Hương Phố",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 9, xã Hương Phố",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Hương Thủy (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 9, xã Hương Phố, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18532-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77598,6 +78642,93 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Gia Phố, xã Hương Phố, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18544-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18544",
+  "unit_name": "Hương Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Vĩnh Hương, xã Hương Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Hương Vĩnh (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Vĩnh Hương, xã Hương Xuân, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18547-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18547",
+  "unit_name": "Phúc Trạch",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 4, xã Phúc Trạch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Phúc Trạch (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn 4, xã Phúc Trạch, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18550-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18550",
+  "unit_name": "Hương Đô",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Đình, xã Hương Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Lộc Yên (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Tân Đình, xã Hương Đô, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18550-ubnd-1",
@@ -77639,6 +78770,35 @@
   "address_full": "Thôn Hương Trà, xã Hương Đô, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18562-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18562",
+  "unit_name": "Thạch Hà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 34, đường 19/8, tổ dân phố 7, xã Thạch Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Thạch Hà (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 34, đường 19/8, tổ dân phố 7, xã Thạch Hà, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18562-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77676,6 +78836,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 83, đường Lý Tự Trọng, xã Thạch Hà, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18568-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18568",
+  "unit_name": "Lộc Hà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Phú Nghĩa, xã Lộc Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Lộc Hà (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố Phú Nghĩa, xã Lộc Hà, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18568-ubnd-1",
@@ -77717,6 +78906,35 @@
   "address_full": "Thôn Thạch Bằng, xã Lộc Hà, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18583-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18583",
+  "unit_name": "Mai Phụ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hợp Tiến, xã Mai Phụ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Mai Phụ (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Hợp Tiến, xã Mai Phụ, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18583-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77749,6 +78967,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Thạch Châu, xã Mai Phụ, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18586-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18586",
+  "unit_name": "Đông Kinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Khang, xã Đông Kinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Thạch Liên (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Khang, xã Đông Kinh, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18586-ubnd-1",
@@ -77790,6 +79037,35 @@
   "address_full": "Thôn Tri Lễ, xã Đông Kinh, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18601-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18601",
+  "unit_name": "Việt Xuyên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bùi Xá, xã Việt Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Việt Tiến (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Bùi Xá, xã Việt Xuyên, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18601-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77827,6 +79103,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Thống Nhất, xã Việt Xuyên, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18604-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18604",
+  "unit_name": "Thạch Khê",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Vĩnh Hoà, xã Thạch Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Đỉnh Bàn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Vĩnh Hoà, xã Thạch Khê, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18604-ubnd-1",
@@ -77868,6 +79173,35 @@
   "address_full": "Thôn Đồng Giang, xã Thạch Khê, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18619-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18619",
+  "unit_name": "Đồng Tiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Văn, xã Đồng Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Thạch Văn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Trung Văn, xã Đồng Tiến, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18619-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77905,6 +79239,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Bắc Tiến, xã Đồng Tiến, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18628-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18628",
+  "unit_name": "Thạch Lạc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thanh Quang, xã Thạch Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Thạch Lạc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Thanh Quang, xã Thạch Lạc, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18628-ubnd-1",
@@ -77946,6 +79309,35 @@
   "address_full": "Thôn Sơn Hà, xã Thạch Lạc, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18634-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18634",
+  "unit_name": "Toàn Lưu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Lộc Ân, xã Toàn Lưu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Lưu Vĩnh Sơn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Lộc Ân, xã Toàn Lưu, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18634-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -77983,6 +79375,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Thạch Vĩnh, xã Toàn Lưu, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18652-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18652",
+  "unit_name": "Hà Huy Tập",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Kỳ Phong, phường Hà Huy Tập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Thạch Đài (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Kỳ Phong, phường Hà Huy Tập, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18652-ubnd-1",
@@ -78024,6 +79445,35 @@
   "address_full": "Tổ dân phố Bình Tiến, phường Hà Huy Tập, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18667-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18667",
+  "unit_name": "Thạch Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Thanh, xã Thạch Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Thạch Xuân (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Tân Thanh, xã Thạch Xuân, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18667-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78063,6 +79513,35 @@
   "address_full": "Thôn Trung Điền, xã Thạch Xuân, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18673-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18673",
+  "unit_name": "Cẩm Xuyên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố 10, xã Cẩm Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Cẩm Xuyên (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố 10, xã Cẩm Xuyên, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18673-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78095,6 +79574,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 175, đường Hà Huy Tập, Xã Cẩm Xuyên, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18676-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18676",
+  "unit_name": "Thiên Cầm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Chùa, xã Thiên Cầm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Cẩm Nhượng (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Chùa, xã Thiên Cầm, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18676-ubnd-1",
@@ -78136,6 +79644,35 @@
   "address_full": "Thôn Cẩm Long, xã Thiên Cầm, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18682-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18682",
+  "unit_name": "Yên Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quý Hoà, xã Yên Hoà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Yên Hoà (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Quý Hoà, xã Yên Hoà, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18682-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78173,6 +79710,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Trung Dương, xã Yên Hòa, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18685-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18685",
+  "unit_name": "Cẩm Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bình Yên, xã Cẩm Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Thạch Bình (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Bình Yên, xã Cẩm Bình, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18685-ubnd-1",
@@ -78214,6 +79780,64 @@
   "address_full": "Thôn Bình Tiến, xã Cẩm Bình, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18736-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18736",
+  "unit_name": "Cẩm Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tiến Thắng, xã Cẩm Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Cẩm Hà (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Tiến Thắng, xã Cẩm Hưng, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18739-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18739",
+  "unit_name": "Cẩm Duệ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Na Trung, xã Cẩm Duệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Cẩm Thạch (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Na Trung, xã Cẩm Duệ, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18739-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78253,6 +79877,35 @@
   "address_full": "Thôn Mỹ Sơn, Xã Cẩm Duệ, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18742-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18742",
+  "unit_name": "Cẩm Trung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Minh Lộc, xã Cẩm Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở UBND xã Cẩm Lộc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Minh Lộc, xã Cẩm Trung, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18742-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78285,6 +79938,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Nam Trung, xã Cẩm Trung, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18748-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18748",
+  "unit_name": "Cẩm Lạc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Lĩnh Sơn, xã Cẩm Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Cẩm Sơn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Lĩnh Sơn, xã Cẩm Lạc, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18748-ubnd-1",
@@ -78326,6 +80008,35 @@
   "address_full": "Thôn Yên Lạc, xã Cẩm Lạc, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18754-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18754",
+  "unit_name": "Sông Trí",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 26, đường Lý Tự Trọng, phường Sông Trí",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an phường Hưng Trí (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 26, đường Lý Tự Trọng, phường Sông Trí, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18754-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78358,6 +80069,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 06 đường Nguyễn Trung Thiên, phường Sông Trí, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18766-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18766",
+  "unit_name": "Kỳ Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hợp Tiến, xã Kỳ Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Kỳ Bắc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Hợp Tiến, xã Kỳ Xuân, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18766-ubnd-1",
@@ -78399,6 +80139,35 @@
   "address_full": "Thôn Tuần Tượng, xã Kỳ Xuân, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18775-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18775",
+  "unit_name": "Kỳ Anh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Đồng Tiến, xã Kỳ Anh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an thị trấn Kỳ Đồng (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố Đồng Tiến, xã Kỳ Anh, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18775-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78438,6 +80207,35 @@
   "address_full": "thôn Đồng Tiến, xã Kỳ Anh, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18781-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18781",
+  "unit_name": "Hải Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thượng Hải, phường Hải Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở chính: Trụ sở Ủy ban nhân dân xã Kỳ Hải (cũ). Trụ sở 2: Trụ sở Công an xã Kỳ Hà (cũ), thôn Nam Hà, phường Hải Ninh\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Thượng Hải, phường Hải Ninh, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18781-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78470,6 +80268,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 01, đường Hải Khẩu - TDP Hải Hà 1, phường Hải Ninh, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18787-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18787",
+  "unit_name": "Kỳ Văn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Mỹ Liên, xã Kỳ Văn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Ủy ban nhân dân xã Kỳ Văn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Mỹ Liên, xã Kỳ Văn, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18787-ubnd-1",
@@ -78511,6 +80338,35 @@
   "address_full": "Thôn Đất Đỏ, xã Kỳ Văn, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18790-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18790",
+  "unit_name": "Kỳ Khang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đồng Tiến, xã Kỳ Khang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Kỳ Khang (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Đồng Tiến, xã Kỳ Khang, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18790-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78548,6 +80404,35 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Sơn Tây, Xã Kỳ Khang, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18814-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18814",
+  "unit_name": "Kỳ Hoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Hoa, xã Kỳ Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Kỳ Hoa (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Tân Hoa, xã Kỳ Hoa, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18814-ubnd-1",
@@ -78589,6 +80474,35 @@
   "address_full": "Thôn Văn Miếu, xã Kỳ Hoa, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18823-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18823",
+  "unit_name": "Vũng Áng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Tân Long, phường Vũng Áng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an phường Kỳ Long (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố Tân Long, phường Vũng Áng, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18823-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78628,6 +80542,35 @@
   "address_full": "Tổ dân phố Kỳ Thịnh, phường Vũng Áng, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18832-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18832",
+  "unit_name": "Hoành Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Tân Tiến, phường Hoành Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Kỳ Nam (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố Tân Tiến, phường Hoành Sơn, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18832-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -78665,6 +80608,64 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 16 Đường Nguyễn Biên, Tổ dân phố Kỳ Phương, Phường Hoành Sơn, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18838-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18838",
+  "unit_name": "Kỳ Lạc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hải Hà, xã Kỳ Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Lâm Hợp (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Hải Hà, xã Kỳ Lạc, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18844-cong_an-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18844",
+  "unit_name": "Kỳ Thượng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Tiến, xã Kỳ Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm làm việc tạm thời. Nguồn ghi: \"Trụ sở Công an xã Kỳ Thượng (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "ht-ca-69-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Trung Tiến, xã Kỳ Thượng, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18844-ubnd-1",
