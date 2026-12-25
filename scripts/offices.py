@@ -12,7 +12,8 @@ PHONE_RE = re.compile(r"^(\+84|0)\d[\d .]{7,13}\d$")
 EMAIL_RE = re.compile(r"^[^@\s;]+@[^@\s;]+\.[a-z]{2,}$", re.I)
 FILE_RE = re.compile(r"^(\d{2})-[a-z0-9-]+\.csv$")
 ID_RE = re.compile(r"^(\d{2}|\d{5})-([a-z_]+)-(\d+)$")
-OLD_LEVEL_RE = re.compile(r"\b(quận|huyện|thị xã|thị trấn)\b", re.I)
+# "huyện lộ", "đường huyện" là tên đường, không phải cấp huyện
+OLD_LEVEL_RE = re.compile(r"\b(quận|huyện(?!\s+lộ)|thị xã|thị trấn)\b(?<!đường huyện)", re.I)
 # Tên đơn vị cấp xã nêu trong địa chỉ: đầu một đoạn (sau dấu phẩy, chấm phẩy, ngoặc) hoặc chữ "xã/phường" viết thường
 UNIT_MENTION_RE = re.compile(
     r"(?:^|(?<=[,;(])\s*)(?i:xã|phường|đặc khu)\s+(.+?)(?=\s*(?:[,;()]|$))"
