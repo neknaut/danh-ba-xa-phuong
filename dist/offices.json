@@ -6512,359 +6512,7 @@
   "address_full": "Số 187 Giảng Võ, phường Ô Chợ Dừa, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-102",
-  "level": "tinh",
-  "province_code": "01",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 2 thành phố Hà Nội",
-  "address": "Số 9 Nguyên Hồng, Phường Giảng Võ",
-  "latitude": "",
-  "longitude": "",
-  "phone": "024.38432218",
-  "email": "",
-  "website": "https://hanoi.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: Phường Ba Đình, Phường Ngọc Hà, Phường Giảng Võ.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Hà Nội",
-  "address_full": "Số 9 Nguyên Hồng, Phường Giảng Võ, Thành phố Hà Nội"
- },
- {
-  "office_id": "01-thue-103",
-  "level": "tinh",
-  "province_code": "01",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 3 thành phố Hà Nội",
-  "address": "Số 14 Đoàn Trần Nghiệp, phường Hai Bà Trưng",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02439743575",
-  "email": "",
-  "website": "https://hanoi.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: Phường Hai Bà Trưng, Phường Bạch Mai, Phường Vĩnh Tuy.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Hà Nội",
-  "address_full": "Số 14 Đoàn Trần Nghiệp, phường Hai Bà Trưng, Thành phố Hà Nội"
- },
- {
-  "office_id": "01-thue-104",
-  "level": "tinh",
-  "province_code": "01",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 4 thành phố Hà Nội",
-  "address": "Số 185 Đặng Tiến Đông, Phường Đống Đa",
-  "latitude": "",
-  "longitude": "",
-  "phone": "0243.8569557",
-  "email": "",
-  "website": "https://hanoi.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: Phường Đống Đa, Phường Kim Liên, Phường Văn Miếu - Quốc Tử Giám, Phường Láng, Phường Ô Chợ Dừa.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Hà Nội",
-  "address_full": "Số 185 Đặng Tiến Đông, Phường Đống Đa, Thành phố Hà Nội"
- },
- {
-  "office_id": "01-thue-105",
-  "level": "tinh",
-  "province_code": "01",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 5 thành phố Hà Nội",
-  "address": "Số 10 Nguyễn Phong Sắc- P.Cầu Giấy",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02437566608",
-  "email": "",
-  "website": "https://hanoi.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: Phường Cầu Giấy, Phường Nghĩa Đô, Phường Yên Hòa.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Hà Nội",
-  "address_full": "Số 10 Nguyễn Phong Sắc- P.Cầu Giấy, Thành phố Hà Nội"
- },
- {
-  "office_id": "01-thue-106",
-  "level": "tinh",
-  "province_code": "01",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 6 thành phố Hà Nội",
-  "address": "Khu liên cơ, Ngõ 27 Lê Văn Lương, Phường Thanh Xuân",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02435572279",
-  "email": "",
-  "website": "https://hanoi.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: Phường Thanh Xuân, Phường Khương Đình, Phường Phương Liệt.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Hà Nội",
-  "address_full": "Khu liên cơ, Ngõ 27 Lê Văn Lương, Phường Thanh Xuân, Thành phố Hà Nội"
- },
- {
-  "office_id": "01-thue-107",
-  "level": "tinh",
-  "province_code": "01",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 7 thành phố Hà Nội",
-  "address": "Ngõ 699 Lạc Long Quân, phường Tây Hồ",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02438291176",
-  "email": "",
-  "website": "https://hanoi.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: Phường Tây Hồ, Phường Phú Thượng, Phường Hồng Hà.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Hà Nội",
-  "address_full": "Ngõ 699 Lạc Long Quân, phường Tây Hồ, Thành phố Hà Nội"
- },
- {
-  "office_id": "01-thue-108",
-  "level": "tinh",
-  "province_code": "01",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 8 thành phố Hà Nội",
-  "address": "Số 4 đường Nguyễn Cơ Thạch, phường Từ Liêm",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02437646008",
-  "email": "",
-  "website": "https://hanoi.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: Phường Từ Liêm, Phường Xuân Phương, Phường Tây Mỗ, Phường Đại Mỗ.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Hà Nội",
-  "address_full": "Số 4 đường Nguyễn Cơ Thạch, phường Từ Liêm, Thành phố Hà Nội"
- },
- {
-  "office_id": "01-thue-109",
-  "level": "tinh",
-  "province_code": "01",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 9 thành phố Hà Nội",
-  "address": "Số 16 phố Phúc Lý, phường Tây Tựu",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02432242082",
-  "email": "",
-  "website": "https://hanoi.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: Phường Tây Tựu, Phường Phú Diễn, Phường Xuân Đỉnh, Phường Đông Ngạc, Phường Thượng Cát.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-hanoi-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Hà Nội",
-  "address_full": "Số 16 phố Phúc Lý, phường Tây Tựu, Thành phố Hà Nội"
- },
- {
-  "office_id": "01-thue-110",
+  "office_id": "01-thue-1001",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -6908,7 +6556,7 @@
   "address_full": "Thôn Tuân Lề, xã Phúc Thịnh, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-111",
+  "office_id": "01-thue-1101",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -6952,7 +6600,7 @@
   "address_full": "C.5/CCK03 Phố Ngô Huy Quỳnh, phường Việt Hưng, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-112",
+  "office_id": "01-thue-1201",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -6996,7 +6644,7 @@
   "address_full": "Số 59 đường Cổ Bi, xã Gia Lâm, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-113",
+  "office_id": "01-thue-1301",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7035,7 +6683,7 @@
   "address_full": "Số 6 ngõ 4 phố Bùi Huy Bích, phường Hoàng Mai, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-114",
+  "office_id": "01-thue-1401",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7079,7 +6727,7 @@
   "address_full": "Số 18, đường Nguyễn Bặc, xã Thanh Trì, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-115",
+  "office_id": "01-thue-1501",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7123,7 +6771,7 @@
   "address_full": "Số 158, đường Tô Hiệu, phường Hà Đông, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-117",
+  "office_id": "01-thue-1701",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7167,7 +6815,7 @@
   "address_full": "Số 1, đường Quảng Oai, xã Vật Lại, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-118",
+  "office_id": "01-thue-1801",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7211,7 +6859,7 @@
   "address_full": "Tổ 3, Xã Sóc Sơn, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-119",
+  "office_id": "01-thue-1901",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7255,7 +6903,51 @@
   "address_full": "Phố Vồi, Xã Thường Tín, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-121",
+  "office_id": "01-thue-201",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 2 thành phố Hà Nội",
+  "address": "Số 9 Nguyên Hồng, Phường Giảng Võ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "024.38432218",
+  "email": "",
+  "website": "https://hanoi.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: Phường Ba Đình, Phường Ngọc Hà, Phường Giảng Võ.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 9 Nguyên Hồng, Phường Giảng Võ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "01-thue-2101",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7299,7 +6991,7 @@
   "address_full": "Số 1A tổ 1, xã Thanh Oai, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-122",
+  "office_id": "01-thue-2201",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7338,7 +7030,7 @@
   "address_full": "Số 208, đường 419, xã Thạch Thất, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-123",
+  "office_id": "01-thue-2301",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7382,7 +7074,7 @@
   "address_full": "Số 7, ngõ 125, đường 422, xã Hoài Đức, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-124",
+  "office_id": "01-thue-2401",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7426,7 +7118,7 @@
   "address_full": "Số 02, khu Văn hóa Thể thao, xã Đan Phượng, Thành phố Hà Nội"
  },
  {
-  "office_id": "01-thue-125",
+  "office_id": "01-thue-2501",
   "level": "tinh",
   "province_code": "01",
   "unit_code": "",
@@ -7468,6 +7160,314 @@
   },
   "province_name": "Hà Nội",
   "address_full": "Số 69, đường Phố Gạch, xã Phúc Thọ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "01-thue-301",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 3 thành phố Hà Nội",
+  "address": "Số 14 Đoàn Trần Nghiệp, phường Hai Bà Trưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02439743575",
+  "email": "",
+  "website": "https://hanoi.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: Phường Hai Bà Trưng, Phường Bạch Mai, Phường Vĩnh Tuy.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 14 Đoàn Trần Nghiệp, phường Hai Bà Trưng, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "01-thue-401",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 4 thành phố Hà Nội",
+  "address": "Số 185 Đặng Tiến Đông, Phường Đống Đa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0243.8569557",
+  "email": "",
+  "website": "https://hanoi.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: Phường Đống Đa, Phường Kim Liên, Phường Văn Miếu - Quốc Tử Giám, Phường Láng, Phường Ô Chợ Dừa.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 185 Đặng Tiến Đông, Phường Đống Đa, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "01-thue-501",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 5 thành phố Hà Nội",
+  "address": "Số 10 Nguyễn Phong Sắc- P.Cầu Giấy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02437566608",
+  "email": "",
+  "website": "https://hanoi.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: Phường Cầu Giấy, Phường Nghĩa Đô, Phường Yên Hòa.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 10 Nguyễn Phong Sắc- P.Cầu Giấy, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "01-thue-601",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 6 thành phố Hà Nội",
+  "address": "Khu liên cơ, Ngõ 27 Lê Văn Lương, Phường Thanh Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02435572279",
+  "email": "",
+  "website": "https://hanoi.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: Phường Thanh Xuân, Phường Khương Đình, Phường Phương Liệt.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Khu liên cơ, Ngõ 27 Lê Văn Lương, Phường Thanh Xuân, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "01-thue-701",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 7 thành phố Hà Nội",
+  "address": "Ngõ 699 Lạc Long Quân, phường Tây Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02438291176",
+  "email": "",
+  "website": "https://hanoi.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: Phường Tây Hồ, Phường Phú Thượng, Phường Hồng Hà.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Ngõ 699 Lạc Long Quân, phường Tây Hồ, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "01-thue-801",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 8 thành phố Hà Nội",
+  "address": "Số 4 đường Nguyễn Cơ Thạch, phường Từ Liêm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02437646008",
+  "email": "",
+  "website": "https://hanoi.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: Phường Từ Liêm, Phường Xuân Phương, Phường Tây Mỗ, Phường Đại Mỗ.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 4 đường Nguyễn Cơ Thạch, phường Từ Liêm, Thành phố Hà Nội"
+ },
+ {
+  "office_id": "01-thue-901",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 9 thành phố Hà Nội",
+  "address": "Số 16 phố Phúc Lý, phường Tây Tựu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02432242082",
+  "email": "",
+  "website": "https://hanoi.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: Phường Tây Tựu, Phường Phú Diễn, Phường Xuân Đỉnh, Phường Đông Ngạc, Phường Thượng Cát.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-hanoi-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 16 phố Phúc Lý, phường Tây Tựu, Thành phố Hà Nội"
  },
  {
   "office_id": "01006-ubnd-1",
@@ -195523,7 +195523,7 @@
   "address_full": "Số 234 Nguyễn Thị Ngọc Oanh, phường Ninh Hòa, Tỉnh Khánh Hòa"
  },
  {
-  "office_id": "56-thue-102",
+  "office_id": "56-thue-201",
   "level": "tinh",
   "province_code": "56",
   "unit_code": "",
@@ -195562,7 +195562,7 @@
   "address_full": "Số 15 đường 19/5, khu đô thị Vĩnh Điềm Trung, phường Tây Nha Trang, Tỉnh Khánh Hòa"
  },
  {
-  "office_id": "56-thue-103",
+  "office_id": "56-thue-301",
   "level": "tinh",
   "province_code": "56",
   "unit_code": "",
@@ -195601,7 +195601,7 @@
   "address_full": "Số 10 Lý Thái Tổ, xã Diên Khánh, Tỉnh Khánh Hòa"
  },
  {
-  "office_id": "56-thue-104",
+  "office_id": "56-thue-401",
   "level": "tinh",
   "province_code": "56",
   "unit_code": "",
@@ -195640,7 +195640,7 @@
   "address_full": "07 Phạm Hùng, phường Cam Ranh, Tỉnh Khánh Hòa"
  },
  {
-  "office_id": "56-thue-105",
+  "office_id": "56-thue-501",
   "level": "tinh",
   "province_code": "56",
   "unit_code": "",
@@ -195679,7 +195679,7 @@
   "address_full": "Quốc Lộ 1A, khu phố 4, xã Ninh Phước, Tỉnh Khánh Hòa"
  },
  {
-  "office_id": "56-thue-106",
+  "office_id": "56-thue-601",
   "level": "tinh",
   "province_code": "56",
   "unit_code": "",
@@ -195718,7 +195718,7 @@
   "address_full": "51 đường 16/4, phường Phan Rang, Tỉnh Khánh Hòa"
  },
  {
-  "office_id": "56-thue-107",
+  "office_id": "56-thue-701",
   "level": "tinh",
   "province_code": "56",
   "unit_code": "",
@@ -195757,7 +195757,7 @@
   "address_full": "Số 168 đường Yên Ninh, phường Ninh Chử, Tỉnh Khánh Hòa"
  },
  {
-  "office_id": "56-thue-108",
+  "office_id": "56-thue-801",
   "level": "tinh",
   "province_code": "56",
   "unit_code": "",
@@ -198782,6 +198782,74 @@
   "address_full": "Số 368 đường Trần Văn Giàu, phường Rạch Giá, Tỉnh An Giang"
  },
  {
+  "office_id": "91-hcc-1",
+  "level": "tinh",
+  "province_code": "91",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh An Giang - Trụ sở chính",
+  "address": "Số 5, đường Mậu Thân, phường Rạch Giá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "ct-angiang-102-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "ct-angiang-102-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 5, đường Mậu Thân, phường Rạch Giá, Tỉnh An Giang"
+ },
+ {
+  "office_id": "91-hcc-2",
+  "level": "tinh",
+  "province_code": "91",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh An Giang - Cơ sở 2",
+  "address": "Số 5 đường Lê Triệu Kiết, phường Long Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "ct-angiang-102-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "ct-angiang-102-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 5 đường Lê Triệu Kiết, phường Long Xuyên, Tỉnh An Giang"
+ },
+ {
   "office_id": "91-thue-1",
   "level": "tinh",
   "province_code": "91",
@@ -199574,6 +199642,50 @@
   "address_full": "Số 379 Nguyễn Văn Cừ, Phường Tân An, Thành phố Cần Thơ"
  },
  {
+  "office_id": "92-thue-1001",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 10 thành phố Cần Thơ",
+  "address": "Số 22 Hùng Vương, phường Sóc Trăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02993621916",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: phường Sóc Trăng, Phú Lợi, Mỹ Xuyên, Vĩnh Châu, Khánh Hòa, Vĩnh Phước và các xã Hòa Tú, Gia Hòa, Như Gia, Ngọc Tố, Vĩnh Hải, Lai Hòa.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 22 Hùng Vương, phường Sóc Trăng, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "92-thue-101",
   "level": "tinh",
   "province_code": "92",
@@ -199618,403 +199730,7 @@
   "address_full": "Số 56 Nguyễn Thái Học, phường Ninh Kiều, Thành phố Cần Thơ"
  },
  {
-  "office_id": "92-thue-102",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 2 thành phố Cần Thơ",
-  "address": "Số 248H Trần Hưng Đạo, phường Cái Răng",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02923846787",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: phường Cái Răng, Hưng Phú và các xã Nhơn Ái, Phong Điền, Trường Long.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Số 248H Trần Hưng Đạo, phường Cái Răng, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-103",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 3 thành phố Cần Thơ",
-  "address": "Số 9 Lạc Long Quân, phường Bình Thủy",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02923880644",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: phường Bình Thủy, Long Tuyền, Thới An Đông, Thới Long, Phước Thới và Ô Môn.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Số 9 Lạc Long Quân, phường Bình Thủy, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-104",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 4 thành phố Cần Thơ",
-  "address": "Quốc lộ 91, phường Thuận Hưng",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02923858817",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: phường Trung Nhứt, Thốt Nốt, Thuận Hưng, Tân Lộc cùng các xã Thạnh Thắng, Thạnh Quới, Vĩnh Trinh và Thạnh An.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Quốc lộ 91, phường Thuận Hưng, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-105",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 5 thành phố Cần Thơ",
-  "address": "Khu hành chính ấp Thới Hòa, xã Cờ Đỏ",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02923681345",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: các xã Thạnh Phú, Thới Hưng, Cờ Đỏ, Đông Hiệp, Trung Hưng, Thới Lai, Đông Thuận, Trường Xuân và Trường Thạnh.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Khu hành chính ấp Thới Hòa, xã Cờ Đỏ, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-106",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 6 thành phố Cần Thơ",
-  "address": "Số 60 đường Nguyễn Văn Trỗi, phường Vị Thanh",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02933580833",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: phường Vị Thanh, Vị Tân và các xã Hòa Lựu, Vị Thủy, Vĩnh Thuận Đông, Vị Thanh I, Vĩnh Tường.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Số 60 đường Nguyễn Văn Trỗi, phường Vị Thanh, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-107",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 7 thành phố Cần Thơ",
-  "address": "Số 58 Cách mạng Tháng Tám, phường Long Mỹ",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02933511728",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: phường Long Mỹ, Long Phú 1, Long Bình và các xã Vĩnh Viễn, Lương Tâm, Xà Phiên.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Số 58 Cách mạng Tháng Tám, phường Long Mỹ, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-108",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 8 thành phố Cần Thơ",
-  "address": "Số 11 đường 3/2, phường Đại Thành",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02933866959",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: phường Ngã Bảy, Đại Thành và các xã Tân Bình, Hòa An, Phương Bình, Tân Phước Hưng, Hiệp Hưng, Phụng Hiệp, Thanh Hòa.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Số 11 đường 3/2, phường Đại Thành, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-109",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 9 thành phố Cần Thơ",
-  "address": "Đường 3/2, ấp Nhơn Thuận 1A, xã Tân Hòa",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02933947009",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: các xã Thạnh Xuân, Tân Hòa, Trường Long Tây, Châu Thành, Đông Phước và Phú Hữu.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Đường 3/2, ấp Nhơn Thuận 1A, xã Tân Hòa, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-110",
-  "level": "tinh",
-  "province_code": "92",
-  "unit_code": "",
-  "unit_name": "",
-  "office_type": "thue",
-  "name": "Thuế cơ sở 10 thành phố Cần Thơ",
-  "address": "Số 22 Hùng Vương, phường Sóc Trăng",
-  "latitude": "",
-  "longitude": "",
-  "phone": "02993621916",
-  "email": "",
-  "website": "https://cantho.gdt.gov.vn",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Địa bàn: phường Sóc Trăng, Phú Lợi, Mỹ Xuyên, Vĩnh Châu, Khánh Hòa, Vĩnh Phước và các xã Hòa Tú, Gia Hòa, Như Gia, Ngọc Tố, Vĩnh Hải, Lai Hòa.",
-  "provenance": {
-   "name": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "address": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   },
-   "website": {
-    "source_id": "tckttc-thue-cantho-2025",
-    "checked_date": "2026-12-25",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Cần Thơ",
-  "address_full": "Số 22 Hùng Vương, phường Sóc Trăng, Thành phố Cần Thơ"
- },
- {
-  "office_id": "92-thue-111",
+  "office_id": "92-thue-1101",
   "level": "tinh",
   "province_code": "92",
   "unit_code": "",
@@ -200058,7 +199774,7 @@
   "address_full": "Số 51 Hùng Vương, ấp Trà Quýt A, xã Phú Tâm, Thành phố Cần Thơ"
  },
  {
-  "office_id": "92-thue-112",
+  "office_id": "92-thue-1201",
   "level": "tinh",
   "province_code": "92",
   "unit_code": "",
@@ -200102,7 +199818,7 @@
   "address_full": "Ấp 3, xã Long Phú, Thành phố Cần Thơ"
  },
  {
-  "office_id": "92-thue-113",
+  "office_id": "92-thue-1301",
   "level": "tinh",
   "province_code": "92",
   "unit_code": "",
@@ -200144,6 +199860,358 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 356 Nguyễn Huệ, ấp 3, xã Phú Lộc, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-thue-201",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 2 thành phố Cần Thơ",
+  "address": "Số 248H Trần Hưng Đạo, phường Cái Răng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02923846787",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: phường Cái Răng, Hưng Phú và các xã Nhơn Ái, Phong Điền, Trường Long.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 248H Trần Hưng Đạo, phường Cái Răng, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-thue-301",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 3 thành phố Cần Thơ",
+  "address": "Số 9 Lạc Long Quân, phường Bình Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02923880644",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: phường Bình Thủy, Long Tuyền, Thới An Đông, Thới Long, Phước Thới và Ô Môn.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 9 Lạc Long Quân, phường Bình Thủy, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-thue-401",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 4 thành phố Cần Thơ",
+  "address": "Quốc lộ 91, phường Thuận Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02923858817",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: phường Trung Nhứt, Thốt Nốt, Thuận Hưng, Tân Lộc cùng các xã Thạnh Thắng, Thạnh Quới, Vĩnh Trinh và Thạnh An.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Quốc lộ 91, phường Thuận Hưng, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-thue-501",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 5 thành phố Cần Thơ",
+  "address": "Khu hành chính ấp Thới Hòa, xã Cờ Đỏ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02923681345",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: các xã Thạnh Phú, Thới Hưng, Cờ Đỏ, Đông Hiệp, Trung Hưng, Thới Lai, Đông Thuận, Trường Xuân và Trường Thạnh.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Khu hành chính ấp Thới Hòa, xã Cờ Đỏ, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-thue-601",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 6 thành phố Cần Thơ",
+  "address": "Số 60 đường Nguyễn Văn Trỗi, phường Vị Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02933580833",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: phường Vị Thanh, Vị Tân và các xã Hòa Lựu, Vị Thủy, Vĩnh Thuận Đông, Vị Thanh I, Vĩnh Tường.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 60 đường Nguyễn Văn Trỗi, phường Vị Thanh, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-thue-701",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 7 thành phố Cần Thơ",
+  "address": "Số 58 Cách mạng Tháng Tám, phường Long Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02933511728",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: phường Long Mỹ, Long Phú 1, Long Bình và các xã Vĩnh Viễn, Lương Tâm, Xà Phiên.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 58 Cách mạng Tháng Tám, phường Long Mỹ, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-thue-801",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 8 thành phố Cần Thơ",
+  "address": "Số 11 đường 3/2, phường Đại Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02933866959",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: phường Ngã Bảy, Đại Thành và các xã Tân Bình, Hòa An, Phương Bình, Tân Phước Hưng, Hiệp Hưng, Phụng Hiệp, Thanh Hòa.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 11 đường 3/2, phường Đại Thành, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "92-thue-901",
+  "level": "tinh",
+  "province_code": "92",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "thue",
+  "name": "Thuế cơ sở 9 thành phố Cần Thơ",
+  "address": "Đường 3/2, ấp Nhơn Thuận 1A, xã Tân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02933947009",
+  "email": "",
+  "website": "https://cantho.gdt.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa bàn: các xã Thạnh Xuân, Tân Hòa, Trường Long Tây, Châu Thành, Đông Phước và Phú Hữu.",
+  "provenance": {
+   "name": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "tckttc-thue-cantho-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường 3/2, ấp Nhơn Thuận 1A, xã Tân Hòa, Thành phố Cần Thơ"
  },
  {
   "office_id": "92-ubnd-1",
