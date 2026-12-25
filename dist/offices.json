@@ -12337,6 +12337,45 @@
   "address_full": "thôn Nậm Xây, xã Minh Lương, Tỉnh Lào Cai"
  },
  {
+  "office_id": "03127-ubnd-1",
+  "level": "xa",
+  "province_code": "11",
+  "unit_code": "03127",
+  "unit_name": "Điện Biên Phủ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 01, đường Trần Văn Thọ, phường Điện Biên Phủ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0215 3810463",
+  "email": "",
+  "website": "https://dienbienphu.dienbien.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"UBND phường Điện Biên Phủ - Số 01, đường Trần Văn Thọ, phường Điện Biên Phủ\"; điện thoại \"02153.810.463\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Điện Biên",
+  "address_full": "Số 01, đường Trần Văn Thọ, phường Điện Biên Phủ, Tỉnh Điện Biên"
+ },
+ {
   "office_id": "03166-ubnd-1",
   "level": "xa",
   "province_code": "11",
@@ -12442,6 +12481,50 @@
   },
   "province_name": "Điện Biên",
   "address_full": "Trụ sở Đảng ủy - HĐND&UBND xã Xa Dung - Bản Phì Nhừ B xã Xa Dung, Tỉnh Điện Biên"
+ },
+ {
+  "office_id": "03217-ubnd-1",
+  "level": "xa",
+  "province_code": "11",
+  "unit_code": "03217",
+  "unit_name": "Tủa Chùa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố Thắng Lợi 2, xã Tủa Chùa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0215 3845123",
+  "email": "ubndtuachua@dienbien.gov.vn",
+  "website": "https://tuachua.dienbien.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Trụ sở cơ quan: Tổ dân phố Thắng Lợi 2, xã Tủa Chùa\"; điện thoại \"0215.3845.123\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Điện Biên",
+  "address_full": "Tổ dân phố Thắng Lợi 2, xã Tủa Chùa, Tỉnh Điện Biên"
  },
  {
   "office_id": "03241-ubnd-1",
@@ -136846,6 +136929,40 @@
   "address_full": "Số 177 đường Nguyễn Văn Cừ, phường Cái Khế, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31120-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31120",
+  "unit_name": "Cái Khế",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 177 Nguyễn Văn Cừ, phường Cái Khế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://caikhe.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 177 Nguyễn Văn Cừ, phường Cái Khế, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31135-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -136885,6 +137002,45 @@
   "address_full": "Số 215 đường Nguyễn Trãi, phường Ninh Kiều, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31135-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31135",
+  "unit_name": "Ninh Kiều",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "215 đường Nguyễn Trãi, phường Ninh Kiều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0292 3820302",
+  "email": "",
+  "website": "https://ninhkieu.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng liên hệ ở chân trang (không có nhãn \"Địa chỉ\"); điện thoại \"(0292) 3820-302\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "215 đường Nguyễn Trãi, phường Ninh Kiều, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31147-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -136917,6 +137073,50 @@
    "email": {
     "source_id": "ct-ttpvhcc-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 536 đường 30/4, phường Tân An, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31147-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31147",
+  "unit_name": "Tân An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 536 đường 30/4, phường Tân An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0292 3838417",
+  "email": "phuongtanan@cantho.gov.vn",
+  "website": "https://tanan.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
     "verification": "transcribed"
    }
   },
@@ -136961,6 +137161,50 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 705 đường 3/2, phường An Bình, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31150-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31150",
+  "unit_name": "An Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "705 đường 3 tháng 2, KV1, phường An Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0292 3846013",
+  "email": "phuonganbinh@cantho.gov.vn",
+  "website": "https://anbinh.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "705 đường 3 tháng 2, KV1, phường An Bình, Thành phố Cần Thơ"
  },
  {
   "office_id": "31153-hcc-1",
@@ -137234,6 +137478,50 @@
    "email": {
     "source_id": "ct-ttpvhcc-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Khu dân cư Ngân Thuận, phường Bình Thủy, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31168-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31168",
+  "unit_name": "Bình Thủy",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu dân cư Ngân Thuận, phường Bình Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0292 3825829",
+  "email": "phuongbinhthuy@cantho.gov.vn",
+  "website": "https://binhthuy.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
     "verification": "transcribed"
    }
   },
@@ -138793,6 +139081,50 @@
   "address_full": "số 450, Ấp Trường Thuận, xã Trường Long, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31315-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31315",
+  "unit_name": "Nhơn Ái",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Thị Tứ Vàm Xáng, xã Nhơn Ái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0292 3944393",
+  "email": "xanhonai@cantho.gov.vn",
+  "website": "https://nhonai.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Thị Tứ Vàm Xáng, xã Nhơn Ái, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31321-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -138969,6 +139301,50 @@
   "address_full": "Số 01 Phạm Hùng, phường Ngã Bảy, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31342-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31342",
+  "unit_name": "Tân Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Nhơn Thuận, xã Tân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0293 3946389",
+  "email": "xatanhoa@cantho.gov.vn",
+  "website": "https://tanhoa.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi điện thoại \"02933.946389\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Nhơn Thuận, xã Tân Hòa, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31348-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -139133,6 +139509,45 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Phước Thạnh, xã Đông Phước, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31378-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31378",
+  "unit_name": "Phú Hữu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phú Lợi A, xã Phú Hữu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xaphuhuu@cantho.gov.vn",
+  "website": "https://phuhuu.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Phú Lợi A, xã Phú Hữu, Thành phố Cần Thơ"
  },
  {
   "office_id": "31393-ubnd-1",
@@ -139602,6 +140017,45 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "ấp Vĩnh Thuận, xã Vĩnh Tường, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31465-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31465",
+  "unit_name": "Vị Thanh 1",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp 1, xã Vị Thanh 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xavithanh1@cantho.gov.vn",
+  "website": "https://vithanh1.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 1, xã Vị Thanh 1, Thành phố Cần Thơ"
  },
  {
   "office_id": "31471-ubnd-1",
@@ -140346,6 +140800,45 @@
   "address_full": "Ấp Mỹ Huề, xã Nhơn Mỹ, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31552-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31552",
+  "unit_name": "Nhơn Mỹ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Mỹ Huề, xã Nhơn Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0299 3882023",
+  "email": "",
+  "website": "https://nhonmy.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Địa chỉ Trụ sở UBND xã Nhơn Mỹ: ấp Mỹ Huề, xã Nhơn Mỹ\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Mỹ Huề, xã Nhơn Mỹ, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31561-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -140922,6 +141415,45 @@
   "address_full": "Ấp An Trạch, xã An Ninh, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31594-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31594",
+  "unit_name": "An Ninh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 188B Quốc lộ 1, ấp An Trạch, xã An Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xaanninh@cantho.gov.vn",
+  "website": "https://anninh.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 188B Quốc lộ 1, ấp An Trạch, xã An Ninh, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31603-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -141027,6 +141559,40 @@
    "email": {
     "source_id": "ct-ttpvhcc-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Phước Hòa B, xã An Thạnh, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31615-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31615",
+  "unit_name": "An Thạnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phước Hòa B, xã An Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://anthanh.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Trụ sở Đảng ủy - UBND xã An Thạnh tại ấp Phước Hòa B, xã An Thạnh\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
     "verification": "transcribed"
    }
   },
@@ -141954,6 +142520,50 @@
    "email": {
     "source_id": "ct-ttpvhcc-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Khu 1, xã Nhu Gia, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31708-ubnd-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31708",
+  "unit_name": "Nhu Gia",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Khu 1, xã Nhu Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0299 3853606",
+  "email": "xanhugia@cantho.gov.vn",
+  "website": "https://nhugia.cantho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-92-2026",
+    "checked_date": "2026-12-25",
     "verification": "transcribed"
    }
   },

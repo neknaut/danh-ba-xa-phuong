@@ -1,7 +1,9 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+03127-ubnd-1,xa,11,03127,Điện Biên Phủ,ubnd,,"Số 01, đường Trần Văn Thọ, phường Điện Biên Phủ",,,0215 3810463,,https://dienbienphu.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-25,transcribed,"Chân trang ghi ""UBND phường Điện Biên Phủ - Số 01, đường Trần Văn Thọ, phường Điện Biên Phủ""; điện thoại ""02153.810.463""."
 03166-ubnd-1,xa,11,03166,Mường Chà,ubnd,,"Bản Mới 2, xã Mường Chà",,,,banbientap.xmc@dienbien.gov.vn,https://muongcha.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03202-ubnd-1,xa,11,03202,Mường Pồn,ubnd,,"Bản Huổi Vang, xã Mường Pồn",,,,,https://muongpon.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03208-ubnd-1,xa,11,03208,Xa Dung,ubnd,,Trụ sở Đảng ủy - HĐND&UBND xã Xa Dung - Bản Phì Nhừ B xã Xa Dung,,,,,https://xadung.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-25,checked,
+03217-ubnd-1,xa,11,03217,Tủa Chùa,ubnd,,"Tổ dân phố Thắng Lợi 2, xã Tủa Chùa",,,0215 3845123,ubndtuachua@dienbien.gov.vn,https://tuachua.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-25,transcribed,"Chân trang ghi ""Trụ sở cơ quan: Tổ dân phố Thắng Lợi 2, xã Tủa Chùa""; điện thoại ""0215.3845.123""."
 03241-ubnd-1,xa,11,03241,Sính Phình,ubnd,,"Thôn Tà Là Cáo, xã Sính Phình",,,,,https://sinhphinh.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03253-ubnd-1,xa,11,03253,Tuần Giáo,ubnd,,"Khối Tân Giang, Xã Tuần Giáo",,,,ubndtuangiao@dienbien.gov.vn,https://tuangiao.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-23,transcribed,
 03283-ubnd-1,xa,11,03283,Chiềng Sinh,ubnd,,UBND xã Chiềng Sinh - Bản Nà Sáy 1 xã Chiềng Sinh tỉnh Điện Biên,,,,,https://chiengsinh.dienbien.gov.vn,,,,,trang-xa-11-2026,2026-12-25,checked,

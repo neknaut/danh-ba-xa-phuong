@@ -7,7 +7,7 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 01 | Hà Nội | 126 | 121 | 122 | · | 99 | 1 | · |
 | 04 | Cao Bằng | 56 | 28 | · | · | 1 | 1 | · |
 | 08 | Tuyên Quang | 124 | 45 | 52 | · | 1 | 1 | · |
-| 11 | Điện Biên | 45 | 15 | · | · | 1 | 1 | · |
+| 11 | Điện Biên | 45 | 17 | · | · | 1 | 1 | · |
 | 12 | Lai Châu | 38 | 34 | 39 | · | 1 | · | · |
 | 14 | Sơn La | 75 | 74 | 74 | · | 1 | 1 | · |
 | 15 | Lào Cai | 99 | 43 | 1 | · | 1 | 1 | · |
@@ -36,7 +36,7 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 82 | Đồng Tháp | 102 | 80 | · | · | · | 1 | · |
 | 86 | Vĩnh Long | 124 | 122 | 1 | · | 1 | 1 | · |
 | 91 | An Giang | 102 | 69 | · | · | 1 | 1 | · |
-| 92 | Cần Thơ | 103 | 87 | 69 | 1 | 1 | 1 | · |
+| 92 | Cần Thơ | 103 | 100 | 69 | 1 | 1 | 1 | · |
 | 96 | Cà Mau | 64 | 63 | 57 | 1 | 64 | 1 | · |
 
 Chú thích cột: `ubnd` = Uỷ ban nhân dân; `hcc` = Trung tâm phục vụ hành chính công; `diem_tiep_nhan` = Điểm tiếp nhận hồ sơ (ngoài trụ sở chính); `cong_an` = Công an; `thue` = Cơ quan thuế (Thuế tỉnh, thành phố; Thuế cơ sở); `khac` = Cơ quan hành chính công khác (ghi rõ ở name).

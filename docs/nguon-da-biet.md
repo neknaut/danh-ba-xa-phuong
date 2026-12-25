@@ -131,6 +131,8 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 - Huế: 23 trang chỉ ghi "P./X.<tên>, TP.Huế".
 - Tuyên Quang: chân trang để trống "Trụ sở:", "Điện thoại:".
 - Thái Nguyên: 90 trang. 47 trang ghi thôn, xóm, tổ hoặc số nhà (đã nạp); số còn lại chỉ ghi "Xã/Phường X, Tỉnh Thái Nguyên". Số điện thoại phần lớn là di động, không chép.
+- Cần Thơ, Điện Biên: đọc thêm 29 trang, nạp 16. An Lạc Thôn (Cần Thơ) ghi "thị trấn An Lạc Thôn" nên không nạp; Mường Nhé, Nậm Kè, Sáng Nhè còn giá trị mẫu "............".
+- Cao Bằng, Lào Cai, Tây Ninh: trang xã trả "Request Rejected"; Phú Thọ, Bắc Ninh, Ninh Bình, Khánh Hòa, Đồng Tháp: lỗi 503; Quảng Ninh: không phân giải được tên miền; Lâm Đồng, Đồng Nai: chân trang chỉ ghi tên tỉnh hoặc tên đơn vị.
 - Thanh Hóa: 85 trang. Chân trang chỉ ghi "UBND Xã X" hoặc "Xã X, tỉnh Thanh Hóa"; không nạp. 7 trang lỗi 503, quá dung lượng hoặc 404.
 
 ## Trung tâm Phục vụ hành chính công cấp tỉnh chưa nạp (rà 25/12/2026)
