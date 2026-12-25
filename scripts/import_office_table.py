@@ -78,6 +78,8 @@ TABLES = [
     ("46", "46-hue.csv", "46-hue/ca-hue-40-2025.csv", "hue-ca-40-2025", {}, {"paren_note": True}),
     ("22", "22-quang-ninh.csv", "22-quang-ninh/tru-so-quang-ninh-166-2025.csv", "qni-tru-so-166-2025", {},
      {"old_mid": True, "keep_other": True}),
+    ("38", "38-thanh-hoa.csv", "38-thanh-hoa/ttpvhcc-thanh-hoa-1179-2025.csv", "th-ttpvhcc-1179-2025", {},
+     {"keep_other": True}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
@@ -110,7 +112,7 @@ def phone_ok(phone):
     return bool(PHONE_RE.match(phone)) and len(digits) == (11 if digits.startswith("02") else 10)
 
 
-OTHER_SPELLINGS = {"Đắk Lắk": ["Đăk Lăk", "Đắk Lắc"], "Hồ Chí Minh": ["Hồ Chí"], "Hà Nội": ["HN"]}
+OTHER_SPELLINGS = {"Đắk Lắk": ["Đăk Lăk", "Đắk Lắc"], "Hồ Chí Minh": ["Hồ Chí"], "Hà Nội": ["HN"], "Thanh Hóa": ["Thanh Hoá"]}
 
 
 def clean(addr, province_name):

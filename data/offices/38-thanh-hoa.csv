@@ -1,251 +1,414 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 14758-cong_an-1,xa,38,14758,Hàm Rồng,cong_an,,"Số 343 Trần Hưng Đạo, phường Hàm Rồng",,,02373.880.333,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14758-hcc-1,xa,38,14758,Hàm Rồng,hcc,,"Số 05 Nguyễn Phúc Chu, phường Hàm Rồng",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14797-cong_an-1,xa,38,14797,Hạc Thành,cong_an,,"Đường Hà Văn Nho, phường Hạc Thành",,,02373.680.008,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14797-hcc-1,xa,38,14797,Hạc Thành,hcc,,"Đại lộ Nguyễn Hoàng, phường Hạc Thành",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14797-ubnd-1,xa,38,14797,Hạc Thành,ubnd,,"Đại lộ Nguyễn Hoàng, Phường Hạc Thành",,,,hacthanh@thanhhoa.gov.vn,https://hacthanh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14812-cong_an-1,xa,38,14812,Bỉm Sơn,cong_an,,"Số 129, đường Trần Phú, phường Bỉm Sơn",,,02373.680.168,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14812-hcc-1,xa,38,14812,Bỉm Sơn,hcc,,"Số 28 Trần Phú, phường Bỉm Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14812-ubnd-1,xa,38,14812,Bỉm Sơn,ubnd,,"Số 28, đường Trần Phú, phường Bỉm Sơn, tỉnh Thanh Hoá",,,,bimson@thanhhoa.gov.vn,https://bimson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14818-cong_an-1,xa,38,14818,Quang Trung,cong_an,,"Thôn 4, phường Quang Trung",,,02373.680.968,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14818-hcc-1,xa,38,14818,Quang Trung,hcc,,"Đường Cù Chính Lan, phường Quang Trung",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14845-cong_an-1,xa,38,14845,Mường Lát,cong_an,,"Km0+540, Tỉnh lộ 521D, xã Mường Lát",,,02378.997.282,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14845-hcc-1,xa,38,14845,Mường Lát,hcc,,"Khu 2, xã Mường Lát",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14845-ubnd-1,xa,38,14845,Mường Lát,ubnd,,"Thôn Mường Lát, Xã Mường Lát, tỉnh Thanh Hoá",,,,muonglat@thanhhoa.gov.vn,https://muonglat.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14848-cong_an-1,xa,38,14848,Tam Chung,cong_an,,"Đường liên bản, bản Lát, xã Tam Chung",,,02378.997.283,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14848-hcc-1,xa,38,14848,Tam Chung,hcc,,"Bản Lát, xã Tam Chung",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14848-ubnd-1,xa,38,14848,Tam Chung,ubnd,,"Bản Lát, xã Tam Chung",,,,,https://tamchung.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14854-cong_an-1,xa,38,14854,Mường Lý,cong_an,,"Km số 27+700 Quốc lộ 16, bản Nàng 1, xã Mường Lý",,,02378.880.279,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14854-hcc-1,xa,38,14854,Mường Lý,hcc,,"Bản Nàng 1, xã Mường Lý",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14857-cong_an-1,xa,38,14857,Trung Lý,cong_an,,"Km 62+650, Quốc Lộ 15C, bản Táo, xã Trung Lý",,,02378.997.286,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14857-hcc-1,xa,38,14857,Trung Lý,hcc,,"Bản Táo, xã Trung Lý",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14860-cong_an-1,xa,38,14860,Quang Chiểu,cong_an,,"Km10+200 Tỉnh lộ 521E, bản Bàn, xã Quang Chiểu",,,02378.997.287,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14860-hcc-1,xa,38,14860,Quang Chiểu,hcc,,"Bản Pọng, xã Quang Chiểu",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14863-cong_an-1,xa,38,14863,Pù Nhi,cong_an,,"Km88, Quốc lộ 15C, bản Na Tao, xã Pù Nhi",,,02378.997.289,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14863-hcc-1,xa,38,14863,Pù Nhi,hcc,,"Bản Na Tao, xã Pù Nhi",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14863-ubnd-1,xa,38,14863,Pù Nhi,ubnd,,"UBND Xã Pù Nhi, Bản Na Tao, xã Pù Nhi, tỉnh Thanh Hoá",,,,punhi@thanhhoa.gov.vn,https://punhi.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14864-cong_an-1,xa,38,14864,Nhi Sơn,cong_an,,"Km75+00, Quốc lộ 15C, bản Chim, xã Nhi Sơn",,,02378.997.285,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14864-hcc-1,xa,38,14864,Nhi Sơn,hcc,,"Bản Chim, xã Nhi Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14864-ubnd-1,xa,38,14864,Nhi Sơn,ubnd,,"Bản Chim, xã Nhi Sơn",,,,,https://nhison.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14866-cong_an-1,xa,38,14866,Mường Chanh,cong_an,,"Km19, Tỉnh lộ 521E, bản Chai, xã Mường Chanh",,,02378.997.288,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14866-hcc-1,xa,38,14866,Mường Chanh,hcc,,"Bản Chai, xã Mường Chanh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14866-ubnd-1,xa,38,14866,Mường Chanh,ubnd,,"Bản Chai, Xã Mường Chanh",,,,vanthu.muongchanh@thanhhoa.gov.vn,https://muongchanh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14869-cong_an-1,xa,38,14869,Hồi Xuân,cong_an,,"Bản Chăm, xã Hồi Xuân",,,02373.533.113,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14869-hcc-1,xa,38,14869,Hồi Xuân,hcc,,"Khu 1, xã Hồi xuân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14872-cong_an-1,xa,38,14872,Trung Thành,cong_an,,"Bản Sơn Thành, xã Trung Thành",,,02373.880.598,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14872-hcc-1,xa,38,14872,Trung Thành,hcc,,"Bản Sơn Thành, xã Trung Thành",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14875-cong_an-1,xa,38,14875,Trung Sơn,cong_an,,"Bản Pạo, xã Trung Sơn",,,02373.515.113,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14875-hcc-1,xa,38,14875,Trung Sơn,hcc,,"Bản Pạo, xã Trung Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14878-cong_an-1,xa,38,14878,Phú Lệ,cong_an,,"Bản Tân Phúc, xã Phú Lệ",,,02373.880.597,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14878-hcc-1,xa,38,14878,Phú Lệ,hcc,,"Bản Đỏ, xã Phú Lệ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14890-cong_an-1,xa,38,14890,Phú Xuân,cong_an,,"Bản Mỏ, xã Phú Xuân",,,02373.515.188,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14890-hcc-1,xa,38,14890,Phú Xuân,hcc,,"Bản Éo, xã Phú Xuân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14896-cong_an-1,xa,38,14896,Hiền Kiệt,cong_an,,"Bản Pọng 1, xã Hiền Kiệt",,,02373.880.596,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14896-hcc-1,xa,38,14896,Hiền Kiệt,hcc,,"Bản Bó, xã Hiền Kiệt",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14902-cong_an-1,xa,38,14902,Nam Xuân,cong_an,,"Bản Nam Xuân, xã Nam Xuân",,,02373.880.589,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14902-hcc-1,xa,38,14902,Nam Xuân,hcc,,"Bản Phố Mới, xã Nam Xuân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14908-cong_an-1,xa,38,14908,Thiên Phủ,cong_an,,"Bản Chiềng, xã Thiên Phủ",,,02373.880.595,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14908-hcc-1,xa,38,14908,Thiên Phủ,hcc,,"Bản Dôi, xã Thiên Phủ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14908-ubnd-1,xa,38,14908,Thiên Phủ,ubnd,,"UBND Xã Thiên Phủ, Bản Dôi, xã Thiên Phủ",,,,vanthu.thienphu@thanhhoa.gov.vn,https://thienphu.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14923-cong_an-1,xa,38,14923,Bá Thước,cong_an,,"Số 28, đường Lê Thái Tổ, phố 1, xã Bá Thước",,,02373.880.888,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14923-hcc-1,xa,38,14923,Bá Thước,hcc,,"Phố 1, xã Bá Thước",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14932-cong_an-1,xa,38,14932,Điền Quang,cong_an,,"Thôn Né, xã Điền Quang",,,02373.880.217,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14932-hcc-1,xa,38,14932,Điền Quang,hcc,,"Thôn Lùng, xã Điền Quang",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14950-cong_an-1,xa,38,14950,Điền Lư,cong_an,,"Thôn Đan, xã Điền Lư",,,02373.880.218,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14950-hcc-1,xa,38,14950,Điền Lư,hcc,,"Phố Điền Lư, xã Điền Lư",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14950-ubnd-1,xa,38,14950,Điền Lư,ubnd,,"Phố Điền Lư, xã Điền Lư",,,,vanthu.dienlu@thanhhoa.gov.vn,https://dienlu.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14953-cong_an-1,xa,38,14953,Quý Lương,cong_an,,"Thôn Đòn, xã Quý Lương",,,02373.880.220,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14953-hcc-1,xa,38,14953,Quý Lương,hcc,,"Thôn Quang Trung, xã Quý Lương",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14956-cong_an-1,xa,38,14956,Pù Luông,cong_an,,"Bản Pù Luông, xã Pù Luông",,,02373.880.223,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14956-hcc-1,xa,38,14956,Pù Luông,hcc,,"Thôn Đồng, xã Pù Luông",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14956-ubnd-1,xa,38,14956,Pù Luông,ubnd,,"Thôn Phố Đòn, Xã Pù Luông",,,,puluong@thanhhoa.gov.vn,https://puluong.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14959-cong_an-1,xa,38,14959,Cổ Lũng,cong_an,,"Thôn Nà Khà, xã Cổ Lũng",,,02373.880.221,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14959-hcc-1,xa,38,14959,Cổ Lũng,hcc,,"Thôn Cao, xã Cổ Lũng",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14959-ubnd-1,xa,38,14959,Cổ Lũng,ubnd,,"UBND Xã Cổ Lũng, Thôn Lũng Cao, xã Cổ Lũng",,,,,https://colung.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14974-cong_an-1,xa,38,14974,Văn Nho,cong_an,,"Thôn Pọong, xã Văn Nho",,,02373.880.216,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14974-hcc-1,xa,38,14974,Văn Nho,hcc,,"Thôn Pặt, xã Văn Nho",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14974-ubnd-1,xa,38,14974,Văn Nho,ubnd,,"Thôn Kỳ Tân, xã Văn Nho",,,,,https://vannho.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 14980-cong_an-1,xa,38,14980,Thiết Ống,cong_an,,"Thôn Chảy Kế, xã Thiết Ống",,,02373.880.215,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+14980-hcc-1,xa,38,14980,Thiết Ống,hcc,,"Thôn Quyết Thắng, xã Thiết Ống",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 14980-ubnd-1,xa,38,14980,Thiết Ống,ubnd,,"Thôn Quyết Thắng, xã Thiết Ống",,,,ubndthietong@thanhhoa.gov.vn,https://thietong.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15001-cong_an-1,xa,38,15001,Trung Hạ,cong_an,,"Bản Piềng Phố, xã Trung Hạ",,,02373.880.625,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15001-hcc-1,xa,38,15001,Trung Hạ,hcc,,"Bản Din, xã Trung Hạ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15001-ubnd-1,xa,38,15001,Trung Hạ,ubnd,,"UBND Xã Trung Hạ, Bản Din, Xã Trung Hạ",,,,,https://trungha.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15007-cong_an-1,xa,38,15007,Tam Thanh,cong_an,,"Bản Bôn, xã Tam Thanh",,,02373.590.686,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15007-hcc-1,xa,38,15007,Tam Thanh,hcc,,"Bản Bôn, xã Tam Thanh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15007-ubnd-1,xa,38,15007,Tam Thanh,ubnd,,"UBND Xã Tam Thanh, bản Bôn, xã Tam Thanh",,,,,https://tamthanh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15010-cong_an-1,xa,38,15010,Sơn Thủy,cong_an,,"Bản Sơn Thuỷ, xã Sơn Thủy",,,02373.590.118,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15010-hcc-1,xa,38,15010,Sơn Thủy,hcc,,"Bản Chung Sơn, xã Sơn Thủy",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15010-ubnd-1,xa,38,15010,Sơn Thủy,ubnd,,"UBND Xã Sơn Thủy, Bản Chung Sơn, Xã Sơn Thủy",,,,,https://sonthuy.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15013-cong_an-1,xa,38,15013,Na Mèo,cong_an,,"Bản Xộp Huối, xã Na Mèo",,,02373.591.279,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15013-hcc-1,xa,38,15013,Na Mèo,hcc,,"Bản Xộp Huối, xã Na Mèo",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15013-ubnd-1,xa,38,15013,Na Mèo,ubnd,,"Bản Xộp Huối, Xã Na Mèo",,,,nameo@thanhhoa.gov.vn,https://nameo.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15016-cong_an-1,xa,38,15016,Quan Sơn,cong_an,,"Số 56, Mường Hạ, xã Quan Sơn",,,02373.880.619,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15016-hcc-1,xa,38,15016,Quan Sơn,hcc,,"Khu 4, xã Quan Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15016-ubnd-1,xa,38,15016,Quan Sơn,ubnd,,"UBND Xã Quan Sơn, Khu phố 4, Xã Quan Sơn",,,,,https://quanson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15019-cong_an-1,xa,38,15019,Tam Lư,cong_an,,"Bản Hậu, xã Tam Lư",,,02373.880.616,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15019-hcc-1,xa,38,15019,Tam Lư,hcc,,"Bản Hậu, xã Tam Lư",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15019-ubnd-1,xa,38,15019,Tam Lư,ubnd,,"Bản Hậu, Xã Tam Lư",,,,,https://tamlu.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15022-cong_an-1,xa,38,15022,Sơn Điện,cong_an,,"Bản Na Nghịu, xã Sơn Điện",,,02373.880.656,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15022-hcc-1,xa,38,15022,Sơn Điện,hcc,,"Bản Na Nghịu, xã Sơn Điện",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15022-ubnd-1,xa,38,15022,Sơn Điện,ubnd,,"UBND Xã Sơn Điện, Bản Na Nghịu, Xã Sơn Điện",,,,,https://sondien.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15025-cong_an-1,xa,38,15025,Mường Mìn,cong_an,,"Quốc lộ 16, Bản Luốc Làu, xã Mường Mìn",,,02373.590.669,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15025-hcc-1,xa,38,15025,Mường Mìn,hcc,,"Bản Luốc Làu, xã Mường Mìn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15025-ubnd-1,xa,38,15025,Mường Mìn,ubnd,,"UBND xã Mường Mìn, Bản Luốc Làu, xã Mường Mìn",,,,vanhoa.muongmin@thanhhoa.gov.vn,https://muongmin.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15031-cong_an-1,xa,38,15031,Yên Khương,cong_an,,"Bản Chiềng Nưa, xã Yên Khương",,,02373.880.293,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15031-hcc-1,xa,38,15031,Yên Khương,hcc,,"Bản Bôn, xã Yên Khương",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15034-cong_an-1,xa,38,15034,Yên Thắng,cong_an,,"Bản Ngàm Pốc, xã Yên Thắng",,,02373.880.295,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15034-hcc-1,xa,38,15034,Yên Thắng,hcc,,"Bản Ngàm Pốc, xã Yên Thắng",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15043-cong_an-1,xa,38,15043,Giao An,cong_an,,"Thôn Poọng, xã Giao An",,,02373.880.292,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15043-hcc-1,xa,38,15043,Giao An,hcc,,"Thôn Pọong, xã Giao An",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15049-cong_an-1,xa,38,15049,Văn Phú,cong_an,,"Bản Cháo Pi, xã Văn Phú",,,02373.880.290,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15049-hcc-1,xa,38,15049,Văn Phú,hcc,,"Bản Lọng, xã Văn Phú",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15055-cong_an-1,xa,38,15055,Linh Sơn,cong_an,,Số 142 đường 15/2 Khu phố Lê Lợi,,,02373.880.288,,,,,,,th-ca-166-2025,2026-12-23,transcribed,Văn bản không ghi tên xã trong địa chỉ
+15055-hcc-1,xa,38,15055,Linh Sơn,hcc,,"Số 144, đường 15/2, khu phố Lê Lợi, xã Linh Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15058-cong_an-1,xa,38,15058,Đồng Lương,cong_an,,"Thôn Chiềng Khạt, xã Đồng Lương",,,02373.880.289,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15058-hcc-1,xa,38,15058,Đồng Lương,hcc,,"Thôn Chiềng Khạt, xã Đồng Lương",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15061-cong_an-1,xa,38,15061,Ngọc Lặc,cong_an,,"Số 489, phố Lê Lợi, xã Ngọc Lặc",,,02373.880.377,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15061-hcc-1,xa,38,15061,Ngọc Lặc,hcc,,"Khu phố Lê Hoàn, xã Ngọc Lặc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15061-ubnd-1,xa,38,15061,Ngọc Lặc,ubnd,,"Số 57 thôn Lê Hoàn, xã Ngọc Lặc",,,,ngoclac@thanhhoa.gov.vn,https://ngoclac.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15085-cong_an-1,xa,38,15085,Thạch Lập,cong_an,,"Số 02, đường xã NL-TL01, thôn Thạch Yến, xã Thạch Lập",,,02373.880.378,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15085-hcc-1,xa,38,15085,Thạch Lập,hcc,,"Thôn Bái E, xã Thạch Lập",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15085-ubnd-1,xa,38,15085,Thạch Lập,ubnd,,"Số 123, đường Hồ Chí Minh, thôn Quang trung, xã Thạch Lập, tỉnh Thanh Hoá",,,,,https://thachlap.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15091-cong_an-1,xa,38,15091,Ngọc Liên,cong_an,,"Số 51, đường số 09 DXNS-NL, thôn Thanh Sơn, xã Ngọc Liên",,,02373.880.379,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15091-hcc-1,xa,38,15091,Ngọc Liên,hcc,,"Thôn Thọ Phú, xã Ngọc Liên",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15091-ubnd-1,xa,38,15091,Ngọc Liên,ubnd,,"Số 118, thôn Trung Thành, xã Ngọc Liên",,,,ngoclien@thanhhoa.gov.vn,https://ngoclien.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15106-cong_an-1,xa,38,15106,Nguyệt Ấn,cong_an,,"Thôn Âm, xã Nguyệt Ấn",,,02373.880.381,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15106-hcc-1,xa,38,15106,Nguyệt Ấn,hcc,,"Làng Chuối, xã Nguyệt Ấn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15112-cong_an-1,xa,38,15112,Kiên Thọ,cong_an,,"Làng Cốc, xã Kiên Thọ",,,02373.880.382,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15112-hcc-1,xa,38,15112,Kiên Thọ,hcc,,"Làng Cò Mót, xã Kiên Thọ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15112-ubnd-1,xa,38,15112,Kiên Thọ,ubnd,,"thôn Phúc Thịnh, xã Kiên Thọ, tỉnh Thanh Hoá",,,,,https://kientho.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15124-cong_an-1,xa,38,15124,Minh Sơn,cong_an,,"Số 79ĐH, thôn Tiến Sơn, xã Minh Sơn",,,02373.880.380,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15124-hcc-1,xa,38,15124,Minh Sơn,hcc,,"Thôn Minh Lai, xã Minh Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15124-ubnd-1,xa,38,15124,Minh Sơn,ubnd,,"thôn Minh Lai, xã Minh Sơn",,,,,https://minhson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15127-cong_an-1,xa,38,15127,Cẩm Thủy,cong_an,,"Tổ dân phố Quang Trung, xã Cẩm Thủy",,,02373.880.226,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 15142-cong_an-1,xa,38,15142,Cẩm Thạch,cong_an,,"Thôn Thành Long, xã Cẩm Thạch",,,02373.526.003,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15142-hcc-1,xa,38,15142,Cẩm Thạch,hcc,,"Thôn Chiềng Đông, xã Cẩm Thạch",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15142-ubnd-1,xa,38,15142,Cẩm Thạch,ubnd,,"Thôn Thạch Tiến, xã Cẩm Thạch",,,,camthach@thanhhoa.gov.vn,https://camthach.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15148-cong_an-1,xa,38,15148,Cẩm Tú,cong_an,,"Thôn Quý Trung, xã Cẩm Tú",,,02373.880.228,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 15163-cong_an-1,xa,38,15163,Cẩm Vân,cong_an,,"Thôn Trung Độ, xã Cẩm Vân",,,02373.880.229,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15163-hcc-1,xa,38,15163,Cẩm Vân,hcc,,"Thôn Thành Công, xã Cẩm Vân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15163-ubnd-1,xa,38,15163,Cẩm Vân,ubnd,,"Thôn Thành Công, xã Cẩm Vân",,,,,https://camvan.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15178-cong_an-1,xa,38,15178,Cẩm Tân,cong_an,,"Thôn Vân Ngọc, xã Cẩm Tân",,,02373.880.232,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15178-hcc-1,xa,38,15178,Cẩm Tân,hcc,,"Thôn Phiến Thôn, xã Cẩm Tân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15178-ubnd-1,xa,38,15178,Cẩm Tân,ubnd,,"Thôn Phiến thôn, xã Cẩm Tân",,,,camtan@thanhhoa.gov.vn,https://camtan.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15187-cong_an-1,xa,38,15187,Kim Tân,cong_an,,"Khu phố 6, xã Kim Tân",,,02373.880.658,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15187-hcc-1,xa,38,15187,Kim Tân,hcc,,"Đường Lê Thái Tổ, Khu 4, xã Kim Tân",,,02373.877.002,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15187-ubnd-1,xa,38,15187,Kim Tân,ubnd,,"thôn 2 Thành Kim, xã Kim Tân",,,02373.877.002,kimtan@thanhhoa.gov.vn,https://kimtan.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15190-cong_an-1,xa,38,15190,Vân Du,cong_an,,"Thôn Bông Bụt, xã Vân Du",,,02373.880.659,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15190-hcc-1,xa,38,15190,Vân Du,hcc,,"Đường Nguyễn Hoàng, Khu phố 2, xã Vân Du",,,02373.847.004,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15199-cong_an-1,xa,38,15199,Thạch Quảng,cong_an,,"Thôn Nghéo, xã Thạch Quảng",,,02373.880.665,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15199-hcc-1,xa,38,15199,Thạch Quảng,hcc,,"Thôn Phố, xã Thạch Quảng",,,02373.659.256,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15211-cong_an-1,xa,38,15211,Thạch Bình,cong_an,,"Thôn Cự Môn, xã Thạch Bình",,,02373.880.662,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15211-hcc-1,xa,38,15211,Thạch Bình,hcc,,"Thôn Minh Sơn, xã Thạch Bình",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15229-cong_an-1,xa,38,15229,Thành Vinh,cong_an,,"Thôn Minh Hải, xã Thành Vinh",,,02373.880.663,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15229-hcc-1,xa,38,15229,Thành Vinh,hcc,,"Thôn Tân Long, xã Thành Vinh",,,02373.510.996,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15229-ubnd-1,xa,38,15229,Thành Vinh,ubnd,,"Thôn Tân Long, xã Thành Vinh",,,,thanhvinh@thanhhoa.gov.vn,https://thanhvinh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15250-cong_an-1,xa,38,15250,Ngọc Trạo,cong_an,,"Thôn Nông Lý, xã Ngọc Trạo",,,02373.880.660,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15250-hcc-1,xa,38,15250,Ngọc Trạo,hcc,,"Thôn Dỹ Thắng, xã Ngọc Trạo",,,02373.510.586,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15271-cong_an-1,xa,38,15271,Hà Trung,cong_an,,"Thôn Kim Phú Na, xã Hà Trung",,,02373.880.233,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15271-hcc-1,xa,38,15271,Hà Trung,hcc,,"Tiểu khu 6, xã Hà Trung",,,02373.836.402,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15271-ubnd-1,xa,38,15271,Hà Trung,ubnd,,"Thôn 6, xã Hà Trung, tỉnh Thanh Hoá",,,,xahatrung@thanhhoa.gov.vn,https://hatrung.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15274-cong_an-1,xa,38,15274,Hà Long,cong_an,,"Thôn Trạng Sơn, xã Hà Long",,,02373.880.236,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15274-hcc-1,xa,38,15274,Hà Long,hcc,,"Thôn Hoàng Vân, xã Hà Long",,,02373.626.345,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15274-ubnd-1,xa,38,15274,Hà Long,ubnd,,"UBND Xã Hà Long, thôn Hoàng Yến, xã Hà Long",,,,,https://halong.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15286-cong_an-1,xa,38,15286,Hoạt Giang,cong_an,,"Thôn Vân Hưng, xã Hoạt Giang",,,02373.880.237,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15286-hcc-1,xa,38,15286,Hoạt Giang,hcc,,"Thôn Đoài Thôn, xã Hoạt Giang",,,02373.786.924,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15286-ubnd-1,xa,38,15286,Hoạt Giang,ubnd,,"UBND Xã Hoạt Giang, Thôn Hà Dương, xã Hoạt Giang",,,,,https://hoatgiang.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15298-cong_an-1,xa,38,15298,Lĩnh Toại,cong_an,,"Thôn Nga Đông, xã Lĩnh Toại",,,02373.880.238,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15298-hcc-1,xa,38,15298,Lĩnh Toại,hcc,,"Thôn Cụ thôn, xã Lĩnh Toại",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15298-ubnd-1,xa,38,15298,Lĩnh Toại,ubnd,,"Thôn Hà Thái, xã Lĩnh Toại",,,,canhnm.linhtoai@thanhhoa.gov.vn,https://linhtoai.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15316-cong_an-1,xa,38,15316,Tống Sơn,cong_an,,"Thôn Quý Tiến, xã Tống Sơn",,,02373.880.235,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15316-hcc-1,xa,38,15316,Tống Sơn,hcc,,"Thôn Tiên Hòa 2, xã Tống Sơn",,,02373.836.002,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15349-cong_an-1,xa,38,15349,Vĩnh Lộc,cong_an,,"Thôn Bái Xuân, xã Vĩnh Lộc",,,02373.880.857,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15349-hcc-1,xa,38,15349,Vĩnh Lộc,hcc,,"Khu 3, xã Vĩnh Lộc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15361-cong_an-1,xa,38,15361,Tây Đô,cong_an,,"Thôn Tiến Ích 2, xã Tây Đô",,,02373.880.859,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15361-hcc-1,xa,38,15361,Tây Đô,hcc,,"Thôn Đông Môn, xã Tây Đô",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15361-ubnd-1,xa,38,15361,Tây Đô,ubnd,,"Thôn Đông Môn, Xã Tây Đô, tỉnh Thanh Hoá",,,,,https://taydo.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15382-cong_an-1,xa,38,15382,Biện Thượng,cong_an,,"Thôn Xóm Đoài, xã Biện Thượng",,,02373.880.865,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15382-hcc-1,xa,38,15382,Biện Thượng,hcc,,"Thôn Bồng Trung 2, xã Biện Thượng",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15382-ubnd-1,xa,38,15382,Biện Thượng,ubnd,,"Thôn Bồng Trung, xã Biện Thượng",,,,bienthuong@thanhhoa.gov.vn,https://bienthuong.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15409-cong_an-1,xa,38,15409,Yên Phú,cong_an,,"Thôn Bùi Hạ 2, xã Yên Phú",,,02373.880.869,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15409-hcc-1,xa,38,15409,Yên Phú,hcc,,"Thôn Bùi Thượng, xã Yên Phú",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15409-ubnd-1,xa,38,15409,Yên Phú,ubnd,,"Thôn Bùi Thượng, xã Yên Phú",,,,hunglt.yenphu@thanhhoa.gov.vn,https://yenphu.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15412-cong_an-1,xa,38,15412,Quý Lộc,cong_an,,"Thôn Tân Lộc 1, xã Quý Lộc",,,02373.880.879,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15412-hcc-1,xa,38,15412,Quý Lộc,hcc,,"Tổ dân phố 7, xã Quý Lộc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15421-cong_an-1,xa,38,15421,Yên Trường,cong_an,,"Thôn Phượng Lai, xã Yên Trường",,,02373.890.555,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15421-hcc-1,xa,38,15421,Yên Trường,hcc,,"Thôn Lựu khê, xã Yên Trường",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15421-ubnd-1,xa,38,15421,Yên Trường,ubnd,,"Thôn Lựu Khê, Xã Yên Trường",,,,yentruong@thanhhoa.gov.vn,https://yentruong.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15442-cong_an-1,xa,38,15442,Yên Ninh,cong_an,,"Thôn Hòa Thượng, xã Yên Ninh",,,02373.880.666,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15442-hcc-1,xa,38,15442,Yên Ninh,hcc,,"Thôn Hanh Cát 1, xã Yên Ninh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15448-cong_an-1,xa,38,15448,Định Hòa,cong_an,,"Thôn Cẩm Trường 2, xã Định Hòa",,,02373.880.998,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15448-hcc-1,xa,38,15448,Định Hòa,hcc,,"Thôn Thung Thôn, xã Định Hòa",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15457-cong_an-1,xa,38,15457,Định Tân,cong_an,,"Thôn Trịnh Diện, xã Định Tân",,,02373.890.789,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15457-hcc-1,xa,38,15457,Định Tân,hcc,,"Thôn Yên Định, xã Định Tân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép; Văn bản ghi ""..., tỉnh"" (thiếu tên tỉnh)"
 15469-cong_an-1,xa,38,15469,Yên Định,cong_an,,"Thôn Phúc Thôn, xã Yên Định",,,02373.890.113,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15469-hcc-1,xa,38,15469,Yên Định,hcc,,"Khu phố 5, xã Yên Định",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15499-cong_an-1,xa,38,15499,Thọ Xuân,cong_an,,"Thôn Bất Căng 1, xã Thọ Xuân",,,02373.690.789,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15499-hcc-1,xa,38,15499,Thọ Xuân,hcc,,"Khu 1, xã Thọ Xuân",,,02373.533.868,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15505-cong_an-1,xa,38,15505,Thọ Long,cong_an,,"Thôn 4, xã Thọ Long",,,02373.880.669,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15505-hcc-1,xa,38,15505,Thọ Long,hcc,,"Thôn Phố Neo, xã Thọ Long",,,02373.884.568,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15520-cong_an-1,xa,38,15520,Xuân Hòa,cong_an,,"Thôn Thịnh Mỹ 2, xã Xuân Hòa",,,02373.880.677,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15520-hcc-1,xa,38,15520,Xuân Hòa,hcc,,"Thôn Tân Thành, xã Xuân Hòa",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15520-ubnd-1,xa,38,15520,Xuân Hòa,ubnd,,"Thôn Tân Thành, Xã Xuân Hòa,Tỉnh Thanh Hoá",,,,xuanhoa@thanhhoa.gov.vn,https://xuanhoa.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15544-cong_an-1,xa,38,15544,Lam Sơn,cong_an,,"Thôn Minh Thành 1, xã Lam Sơn",,,02373.880.681,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15544-hcc-1,xa,38,15544,Lam Sơn,hcc,,"Thôn Hữu Lễ 4, xã Lam Sơn",,,02373.834.085,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15544-ubnd-1,xa,38,15544,Lam Sơn,ubnd,,"Thôn Hữu Lẽ 4, xã Lam Sơn",,,,dunglt.lamson@thanhhoa.gov.vn,https://lamson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15553-cong_an-1,xa,38,15553,Sao Vàng,cong_an,,"Đường Lê Thần Tông, khu phố 4, xã Sao Vàng",,,02373.880.679,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15553-hcc-1,xa,38,15553,Sao Vàng,hcc,,"Khu phố Xuân Tâm, xã Sao Vàng",,,02373.835.076,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15553-ubnd-1,xa,38,15553,Sao Vàng,ubnd,,"Thôn Xuân Tâm, xã Sao Vàng, tỉnh Thanh Hóa, Việt Nam",,,02373.835.072,vanthu.saovang@thanhhoa.gov.vn,https://saovang.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15568-cong_an-1,xa,38,15568,Thọ Lập,cong_an,,"Thôn Tân Thành, xã Thọ Lập",,,02373.543.113,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15568-hcc-1,xa,38,15568,Thọ Lập,hcc,,"Thôn 3 Phúc Bồi, xã Thọ Lập",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15574-cong_an-1,xa,38,15574,Xuân Tín,cong_an,,"Thôn 6, xã Xuân Tín",,,02373.880.685,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15574-hcc-1,xa,38,15574,Xuân Tín,hcc,,"Xóm 21, xã Xuân Tín",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15592-cong_an-1,xa,38,15592,Xuân Lập,cong_an,,"Thôn Vũ Hạ, xã Xuân Lập",,,02373.880.696,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15592-hcc-1,xa,38,15592,Xuân Lập,hcc,,"Thôn Vinh Quang, xã Xuân Lập",,,02373.545.368,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,
 15592-ubnd-1,xa,38,15592,Xuân Lập,ubnd,,"Thôn Xuân Minh, xã Xuân Lập",,,,xuanlap@thanhhoa.gov.vn,https://xuanlap.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15607-cong_an-1,xa,38,15607,Bát Mọt,cong_an,,"Quốc lộ 47, thôn Cạn, xã Bát Mọt",,,02373.516.516,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15607-hcc-1,xa,38,15607,Bát Mọt,hcc,,"Thôn Cạn, xã Bát Mọt",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15610-cong_an-1,xa,38,15610,Yên Nhân,cong_an,,"Thôn Na Nghịu, xã Yên Nhân",,,02373.518.518,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15610-hcc-1,xa,38,15610,Yên Nhân,hcc,,"Thôn Chiềng, xã Yên Nhân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15610-ubnd-1,xa,38,15610,Yên Nhân,ubnd,,"Thôn Chiềng, xã Yên Nhân",,,,,https://yennhan.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15622-cong_an-1,xa,38,15622,Vạn Xuân,cong_an,,"Thôn Công Thương, xã Vạn Xuân",,,02378.965.333,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15622-hcc-1,xa,38,15622,Vạn Xuân,hcc,,"Thôn Công Thương, xã Vạn Xuân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15628-cong_an-1,xa,38,15628,Lương Sơn,cong_an,,"Thôn Ngọc Sơn, xã Lương Sơn",,,02373.553.333,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15628-hcc-1,xa,38,15628,Lương Sơn,hcc,,"Thôn Ngọc Sơn, xã Lương Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15634-cong_an-1,xa,38,15634,Luận Thành,cong_an,,"Thôn Quyết Thắng 1, xã Luận Thành",,,02373.880.698,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15634-hcc-1,xa,38,15634,Luận Thành,hcc,,"Thôn Thống Nhất, xã Luận Thành",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15643-cong_an-1,xa,38,15643,Thắng Lộc,cong_an,,"Thôn Dín, xã Thắng Lộc",,,02373.595.595,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15643-hcc-1,xa,38,15643,Thắng Lộc,hcc,,"Thôn Chiềng, xã Thắng Lộc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15646-cong_an-1,xa,38,15646,Thường Xuân,cong_an,,"Số 266 Lê Lợi, khu phố 3, xã Thường Xuân",,,02373.553.668,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15646-hcc-1,xa,38,15646,Thường Xuân,hcc,,"Số 15 Cầm Bá Thước, xã Thường Xuân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15646-ubnd-1,xa,38,15646,Thường Xuân,ubnd,,"Số 15, đường Cầm Bá Thước, Đồng Tâm, Xã Thường Xuân",,,,thuongxuan@thanhhoa.gov.vn,https://thuongxuan.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15658-cong_an-1,xa,38,15658,Xuân Chinh,cong_an,,"Thôn Xuân Ngù, xã Xuân Chinh",,,02373.880.799,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15658-hcc-1,xa,38,15658,Xuân Chinh,hcc,,"Thôn Thông, xã Xuân Chinh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15661-cong_an-1,xa,38,15661,Tân Thành,cong_an,,"Thôn Thành Thượng, xã Tân Thành",,,02373.880.699,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15661-hcc-1,xa,38,15661,Tân Thành,hcc,,"Thôn Thành Thượng, xã Tân Thành",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15661-ubnd-1,xa,38,15661,Tân Thành,ubnd,,"Thôn Thành Thượng, xã Tân Thành",,,,tanthanh@thanhhoa.gov.vn,https://tanthanh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
+15664-hcc-1,xa,38,15664,Triệu Sơn,hcc,,"Phố lê Lợi, xã Triệu Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15664-ubnd-1,xa,38,15664,Triệu Sơn,ubnd,,"Thôn Lê Lợi, xã Triệu Sơn, tỉnh Thanh Hoá; Số",,,,,https://trieuson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15667-cong_an-1,xa,38,15667,Thọ Bình,cong_an,,"Thôn Thoi, xã Thọ Bình",,,02373.890.103,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15667-hcc-1,xa,38,15667,Thọ Bình,hcc,,"Thôn 4, xã Thọ Bình",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15682-cong_an-1,xa,38,15682,Hợp Tiến,cong_an,,"Thôn 2, xã Hợp Tiến",,,02373.890.725,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15682-hcc-1,xa,38,15682,Hợp Tiến,hcc,,"Thôn Diễn Hòa, xã Hợp Tiến",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép; Văn bản ghi ""..., tỉnh"" (thiếu tên tỉnh)"
 15715-cong_an-1,xa,38,15715,Tân Ninh,cong_an,,"Đường Bà Triệu, xã Tân Ninh",,,02373.890.009,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15715-hcc-1,xa,38,15715,Tân Ninh,hcc,,"Thôn Thái Lai, xã Tân Ninh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15715-ubnd-1,xa,38,15715,Tân Ninh,ubnd,,"UBND Xã Tân Ninh (Thôn Hòa Yên, Xã Tân Ninh, Tỉnh Thanh Hóa)",,,,hald.tanninh@thanhhoa.gov.vn,https://tanninh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15724-cong_an-1,xa,38,15724,Đồng Tiến,cong_an,,"Thôn Long Vân, xã Đồng Tiến",,,02373.890.189,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15724-hcc-1,xa,38,15724,Đồng Tiến,hcc,,"Thôn Thị Tứ, xã Đồng Tiến",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15754-cong_an-1,xa,38,15754,Thọ Ngọc,cong_an,,"Thôn 2 (xã Xuân Thọ cũ), xã Thọ Ngọc",,,02373.890.569,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15754-hcc-1,xa,38,15754,Thọ Ngọc,hcc,,"Thôn 5, xã Thọ Ngọc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15763-cong_an-1,xa,38,15763,Thọ Phú,cong_an,,"Thôn Hà Lũng Hạ, xã Thọ Phú",,,02373.680.680,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15763-hcc-1,xa,38,15763,Thọ Phú,hcc,,"Thôn 3, xã Thọ Phú",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15766-cong_an-1,xa,38,15766,An Nông,cong_an,,"Thôn Nga My Thượng, xã An Nông",,,02373.680.686,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15766-hcc-1,xa,38,15766,An Nông,hcc,,"Thôn 3, xã An Nông",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15766-ubnd-1,xa,38,15766,An Nông,ubnd,,Thôn 4. Xã An Nông,,,,annong@thanhoa.gov.vn,https://annong.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15772-cong_an-1,xa,38,15772,Thiệu Hóa,cong_an,,"Khu phố 2, xã Thiệu Hóa",,,02373.680.136,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15772-hcc-1,xa,38,15772,Thiệu Hóa,hcc,,"Khu phố 2, xã Thiệu Hóa",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15778-cong_an-1,xa,38,15778,Thiệu Tiến,cong_an,,"Thôn Thành Tiến, xã Thiệu Tiến",,,02373.880.819,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15778-hcc-1,xa,38,15778,Thiệu Tiến,hcc,,"Thôn Cẩm Vân, xã Thiệu Tiến",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15778-ubnd-1,xa,38,15778,Thiệu Tiến,ubnd,,"UBND Xã Thiệu Tiến, thôn Lam Đạt, xã Thiệu Tiến",,,,,https://thieutien.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15796-cong_an-1,xa,38,15796,Thiệu Quang,cong_an,,"Thôn Nhân Quang 2, xã Thiệu Quang",,,02373.880.818,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15796-hcc-1,xa,38,15796,Thiệu Quang,hcc,,"Thôn Trung Thôn, xã Thiệu Quang",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15820-cong_an-1,xa,38,15820,Thiệu Toán,cong_an,,"Số 21 đường B8, khu phố Đồng Tiến, xã Thiệu Toán",,,02373.880.826,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15820-hcc-1,xa,38,15820,Thiệu Toán,hcc,,"Thôn Dân Quyền Dân Sinh, xã Thiệu Toán",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15820-ubnd-1,xa,38,15820,Thiệu Toán,ubnd,,"Số 06, thôn Dân Quyền Dân Sinh, xã Thiệu Toán",,,,thieutoan@thanhhoa.gov.vn,https://thieutoan.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15835-cong_an-1,xa,38,15835,Thiệu Trung,cong_an,,"Thôn 4, xã Thiệu Trung",,,02373.880.827,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15835-hcc-1,xa,38,15835,Thiệu Trung,hcc,,"Thôn 2, xã Thiệu Trung",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15853-cong_an-1,xa,38,15853,Đông Tiến,cong_an,,"Phố Dinh Xá, phường Đông Tiến",,,02373.680.007,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15853-hcc-1,xa,38,15853,Đông Tiến,hcc,,"Thôn Giao Sơn, phường Đông Tiến",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép; Văn bản ghi Địa chỉ 1"
+15853-hcc-2,xa,38,15853,Đông Tiến,hcc,,"Thôn Triệu Xá 1, phường Đông Tiến",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép; Văn bản ghi Địa chỉ 2"
 15853-ubnd-1,xa,38,15853,Đông Tiến,ubnd,,"Phố Liên Minh, phường Đông Tiến",,,,vanthu.dongtien@thanhhoa.gov.vn,https://dongtien.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15865-cong_an-1,xa,38,15865,Hoằng Hóa,cong_an,,"Số 26 Phúc Sơn, xã Hoằng Hóa",,,02373.690.279,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15865-hcc-1,xa,38,15865,Hoằng Hóa,hcc,,"Phố Đạo Sơn, xã Hoằng Hóa",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15865-ubnd-1,xa,38,15865,Hoằng Hóa,ubnd,,Đạo Sơn Xã Hoằng Hóa,,,,hoanghoa@thanhhoa.gov.vn,https://hoanghoa.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15880-cong_an-1,xa,38,15880,Hoằng Giang,cong_an,,"Thôn Trinh Phúc, xã Hoằng Giang",,,02373.890.989,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15880-hcc-1,xa,38,15880,Hoằng Giang,hcc,,"Số 44, Đường ĐH - HH 06, thôn Vĩnh Gia 2, xã Hoằng Giang",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15880-ubnd-1,xa,38,15880,Hoằng Giang,ubnd,,"Số 44, đường ĐH-HH06, thôn Vĩnh Gia 2, xã Hoằng Giang",,,,,https://hoanggiang.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15889-cong_an-1,xa,38,15889,Hoằng Phú,cong_an,,"Thôn Hảo Nam, xã Hoằng Phú",,,02373.880.286,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15889-hcc-1,xa,38,15889,Hoằng Phú,hcc,,"Số 61 đường ĐH-HH03, thôn My Du, xã Hoằng Phú",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15910-cong_an-1,xa,38,15910,Hoằng Sơn,cong_an,,"Số 01, tỉnh lộ 509, xã Hoằng Sơn",,,02373.880.285,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15910-hcc-1,xa,38,15910,Hoằng Sơn,hcc,,"Số 02 đường HX05, thôn Thần Xuân, xã Hoằng Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15925-cong_an-1,xa,38,15925,Nguyệt Viên,cong_an,,"Phố Phượng Đình 1, phường Nguyệt Viên",,,02373.680.886,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15925-hcc-1,xa,38,15925,Nguyệt Viên,hcc,,"Thôn Vĩnh Trị 2, phường Nguyệt Viên",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15925-ubnd-1,xa,38,15925,Nguyệt Viên,ubnd,,"Phố Vĩnh Trị 2, phường Nguyệt Viên",,,,nguyetvien@thanhhoa.gov.vn,https://nguyetvien.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 15961-cong_an-1,xa,38,15961,Hoằng Lộc,cong_an,,"Thôn 1, xã Hoằng Lộc",,,02373.680.086,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 15976-cong_an-1,xa,38,15976,Hoằng Châu,cong_an,,"Thôn Gia Hòa, xã Hoằng Châu",,,02373.880.283,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 15991-cong_an-1,xa,38,15991,Hoằng Tiến,cong_an,,"Đường 510B, Thôn 1, xã Hoằng Tiến",,,02373.880.268,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+15991-hcc-1,xa,38,15991,Hoằng Tiến,hcc,,"Số 62, đường ĐH-HH Trung Thượng, xã Hoằng Tiến",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 15991-ubnd-1,xa,38,15991,Hoằng Tiến,ubnd,,"Trụ sở UBND Xã, Thôn An Lạc, Xã Hoằng Tiến",,,,,https://hoangtien.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16000-cong_an-1,xa,38,16000,Hoằng Thanh,cong_an,,"Đường ĐT510, xã Hoằng Thanh",,,02373.880.269,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16000-hcc-1,xa,38,16000,Hoằng Thanh,hcc,,"Số 40, đường HT, thôn Liên Hà, xã Hoằng Thanh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16000-ubnd-1,xa,38,16000,Hoằng Thanh,ubnd,,"Thôn Liên Hà, xã Hoằng Thanh",,,,hoangthanh@thanhhoa.gov.vn,https://hoangthanh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16012-cong_an-1,xa,38,16012,Hậu Lộc,cong_an,,"Số 26, khu phố 5, xã Hậu Lộc",,,02373.880.263,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16012-hcc-1,xa,38,16012,Hậu Lộc,hcc,,"Số 568, đường Bà Triệu, xã Hậu Lộc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16021-cong_an-1,xa,38,16021,Triệu Lộc,cong_an,,"Thôn Châu Tử, xã Triệu Lộc",,,02373.880.239,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16021-hcc-1,xa,38,16021,Triệu Lộc,hcc,,"Thôn Phú Điền, xã Triệu Lộc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16021-ubnd-1,xa,38,16021,Triệu Lộc,ubnd,,"Thôn Phú Điền, Xã Triệu Lộc",,,,trieuloc@thanhhoa.gov.vn,https://trieuloc.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16033-cong_an-1,xa,38,16033,Đông Thành,cong_an,,"Thôn Cách, xã Đông Thành",,,02373.880.262,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16033-hcc-1,xa,38,16033,Đông Thành,hcc,,"Thôn Thành Sơn, xã Đông Thành",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16033-ubnd-1,xa,38,16033,Đông Thành,ubnd,,"Thôn Đông Thôn, Xã Đông Thành",,,,dongthanh@thanhhoa.gov.vn,https://dongthanh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16072-cong_an-1,xa,38,16072,Hoa Lộc,cong_an,,"Thôn Quang Sơn, xã Hoa Lộc",,,02373.880.265,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16072-hcc-1,xa,38,16072,Hoa Lộc,hcc,,"Thôn Giữa, xã Hoa Lộc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16078-cong_an-1,xa,38,16078,Vạn Lộc,cong_an,,"Thôn Đông Thành, xã Vạn Lộc",,,02373.880.266,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16078-hcc-1,xa,38,16078,Vạn Lộc,hcc,,"Thôn Minh Thịnh, xã Vạn Lộc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16078-ubnd-1,xa,38,16078,Vạn Lộc,ubnd,,"Thôn Minh Thịnh, Xã Vạn Lộc",,,,vanloc@thanhhoa.gov.vn,https://vanloc.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16093-cong_an-1,xa,38,16093,Nga Sơn,cong_an,,"Đường Tiên Phước, xã Nga Sơn",,,02373.690.113,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16093-hcc-1,xa,38,16093,Nga Sơn,hcc,,"Tiểu khu Ba Đình, xã Nga Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16108-cong_an-1,xa,38,16108,Tân Tiến,cong_an,,"Thôn 7 (xã Nga Thái cũ), xã Tân Tiến",,,02373.880.366,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16108-hcc-1,xa,38,16108,Tân Tiến,hcc,,"Thôn 3, xã Tân Tiến",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16114-cong_an-1,xa,38,16114,Nga Thắng,cong_an,,"Thôn 3, Hậu Trạch, xã Nga Thắng",,,02373.880.339,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16114-hcc-1,xa,38,16114,Nga Thắng,hcc,,"Thôn 3, xã Nga Thắng",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16114-ubnd-1,xa,38,16114,Nga Thắng,ubnd,,"Thôn Đông Thành 2, Xã Nga Thắng",,,,ngathang.thanhhoa@thanhhoa.gov.vn,https://ngathang.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16138-cong_an-1,xa,38,16138,Hồ Vương,cong_an,,"Thôn 8, xã Hồ Vương",,,02373.880.365,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16138-hcc-1,xa,38,16138,Hồ Vương,hcc,,"Thôn Bắc Trung, xã Hồ Vương",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16138-ubnd-1,xa,38,16138,Hồ Vương,ubnd,,"Thôn Bắc Trung, xã Hồ Vương",,,,,https://hovuong.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16144-cong_an-1,xa,38,16144,Nga An,cong_an,,"Thôn 2, xã Nga An",,,02373.880.367,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16144-hcc-1,xa,38,16144,Nga An,hcc,,"Thôn 7, xã Nga An",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16171-cong_an-1,xa,38,16171,Ba Đình,cong_an,,"Thôn Tuân Đạo, xã Ba Đình",,,02373.880.376,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16171-hcc-1,xa,38,16171,Ba Đình,hcc,,"Thôn Đông Kinh, xã Ba Đình",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16171-ubnd-1,xa,38,16171,Ba Đình,ubnd,,"Thôn Đông Kinh, Xã Ba Đình",,,,,https://badinh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16174-cong_an-1,xa,38,16174,Như Xuân,cong_an,,"Đường QL45, Thôn 2, xã Như Xuân",,,02373.880.397,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16174-hcc-1,xa,38,16174,Như Xuân,hcc,,"Khu phố 2, xã Như Xuân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16174-ubnd-1,xa,38,16174,Như Xuân,ubnd,,"thôn 2, xã Như Xuân, tỉnh Thanh Hoá",,,,,https://nhuxuan.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16177-cong_an-1,xa,38,16177,Xuân Bình,cong_an,,"Thôn 12, xã Xuân Bình",,,02373.880.556,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16177-hcc-1,xa,38,16177,Xuân Bình,hcc,,"Thôn Cầu, xã Xuân Bình",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16186-cong_an-1,xa,38,16186,Hóa Quỳ,cong_an,,"Thôn Làng Gió, xã Hóa Quỳ",,,02373.880.399,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16186-hcc-1,xa,38,16186,Hóa Quỳ,hcc,,"Thôn Đồng Xuân, xã Hóa Quỳ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16186-ubnd-1,xa,38,16186,Hóa Quỳ,ubnd,,"Thôn Hóa Quỳ 1, Xã Hóa Quỳ, tỉnh Thanh",,,,,https://hoaquy.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16213-cong_an-1,xa,38,16213,Thanh Phong,cong_an,,"Thôn Quang Hùng, xã Thanh Phong",,,02373.880.558,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16213-hcc-1,xa,38,16213,Thanh Phong,hcc,,"Thôn Tân Hiệp, xã Thanh Phong",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16222-cong_an-1,xa,38,16222,Thanh Quân,cong_an,,"Thôn Lâm Chính, xã Thanh Quân",,,02373.880.559,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16222-hcc-1,xa,38,16222,Thanh Quân,hcc,,"Thôn Đồng Chạng, xã Thanh Quân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16222-ubnd-1,xa,38,16222,Thanh Quân,ubnd,,"Thôn Đồng Chạng, xã Thanh Quân",,,,thanhquan@thanhhoa.gov.vn,https://thanhquan.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16225-cong_an-1,xa,38,16225,Thượng Ninh,cong_an,,"Thôn Vân Hòa, xã Thượng Ninh",,,02373.880.398,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16225-hcc-1,xa,38,16225,Thượng Ninh,hcc,,"Thôn Cát Xuân, xã Thượng Ninh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16225-ubnd-1,xa,38,16225,Thượng Ninh,ubnd,,"Thôn Cát Xuân, Xã Thượng Ninh",,,,,https://thuongninh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16228-cong_an-1,xa,38,16228,Như Thanh,cong_an,,"497 khu phố 1, xã Như Thanh",,,02373.680.099,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16228-hcc-1,xa,38,16228,Như Thanh,hcc,,"Khu phố Vĩnh Long 1, xã Như Thanh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16228-ubnd-1,xa,38,16228,Như Thanh,ubnd,,"Khu phố Vĩnh Long I, xã Như Thanh",,,02373288789,,https://nhuthanh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16234-cong_an-1,xa,38,16234,Xuân Du,cong_an,,"Thôn Bái Đa 1, Xuân Du, Thanh Hoá",,,02373.880.383,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16234-hcc-1,xa,38,16234,Xuân Du,hcc,,"Thôn 4, xã Xuân Du",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16234-ubnd-1,xa,38,16234,Xuân Du,ubnd,,"thôn Xuân Thành, xã Xuân Du",,,,vanthu.xuandu@thanhhoa.gov.vn,https://xuandu.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16249-cong_an-1,xa,38,16249,Mậu Lâm,cong_an,,"Thôn Bái Gạo 2, xã Mậu Lâm",,,02373.880.386,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16249-hcc-1,xa,38,16249,Mậu Lâm,hcc,,"Thanh Sơn, xã Mậu Lâm",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16249-ubnd-1,xa,38,16249,Mậu Lâm,ubnd,,"thôn Thanh Sơn, xã Mậu Lâm",,,,maulam@thanhhoa.gov.vn,https://maulam.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16258-cong_an-1,xa,38,16258,Xuân Thái,cong_an,,"Thôn Cây Nghia, xã Xuân Thái",,,02373.558.555,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16258-hcc-1,xa,38,16258,Xuân Thái,hcc,,"Thôn Cây Nghia, xã Xuân Thái",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16264-cong_an-1,xa,38,16264,Yên Thọ,cong_an,,"Thôn Nam Sơn, xã Yên Thọ",,,02373.680.189,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16264-hcc-1,xa,38,16264,Yên Thọ,hcc,,"Thôn Minh Thịnh, xã Yên Thọ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16264-ubnd-1,xa,38,16264,Yên Thọ,ubnd,,"thôn Minh Thịnh, Xã Yên Thọ",,,,,https://yentho.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16273-cong_an-1,xa,38,16273,Thanh Kỳ,cong_an,,"Thôn Kim Đồng, xã Thanh Kỳ",,,02373.558.222,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16273-hcc-1,xa,38,16273,Thanh Kỳ,hcc,,"Thôn Hợp Nhất, xã Thanh Kỳ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16273-ubnd-1,xa,38,16273,Thanh Kỳ,ubnd,,"Thôn Thanh Tân, Xã Thanh Kỳ",,,,,https://thanhky.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16279-cong_an-1,xa,38,16279,Nông Cống,cong_an,,"Số 143, đường Bà Triệu, tiểu khu Lê Xá 1, xã Nông Cống",,,02373.680.268,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16279-hcc-1,xa,38,16279,Nông Cống,hcc,,"Số 445, đường Bà Triệu, xã Nông Cống",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16279-ubnd-1,xa,38,16279,Nông Cống,ubnd,,"590 Đường Bà Triệu, Xã Nông Cống",,,,,https://nongcong.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16297-cong_an-1,xa,38,16297,Trung Chính,cong_an,,"Số 289, thôn Thanh Liêm, xã Trung Chính",,,02373.880.299,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16297-hcc-1,xa,38,16297,Trung Chính,hcc,,"Thôn Tống Sở, xã Trung Chính",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16309-cong_an-1,xa,38,16309,Thắng Lợi,cong_an,,"Thôn Côn Sơn, xã Thắng Lợi",,,02373.880.318,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 16309-ubnd-1,xa,38,16309,Thắng Lợi,ubnd,,"Thôn Thổ Nam, Xã Thắng Lợi",,,,,https://thangloi.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16342-cong_an-1,xa,38,16342,Thăng Bình,cong_an,,"Thôn Thọ Khang, xã Thăng Bình",,,02373.880.319,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
 16348-cong_an-1,xa,38,16348,Trường Văn,cong_an,,"Số 375 thôn Phúc Đỗi, xã Trường Văn",,,02373.880.316,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16348-hcc-1,xa,38,16348,Trường Văn,hcc,,"Thôm Kim Phú, xã Trường Văn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16363-cong_an-1,xa,38,16363,Tượng Lĩnh,cong_an,,"Số 420, đường Tỉnh lộ 512B, thôn Thái Tượng, xã Tượng Lĩnh",,,02373.880.326,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16363-hcc-1,xa,38,16363,Tượng Lĩnh,hcc,,"Thôn Thọ Long, xã Tượng Lĩnh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16363-ubnd-1,xa,38,16363,Tượng Lĩnh,ubnd,,"Thôn Thọ Long, Xã Tượng Lĩnh",,,,tuonglinh@thanhhoa.gov.vn,https://tuonglinh.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16369-cong_an-1,xa,38,16369,Công Chính,cong_an,,"Thôn Yên Lai, xã Công Chính",,,02373.890.668,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16369-hcc-1,xa,38,16369,Công Chính,hcc,,"Thôn Tân Luât, xã Công Chính",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16378-cong_an-1,xa,38,16378,Đông Sơn,cong_an,,"Phố Đại Từ 1, phường Đông Sơn",,,02373.680.113,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16378-hcc-1,xa,38,16378,Đông Sơn,hcc,,"Đường Nguyễn Mộng Tuân, phường Đông Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép; Văn bản ghi Địa chỉ 1"
+16378-hcc-2,xa,38,16378,Đông Sơn,hcc,,"Thôn Viên Khê 1, phường Đông Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép; Văn bản ghi Địa chỉ 2"
 16378-ubnd-1,xa,38,16378,Đông Sơn,ubnd,,"Đường Nguyễn Mộng Tuân, Tổ dân phố Cao Sơn, phường Đông Sơn",,,,phuongdongson@thanhhoa.gov.vn,https://dongson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16417-cong_an-1,xa,38,16417,Đông Quang,cong_an,,"Số 10, đường Lê Hưng, phường Đông Quang",,,02373.881.111,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16417-hcc-1,xa,38,16417,Đông Quang,hcc,,"Thôn Văn Trung, phường Đông Quang",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16417-ubnd-1,xa,38,16417,Đông Quang,ubnd,,"Tổ dân phố Đông Văn, phường Đông Quang",,,,,https://dongquang.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16438-cong_an-1,xa,38,16438,Lưu Vệ,cong_an,,"Số 71, Đường Tố Hữu, Thôn 2, xã Lưu Vệ",,,02373.890.089,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16438-hcc-1,xa,38,16438,Lưu Vệ,hcc,,"Đường Phạm Tiến Năng, khu phố 2, xã Lưu Vệ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16480-cong_an-1,xa,38,16480,Quảng Yên,cong_an,,"Thôn 4, xã Quảng Yên",,,02373.756.666,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16480-hcc-1,xa,38,16480,Quảng Yên,hcc,,"Thôn Khang Bình, xã Quảng Yên",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16489-cong_an-1,xa,38,16489,Quảng Chính,cong_an,,"Số 216 QL1A, Ngọc Trà 1, xã Quảng Chính",,,02373.880.585,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16489-hcc-1,xa,38,16489,Quảng Chính,hcc,,"Thôn Kì Khôi, xã Quảng Chính",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16498-cong_an-1,xa,38,16498,Quảng Ngọc,cong_an,,"Số 258, Tỉnh lộ 504, thôn Quang Minh, xã Quảng Ngọc",,,02378.936.666,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16498-hcc-1,xa,38,16498,Quảng Ngọc,hcc,,"Thôn Uy Nam, xã Quảng Ngọc",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16516-cong_an-1,xa,38,16516,Nam Sầm Sơn,cong_an,,"Hòa Đông, phường Nam Sầm Sơn",,,02373.890.666,,,,,,,th-ca-166-2025,2026-12-23,transcribed,Văn bản ghi đặt tại UBND Quảng Đại cũ
+16516-hcc-1,xa,38,16516,Nam Sầm Sơn,hcc,,"Thôn 5, phường Nam Sầm Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16516-ubnd-1,xa,38,16516,Nam Sầm Sơn,ubnd,,"Đường Nguyễn Công Thiệp, phường Nam Sầm Sơn",,,,namsamson@thanhhoa.gov.vn,https://namsamson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16522-cong_an-1,xa,38,16522,Quảng Phú,cong_an,,"Phố Đông Quang, phường Quảng Phú",,,02373.680.368,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16522-hcc-1,xa,38,16522,Quảng Phú,hcc,,"Đường Thống Nhất, phố 5, phường Quảng Phú",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16531-cong_an-1,xa,38,16531,Sầm Sơn,cong_an,,"Đường Bà Triệu, phường Sầm Sơn",,,02373.680.999,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16531-hcc-1,xa,38,16531,Sầm Sơn,hcc,,"Số 505, đường Lê Lợi, phường Sầm Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16531-ubnd-1,xa,38,16531,Sầm Sơn,ubnd,,"Số 505, đường Lê Lợi, phường Sầm Sơn",,,,samson@thanhhoa.gov.vn,https://samson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16540-cong_an-1,xa,38,16540,Quảng Ninh,cong_an,,"Thôn 3, xã Quảng Ninh",,,02378.976.666,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16540-hcc-1,xa,38,16540,Quảng Ninh,hcc,,"Thôn Bào Tiến, xã Quảng Ninh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16543-cong_an-1,xa,38,16543,Quảng Bình,cong_an,,"Số 131, Đường Lê Hương, Thôn Lê Hương, xã Quảng Bình",,,02373.958.888,,,,,,,th-ca-166-2025,2026-12-23,transcribed,Văn bản không ghi tên tỉnh trong địa chỉ
+16543-hcc-1,xa,38,16543,Quảng Bình,hcc,,"Thôn Hiền Tây, xã Quảng Bình",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16549-cong_an-1,xa,38,16549,Tiên Trang,cong_an,,"Thôn Ngọc Lâm, xã Tiên Trang",,,02373.680.279,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16549-hcc-1,xa,38,16549,Tiên Trang,hcc,,"Thôn Tiên Trang, xã Tiên Trang",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16561-cong_an-1,xa,38,16561,Tĩnh Gia,cong_an,,"Phố Khánh Vân, phường Tĩnh Gia",,,02373.890.389,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16561-hcc-1,xa,38,16561,Tĩnh Gia,hcc,,"Tiểu khu 1, phường Tĩnh Gia",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16576-cong_an-1,xa,38,16576,Ngọc Sơn,cong_an,,"Tổ dân phố Hồng Phong 2, phường Ngọc Sơn",,,02373.880.182,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16576-hcc-1,xa,38,16576,Ngọc Sơn,hcc,,"Tổ dân phố Hồng Kỳ, phường Ngọc Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16576-ubnd-1,xa,38,16576,Ngọc Sơn,ubnd,,"TDP Hồng Kỳ, phường Ngọc Sơn",,,,,https://ngocson.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16591-cong_an-1,xa,38,16591,Các Sơn,cong_an,,"Thôn Quế Lam, xã Các Sơn",,,02373.880.190,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16591-hcc-1,xa,38,16591,Các Sơn,hcc,,"Thôn Quế Lam, xã Các Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16594-cong_an-1,xa,38,16594,Tân Dân,cong_an,,"Đường Lương Lâm, Thôn 14, phường Tân Dân",,,02373.880.183,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16594-hcc-1,xa,38,16594,Tân Dân,hcc,,"Tổ dân phố Hồ Trung, phường Tân Dân",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16597-cong_an-1,xa,38,16597,Hải Lĩnh,cong_an,,"Thôn Hồng Quang, phường Hải Lĩnh",,,02373.890.889,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16597-hcc-1,xa,38,16597,Hải Lĩnh,hcc,,"Tổ dân phố Hồng Phong, phường Hải Lĩnh",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16609-cong_an-1,xa,38,16609,Đào Duy Từ,cong_an,,"Đường Tây Sơn, tổ dân phố Sa Thôn, phường Đào Duy Từ",,,02373.680.555,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16609-hcc-1,xa,38,16609,Đào Duy Từ,hcc,,"Thôn Nam Yến, phường Đào Duy Từ",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16624-cong_an-1,xa,38,16624,Trúc Lâm,cong_an,,"Trường Sơn 2, phường Trúc Lâm",,,02373.880.188,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16624-hcc-1,xa,38,16624,Trúc Lâm,hcc,,"Thôn Trường Sơn, phường Trúc Lâm",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16636-cong_an-1,xa,38,16636,Trường Lâm,cong_an,,"Thôn 7, xã Trường Lâm",,,02373.880.191,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16636-hcc-1,xa,38,16636,Trường Lâm,hcc,,"Thôn 7, xã Trường Lâm",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16636-ubnd-1,xa,38,16636,Trường Lâm,ubnd,,thôn 7 xã Trường Lâm,,,,vanthu.truonglam@thanhhoa.gov.vn,https://truonglam.thanhhoa.gov.vn,,,,,trang-xa-38-2026,2026-12-23,transcribed,
 16645-cong_an-1,xa,38,16645,Hải Bình,cong_an,,"Tổ dân phố Thắng Hải, phường Hải Bình",,,02373.880.187,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16645-hcc-1,xa,38,16645,Hải Bình,hcc,,"Tổ dân phố Hữu Lại, phường Hải Bình",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16654-cong_an-1,xa,38,16654,Nghi Sơn,cong_an,,"Phố Hà Tây, phường Nghi Sơn",,,02373.881.118,,,,,,,th-ca-166-2025,2026-12-23,transcribed,
+16654-hcc-1,xa,38,16654,Nghi Sơn,hcc,,"Tổ dân phố Bắc Hải, phường Nghi Sơn",,,,,,,,,,th-ttpvhcc-1179-2025,2026-12-23,transcribed,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 38-cong_an-1,tinh,38,,,cong_an,Công an tỉnh Thanh Hóa,"15A Hạc Thành, phường Hạc Thành",,,02373 852697,,,,,,,th-ca-tru-so-2025,2026-12-23,transcribed,
+38-hcc-1,tinh,38,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Thanh Hóa,"Tòa nhà Thư viện tỉnh, 28 Đại lộ Lê Lợi, phường Hạc Thành",,,,,,,,,,th-qd58-2025,2026-12-25,transcribed,"Điều 1 khoản 2 Quyết định 58/2025/QĐ-UBND: ""Trụ sở làm việc: Tại Tòa nhà Thư viện tỉnh, địa chỉ: 28 Đại lộ Lê Lợi, phường Hạc Thành, tỉnh Thanh Hóa."" Trang vbpl.vn chặn truy cập tự động nên nội dung được đọc qua bản đăng lại trên luatvietnam.vn."
 38-thue-1,tinh,38,,,thue,Thuế tỉnh Thanh Hóa,"Số 02A14, Đại lộ Lê Lợi, Phường Hạc Thành",,,0237.666.1037,,https://thanhhoa.gdt.gov.vn,,,,,gdt-thanhhoa-2026,2026-12-23,transcribed,Số điện thoại của Bộ phận một cửa và Văn phòng; trang ghi thêm số của Phòng Kiểm tra
 38-thue-1001,tinh,38,,,thue,Thuế cơ sở 10 tỉnh Thanh Hóa,"Số 705, phố Lê Lai, xã Ngọc Lặc",,,,,https://thanhhoa.gdt.gov.vn,,,,,gdt-dc-thanhhoa-2026,2026-12-23,transcribed,
 38-thue-101,tinh,38,,,thue,Thuế cơ sở 1 tỉnh Thanh Hóa,"Số 09, Phan Chu Trinh, phường Hạc Thành",,,,,https://thanhhoa.gdt.gov.vn,,,,,gdt-dc-thanhhoa-2026,2026-12-23,transcribed,
@@ -261,4 +424,3 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 38-thue-801,tinh,38,,,thue,Thuế cơ sở 8 tỉnh Thanh Hóa,"Khu 5, xã Thọ Xuân",,,,,https://thanhhoa.gdt.gov.vn,,,,,gdt-dc-thanhhoa-2026,2026-12-23,transcribed,
 38-thue-901,tinh,38,,,thue,Thuế cơ sở 9 tỉnh Thanh Hóa,"Tổ dân phố Đại Đồng, xã Cẩm Thủy",,,,,https://thanhhoa.gdt.gov.vn,,,,,gdt-dc-thanhhoa-2026,2026-12-23,transcribed,
 38-ubnd-1,tinh,38,,,ubnd,Ủy ban nhân dân tỉnh Thanh Hóa,"35 Đại lộ Lê Lợi, phường Hạc Thành",,,0237 3852246,vanphongub@thanhhoa.gov.vn,https://thanhhoa.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"
-38-hcc-1,tinh,38,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Thanh Hóa,"Tòa nhà Thư viện tỉnh, 28 Đại lộ Lê Lợi, phường Hạc Thành",,,,,,,,,,th-qd58-2025,2026-12-25,transcribed,"Điều 1 khoản 2 Quyết định 58/2025/QĐ-UBND: ""Trụ sở làm việc: Tại Tòa nhà Thư viện tỉnh, địa chỉ: 28 Đại lộ Lê Lợi, phường Hạc Thành, tỉnh Thanh Hóa."" Trang vbpl.vn chặn truy cập tự động nên nội dung được đọc qua bản đăng lại trên luatvietnam.vn."
