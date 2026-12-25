@@ -119,6 +119,9 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Lâm Đồng | Đạ Tẻh 2 | thư ubnddateh@lamdong.gov.vn (của xã Đạ Tẻh) |
 | Đồng Nai | Tân Tiến, Tân Triều | thư ubnd-tt@dongnai.gov.vn |
 | Đồng Nai | Xuân Đông, Xuân Định | thư ubnd-xd@dongnai.gov.vn |
+| Hà Tĩnh | Hương Xuân | địa chỉ "Thôn Phú phong, xã Hương Khê" (tên xã khác) |
+| Quảng Ngãi | Sơn Hạ | địa chỉ "Số 536 đường 17 tháng 3 - xã Sơn Hà" (tên xã khác) |
+| Đắk Lắk | Ea Kao | địa chỉ "358 Lê Duẩn - Thành phố Buôn Ma Thuột" (địa giới cũ) |
 
 ## Trang xã chỉ ghi tên xã (rà 25/12/2026)
 

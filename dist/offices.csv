@@ -337,8 +337,12 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 03253-ubnd-1,xa,11,Điện Biên,03253,Tuần Giáo,ubnd,,"Khối Tân Giang, Xã Tuần Giáo",,,,ubndtuangiao@dienbien.gov.vn,https://tuangiao.dienbien.gov.vn,,,,,"Khối Tân Giang, Xã Tuần Giáo, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-23,
 03283-ubnd-1,xa,11,Điện Biên,03283,Chiềng Sinh,ubnd,,UBND xã Chiềng Sinh - Bản Nà Sáy 1 xã Chiềng Sinh tỉnh Điện Biên,,,,,https://chiengsinh.dienbien.gov.vn,,,,,UBND xã Chiềng Sinh - Bản Nà Sáy 1 xã Chiềng Sinh tỉnh Điện Biên,trang-xa-11-2026,2026-12-25,
 03295-ubnd-1,xa,11,Điện Biên,03295,Quài Tở,ubnd,,"Bản Lé Xôm, xã Quài Tở",,,0215. 386.8123,ubndquaito@dienbien.gov.vn,https://quaito.dienbien.gov.vn,,,,,"Bản Lé Xôm, xã Quài Tở, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-25,
+03301-ubnd-1,xa,11,Điện Biên,03301,Búng Lao,ubnd,,"Bản Co Nỏng, xã Búng Lao",,,,,https://bunglao.dienbien.gov.vn,,,,,"Bản Co Nỏng, xã Búng Lao, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-25,
+03316-ubnd-1,xa,11,Điện Biên,03316,Nà Tấu,ubnd,,"Bản Lán Yên, xã Nà Tấu",,,0215 3833983,,https://natau.dienbien.gov.vn,,,,,"Bản Lán Yên, xã Nà Tấu, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-25,"Nguồn ghi điện thoại ""02153.833.983""."
 03325-ubnd-1,xa,11,Điện Biên,03325,Mường Phăng,ubnd,,"Bản Bản bua, xã Mường Phăng",,,,,https://muongphang.dienbien.gov.vn,,,,,"Bản Bản bua, xã Mường Phăng, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-23,
+03349-ubnd-1,xa,11,Điện Biên,03349,Thanh Yên,ubnd,,"Bản Nôm, xã Thanh Yên",,,0215 3992999,,https://thanhyen.dienbien.gov.vn,,,,,"Bản Nôm, xã Thanh Yên, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-25,
 03352-ubnd-1,xa,11,Điện Biên,03352,Thanh An,ubnd,,"Thôn Hoàng Công Chất, xã Thanh An",,,0215.3.726.666,,https://thanhan.dienbien.gov.vn,,,,,"Thôn Hoàng Công Chất, xã Thanh An, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-25,
+03356-ubnd-1,xa,11,Điện Biên,03356,Sam Mứn,ubnd,,"Thôn Sam Mứn, xã Sam Mứn",,,,ubndxasammun@dienbien.gov.vn,https://sammun.dienbien.gov.vn,,,,,"Thôn Sam Mứn, xã Sam Mứn, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-25,"Chân trang ghi ""UBND Xã Sam Mứn, Thôn Sam Mứn""."
 03368-ubnd-1,xa,11,Điện Biên,03368,Mường Nhà,ubnd,,"Bản Xẻ, xã Mường Nhà",,,,,https://muongnha.dienbien.gov.vn,,,,,"Bản Xẻ, xã Mường Nhà, Tỉnh Điện Biên",trang-xa-11-2026,2026-12-25,
 03388-hcc-1,xa,12,Lai Châu,03388,Đoàn Kết,hcc,,"Số 68, đường Võ Nguyên Giáp, phường Đoàn Kết",,,,,,,,,,"Số 68, đường Võ Nguyên Giáp, phường Đoàn Kết, Tỉnh Lai Châu",lc-ubnd-hcc-38-2025,2026-12-23,
 03388-ubnd-1,xa,12,Lai Châu,03388,Đoàn Kết,ubnd,,"68- Võ Nguyên Giáp -Tổ dân phố Quyết Tiến 7, phường Đoàn Kết - Lai Châu",,,02313.877.760,vp.doanket@laichau.gov.vn,https://doanket.laichau.gov.vn,,,,,"68- Võ Nguyên Giáp -Tổ dân phố Quyết Tiến 7, phường Đoàn Kết - Lai Châu, Tỉnh Lai Châu",trang-xa-12-2026,2026-12-25,
@@ -1523,6 +1527,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 12775-ubnd-1,xa,33,Hưng Yên,12775,Nam Đông Hưng,ubnd,,Thôn Trung Thành xã Nam Đông Hưng,,,,,https://namdonghung.hungyen.gov.vn,,,,,"Thôn Trung Thành xã Nam Đông Hưng, Tỉnh Hưng Yên",trang-xa-33-2026,2026-12-25,
 12793-ubnd-1,xa,33,Hưng Yên,12793,Đông Quan,ubnd,,"Thôn Cổ Hội Tây, xã Đông Quan",,,,,https://dongquan.hungyen.gov.vn,,,,,"Thôn Cổ Hội Tây, xã Đông Quan, Tỉnh Hưng Yên",trang-xa-33-2026,2026-12-25,
 12817-ubnd-1,xa,33,Hưng Yên,12817,Trà Lý,ubnd,,"Thôn An Lễ, Phường Trà Lý",,,,,https://traly.hungyen.gov.vn,,,,,"Thôn An Lễ, Phường Trà Lý, Tỉnh Hưng Yên",trang-xa-33-2026,2026-12-25,
+12826-ubnd-1,xa,33,Hưng Yên,12826,Thái Thụy,ubnd,,"Tổ dân phố số 6, xã Thái Thụy",,,,vhxh.thaithuy@hungyen.gov.vn,https://thaithuy.hungyen.gov.vn,,,,,"Tổ dân phố số 6, xã Thái Thụy, Tỉnh Hưng Yên",trang-xa-33-2026,2026-12-25,"Chân trang ghi ""xã Thái Thuỵ"". Số điện thoại là di động nên không ghi."
 12850-ubnd-1,xa,33,Hưng Yên,12850,Tây Thụy Anh,ubnd,,"Thôn Đông Mai, Xã Tây Thụy Anh",,,,nvdam.taythuyanh@hungyen.gov.vn,https://taythuyanh.hungyen.gov.vn,,,,,"Thôn Đông Mai, Xã Tây Thụy Anh, Tỉnh Hưng Yên",trang-xa-33-2026,2026-12-25,
 12859-ubnd-1,xa,33,Hưng Yên,12859,Bắc Thụy Anh,ubnd,,"Thôn An Định, xã Bắc Thụy Anh",,,,ubxbacthuyanh@hungyen.gov.vn,https://bacthuyanh.hungyen.gov.vn,,,,,"Thôn An Định, xã Bắc Thụy Anh, Tỉnh Hưng Yên",trang-xa-33-2026,2026-12-25,
 12862-ubnd-1,xa,33,Hưng Yên,12862,Đông Thụy Anh,ubnd,,"Thôn Vạn Xuân Đông, xã Đông Thụy Anh",,,,,https://dongthuyanh.hungyen.gov.vn,,,,,"Thôn Vạn Xuân Đông, xã Đông Thụy Anh, Tỉnh Hưng Yên",trang-xa-33-2026,2026-12-25,
@@ -2750,6 +2755,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 24277-cong_an-1,xa,66,Đắk Lắk,24277,Ea Tul,cong_an,,"Thôn Tân Thành, xã Ea Tul",,,,,,,,,,"Thôn Tân Thành, xã Ea Tul, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,Văn bản ghi đặt tại xã Cư DliêMnông cũ
 24277-ubnd-1,xa,66,Đắk Lắk,24277,Ea Tul,ubnd,,"Buôn Phơng, xã Ea Tul",,,,eatul@daklak.gov.vn,https://eatul.daklak.gov.vn,,,,,"Buôn Phơng, xã Ea Tul, Tỉnh Đắk Lắk",trang-xa-66-2026,2026-12-25,
 24280-cong_an-1,xa,66,Đắk Lắk,24280,Cư M’gar,cong_an,,"Thôn Tân Lập, xã Cư M'gar",,,,,,,,,,"Thôn Tân Lập, xã Cư M'gar, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
+24280-ubnd-1,xa,66,Đắk Lắk,24280,Cư M’gar,ubnd,,"Thôn Tân Lập, xã Cư M’gar",,,0262 3834877,xacumgar@cumgar.daklak.gov.vn,https://cumgar.daklak.gov.vn,,,,,"Thôn Tân Lập, xã Cư M’gar, Tỉnh Đắk Lắk",trang-xa-66-2026,2026-12-25,"Chân trang ghi ""Xã Cư Mgăr""."
 24286-cong_an-1,xa,66,Đắk Lắk,24286,Ea M’Droh,cong_an,,"Thôn Hiệp Hưng, xã Ea M'Droh",,,,,,,,,,"Thôn Hiệp Hưng, xã Ea M'Droh, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
 24301-cong_an-1,xa,66,Đắk Lắk,24301,Cuôr Đăng,cong_an,,"Buôn Cuôr Đăng B, Xã Cuôr Đăng",,,,,,,,,,"Buôn Cuôr Đăng B, Xã Cuôr Đăng, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
 24301-ubnd-1,xa,66,Đắk Lắk,24301,Cuôr Đăng,ubnd,,"Km17, QL 14, Xã Cuôr Đăng",,,02623692666,cuordang@daklak.gov.vn,https://cuordang.daklak.gov.vn,,,,,"Km17, QL 14, Xã Cuôr Đăng, Tỉnh Đắk Lắk",trang-xa-66-2026,2026-12-25,
@@ -2767,6 +2773,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 24343-cong_an-1,xa,66,Đắk Lắk,24343,Krông Năng,cong_an,,"47 Nguyễn Tất Thành, Tổ dân phố 5, xã Krông Năng",,,,,,,,,,"47 Nguyễn Tất Thành, Tổ dân phố 5, xã Krông Năng, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
 24343-ubnd-1,xa,66,Đắk Lắk,24343,Krông Năng,ubnd,,"Số 98, Nguyễn Tất Thành, xã Krông Năng",,,,banbientap@krongnang.daklak.gov.vn,https://krongnang.daklak.gov.vn,,,,,"Số 98, Nguyễn Tất Thành, xã Krông Năng, Tỉnh Đắk Lắk",trang-xa-66-2026,2026-12-25,
 24346-cong_an-1,xa,66,Đắk Lắk,24346,Dliê Ya,cong_an,,"Thôn Hải Hà, xã Dliê Ya",,,,,,,,,,"Thôn Hải Hà, xã Dliê Ya, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,Văn bản ghi đặt tại xã Ea Tân cũ
+24346-ubnd-1,xa,66,Đắk Lắk,24346,Dliê Ya,ubnd,,"Số 01, Buôn Yun, xã Dliê Ya",,,,,https://dlieya.daklak.gov.vn,,,,,"Số 01, Buôn Yun, xã Dliê Ya, Tỉnh Đắk Lắk",trang-xa-66-2026,2026-12-25,"Chân trang ghi ""Xã Đliê Ya""."
 24352-cong_an-1,xa,66,Đắk Lắk,24352,Tam Giang,cong_an,,"Thôn Giang Thịnh, xã Tam Giang",,,,,,,,,,"Thôn Giang Thịnh, xã Tam Giang, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
 24352-ubnd-1,xa,66,Đắk Lắk,24352,Tam Giang,ubnd,,"thôn Tam Lập, xã Tam Giang",,,,,https://tamgiang.daklak.gov.vn,,,,,"thôn Tam Lập, xã Tam Giang, Tỉnh Đắk Lắk",trang-xa-66-2026,2026-12-25,
 24364-cong_an-1,xa,66,Đắk Lắk,24364,Phú Xuân,cong_an,,"Thôn Giang Châu, xã Phú Xuân",,,,,,,,,,"Thôn Giang Châu, xã Phú Xuân, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,Văn bản ghi đặt tại xã Ea Dăh cũ
@@ -2788,6 +2795,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 24433-cong_an-1,xa,66,Đắk Lắk,24433,Ea Riêng,cong_an,,"Thôn 5, xã Ea Riêng",,,,,,,,,,"Thôn 5, xã Ea Riêng, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
 24433-ubnd-1,xa,66,Đắk Lắk,24433,Ea Riêng,ubnd,,"Thôn 5, Xã Ea Riêng",,,,ubnd@xa.gov.vn,https://earieng.daklak.gov.vn,,,,,"Thôn 5, Xã Ea Riêng, Tỉnh Đắk Lắk",trang-xa-66-2026,2026-12-25,
 24436-cong_an-1,xa,66,Đắk Lắk,24436,Cư M’ta,cong_an,,"Thôn 18, xã Cư M'ta",,,,,,,,,,"Thôn 18, xã Cư M'ta, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
+24436-ubnd-1,xa,66,Đắk Lắk,24436,Cư M’ta,ubnd,,"Thôn 18, xã Cư M’ta",,,,vanthu@cumta.daklak.gov.vn,https://cumta.daklak.gov.vn,,,,,"Thôn 18, xã Cư M’ta, Tỉnh Đắk Lắk",trang-xa-66-2026,2026-12-25,
 24444-cong_an-1,xa,66,Đắk Lắk,24444,Krông Á,cong_an,,"Thôn 7, xã Krông Á",,,,,,,,,,"Thôn 7, xã Krông Á, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,Văn bản ghi đặt tại xã Cư San cũ
 24445-cong_an-1,xa,66,Đắk Lắk,24445,Ea Trang,cong_an,,"Buôn M'Hạp, xã Ea Trang",,,,,,,,,,"Buôn M'Hạp, xã Ea Trang, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
 24448-cong_an-1,xa,66,Đắk Lắk,24448,Krông Bông,cong_an,,"TDP 2, xã Krông Bông",,,,,,,,,,"TDP 2, xã Krông Bông, Tỉnh Đắk Lắk",dlk-ca-102-2025,2026-12-23,
@@ -4094,6 +4102,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 31843-hcc-1,xa,96,Cà Mau,31843,Hồng Dân,hcc,,"Ấp Nội ô, xã Hồng Dân",,,0917795966,,,,,,,"Ấp Nội ô, xã Hồng Dân, Tỉnh Cà Mau",cm-ttpvhcc-2025,2026-12-23,
 31843-ubnd-1,xa,96,Cà Mau,31843,Hồng Dân,ubnd,,"Ấp Nội Ô, xã Hồng Dân",,,,,https://hongdan.camau.gov.vn,,,,,"Ấp Nội Ô, xã Hồng Dân, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-25,
 31849-hcc-1,xa,96,Cà Mau,31849,Ninh Quới,hcc,,"Ấp Ninh Thạnh, xã Ninh Quới",,,0947196500,,,,,,,"Ấp Ninh Thạnh, xã Ninh Quới, Tỉnh Cà Mau",cm-ttpvhcc-2025,2026-12-23,
+31849-ubnd-1,xa,96,Cà Mau,31849,Ninh Quới,ubnd,,"Ấp Ninh Thạnh, xã Ninh Quới",,,,,https://ninhquoi.camau.gov.vn,,,,,"Ấp Ninh Thạnh, xã Ninh Quới, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-25,"Chân trang trang của xã ghi ""Ấp Ninh Thạnh, tỉnh Cà Mau""."
 31858-cong_an-1,xa,96,Cà Mau,31858,Vĩnh Lộc,cong_an,,"Ấp Cầu Đỏ, xã Vĩnh Lộc",,,0291.3875819,,,,,,,"Ấp Cầu Đỏ, xã Vĩnh Lộc, Tỉnh Cà Mau",cm-ca-64-2025,2026-12-23,
 31858-hcc-1,xa,96,Cà Mau,31858,Vĩnh Lộc,hcc,,"Ấp Cầu đỏ, xã Vĩnh Lộc",,,0919811225,,,,,,,"Ấp Cầu đỏ, xã Vĩnh Lộc, Tỉnh Cà Mau",cm-ttpvhcc-2025,2026-12-23,
 31858-ubnd-1,xa,96,Cà Mau,31858,Vĩnh Lộc,ubnd,,"Ấp Cầu Đỏ, xã Vĩnh Lộc",,,,,https://vinhloc.camau.gov.vn,,,,,"Ấp Cầu Đỏ, xã Vĩnh Lộc, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-25,
@@ -4176,6 +4185,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 32062-hcc-1,xa,96,Cà Mau,32062,Khánh Lâm,hcc,,"Ấp 03, xã Khánh Lâm",,,0290.3865794,,,,,,,"Ấp 03, xã Khánh Lâm, Tỉnh Cà Mau",cm-ttpvhcc-2025,2026-12-23,
 32062-ubnd-1,xa,96,Cà Mau,32062,Khánh Lâm,ubnd,,"Ấp 3, xã Khánh Lâm",,,,,https://khanhlam.camau.gov.vn,,,,,"Ấp 3, xã Khánh Lâm, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-23,
 32065-cong_an-1,xa,96,Cà Mau,32065,Thới Bình,cong_an,,"Khóm 2, xã Thới Bình",,,0290.3610312,,,,,,,"Khóm 2, xã Thới Bình, Tỉnh Cà Mau",cm-ca-64-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở Công an huyện Thới Bình cũ
+32065-ubnd-1,xa,96,Cà Mau,32065,Thới Bình,ubnd,,"Đường Lê Duẩn, Khóm 1, xã Thới Bình",,,,,https://thoibinh.camau.gov.vn,,,,,"Đường Lê Duẩn, Khóm 1, xã Thới Bình, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-25,"Chân trang ghi ""xã trấn Thới Bình""."
 32069-cong_an-1,xa,96,Cà Mau,32069,Biển Bạch,cong_an,,"Kinh 6, xã Biển Bạch",,,0290.3869213,,,,,,,"Kinh 6, xã Biển Bạch, Tỉnh Cà Mau",cm-ca-64-2025,2026-12-23,Văn bản ghi cùng số điện thoại với Công an xã Hồ Thị Kỷ; Văn bản ghi đặt tại Trụ sở Công an xã Tân Bằng cũ
 32069-hcc-1,xa,96,Cà Mau,32069,Biển Bạch,hcc,,,,,0919624077,,,,,,,,cm-ttpvhcc-2025,2026-12-23,"Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Kinh 6, xã Tân Bằng); chưa nạp."
 32069-ubnd-1,xa,96,Cà Mau,32069,Biển Bạch,ubnd,,"Đường Hành lang ven biển phía Nam, Ấp Kinh 6, xã Biển Bạch",,,,,https://bienbach.camau.gov.vn,,,,,"Đường Hành lang ven biển phía Nam, Ấp Kinh 6, xã Biển Bạch, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-25,

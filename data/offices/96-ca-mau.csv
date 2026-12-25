@@ -12,6 +12,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31843-hcc-1,xa,96,31843,Hồng Dân,hcc,,"Ấp Nội ô, xã Hồng Dân",,,0917795966,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 31843-ubnd-1,xa,96,31843,Hồng Dân,ubnd,,"Ấp Nội Ô, xã Hồng Dân",,,,,https://hongdan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31849-hcc-1,xa,96,31849,Ninh Quới,hcc,,"Ấp Ninh Thạnh, xã Ninh Quới",,,0947196500,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
+31849-ubnd-1,xa,96,31849,Ninh Quới,ubnd,,"Ấp Ninh Thạnh, xã Ninh Quới",,,,,https://ninhquoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,transcribed,"Chân trang trang của xã ghi ""Ấp Ninh Thạnh, tỉnh Cà Mau""."
 31858-cong_an-1,xa,96,31858,Vĩnh Lộc,cong_an,,"Ấp Cầu Đỏ, xã Vĩnh Lộc",,,0291.3875819,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31858-hcc-1,xa,96,31858,Vĩnh Lộc,hcc,,"Ấp Cầu đỏ, xã Vĩnh Lộc",,,0919811225,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 31858-ubnd-1,xa,96,31858,Vĩnh Lộc,ubnd,,"Ấp Cầu Đỏ, xã Vĩnh Lộc",,,,,https://vinhloc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
@@ -94,6 +95,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 32062-hcc-1,xa,96,32062,Khánh Lâm,hcc,,"Ấp 03, xã Khánh Lâm",,,0290.3865794,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32062-ubnd-1,xa,96,32062,Khánh Lâm,ubnd,,"Ấp 3, xã Khánh Lâm",,,,,https://khanhlam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32065-cong_an-1,xa,96,32065,Thới Bình,cong_an,,"Khóm 2, xã Thới Bình",,,0290.3610312,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Thới Bình cũ
+32065-ubnd-1,xa,96,32065,Thới Bình,ubnd,,"Đường Lê Duẩn, Khóm 1, xã Thới Bình",,,,,https://thoibinh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,transcribed,"Chân trang ghi ""xã trấn Thới Bình""."
 32069-cong_an-1,xa,96,32069,Biển Bạch,cong_an,,"Kinh 6, xã Biển Bạch",,,0290.3869213,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi cùng số điện thoại với Công an xã Hồ Thị Kỷ; Văn bản ghi đặt tại Trụ sở Công an xã Tân Bằng cũ
 32069-hcc-1,xa,96,32069,Biển Bạch,hcc,,,,,0919624077,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Kinh 6, xã Tân Bằng); chưa nạp."
 32069-ubnd-1,xa,96,32069,Biển Bạch,ubnd,,"Đường Hành lang ven biển phía Nam, Ấp Kinh 6, xã Biển Bạch",,,,,https://bienbach.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,

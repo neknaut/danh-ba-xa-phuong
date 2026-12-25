@@ -6184,7 +6184,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "03301-ubnd-1"
+    ]
    },
    {
     "unit_code": "03313",
@@ -6216,7 +6218,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "03316-ubnd-1"
+    ]
    },
    {
     "unit_code": "03325",
@@ -6282,7 +6286,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "03349-ubnd-1"
+    ]
    },
    {
     "unit_code": "03352",
@@ -6316,7 +6322,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "03356-ubnd-1"
+    ]
    },
    {
     "unit_code": "03358",
@@ -21963,7 +21971,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "12826-ubnd-1"
+    ]
    },
    {
     "unit_code": "12850",
@@ -41629,7 +41639,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "24280-cong_an-1"
+     "24280-cong_an-1",
+     "24280-ubnd-1"
     ]
    },
    {
@@ -41816,7 +41827,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "24346-cong_an-1"
+     "24346-cong_an-1",
+     "24346-ubnd-1"
     ]
    },
    {
@@ -42024,7 +42036,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "24436-cong_an-1"
+     "24436-cong_an-1",
+     "24436-ubnd-1"
     ]
    },
    {
@@ -59548,7 +59561,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "31849-hcc-1"
+     "31849-hcc-1",
+     "31849-ubnd-1"
     ]
    },
    {
@@ -60123,7 +60137,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "32065-cong_an-1"
+     "32065-cong_an-1",
+     "32065-ubnd-1"
     ]
    },
    {

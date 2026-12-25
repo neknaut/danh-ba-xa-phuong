@@ -91,6 +91,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24277-cong_an-1,xa,66,24277,Ea Tul,cong_an,,"Thôn Tân Thành, xã Ea Tul",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã Cư DliêMnông cũ
 24277-ubnd-1,xa,66,24277,Ea Tul,ubnd,,"Buôn Phơng, xã Ea Tul",,,,eatul@daklak.gov.vn,https://eatul.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
 24280-cong_an-1,xa,66,24280,Cư M’gar,cong_an,,"Thôn Tân Lập, xã Cư M'gar",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
+24280-ubnd-1,xa,66,24280,Cư M’gar,ubnd,,"Thôn Tân Lập, xã Cư M’gar",,,0262 3834877,xacumgar@cumgar.daklak.gov.vn,https://cumgar.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,transcribed,"Chân trang ghi ""Xã Cư Mgăr""."
 24286-cong_an-1,xa,66,24286,Ea M’Droh,cong_an,,"Thôn Hiệp Hưng, xã Ea M'Droh",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24301-cong_an-1,xa,66,24301,Cuôr Đăng,cong_an,,"Buôn Cuôr Đăng B, Xã Cuôr Đăng",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24301-ubnd-1,xa,66,24301,Cuôr Đăng,ubnd,,"Km17, QL 14, Xã Cuôr Đăng",,,02623692666,cuordang@daklak.gov.vn,https://cuordang.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
@@ -108,6 +109,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24343-cong_an-1,xa,66,24343,Krông Năng,cong_an,,"47 Nguyễn Tất Thành, Tổ dân phố 5, xã Krông Năng",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24343-ubnd-1,xa,66,24343,Krông Năng,ubnd,,"Số 98, Nguyễn Tất Thành, xã Krông Năng",,,,banbientap@krongnang.daklak.gov.vn,https://krongnang.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
 24346-cong_an-1,xa,66,24346,Dliê Ya,cong_an,,"Thôn Hải Hà, xã Dliê Ya",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã Ea Tân cũ
+24346-ubnd-1,xa,66,24346,Dliê Ya,ubnd,,"Số 01, Buôn Yun, xã Dliê Ya",,,,,https://dlieya.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,transcribed,"Chân trang ghi ""Xã Đliê Ya""."
 24352-cong_an-1,xa,66,24352,Tam Giang,cong_an,,"Thôn Giang Thịnh, xã Tam Giang",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24352-ubnd-1,xa,66,24352,Tam Giang,ubnd,,"thôn Tam Lập, xã Tam Giang",,,,,https://tamgiang.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
 24364-cong_an-1,xa,66,24364,Phú Xuân,cong_an,,"Thôn Giang Châu, xã Phú Xuân",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã Ea Dăh cũ
@@ -129,6 +131,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24433-cong_an-1,xa,66,24433,Ea Riêng,cong_an,,"Thôn 5, xã Ea Riêng",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24433-ubnd-1,xa,66,24433,Ea Riêng,ubnd,,"Thôn 5, Xã Ea Riêng",,,,ubnd@xa.gov.vn,https://earieng.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
 24436-cong_an-1,xa,66,24436,Cư M’ta,cong_an,,"Thôn 18, xã Cư M'ta",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
+24436-ubnd-1,xa,66,24436,Cư M’ta,ubnd,,"Thôn 18, xã Cư M’ta",,,,vanthu@cumta.daklak.gov.vn,https://cumta.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,transcribed,
 24444-cong_an-1,xa,66,24444,Krông Á,cong_an,,"Thôn 7, xã Krông Á",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,Văn bản ghi đặt tại xã Cư San cũ
 24445-cong_an-1,xa,66,24445,Ea Trang,cong_an,,"Buôn M'Hạp, xã Ea Trang",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24448-cong_an-1,xa,66,24448,Krông Bông,cong_an,,"TDP 2, xã Krông Bông",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,

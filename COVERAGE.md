@@ -7,7 +7,7 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 01 | Hà Nội | 126 | 121 | 122 | · | 99 | 1 | · |
 | 04 | Cao Bằng | 56 | 28 | · | · | 1 | 1 | · |
 | 08 | Tuyên Quang | 124 | 45 | 52 | · | 1 | 1 | · |
-| 11 | Điện Biên | 45 | 11 | · | · | 1 | 1 | · |
+| 11 | Điện Biên | 45 | 15 | · | · | 1 | 1 | · |
 | 12 | Lai Châu | 38 | 34 | 39 | · | 1 | · | · |
 | 14 | Sơn La | 75 | 74 | 74 | · | 1 | 1 | · |
 | 15 | Lào Cai | 99 | 43 | 1 | · | 1 | 1 | · |
@@ -17,7 +17,7 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 24 | Bắc Ninh | 99 | 67 | 1 | · | 100 | 1 | · |
 | 25 | Phú Thọ | 148 | 19 | 106 | · | · | 1 | · |
 | 31 | Hải Phòng | 114 | 41 | 110 | 1 | 1 | 1 | · |
-| 33 | Hưng Yên | 104 | 90 | 1 | 1 | 1 | 1 | · |
+| 33 | Hưng Yên | 104 | 91 | 1 | 1 | 1 | 1 | · |
 | 37 | Ninh Bình | 129 | 50 | · | · | 1 | 1 | · |
 | 38 | Thanh Hóa | 166 | 82 | 1 | · | 166 | 1 | · |
 | 40 | Nghệ An | 130 | 29 | 114 | · | · | 1 | · |
@@ -28,7 +28,7 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 51 | Quảng Ngãi | 96 | 36 | 96 | · | · | 1 | · |
 | 52 | Gia Lai | 135 | 25 | · | · | · | 1 | · |
 | 56 | Khánh Hòa | 65 | 47 | 1 | · | 65 | 1 | · |
-| 66 | Đắk Lắk | 102 | 68 | · | · | 103 | 1 | · |
+| 66 | Đắk Lắk | 102 | 71 | · | · | 103 | 1 | · |
 | 68 | Lâm Đồng | 124 | 61 | 123 | · | 1 | 1 | · |
 | 75 | Đồng Nai | 95 | 61 | 89 | · | 95 | 1 | · |
 | 79 | Hồ Chí Minh | 168 | 11 | 1 | · | 168 | 1 | · |
@@ -37,6 +37,6 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 86 | Vĩnh Long | 124 | 122 | 1 | · | 1 | 1 | · |
 | 91 | An Giang | 102 | 69 | · | · | 1 | 1 | · |
 | 92 | Cần Thơ | 103 | 87 | 69 | 1 | 1 | 1 | · |
-| 96 | Cà Mau | 64 | 61 | 57 | 1 | 64 | 1 | · |
+| 96 | Cà Mau | 64 | 63 | 57 | 1 | 64 | 1 | · |
 
 Chú thích cột: `ubnd` = Uỷ ban nhân dân; `hcc` = Trung tâm phục vụ hành chính công; `diem_tiep_nhan` = Điểm tiếp nhận hồ sơ (ngoài trụ sở chính); `cong_an` = Công an; `thue` = Cơ quan thuế (Thuế tỉnh, thành phố; Thuế cơ sở); `khac` = Cơ quan hành chính công khác (ghi rõ ở name).

@@ -11152,6 +11152,79 @@
   "address_full": "Bản Lé Xôm, xã Quài Tở, Tỉnh Điện Biên"
  },
  {
+  "office_id": "03301-ubnd-1",
+  "level": "xa",
+  "province_code": "11",
+  "unit_code": "03301",
+  "unit_name": "Búng Lao",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Co Nỏng, xã Búng Lao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://bunglao.dienbien.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Điện Biên",
+  "address_full": "Bản Co Nỏng, xã Búng Lao, Tỉnh Điện Biên"
+ },
+ {
+  "office_id": "03316-ubnd-1",
+  "level": "xa",
+  "province_code": "11",
+  "unit_code": "03316",
+  "unit_name": "Nà Tấu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Lán Yên, xã Nà Tấu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0215 3833983",
+  "email": "",
+  "website": "https://natau.dienbien.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi điện thoại \"02153.833.983\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Điện Biên",
+  "address_full": "Bản Lán Yên, xã Nà Tấu, Tỉnh Điện Biên"
+ },
+ {
   "office_id": "03325-ubnd-1",
   "level": "xa",
   "province_code": "11",
@@ -11184,6 +11257,45 @@
   },
   "province_name": "Điện Biên",
   "address_full": "Bản Bản bua, xã Mường Phăng, Tỉnh Điện Biên"
+ },
+ {
+  "office_id": "03349-ubnd-1",
+  "level": "xa",
+  "province_code": "11",
+  "unit_code": "03349",
+  "unit_name": "Thanh Yên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Nôm, xã Thanh Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0215 3992999",
+  "email": "",
+  "website": "https://thanhyen.dienbien.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Điện Biên",
+  "address_full": "Bản Nôm, xã Thanh Yên, Tỉnh Điện Biên"
  },
  {
   "office_id": "03352-ubnd-1",
@@ -11223,6 +11335,45 @@
   },
   "province_name": "Điện Biên",
   "address_full": "Thôn Hoàng Công Chất, xã Thanh An, Tỉnh Điện Biên"
+ },
+ {
+  "office_id": "03356-ubnd-1",
+  "level": "xa",
+  "province_code": "11",
+  "unit_code": "03356",
+  "unit_name": "Sam Mứn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Sam Mứn, xã Sam Mứn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndxasammun@dienbien.gov.vn",
+  "website": "https://sammun.dienbien.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"UBND Xã Sam Mứn, Thôn Sam Mứn\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-11-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Điện Biên",
+  "address_full": "Thôn Sam Mứn, xã Sam Mứn, Tỉnh Điện Biên"
  },
  {
   "office_id": "03368-ubnd-1",
@@ -49759,6 +49910,45 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn An Lễ, Phường Trà Lý, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12826-ubnd-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12826",
+  "unit_name": "Thái Thụy",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố số 6, xã Thái Thụy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "vhxh.thaithuy@hungyen.gov.vn",
+  "website": "https://thaithuy.hungyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"xã Thái Thuỵ\". Số điện thoại là di động nên không ghi.",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-33-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-33-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-33-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Tổ dân phố số 6, xã Thái Thụy, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12850-ubnd-1",
@@ -93344,6 +93534,50 @@
   "address_full": "Thôn Tân Lập, xã Cư M'gar, Tỉnh Đắk Lắk"
  },
  {
+  "office_id": "24280-ubnd-1",
+  "level": "xa",
+  "province_code": "66",
+  "unit_code": "24280",
+  "unit_name": "Cư M’gar",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tân Lập, xã Cư M’gar",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0262 3834877",
+  "email": "xacumgar@cumgar.daklak.gov.vn",
+  "website": "https://cumgar.daklak.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Xã Cư Mgăr\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đắk Lắk",
+  "address_full": "Thôn Tân Lập, xã Cư M’gar, Tỉnh Đắk Lắk"
+ },
+ {
   "office_id": "24286-cong_an-1",
   "level": "xa",
   "province_code": "66",
@@ -93930,6 +94164,40 @@
   },
   "province_name": "Đắk Lắk",
   "address_full": "Thôn Hải Hà, xã Dliê Ya, Tỉnh Đắk Lắk"
+ },
+ {
+  "office_id": "24346-ubnd-1",
+  "level": "xa",
+  "province_code": "66",
+  "unit_code": "24346",
+  "unit_name": "Dliê Ya",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 01, Buôn Yun, xã Dliê Ya",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://dlieya.daklak.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Xã Đliê Ya\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đắk Lắk",
+  "address_full": "Số 01, Buôn Yun, xã Dliê Ya, Tỉnh Đắk Lắk"
  },
  {
   "office_id": "24352-cong_an-1",
@@ -94629,6 +94897,45 @@
   },
   "province_name": "Đắk Lắk",
   "address_full": "Thôn 18, xã Cư M'ta, Tỉnh Đắk Lắk"
+ },
+ {
+  "office_id": "24436-ubnd-1",
+  "level": "xa",
+  "province_code": "66",
+  "unit_code": "24436",
+  "unit_name": "Cư M’ta",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 18, xã Cư M’ta",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "vanthu@cumta.daklak.gov.vn",
+  "website": "https://cumta.daklak.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-66-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đắk Lắk",
+  "address_full": "Thôn 18, xã Cư M’ta, Tỉnh Đắk Lắk"
  },
  {
   "office_id": "24444-cong_an-1",
@@ -141395,6 +141702,40 @@
   "address_full": "Ấp Ninh Thạnh, xã Ninh Quới, Tỉnh Cà Mau"
  },
  {
+  "office_id": "31849-ubnd-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "31849",
+  "unit_name": "Ninh Quới",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Ninh Thạnh, xã Ninh Quới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://ninhquoi.camau.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang trang của xã ghi \"Ấp Ninh Thạnh, tỉnh Cà Mau\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-96-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-96-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp Ninh Thạnh, xã Ninh Quới, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "31858-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -144161,6 +144502,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Khóm 2, xã Thới Bình, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32065-ubnd-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32065",
+  "unit_name": "Thới Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Lê Duẩn, Khóm 1, xã Thới Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://thoibinh.camau.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"xã trấn Thới Bình\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-96-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-96-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Đường Lê Duẩn, Khóm 1, xã Thới Bình, Tỉnh Cà Mau"
  },
  {
   "office_id": "32069-cong_an-1",
