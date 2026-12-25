@@ -983,7 +983,7 @@ province_code,unit_code,ten_don_vi,trang,dia_chi,dien_thoai,email
 44,18901,Xã Minh Hóa,minhhoa.quangtri.gov.vn,UBND xã Minh Hoá - xã Minh Hoá - tỉnh Quảng Trị,,
 44,18904,Xã Dân Hóa,danhoa.quangtri.gov.vn,UBND xã Dân Hoá - xã Dân Hoá - tỉnh Quảng Trị,,
 44,18919,Xã Tân Thành,tanthanh.quangtri.gov.vn,UBND xã Tân Thành - xã Tân Thành - tỉnh Quảng Trị,,
-44,18922,Xã Kim Điền,kimdien.quangtri.gov.vn,UBND xã Kim Điền - xã Kim Điền - tỉnh Quảng Trị,,
+44,18922,Xã Kim Điền,kimdien.quangtri.gov.vn/gioi-thieu-chung,"thôn Hóa Hợp, xã Kim Điền, tỉnh Quảng Trị",,
 44,18943,Xã Kim Phú,kimphu.quangtri.gov.vn,UBND xã Kim Phú - xã Kim Phú - tỉnh Quảng Trị,,
 44,18949,Xã Đồng Lê,dongle.quangtri.gov.vn,UBND xã Đồng Lê - xã Đồng Lê - tỉnh Quảng Trị,,
 44,18952,Xã Tuyên Sơn,tuyenson.quangtri.gov.vn,UBND xã Tuyên Sơn - xã Tuyên Sơn - tỉnh Quảng Trị,,
@@ -2079,3 +2079,8 @@ province_code,unit_code,ten_don_vi,trang,dia_chi,dien_thoai,email
 04,01339,Xã Xuân Trường,xuantruong.caobang.gov.vn,"xóm Nà Đoỏng, xã Xuân Trường, tỉnh Cao Bằng",,
 25,04792,Phường Tân Hòa,tanhoa.phutho.gov.vn,"Đường Triệu Phúc Lịch, tổ 4, phường Tân Hòa, tỉnh Phú Thọ",,
 56,22390,Phường Tây Nha Trang,taynhatrang.khanhhoa.gov.vn,"480 Lương Định Của, phường Tây Nha Trang, tỉnh Khánh Hòa",,
+44,19462,Xã Tân Lập,tanlap.quangtri.gov.vn/gi%E1%BB%9Ai-thi%E1%BB%86u-v%E1%BB%80-x%C3%83-t%C3%82n-l%E1%BA%ACp,"thôn Tân Tài, xã Tân Lập, tỉnh Quảng Trị",,
+44,19501,Xã Bến Hải,benhai.quangtri.gov.vn/chi-tiet-tin/-/view-article/1/1798120970317/1798121536231,"thôn Hải Chữ, xã Bến Hải, tỉnh Quảng Trị",,
+44,19741,Xã Mỹ Thủy,mythuy.quangtri.gov.vn/gi%E1%BB%9Bi-thi%E1%BB%87u-chung,"thôn Thâm Khê, xã Mỹ Thuỷ",,
+19,05533,Phường Bá Xuyên,baxuyen.thainguyen.gov.vn/gioi-thieu/gioi-thieu-chung-45565,"TDP Xứ Đào, phường Bá Xuyên, tỉnh Thái Nguyên",,
+24,07264,Xã Tam Tiến,tamtien.bacninh.gov.vn/lien-he2,"Thôn La Thành, xã Tam Tiến,tỉnh Bắc Ninh",,tamtien@bacninh.gov.vn

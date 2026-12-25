@@ -32531,6 +32531,40 @@
   "address_full": "Xóm Xứ Đào, xã Bá Xuyên, Tỉnh Thái Nguyên"
  },
  {
+  "office_id": "05533-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05533",
+  "unit_name": "Bá Xuyên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "TDP Xứ Đào, phường Bá Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://baxuyen.thainguyen.gov.vn/gioi-thieu/gioi-thieu-chung-45565",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "TDP Xứ Đào, phường Bá Xuyên, Tỉnh Thái Nguyên"
+ },
+ {
   "office_id": "05542-hcc-1",
   "level": "xa",
   "province_code": "19",
@@ -44856,6 +44890,45 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn La Thành, xã Tam Tiến, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07264-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07264",
+  "unit_name": "Tam Tiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn La Thành, xã Tam Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "tamtien@bacninh.gov.vn",
+  "website": "https://tamtien.bacninh.gov.vn/lien-he2",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-24-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-24-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-24-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn La Thành, xã Tam Tiến, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07282-cong_an-1",
@@ -103022,6 +103095,40 @@
   "address_full": "Số 88 đường Phạm Văn Đồng, phường Đồng Hới, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "18922-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "18922",
+  "unit_name": "Kim Điền",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Hóa Hợp, xã Kim Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://kimdien.quangtri.gov.vn/gioi-thieu-chung",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "thôn Hóa Hợp, xã Kim Điền, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "18991-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -104019,6 +104126,79 @@
   "address_full": "Thôn Xa Ry, xã Hướng Phùng, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19462-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19462",
+  "unit_name": "Tân Lập",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công xã Tân Lập",
+  "address": "thôn Tân Tài, xã Tân Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://tanlap.quangtri.gov.vn/gi%E1%BB%9Ai-thi%E1%BB%86u-v%E1%BB%80-x%C3%83-t%C3%82n-l%E1%BA%ACp",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi trụ sở UBND xã và Trung tâm Phục vụ hành chính công xã cùng đặt tại thôn Tân Tài",
+  "provenance": {
+   "name": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "thôn Tân Tài, xã Tân Lập, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19462-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19462",
+  "unit_name": "Tân Lập",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Tân Tài, xã Tân Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://tanlap.quangtri.gov.vn/gi%E1%BB%9Ai-thi%E1%BB%86u-v%E1%BB%80-x%C3%83-t%C3%82n-l%E1%BA%ACp",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "thôn Tân Tài, xã Tân Lập, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19496-hcc-1",
   "level": "xa",
   "province_code": "44",
@@ -104085,6 +104265,40 @@
   },
   "province_name": "Quảng Trị",
   "address_full": "Khu phố 3, xã Cửa Việt, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19501-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19501",
+  "unit_name": "Bến Hải",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Hải Chữ, xã Bến Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://benhai.quangtri.gov.vn/chi-tiet-tin/-/view-article/1/1798120970317/1798121536231",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi trụ sở làm việc của xã đặt tại trụ sở UBND xã Trung Hải (cũ), thôn Hải Chữ",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "thôn Hải Chữ, xã Bến Hải, Tỉnh Quảng Trị"
  },
  {
   "office_id": "19555-hcc-1",
@@ -104557,6 +104771,40 @@
   },
   "province_name": "Quảng Trị",
   "address_full": "Thôn Phú Hưng, xã Hải Lăng, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19741-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19741",
+  "unit_name": "Mỹ Thủy",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Thâm Khê, xã Mỹ Thuỷ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://mythuy.quangtri.gov.vn/gi%E1%BB%9Bi-thi%E1%BB%87u-chung",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi trụ sở HĐND, UBND xã ở khu vực xã Hải Khê cũ",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "thôn Thâm Khê, xã Mỹ Thuỷ, Tỉnh Quảng Trị"
  },
  {
   "office_id": "19742-ubnd-1",
