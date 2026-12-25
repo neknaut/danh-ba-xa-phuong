@@ -34196,6 +34196,7 @@
   "updated_by": "",
   "offices": [
    "46-cong_an-1",
+   "46-hcc-1",
    "46-thue-1",
    "46-thue-101",
    "46-thue-301",
@@ -34220,6 +34221,7 @@
     "updated_by": "",
     "offices": [
      "19753-cong_an-1",
+     "19753-hcc-1",
      "19753-ubnd-1"
     ]
    },
@@ -34239,6 +34241,7 @@
     "updated_by": "",
     "offices": [
      "19774-cong_an-1",
+     "19774-hcc-1",
      "19774-ubnd-1"
     ]
    },
@@ -34258,6 +34261,7 @@
     "updated_by": "",
     "offices": [
      "19777-cong_an-1",
+     "19777-hcc-1",
      "19777-ubnd-1"
     ]
    },
@@ -34277,6 +34281,7 @@
     "updated_by": "",
     "offices": [
      "19789-cong_an-1",
+     "19789-hcc-1",
      "19789-ubnd-1"
     ]
    },
@@ -34296,6 +34301,7 @@
     "updated_by": "",
     "offices": [
      "19804-cong_an-1",
+     "19804-hcc-1",
      "19804-ubnd-1"
     ]
    },
@@ -34315,6 +34321,7 @@
     "updated_by": "",
     "offices": [
      "19813-cong_an-1",
+     "19813-hcc-1",
      "19813-ubnd-1"
     ]
    },
@@ -34334,6 +34341,7 @@
     "updated_by": "",
     "offices": [
      "19815-cong_an-1",
+     "19815-hcc-1",
      "19815-ubnd-1"
     ]
    },
@@ -34353,6 +34361,7 @@
     "updated_by": "",
     "offices": [
      "19819-cong_an-1",
+     "19819-hcc-1",
      "19819-ubnd-1"
     ]
    },
@@ -34372,6 +34381,7 @@
     "updated_by": "",
     "offices": [
      "19828-cong_an-1",
+     "19828-hcc-1",
      "19828-ubnd-1"
     ]
    },
@@ -34391,6 +34401,7 @@
     "updated_by": "",
     "offices": [
      "19831-cong_an-1",
+     "19831-hcc-1",
      "19831-ubnd-1"
     ]
    },
@@ -34410,6 +34421,7 @@
     "updated_by": "",
     "offices": [
      "19858-cong_an-1",
+     "19858-hcc-1",
      "19858-ubnd-1"
     ]
    },
@@ -34428,7 +34440,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "19867-cong_an-1"
+     "19867-cong_an-1",
+     "19867-hcc-1",
+     "19867-ubnd-1"
     ]
    },
    {
@@ -34447,6 +34461,7 @@
     "updated_by": "",
     "offices": [
      "19873-cong_an-1",
+     "19873-hcc-1",
      "19873-ubnd-1"
     ]
    },
@@ -34466,6 +34481,7 @@
     "updated_by": "",
     "offices": [
      "19885-cong_an-1",
+     "19885-hcc-1",
      "19885-ubnd-1"
     ]
    },
@@ -34485,6 +34501,7 @@
     "updated_by": "",
     "offices": [
      "19900-cong_an-1",
+     "19900-hcc-1",
      "19900-ubnd-1"
     ]
    },
@@ -34502,7 +34519,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "19909-ubnd-1"
+    ]
    },
    {
     "unit_code": "19918",
@@ -34520,6 +34539,7 @@
     "updated_by": "",
     "offices": [
      "19918-cong_an-1",
+     "19918-hcc-1",
      "19918-ubnd-1"
     ]
    },
@@ -34539,6 +34559,7 @@
     "updated_by": "",
     "offices": [
      "19930-cong_an-1",
+     "19930-hcc-1",
      "19930-ubnd-1"
     ]
    },
@@ -34558,6 +34579,7 @@
     "updated_by": "",
     "offices": [
      "19942-cong_an-1",
+     "19942-hcc-1",
      "19942-ubnd-1"
     ]
    },
@@ -34577,6 +34599,7 @@
     "updated_by": "",
     "offices": [
      "19945-cong_an-1",
+     "19945-hcc-1",
      "19945-ubnd-1"
     ]
    },
@@ -34596,6 +34619,7 @@
     "updated_by": "",
     "offices": [
      "19960-cong_an-1",
+     "19960-hcc-1",
      "19960-ubnd-1"
     ]
    },
@@ -34615,6 +34639,7 @@
     "updated_by": "",
     "offices": [
      "19969-cong_an-1",
+     "19969-hcc-1",
      "19969-ubnd-1"
     ]
    },
@@ -34634,6 +34659,7 @@
     "updated_by": "",
     "offices": [
      "19975-cong_an-1",
+     "19975-hcc-1",
      "19975-ubnd-1"
     ]
    },
@@ -34653,6 +34679,7 @@
     "updated_by": "",
     "offices": [
      "19996-cong_an-1",
+     "19996-hcc-1",
      "19996-ubnd-1"
     ]
    },
@@ -34672,6 +34699,7 @@
     "updated_by": "",
     "offices": [
      "20014-cong_an-1",
+     "20014-hcc-1",
      "20014-ubnd-1"
     ]
    },
@@ -34691,6 +34719,7 @@
     "updated_by": "",
     "offices": [
      "20017-cong_an-1",
+     "20017-hcc-1",
      "20017-ubnd-1"
     ]
    },
@@ -34710,6 +34739,7 @@
     "updated_by": "",
     "offices": [
      "20035-cong_an-1",
+     "20035-hcc-1",
      "20035-ubnd-1"
     ]
    },
@@ -34729,6 +34759,7 @@
     "updated_by": "",
     "offices": [
      "20044-cong_an-1",
+     "20044-hcc-1",
      "20044-ubnd-1"
     ]
    },
@@ -34748,6 +34779,7 @@
     "updated_by": "",
     "offices": [
      "20050-cong_an-1",
+     "20050-hcc-1",
      "20050-ubnd-1"
     ]
    },
@@ -34767,6 +34799,7 @@
     "updated_by": "",
     "offices": [
      "20056-cong_an-1",
+     "20056-hcc-1",
      "20056-ubnd-1"
     ]
    },
@@ -34786,6 +34819,7 @@
     "updated_by": "",
     "offices": [
      "20071-cong_an-1",
+     "20071-hcc-1",
      "20071-ubnd-1"
     ]
    },
@@ -34805,6 +34839,7 @@
     "updated_by": "",
     "offices": [
      "20101-cong_an-1",
+     "20101-hcc-1",
      "20101-ubnd-1"
     ]
    },
@@ -34824,6 +34859,7 @@
     "updated_by": "",
     "offices": [
      "20107-cong_an-1",
+     "20107-hcc-1",
      "20107-ubnd-1"
     ]
    },
@@ -34843,6 +34879,7 @@
     "updated_by": "",
     "offices": [
      "20122-cong_an-1",
+     "20122-hcc-1",
      "20122-ubnd-1"
     ]
    },
@@ -34862,6 +34899,7 @@
     "updated_by": "",
     "offices": [
      "20131-cong_an-1",
+     "20131-hcc-1",
      "20131-ubnd-1"
     ]
    },
@@ -34881,6 +34919,7 @@
     "updated_by": "",
     "offices": [
      "20137-cong_an-1",
+     "20137-hcc-1",
      "20137-ubnd-1"
     ]
    },
@@ -34900,6 +34939,7 @@
     "updated_by": "",
     "offices": [
      "20140-cong_an-1",
+     "20140-hcc-1",
      "20140-ubnd-1"
     ]
    },
@@ -34919,6 +34959,7 @@
     "updated_by": "",
     "offices": [
      "20161-cong_an-1",
+     "20161-hcc-1",
      "20161-ubnd-1"
     ]
    },
@@ -34938,6 +34979,7 @@
     "updated_by": "",
     "offices": [
      "20179-cong_an-1",
+     "20179-hcc-1",
      "20179-ubnd-1"
     ]
    },
@@ -34957,6 +34999,7 @@
     "updated_by": "",
     "offices": [
      "20182-cong_an-1",
+     "20182-hcc-1",
      "20182-ubnd-1"
     ]
    }
