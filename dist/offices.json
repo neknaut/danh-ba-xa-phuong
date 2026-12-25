@@ -16402,6 +16402,35 @@
   "address_full": "Bản Củng, xã Khoen On, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03646-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03646",
+  "unit_name": "Tô Hiệu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 43, đường Lò Văn Giá, phường Tô Hiệu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Số 43, đường Lò Văn Giá, phường Tô Hiệu, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03646-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -16458,6 +16487,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Số 89, đường Lê Thái Tông, phường Tô Hiệu, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03664-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03664",
+  "unit_name": "Chiềng An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Ngô Gia Khảm, Quốc lộ 279D, bản Panh, Phường Chiềng An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Đường Ngô Gia Khảm, Quốc lộ 279D, bản Panh, Phường Chiềng An, Tỉnh Sơn La"
  },
  {
   "office_id": "03664-hcc-1",
@@ -16518,6 +16576,40 @@
   "address_full": "Bản Bó, phường Chiềng An, Tỉnh Sơn La"
  },
  {
+  "office_id": "03670-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03670",
+  "unit_name": "Chiềng Cơi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 55, đường Hoàng Quốc Việt, phường Chiềng Cơi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02123.845.666",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Số 55, đường Hoàng Quốc Việt, phường Chiềng Cơi, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03670-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -16574,6 +16666,40 @@
   },
   "province_name": "Sơn La",
   "address_full": "Số 55, đường Hoàng Quốc Việt, phường Chiềng Cơi, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03679-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03679",
+  "unit_name": "Chiềng Sinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 484, đường Lê Duẩn, Tổ 3, phường Chiềng Sinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02123.856.696",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Số 484, đường Lê Duẩn, Tổ 3, phường Chiềng Sinh, Tỉnh Sơn La"
  },
  {
   "office_id": "03679-hcc-1",
@@ -16634,6 +16760,35 @@
   "address_full": "Số 486, đường Lê Duẩn, Tổ 3, phường Chiềng Sinh, Tỉnh Sơn La"
  },
  {
+  "office_id": "03688-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03688",
+  "unit_name": "Mường Chiên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Có Nàng, xã Mường Chiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Có Nàng, xã Mường Chiên, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03688-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -16690,6 +16845,40 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Có Nàng, xã Mường Chiên, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03694-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03694",
+  "unit_name": "Mường Giôn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Chiềng Lề, xã Mường Giôn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0866.242.109",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Chiềng Lề, xã Mường Giôn, Tỉnh Sơn La"
  },
  {
   "office_id": "03694-hcc-1",
@@ -16750,6 +16939,40 @@
   "address_full": "Bản Chiềng Lề, xã Mường Giôn, Tỉnh Sơn La"
  },
  {
+  "office_id": "03703-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03703",
+  "unit_name": "Quỳnh Nhai",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 1, xã Quỳnh Nhai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0212.3833.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu 1, xã Quỳnh Nhai, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03703-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -16806,6 +17029,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Tiểu khu 1, xã Quỳnh Nhai, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03712-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03712",
+  "unit_name": "Mường Sại",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nong, xã Mường Sại",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Nong, xã Mường Sại, Tỉnh Sơn La"
  },
  {
   "office_id": "03712-hcc-1",
@@ -16866,6 +17118,35 @@
   "address_full": "Bản Nong, xã Mường Sại, Tỉnh Sơn La"
  },
  {
+  "office_id": "03721-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03721",
+  "unit_name": "Thuận Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 9, xã Thuận Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu 9, xã Thuận Châu, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03721-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -16922,6 +17203,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Tiểu khu 7, xã Thuận Châu, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03724-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03724",
+  "unit_name": "Bình Thuận",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Kiến Xương, xã Bình Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Kiến Xương, xã Bình Thuận, Tỉnh Sơn La"
  },
  {
   "office_id": "03724-hcc-1",
@@ -16982,6 +17292,40 @@
   "address_full": "Bản Kiến Xương, xã Bình Thuận, Tỉnh Sơn La"
  },
  {
+  "office_id": "03727-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03727",
+  "unit_name": "Mường É",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Lặp, xã Mường É",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0972.831.506",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Lặp, xã Mường É, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03727-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17038,6 +17382,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Phát Chặp, xã Mường É, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03754-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03754",
+  "unit_name": "Chiềng La",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Huổi Lọng, xã Chiềng La",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Huổi Lọng, xã Chiềng La, Tỉnh Sơn La"
  },
  {
   "office_id": "03754-hcc-1",
@@ -17098,6 +17471,35 @@
   "address_full": "Bản Huổi Lọng, xã Chiềng La, Tỉnh Sơn La"
  },
  {
+  "office_id": "03757-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03757",
+  "unit_name": "Mường Khiêng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Khiêng, xã Mường Khiêng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Khiêng, xã Mường Khiêng, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03757-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17154,6 +17556,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Khiêng, xã Mường Khiêng, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03760-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03760",
+  "unit_name": "Mường Bám",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nà Hát, xã Mường Bám",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Nà Hát, xã Mường Bám, Tỉnh Sơn La"
  },
  {
   "office_id": "03760-hcc-1",
@@ -17214,6 +17645,35 @@
   "address_full": "Bản Nà Hát, xã Mường Bám, Tỉnh Sơn La"
  },
  {
+  "office_id": "03763-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03763",
+  "unit_name": "Long Hẹ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nong Lạnh, Xã Long Hẹ, Tỉnh Sơn La Địa điểm tiếp công dân, tiếp nhận hồ sơ đăng ký cư trú, căn cước và định danh, xác thực điện tử",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Nong Lạnh, Xã Long Hẹ, Tỉnh Sơn La Địa điểm tiếp công dân, tiếp nhận hồ sơ đăng ký cư trú, căn cước và định danh, xác thực điện tử"
+ },
+ {
   "office_id": "03763-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17270,6 +17730,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Nong Lạnh, xã Long Hẹ, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03781-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03781",
+  "unit_name": "Co Mạ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Co Mạ, xã Co Mạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Co Mạ, xã Co Mạ, Tỉnh Sơn La"
  },
  {
   "office_id": "03781-hcc-1",
@@ -17330,6 +17819,35 @@
   "address_full": "Bản Co Mạ, xã Co Mạ, Tỉnh Sơn La"
  },
  {
+  "office_id": "03784-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03784",
+  "unit_name": "Nậm Lầu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Púng A, xã Nậm Lầu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Púng A, xã Nậm Lầu, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03784-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17386,6 +17904,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Tra, xã Nậm Lầu, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03799-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03799",
+  "unit_name": "Muổi Nọi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Muổi Nọi, xã Muổi Nọi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Muổi Nọi, xã Muổi Nọi, Tỉnh Sơn La"
  },
  {
   "office_id": "03799-hcc-1",
@@ -17446,6 +17993,40 @@
   "address_full": "Bản Muổi Nọi A, xã Muổi Nọi, Tỉnh Sơn La"
  },
  {
+  "office_id": "03808-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03808",
+  "unit_name": "Mường La",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 236, Đường Tô Hiệu, Xã Mường La",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02123.830.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Số 236, Đường Tô Hiệu, Xã Mường La, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03808-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17502,6 +18083,64 @@
   },
   "province_name": "Sơn La",
   "address_full": "Tiểu khu 3, xã Mường La, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03814-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03814",
+  "unit_name": "Chiềng Lao",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nhạp, xã Chiềng Lao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Nhạp, xã Chiềng Lao, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03820-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03820",
+  "unit_name": "Ngọc Chiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Đông Xuông, xã Ngọc Chiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Đông Xuông, xã Ngọc Chiến, Tỉnh Sơn La"
  },
  {
   "office_id": "03820-hcc-1",
@@ -17562,6 +18201,35 @@
   "address_full": "Bản Đông Xuông, xã Ngọc Chiến, Tỉnh Sơn La"
  },
  {
+  "office_id": "03847-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03847",
+  "unit_name": "Mường Bú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Giàn, xã Mường Bú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Giàn, xã Mường Bú, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03847-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17618,6 +18286,40 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Giàn, xã Mường Bú, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03850-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03850",
+  "unit_name": "Chiềng Hoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Tả, xã Chiềng Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0963.548.760",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Tả, xã Chiềng Hoa, Tỉnh Sơn La"
  },
  {
   "office_id": "03850-hcc-1",
@@ -17678,6 +18380,35 @@
   "address_full": "Bản Tả, xã Chiềng Hoa, Tỉnh Sơn La"
  },
  {
+  "office_id": "03856-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03856",
+  "unit_name": "Bắc Yên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu Phiêng Ban 2, xã Bắc Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu Phiêng Ban 2, xã Bắc Yên, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03856-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17734,6 +18465,40 @@
   },
   "province_name": "Sơn La",
   "address_full": "Tiểu khu 3, xã Bắc Yên, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03862-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03862",
+  "unit_name": "Xím Vàng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Hang Chú, xã Xím Vàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0862.852.680",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Hang Chú, xã Xím Vàng, Tỉnh Sơn La"
  },
  {
   "office_id": "03862-hcc-1",
@@ -17794,6 +18559,35 @@
   "address_full": "Bản Hang Chú, xã Xím Vàng, Tỉnh Sơn La"
  },
  {
+  "office_id": "03868-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03868",
+  "unit_name": "Tà Xùa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Trang Dua Hang, xã Tà Xùa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Trang Dua Hang, xã Tà Xùa, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03868-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17850,6 +18644,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Tà Xùa, xã Tà Xùa, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03871-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03871",
+  "unit_name": "Pắc Ngà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Bước, xã Pắc Ngà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Bước, xã Pắc Ngà, Tỉnh Sơn La"
  },
  {
   "office_id": "03871-hcc-1",
@@ -17910,6 +18733,35 @@
   "address_full": "Bản Bước, xã Pắc Ngà, Tỉnh Sơn La"
  },
  {
+  "office_id": "03880-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03880",
+  "unit_name": "Tạ Khoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Phúc, xã Tạ Khoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Phúc, xã Tạ Khoa, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03880-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -17966,6 +18818,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Phúc, xã Tạ Khoa, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03892-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03892",
+  "unit_name": "Chiềng Sại",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản En, xã Chiềng Sại",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản En, xã Chiềng Sại, Tỉnh Sơn La"
  },
  {
   "office_id": "03892-hcc-1",
@@ -18026,6 +18907,35 @@
   "address_full": "Bản En, xã Chiềng Sại, Tỉnh Sơn La"
  },
  {
+  "office_id": "03901-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03901",
+  "unit_name": "Suối Tọ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Lũng Khoai, xã Suối Tọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Lũng Khoai, xã Suối Tọ, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03901-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -18082,6 +18992,40 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Lũng Khoai, xã Suối Tọ, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03907-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03907",
+  "unit_name": "Mường Cơi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Đu Lau, xã Mường Cơi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0327.792.999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Đu Lau, xã Mường Cơi, Tỉnh Sơn La"
  },
  {
   "office_id": "03907-hcc-1",
@@ -18142,6 +19086,35 @@
   "address_full": "Bản Ngã Ba, xã Mường Cơi, Tỉnh Sơn La"
  },
  {
+  "office_id": "03910-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03910",
+  "unit_name": "Phù Yên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 1, xã Phù Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu 1, xã Phù Yên, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03910-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -18198,6 +19171,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Tiểu khu 4, xã Phù Yên, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03922-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03922",
+  "unit_name": "Gia Phù",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nà Khằm, xã Gia Phù",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Nà Khằm, xã Gia Phù, Tỉnh Sơn La"
  },
  {
   "office_id": "03922-hcc-1",
@@ -18258,6 +19260,40 @@
   "address_full": "Bản Tân Ba, xã Gia Phù, Tỉnh Sơn La"
  },
  {
+  "office_id": "03943-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03943",
+  "unit_name": "Mường Bang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Lằn, xã Mường Bang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0702.228.333",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban. Nguồn ghi thêm \"(bản Lằn, xã Mường Do, tỉnh Sơn La trước đây)\".",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Lằn, xã Mường Bang, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03943-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -18314,6 +19350,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Lằn, xã Mường Bang, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03958-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03958",
+  "unit_name": "Tường Hạ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Cóc 2, xã Tường Hạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Cóc 2, xã Tường Hạ, Tỉnh Sơn La"
  },
  {
   "office_id": "03958-hcc-1",
@@ -18374,6 +19439,35 @@
   "address_full": "Bản Cóc 1, xã Tường Hạ, Tỉnh Sơn La"
  },
  {
+  "office_id": "03961-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03961",
+  "unit_name": "Kim Bon",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Kim Bon, xã Kim Bon",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Kim Bon, xã Kim Bon, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03961-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -18432,6 +19526,35 @@
   "address_full": "Bản Kim Bon, xã Kim Bon, Tỉnh Sơn La"
  },
  {
+  "office_id": "03970-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03970",
+  "unit_name": "Tân Phong",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Vạn Yên, xã Tân Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Vạn Yên, xã Tân Phong, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03970-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -18488,6 +19611,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Vạn, xã Tân Phong, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03979-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03979",
+  "unit_name": "Mộc Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ Dân phố số 4, phường Mộc Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tổ Dân phố số 4, phường Mộc Sơn, Tỉnh Sơn La"
  },
  {
   "office_id": "03979-hcc-1",
@@ -18606,6 +19758,35 @@
   "address_full": "Tổ dân phố 5, phường Mộc Châu, Tỉnh Sơn La"
  },
  {
+  "office_id": "03982-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03982",
+  "unit_name": "Thảo Nguyên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ Dân phố Trung nguyên, phường Thảo Nguyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tổ Dân phố Trung nguyên, phường Thảo Nguyên, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03982-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -18664,6 +19845,35 @@
   "address_full": "Tổ dân phố 40, phường Thảo Nguyên, Tỉnh Sơn La"
  },
  {
+  "office_id": "03985-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03985",
+  "unit_name": "Chiềng Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 5, xã Chiềng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu 5, xã Chiềng Sơn, Tỉnh Sơn La"
+ },
+ {
   "office_id": "03985-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -18720,6 +19930,40 @@
   },
   "province_name": "Sơn La",
   "address_full": "Tiểu khu 4, xã Chiềng Sơn, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "03997-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "03997",
+  "unit_name": "Tân Yên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "TK12, xã Tân Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0867.010.113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "TK12, xã Tân Yên, Tỉnh Sơn La"
  },
  {
   "office_id": "03997-hcc-1",
@@ -19058,6 +20302,35 @@
   "address_full": "Khu 3, xã Bảo Lâm, Tỉnh Cao Bằng"
  },
  {
+  "office_id": "04000-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04000",
+  "unit_name": "Đoàn Kết",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 3, xã Đoàn Kết",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu 3, xã Đoàn Kết, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04000-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -19114,6 +20387,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Tiểu khu 3, xã Đoàn Kết, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04006-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04006",
+  "unit_name": "Song Khủa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Lóng Khủa, xã Song Khủa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Lóng Khủa, xã Song Khủa, Tỉnh Sơn La"
  },
  {
   "office_id": "04006-hcc-1",
@@ -19174,6 +20476,35 @@
   "address_full": "Bản Lóng Khủa, xã Song Khủa, Tỉnh Sơn La"
  },
  {
+  "office_id": "04018-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04018",
+  "unit_name": "Tô Múa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Pàn Ngùa, xã Tô Múa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Pàn Ngùa, xã Tô Múa, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04018-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -19230,6 +20561,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Mến, xã Tô Múa, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04033-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04033",
+  "unit_name": "Vân Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ Dân phố Đoàn Kết, phường Vân Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tổ Dân phố Đoàn Kết, phường Vân Sơn, Tỉnh Sơn La"
  },
  {
   "office_id": "04033-hcc-1",
@@ -19290,6 +20650,40 @@
   "address_full": "Tổ dân phố Đoàn Kết, phường Vân Sơn, Tỉnh Sơn La"
  },
  {
+  "office_id": "04045-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04045",
+  "unit_name": "Lóng Sập",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Phát, xã Lóng Sập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0867031113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Phát, xã Lóng Sập, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04045-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -19346,6 +20740,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Phát, xã Lóng Sập, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04048-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04048",
+  "unit_name": "Vân Hồ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu Sao Đỏ 2, xã Vân Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu Sao Đỏ 2, xã Vân Hồ, Tỉnh Sơn La"
  },
  {
   "office_id": "04048-hcc-1",
@@ -19406,6 +20829,35 @@
   "address_full": "Bản Suối Lìn, xã Vân Hồ, Tỉnh Sơn La"
  },
  {
+  "office_id": "04057-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04057",
+  "unit_name": "Xuân Nha",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Thín, xã Xuân Nha",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Thín, xã Xuân Nha, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04057-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -19462,6 +20914,40 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Thín, xã Xuân Nha, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04075-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04075",
+  "unit_name": "Yên Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 1, xã Yên Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0976.257.158",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu 1, xã Yên Châu, Tỉnh Sơn La"
  },
  {
   "office_id": "04075-hcc-1",
@@ -19522,6 +21008,40 @@
   "address_full": "Tiểu khu 3, xã Yên Châu, Tỉnh Sơn La"
  },
  {
+  "office_id": "04078-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04078",
+  "unit_name": "Chiềng Hặc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Huổi Sét, xã Chiềng Hặc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0986.227.699",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Huổi Sét, xã Chiềng Hặc, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04078-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -19578,6 +21098,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Suối Sét, xã Chiềng Hặc, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04087-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04087",
+  "unit_name": "Yên Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Chiềng Hưng, xã Yên Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Chiềng Hưng, xã Yên Sơn, Tỉnh Sơn La"
  },
  {
   "office_id": "04087-hcc-1",
@@ -19638,6 +21187,35 @@
   "address_full": "Bản Chiềng Hưng, xã Yên Sơn, Tỉnh Sơn La"
  },
  {
+  "office_id": "04096-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04096",
+  "unit_name": "Lóng Phiêng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Tà Vàng, xã Lóng Phiêng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Tà Vàng, xã Lóng Phiêng, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04096-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -19694,6 +21272,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Yên Thi, xã Lóng Phiêng, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04099-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04099",
+  "unit_name": "Phiêng Khoài",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Kim Chung 1 xã Phiêng Khoài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Kim Chung 1 xã Phiêng Khoài, Tỉnh Sơn La"
  },
  {
   "office_id": "04099-hcc-1",
@@ -19754,6 +21361,35 @@
   "address_full": "Bản Kim Chung 1, xã Phiêng Khoài, Tỉnh Sơn La"
  },
  {
+  "office_id": "04105-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04105",
+  "unit_name": "Mai Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 19, xã Mai Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu 19, xã Mai Sơn, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04105-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -19810,6 +21446,40 @@
   },
   "province_name": "Sơn La",
   "address_full": "Tiểu khu 4, xã Mai Sơn, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04108-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04108",
+  "unit_name": "Chiềng Sung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Tân Lập, xã Chiềng Sung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982828338",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số trực ban.",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Tân Lập, xã Chiềng Sung, Tỉnh Sơn La"
  },
  {
   "office_id": "04108-hcc-1",
@@ -19870,6 +21540,35 @@
   "address_full": "Bản Nong Bình, xã Chiềng Sung, Tỉnh Sơn La"
  },
  {
+  "office_id": "04117-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04117",
+  "unit_name": "Mường Chanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Cang Mường, xã Mường Chanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Cang Mường, xã Mường Chanh, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04117-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -19926,6 +21625,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Cang Mường, xã Mường Chanh, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04123-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04123",
+  "unit_name": "Chiềng Mung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nà Hạ 2, xã Chiềng Mung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Nà Hạ 2, xã Chiềng Mung, Tỉnh Sơn La"
  },
  {
   "office_id": "04123-hcc-1",
@@ -19986,6 +21714,35 @@
   "address_full": "Bản Phát, xã Chiềng Mung, Tỉnh Sơn La"
  },
  {
+  "office_id": "04132-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04132",
+  "unit_name": "Chiềng Mai",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Vựt Bon, xã Chiềng Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Vựt Bon, xã Chiềng Mai, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04132-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -20042,6 +21799,64 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Ban, xã Chiềng Mai, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04136-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04136",
+  "unit_name": "Tà Hộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 8, xã Tà Hộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tiểu khu 8, xã Tà Hộc, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04144-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04144",
+  "unit_name": "Phiêng Cằm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nong Tàu Thái, xã Phiêng Cằm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Nong Tàu Thái, xã Phiêng Cằm, Tỉnh Sơn La"
  },
  {
   "office_id": "04144-hcc-1",
@@ -20102,6 +21917,35 @@
   "address_full": "Bản Nong Tầu Thái, xã Phiêng Cằm, Tỉnh Sơn La"
  },
  {
+  "office_id": "04159-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04159",
+  "unit_name": "Phiêng Pằn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Kết Hay, xã Phiêng Pằn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Kết Hay, xã Phiêng Pằn, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04159-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -20158,6 +22002,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Kết Hay, xã Phiêng Pằn, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04168-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04168",
+  "unit_name": "Sông Mã",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố 4, xã Sông Mã",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Tổ dân phố 4, xã Sông Mã, Tỉnh Sơn La"
  },
  {
   "office_id": "04168-hcc-1",
@@ -20218,6 +22091,35 @@
   "address_full": "Tổ dân phố 5, xã Sông Mã, Tỉnh Sơn La"
  },
  {
+  "office_id": "04171-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04171",
+  "unit_name": "Bó Sinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Phổng II, xã Bó Sinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Phổng II, xã Bó Sinh, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04171-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -20274,6 +22176,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Phống 2, xã Bó Sinh, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04183-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04183",
+  "unit_name": "Mường Lầm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Mường Nưa, xã Mường Lầm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Mường Nưa, xã Mường Lầm, Tỉnh Sơn La"
  },
  {
   "office_id": "04183-hcc-1",
@@ -20334,6 +22265,35 @@
   "address_full": "Bản Mường Cang, xã Mường Lầm, Tỉnh Sơn La"
  },
  {
+  "office_id": "04186-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04186",
+  "unit_name": "Nậm Ty",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Pàn, xã Nậm Ty",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Pàn, xã Nậm Ty, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04186-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -20390,6 +22350,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Pàn, xã Nậm Ty, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04195-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04195",
+  "unit_name": "Chiềng Sơ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Luấn, xã Chiềng Sơ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Luấn, xã Chiềng Sơ, Tỉnh Sơn La"
  },
  {
   "office_id": "04195-hcc-1",
@@ -20450,6 +22439,35 @@
   "address_full": "Bản Luấn, xã Chiềng Sơ, Tỉnh Sơn La"
  },
  {
+  "office_id": "04204-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04204",
+  "unit_name": "Chiềng Khoong",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Lướt, xã Chiềng Khoong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Lướt, xã Chiềng Khoong, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04204-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -20506,6 +22524,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Lướt, xã Chiềng Khoong, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04210-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04210",
+  "unit_name": "Huổi Một",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Pá Mằn, xã Huổi Một",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Pá Mằn, xã Huổi Một, Tỉnh Sơn La"
  },
  {
   "office_id": "04210-hcc-1",
@@ -20566,6 +22613,35 @@
   "address_full": "Bản Pá Mằn, xã Huổi Một, Tỉnh Sơn La"
  },
  {
+  "office_id": "04219-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04219",
+  "unit_name": "Mường Hung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Cát, xã Mường Hung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Cát, xã Mường Hung, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04219-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -20624,6 +22700,35 @@
   "address_full": "Bản Cát, xã Mường Hung, Tỉnh Sơn La"
  },
  {
+  "office_id": "04222-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04222",
+  "unit_name": "Chiềng Khương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Hưng Hà, xã Chiềng Khương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Hưng Hà, xã Chiềng Khương, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04222-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -20680,6 +22785,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Hưng Hà, xã Chiềng Khương, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04228-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04228",
+  "unit_name": "Púng Bánh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Kéo Hin, xã Púng Bánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Kéo Hin, xã Púng Bánh, Tỉnh Sơn La"
  },
  {
   "office_id": "04228-hcc-1",
@@ -20798,6 +22932,35 @@
   "address_full": "Bản Hua Mường, xã Sốp Cộp, Tỉnh Sơn La"
  },
  {
+  "office_id": "04240-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04240",
+  "unit_name": "Mường Lèo",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Liềng, xã Mường Lèo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Liềng, xã Mường Lèo, Tỉnh Sơn La"
+ },
+ {
   "office_id": "04240-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -20854,6 +23017,35 @@
   },
   "province_name": "Sơn La",
   "address_full": "Bản Mạt, xã Mường Lèo, Tỉnh Sơn La"
+ },
+ {
+  "office_id": "04246-cong_an-1",
+  "level": "xa",
+  "province_code": "14",
+  "unit_code": "04246",
+  "unit_name": "Mường Lạn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Mường Lạn, xã Mường Lạn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "sl-ca-75-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Sơn La",
+  "address_full": "Bản Mường Lạn, xã Mường Lạn, Tỉnh Sơn La"
  },
  {
   "office_id": "04246-hcc-1",
