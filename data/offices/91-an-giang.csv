@@ -1,5 +1,7 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+30292-ubnd-1,xa,91,30292,Bình Đức,ubnd,,"Số 169 đường Hàm Nghi, phường Bình Đức",,,,,https://binhduc.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,transcribed,"Trang ""Thông tin đơn vị"" của phường."
 30301-ubnd-1,xa,91,30301,Mỹ Thới,ubnd,,"Số 162 đường Trần Quang Khải, khóm Trung An, phường Mỹ Thới",,,02963 834 213,mythoi@angiang.gov.vn,https://mythoi.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
+30307-ubnd-1,xa,91,30307,Long Xuyên,ubnd,,"Số 99 Nguyễn Thái Học nối dài, phường Long Xuyên",,,02963.833.618,longxuyen@angiang.gov.vn,https://longxuyen.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,transcribed,"Trang giới thiệu ghi ""trụ sở làm việc của ĐVHC: số 99 Nguyễn Thái Học nối dài, phường Long Xuyên""."
 30313-ubnd-1,xa,91,30313,Mỹ Hòa Hưng,ubnd,,"Tổ 03, ấp Mỹ Long 1, xã Mỹ Hòa Hưng",,,02963 851 311,myhoahung@angiang.gov.vn,https://myhoahung.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
 30316-ubnd-1,xa,91,30316,Châu Đốc,ubnd,,"Số 10 Đường Lê Lợi, phường Châu Đốc",,,02963 865 700,chaudoc@angiang.gov.vn,https://chaudoc.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
 30341-ubnd-1,xa,91,30341,Khánh Bình,ubnd,,"Khóm Tân Khánh, xã Khánh Bình",,,02963 825 504,khanhbinh@angiang.gov.vn,https://khanhbinh.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
@@ -54,6 +56,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 30838-ubnd-1,xa,91,30838,Mỹ Thuận,ubnd,,"Số 367, Tổ 3, ấp Cản Đất, xã Mỹ Thuận",,,,mythuan@angiang.gov.vn,https://mythuan.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
 30850-ubnd-1,xa,91,30850,Tân Hiệp,ubnd,,"1371 ấp Kinh 9, xã Tân Hiệp",,,0297 3834 107,tanhiep@angiang.gov.vn,https://tanhiep.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
 30874-ubnd-1,xa,91,30874,Thạnh Đông,ubnd,,"215 ấp Đông Phước, xã Thạnh Đông",,,,thanhdong@angiang.gov.vn,https://thanhdong.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
+30886-ubnd-1,xa,91,30886,Thạnh Lộc,ubnd,,"Ấp Phước Ninh, xã Thạnh Lộc",,,,,https://thanhloc.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,transcribed,"Trang ""Thông tin đơn vị"" của xã."
 30904-ubnd-1,xa,91,30904,Giồng Riềng,ubnd,,"Đường 30/4 khu nội ô, xã Giồng Riềng",,,,,https://giongrieng.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
 30910-ubnd-1,xa,91,30910,Thạnh Hưng,ubnd,,"Ấp Thạnh Đông, xã Thạnh Hưng",,,,,https://thanhhung.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
 30943-ubnd-1,xa,91,30943,Long Thạnh,ubnd,,"ấp Đồng Tràm, Xã Long Thạnh",,,02966 516 789,,https://longthanh.angiang.gov.vn,,,,,trang-xa-91-2026,2026-12-25,checked,
