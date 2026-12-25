@@ -41,11 +41,15 @@
   }
   </script>
   <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#1846ae">
+  <meta name="theme-color" content="#0f172a">
   <link rel="icon" href="icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700&family=Noto+Sans:wght@400;500;600&subset=vietnamese&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#view" id="skip">Bỏ qua, đến nội dung chính</a>
   <header class="bar">
     <div class="wrap bar-in">
       <a class="brand" href="#" aria-label="VietAdminData · Trang đầu"><img alt="" width="37" height="37" src="icon.svg"><span class="brand-text">VietAdminData</span></a>
@@ -58,12 +62,14 @@
     </div>
   </header>
 
-  <nav class="wrap tools" aria-label="Công cụ">
-    <a href="#">Danh mục</a><a href="#thon">Thôn, tổ dân phố</a><a href="#lichsu">Địa danh cũ</a>
-    <a href="#bando">Bản đồ</a><a href="#chatluong">Chất lượng</a><a href="#api">API mở</a><a href="#downloads">Tải dữ liệu</a>
+  <nav class="tools-band" aria-label="Công cụ">
+    <div class="wrap tools">
+      <a href="#">Danh mục</a><a href="#thon">Thôn, tổ dân phố</a><a href="#lichsu">Địa danh cũ</a>
+      <a href="#bando">Bản đồ</a><a href="#chatluong">Chất lượng</a><a href="#api">API mở</a><a href="#downloads">Tải dữ liệu</a>
+    </div>
   </nav>
   <div class="wrap" id="offline" hidden>Đang ngoại tuyến · Dữ liệu đã lưu có thể cũ.</div>
-  <main class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
     <nav id="crumbs" class="crumbs" aria-label="Đường dẫn" hidden></nav>
     <section id="view" aria-live="polite"><p class="muted">Đang tải dữ liệu…</p></section>
   </main>
