@@ -74032,6 +74032,35 @@
   "address_full": "Thôn Mỹ Lợi, xã Kỳ Thượng, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18859-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "18859",
+  "unit_name": "Đồng Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "73A, Hoàng Sâm, phường Đồng Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "73A, Hoàng Sâm, phường Đồng Thuận, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "18859-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -74071,6 +74100,35 @@
   "address_full": "73A Hoàng Sâm, phường Đồng Thuận, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "18871-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "18871",
+  "unit_name": "Đồng Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "343 Lý Thái Tổ, phường Đồng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "343 Lý Thái Tổ, phường Đồng Sơn, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "18871-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -74103,6 +74161,35 @@
   },
   "province_name": "Quảng Trị",
   "address_full": "Số 343 đường Lý Thái Tổ, phường Đồng Sơn, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "18880-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "18880",
+  "unit_name": "Đồng Hới",
+  "office_type": "hcc",
+  "name": "",
+  "address": "88 Phạm Văn Đồng, phường Đồng Hới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "88 Phạm Văn Đồng, phường Đồng Hới, Tỉnh Quảng Trị"
  },
  {
   "office_id": "18880-ubnd-1",
@@ -74485,6 +74572,35 @@
   "address_full": "Thôn Pháp Kệ, xã Quảng Trạch, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19066-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19066",
+  "unit_name": "Bắc Gianh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "299 Trần Hưng Đạo, phường Bắc Gianh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "299 Trần Hưng Đạo, phường Bắc Gianh, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19093-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -74568,6 +74684,35 @@
   "address_full": "01 Huyền Trân Công Chúa, phường Đông Hà, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19351-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19351",
+  "unit_name": "Nam Đông Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 17 - Nguyễn Chí Thanh, phường Nam Đông Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Số 17 - Nguyễn Chí Thanh, phường Nam Đông Hà, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19351-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -74607,6 +74752,35 @@
   "address_full": "Số 100 - Lý Thường Kiệt, phường Nam Đông Hà, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19360-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19360",
+  "unit_name": "Quảng Trị",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 02 Đoàn Thị Điểm, phường Quảng Trị",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Số 02 Đoàn Thị Điểm, phường Quảng Trị, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19360-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -74639,6 +74813,35 @@
   },
   "province_name": "Quảng Trị",
   "address_full": "295 Trần Hưng Đạo, Phường Quảng Trị, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19363-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19363",
+  "unit_name": "Vĩnh Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01, đường Huyền Trân Công Chúa, xã Vĩnh Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Số 01, đường Huyền Trân Công Chúa, xã Vĩnh Linh, Tỉnh Quảng Trị"
  },
  {
   "office_id": "19363-ubnd-1",
@@ -74777,6 +74980,35 @@
   "address_full": "Thôn Thạch Hoà, xã Cửa Tùng, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19429-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19429",
+  "unit_name": "Khe Sanh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "130 Lê Duẩn, xã Khe Sanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "130 Lê Duẩn, xã Khe Sanh, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19429-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -74819,6 +75051,35 @@
   },
   "province_name": "Quảng Trị",
   "address_full": "130 Lê Duẩn, xã Khe Sanh, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19432-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19432",
+  "unit_name": "Lao Bảo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 75 đường Nguyễn Huệ, xã Lao Bảo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Số 75 đường Nguyễn Huệ, xã Lao Bảo, Tỉnh Quảng Trị"
  },
  {
   "office_id": "19432-ubnd-1",
@@ -74894,6 +75155,35 @@
   "address_full": "Thôn Xa Ry, xã Hướng Phùng, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19496-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19496",
+  "unit_name": "Cửa Việt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Hùng Vương, xã Cửa Việt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Đường Hùng Vương, xã Cửa Việt, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19496-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -74933,6 +75223,35 @@
   "address_full": "Khu phố 3, xã Cửa Việt, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19555-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19555",
+  "unit_name": "Hướng Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "61 đường Hùng Vương, xã Hướng Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "61 đường Hùng Vương, xã Hướng Hiệp, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19555-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -74940,7 +75259,7 @@
   "unit_name": "Hướng Hiệp",
   "office_type": "ubnd",
   "name": "",
-  "address": "Khóm 2, Xã Hướng Hiệp, tỉnh Quảng Trị; SĐT",
+  "address": "Khóm 2, Xã Hướng Hiệp, tỉnh Quảng Trị",
   "latitude": "",
   "longitude": "",
   "phone": "02333 886 488",
@@ -74950,7 +75269,7 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Chân trang ghi \"Khóm 2, Xã Hướng Hiệp, tỉnh Quảng Trị; SĐT: ...\"; bỏ phần nhãn điện thoại bị dính vào địa chỉ khi chép (25/12/2026).",
   "provenance": {
    "address": {
     "source_id": "trang-xa-44-2026",
@@ -74974,7 +75293,7 @@
    }
   },
   "province_name": "Quảng Trị",
-  "address_full": "Khóm 2, Xã Hướng Hiệp, tỉnh Quảng Trị; SĐT"
+  "address_full": "Khóm 2, Xã Hướng Hiệp, tỉnh Quảng Trị"
  },
  {
   "office_id": "19594-ubnd-1",
@@ -75021,6 +75340,35 @@
   "address_full": "Thôn A Rông Dưới, xã La Lay, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19597-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19597",
+  "unit_name": "Cam Lộ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 218, đường 02/4, xã Cam Lộ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Số 218, đường 02/4, xã Cam Lộ, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19597-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -75028,7 +75376,7 @@
   "unit_name": "Cam Lộ",
   "office_type": "ubnd",
   "name": "",
-  "address": "RX5V+3C8, 2 tháng 4, Xã Cam Lộ, Cam Lộ, Quảng Trị, Việt Nam",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -75038,26 +75386,21 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Chân trang trang xã ghi \"RX5V+3C8, 2 tháng 4, Xã Cam Lộ, Cam Lộ, Quảng Trị, Việt Nam\" (mã vị trí bản đồ, còn tên huyện cũ) nên để trống địa chỉ (rà 25/12/2026). Công văn 72/TTPVHCC ghi Trung tâm Phục vụ hành chính công xã ở \"Số 218, đường 02/4, xã Cam Lộ\".",
   "provenance": {
-   "address": {
-    "source_id": "trang-xa-44-2026",
-    "checked_date": "2026-12-25",
-    "verification": "checked"
-   },
    "email": {
     "source_id": "trang-xa-44-2026",
     "checked_date": "2026-12-25",
-    "verification": "checked"
+    "verification": "stale_suspected"
    },
    "website": {
     "source_id": "trang-xa-44-2026",
     "checked_date": "2026-12-25",
-    "verification": "checked"
+    "verification": "stale_suspected"
    }
   },
   "province_name": "Quảng Trị",
-  "address_full": "RX5V+3C8, 2 tháng 4, Xã Cam Lộ, Cam Lộ, Quảng Trị, Việt Nam, Tỉnh Quảng Trị"
+  "address_full": ""
  },
  {
   "office_id": "19603-ubnd-1",
@@ -75102,6 +75445,35 @@
   },
   "province_name": "Quảng Trị",
   "address_full": "Thôn Lâm Lang, xã Hiếu Giang, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19624-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19624",
+  "unit_name": "Triệu Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "142 Lê Duẩn, xã Triệu Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "142 Lê Duẩn, xã Triệu Phong, Tỉnh Quảng Trị"
  },
  {
   "office_id": "19624-ubnd-1",
@@ -75224,6 +75596,35 @@
   },
   "province_name": "Quảng Trị",
   "address_full": "Thôn Triệu Ái, xã Ái Tử, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19681-hcc-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19681",
+  "unit_name": "Diên Sanh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 33, đường Bùi Dục Tài, xã Diên Sanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qt-ttpvhcc-72-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Số 33, đường Bùi Dục Tài, xã Diên Sanh, Tỉnh Quảng Trị"
  },
  {
   "office_id": "19681-ubnd-1",
@@ -121951,6 +122352,35 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "Số 6 Phan Đăng Lưu, phường Bình Thạnh, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26929-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26929",
+  "unit_name": "Bình Thạnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 6 Phan Đăng Lưu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"số 6 Phan Đăng Lưu (trước là trụ sở UBND quận Bình Thạnh)\". Khớp với địa chỉ TTPVHCC phường trong danh sách tổ địa bàn của UBND TP (24/7/2025).",
+  "provenance": {
+   "address": {
+    "source_id": "tt-binhthanh-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 6 Phan Đăng Lưu, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26944-cong_an-1",
