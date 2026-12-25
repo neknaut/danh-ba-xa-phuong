@@ -138,3 +138,11 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Đồng Tháp | Công văn 44/UBND-HCC ngày 27/6/2025; Công văn 1888/UBND-KSTT ngày 24/11/2025 | Chưa tìm được bản gốc |
 | Đắk Lắk | Công văn 9501/UBND-PVHCC, 05110/UBND-PVHCC | Không ghi địa chỉ Trung tâm |
 | Ninh Bình | hanhchinhcong.ninhbinh.gov.vn | Trang trả lỗi 503 |
+
+## Công an cấp tỉnh chưa nạp (rà 25/12/2026)
+
+| Tỉnh | Đã thấy | Vì sao chưa nạp |
+|---|---|---|
+| TP Hồ Chí Minh | "268 Trần Hưng Đạo, phường Nguyễn Cư Trinh, Quận 1"; một số đơn vị ở "258 Trần Hưng Đạo, phường Cầu Ông Lãnh" | Chỉ thấy trên trang công ty luật, tổng hợp; địa chỉ cũ hoặc là của đơn vị trực thuộc |
+| Đà Nẵng | "Số 80 Lê Lợi, quận Hải Châu" | Chỉ thấy trên luatduonggia.vn, ghi quận cũ |
+| Nghệ An | "148 Lê Hồng Phong, phường Trường Thi, TP. Vinh" | Ghi phường, thành phố cũ; các quyết định trên congan.nghean.gov.vn không ghi trụ sở |

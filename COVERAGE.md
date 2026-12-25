@@ -4,7 +4,7 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 
 | Mã | Tỉnh/thành | Số xã | ubnd | hcc | diem_tiep_nhan | cong_an | thue | khac |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| 01 | Hà Nội | 126 | 121 | 122 | · | 98 | 1 | · |
+| 01 | Hà Nội | 126 | 121 | 122 | · | 99 | 1 | · |
 | 04 | Cao Bằng | 56 | 28 | · | · | 1 | 1 | · |
 | 08 | Tuyên Quang | 124 | 45 | 52 | · | 1 | 1 | · |
 | 11 | Điện Biên | 45 | 11 | · | · | 1 | 1 | · |

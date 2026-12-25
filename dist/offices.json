@@ -6018,6 +6018,40 @@
   "address_full": "Thôn Phai xã Bạch Ngọc, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01-cong_an-1",
+  "level": "tinh",
+  "province_code": "01",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an thành phố Hà Nội",
+  "address": "Số 54 Trần Hưng Đạo, phường Cửa Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Báo Thanh tra 16/7/2025 cũng ghi từ 16/7/2025 địa điểm tiếp công dân của Công an TP chuyển về trụ sở số 54 Trần Hưng Đạo, phường Cửa Nam; số trực ban tiếp công dân 0692196085.",
+  "provenance": {
+   "name": {
+    "source_id": "antd-catphn-2026",
+    "checked_date": "2026-12-25",
+    "verification": "checked"
+   },
+   "address": {
+    "source_id": "antd-catphn-2026",
+    "checked_date": "2026-12-25",
+    "verification": "checked"
+   }
+  },
+  "province_name": "Hà Nội",
+  "address_full": "Số 54 Trần Hưng Đạo, phường Cửa Nam, Thành phố Hà Nội"
+ },
+ {
   "office_id": "01-hcc-1",
   "level": "tinh",
   "province_code": "01",
