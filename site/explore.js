@@ -93,29 +93,117 @@ export function explore(view, path, data, el) {
       const label = note("Chọn một vùng để xem chi tiết.");
       body.replaceChildren(select, label);
       const geo = await get(pc ? "geo/provinces/"+pc+"/communes.geojson" : "geo/provinces.geojson");
-      const svg = document.createElementNS("http://www.w3.org/2000/svg","svg");
+      const ns = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(ns,"svg");
+      const xy = ([lng,lat]) => [lng*96, -lat*100];
       let left=Infinity, top=Infinity, right=-Infinity, bottom=-Infinity;
-      for (const feature of geo.features) {
-        const {geometry:g, properties:p} = feature;
-        const rings = g.type === "Polygon" ? g.coordinates : g.coordinates.flat();
-        const shape = document.createElementNS(svg.namespaceURI, "path");
+      // Mỗi đa giác: các vòng đã đổi toạ độ và khung bao, để nhận ra đảo nhỏ.
+      const shapes = geo.features.map(({geometry:g, properties:p}) => {
+        const polys = (g.type === "Polygon" ? [g.coordinates] : g.coordinates).map(poly => {
+          const rings = poly.map(ring => ring.map(xy));
+          const xs = rings[0].map(c => c[0]), ys = rings[0].map(c => c[1]);
+          const box = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+          left=Math.min(left,box[0]); top=Math.min(top,box[1]); right=Math.max(right,box[2]); bottom=Math.max(bottom,box[3]);
+          return {rings, box};
+        });
+        return {p, polys};
+      });
+      const span = Math.max(right-left, bottom-top);
+      const d = polys => polys.flatMap(x => x.rings).map(r => "M"+r.map(c => c[0].toFixed(3)+","+c[1].toFixed(3)).join("L")+"Z").join("");
+      const labels = [];
+      for (const {p, polys} of shapes) {
         const name = p.unit_full_name || p.province_full_name || p.province_name;
-        shape.setAttribute("d", rings.map(ring => "M" + ring.map(([lng,lat]) => {
-          const x=lng*96, y=-lat*100;
-          left=Math.min(left,x); right=Math.max(right,x); top=Math.min(top,y); bottom=Math.max(bottom,y);
-          return x.toFixed(3)+","+y.toFixed(3);
-        }).join("L")+"Z").join(""));
+        const shape = document.createElementNS(ns, "g");
+        const fill = document.createElementNS(ns, "path");
+        fill.setAttribute("d", d(polys));
+        shape.append(fill);
+        // Đảo nhỏ hơn ~0,6% khung bản đồ: viền dày cùng màu để vẫn thấy, giữ đúng vị trí và dáng.
+        // Đảo là phần tách khỏi phần lớn nhất của đơn vị, hoặc cả đặc khu (phường nhỏ trong đất liền thì không).
+        const extent = x => Math.max(x.box[2]-x.box[0], x.box[3]-x.box[1]);
+        const main = polys.reduce((a, b) => extent(b) > extent(a) ? b : a);
+        const islets = polys.filter(x => extent(x) < span*0.006 && (x !== main || p.unit_type === "Đặc khu"));
+        if (islets.length) {
+          const dots = document.createElementNS(ns, "path");
+          dots.setAttribute("d", d(islets));
+          dots.setAttribute("class", "islet");
+          shape.append(dots);
+        }
+        // Đơn vị lấy hình từ nguồn bổ sung (quần đảo xa bờ) có nhãn tên trên bản đồ.
+        if (p.geometry_source && p.bbox) labels.push({name:p.map_label || name, bbox:p.bbox, point:[(p.bbox[0]+p.bbox[2])/2, (p.bbox[1]+p.bbox[3])/2]});
+        for (const l of p.label_points || []) labels.push(l);
         shape.setAttribute("tabindex","0");
         shape.setAttribute("role","link");
         shape.setAttribute("aria-label",name);
         shape.onfocus = shape.onpointerenter = () => label.textContent = name;
-        shape.onclick = () => location.hash = pc ? pc+"-"+p.unit_code : "bando/"+p.province_code;
+        shape.onclick = () => { if (!dragged) location.hash = pc ? pc+"-"+p.unit_code : "bando/"+p.province_code; };
         shape.onkeydown = e => { if (e.key === "Enter") shape.onclick(); };
         svg.append(shape);
       }
-      svg.setAttribute("viewBox",[left-1,top-1,right-left+2,bottom-top+2].join(" "));
+      // Nhãn quần đảo: cỡ chữ theo mức phóng để luôn đọc được.
+      const texts = labels.map(l => {
+        const text = document.createElementNS(ns, "text");
+        text.setAttribute("text-anchor", "middle");
+        text.setAttribute("aria-hidden", "true");
+        text.textContent = l.name;
+        svg.append(text);
+        return {l, text, at: xy(l.point)};
+      });
+      const size0 = span*0.022;
+      for (const {l, at:[x, y]} of texts) {
+        const half = size0*l.name.length*0.3;
+        top = Math.min(top, y - size0*2.6); left = Math.min(left, x - half); right = Math.max(right, x + half);
+      }
+      const pad = span*0.02;
+      const full = [left-pad, top-pad, right-left+2*pad, bottom-top+2*pad];
+      let view = [...full];
+      // Phóng to, thu nhỏ bằng nút (cả bàn phím và màn hình cảm ứng), nhấp đúp; kéo chuột để di chuyển.
+      const setView = v => {
+        const zoom = Math.max(1, full[2]/v[2]);
+        view = v;
+        svg.setAttribute("viewBox", v.map(n => n.toFixed(3)).join(" "));
+        svg.style.setProperty("--islet", Math.max(0.6, 3/Math.sqrt(zoom)) + "px");
+        const size = size0/zoom;
+        for (const {text, at:[x, y]} of texts) {
+          text.setAttribute("x", x.toFixed(3));
+          text.setAttribute("y", (y - size*1.4).toFixed(3));
+          text.setAttribute("font-size", size.toFixed(4));
+        }
+        out.disabled = v[2] >= full[2];
+      };
+      const zoomBy = (f, cx = view[0]+view[2]/2, cy = view[1]+view[3]/2) => {
+        const w = Math.min(full[2], view[2]/f), h = Math.min(full[3], view[3]/f);
+        setView([cx - (cx-view[0])*w/view[2], cy - (cy-view[1])*h/view[3], w, h]);
+      };
+      const fit = ([x1, y1, x2, y2]) => {
+        const [a, b] = xy([x1, y2]), [c, e] = xy([x2, y1]);
+        const m = Math.max(c-a, e-b)*0.12 + span*0.004;
+        const w = c-a+2*m, h = e-b+2*m, k = Math.max(w/full[2], h/full[3]);
+        setView([(a+c)/2 - full[2]*k/2, (b+e)/2 - full[3]*k/2, full[2]*k, full[3]*k]);
+      };
+      const button = (text, onclick, attrs = {}) => el("button", {type:"button", class:"btn sm", onclick, ...attrs}, text);
+      const out = button("−", () => zoomBy(1/1.6), {"aria-label":"Thu nhỏ bản đồ"});
+      const tools = el("div", {class:"map-tools", role:"toolbar", "aria-label":"Điều khiển bản đồ"},
+        button("+", () => zoomBy(1.6), {"aria-label":"Phóng to bản đồ"}), out,
+        button("Toàn cảnh", () => setView([...full])),
+        ...texts.filter(t => t.l.bbox).map(t => button(t.l.name, () => fit(t.l.bbox))));
+      const toSvg = e => { const m = svg.getScreenCTM().inverse(); return [m.a*e.clientX + m.c*e.clientY + m.e, m.b*e.clientX + m.d*e.clientY + m.f]; };
+      svg.ondblclick = e => { e.preventDefault(); zoomBy(2, ...toSvg(e)); };
+      let drag = null, dragged = false;
+      svg.onpointerdown = e => { if (e.pointerType === "mouse" && e.button === 0) { drag = {x:e.clientX, y:e.clientY, v:view, k:svg.getScreenCTM().a}; dragged = false; } };
+      svg.onpointermove = e => {
+        if (!drag) return;
+        const dx = e.clientX-drag.x, dy = e.clientY-drag.y;
+        if (!dragged && Math.hypot(dx, dy) < 4) return;
+        dragged = true;
+        svg.classList.add("dragging");
+        setView([drag.v[0] - dx/drag.k, drag.v[1] - dy/drag.k, drag.v[2], drag.v[3]]);
+      };
+      const stop = () => { drag = null; svg.classList.remove("dragging"); setTimeout(() => dragged = false); };
+      svg.onpointerup = svg.onpointerleave = stop;
+      setView(view);
       svg.setAttribute("role","group");
       svg.setAttribute("aria-label", pc ? "Bản đồ xã, phường của " + (data.pByCode.get(pc)?.full || pc) : "Bản đồ 34 tỉnh, thành phố");
+      body.append(tools);
       body.append(svg, note("Ranh giới tham khảo · © OpenStreetMap contributors · ODbL 1.0. Có thể thiếu hình học."),
         link("https://www.openstreetmap.org/copyright","Giấy phép bản đồ"));
       return;

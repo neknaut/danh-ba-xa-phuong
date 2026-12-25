@@ -1,4 +1,5 @@
 """Kiểm thử phần so khớp của scripts/build_boundaries.py bằng dữ liệu giả (không cần osmium)."""
+import importlib.util
 import sys
 import unittest
 from pathlib import Path
@@ -56,6 +57,22 @@ class Boundaries(unittest.TestCase):
         self.assertFalse(bb.is_obsolete({}, today="2026-12-23"))
         self.assertEqual(bb.code_tags({"ref:gso": "8", "name": "x"}), {"00008"})
         self.assertEqual(bb.unit_type_of("Đặc khu Côn Đảo"), "Đặc khu")
+
+    def test_report_section(self):
+        text = "# B\n\n## Khớp không chắc, đã bỏ qua\n\n- một\n- hai\n\n## Khác\n\n- ba\n"
+        self.assertEqual(bb.report_section(text, "Khớp không chắc, đã bỏ qua"), ["- một", "- hai"])
+        self.assertEqual(bb.report_section("## Khác\n\n- Không có\n", "Khác"), [])
+
+    @unittest.skipUnless(importlib.util.find_spec("shapely"), "cần shapely")
+    def test_land_shape_fills_holes_and_keeps_islands(self):
+        from shapely.geometry import box
+        ring = [box(0, 0, 3, 1), box(0, 2, 3, 3), box(0, 1, 1, 2), box(2, 1, 3, 2)]  # chừa lỗ ở giữa
+        island = box(10, 10, 10.1, 10.1)
+        g = bb.land_shape(ring + [island])
+        self.assertEqual(g.geom_type, "MultiPolygon")
+        self.assertAlmostEqual(g.area, 9 + 0.01)                                   # lỗ được lấp, đảo còn
+        gap = bb.land_shape([box(0, 0, 1, 1), box(1.0001, 0, 2, 1)], close=0.0002)  # khe do làm gọn
+        self.assertEqual(gap.geom_type, "Polygon")
 
 
 if __name__ == "__main__":

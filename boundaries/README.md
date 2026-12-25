@@ -11,11 +11,12 @@ OSM vẽ, có thể lệch so với địa giới chính thức. **Diện tích 
 
 | Tệp | Nội dung |
 |---|---|
-| `provinces.geojson` | 34 tỉnh, thành phố |
+| `provinces.geojson` | 34 tỉnh, thành phố (hình ghép các xã của tỉnh) |
 | `communes/<mã tỉnh>-<tên>.geojson` | Xã, phường, đặc khu của từng tỉnh |
 | `index.csv` | Mỗi đơn vị một dòng: mã, quan hệ OSM, `area_km2`, khung bao, cách khớp (`mã` hoặc `tên`) |
 | `match-report.md` | Số đơn vị khớp theo tỉnh, đơn vị OSM chưa có, khớp không chắc |
 | `metadata.json` | Ngày dữ liệu OSM, độ làm gọn hình |
+| `sources/osm-islands.geojson` | Đảo thuộc quần đảo Hoàng Sa, Trường Sa (OSM chưa có quan hệ hành chính cho hai đặc khu) |
 
 Mỗi feature mang `unit_code` (hoặc `province_code`) theo mã chính thức của repo, nên ghép
 được với `data/units/communes.csv`. Hình đã làm gọn khoảng 22 m; diện tích tính trên hình gốc,
@@ -47,6 +48,15 @@ nặng vài trăm MB nên không để trong repo.
 
 Tuỳ chọn: `--tolerance 0` giữ nguyên hình (tệp lớn hơn nhiều), `--out <thư mục>` ghi ra chỗ khác.
 
+Cập nhật riêng hình hai quần đảo (tải từ Overpass API, không cần file `.pbf`), rồi dựng lại lớp tỉnh
+từ hình các xã đã có:
+
+```bash
+python -m pip install "shapely>=2,<3" "pyproj>=3.6,<4"
+python scripts/fetch_islands.py
+python scripts/build_boundaries.py --from-communes
+```
+
 ## Cách ghép mã
 
 - Tỉnh: quan hệ `boundary=administrative`, `admin_level=4`, so tên với `data/units/provinces.csv`.
@@ -56,4 +66,12 @@ Tuỳ chọn: `--tolerance 0` giữ nguyên hình (tệp lớn hơn nhiều), `-
   và ghi vào báo cáo, không đoán.
 - Bỏ qua quan hệ có `end_date` đã qua.
 - Tỉnh có quan hệ OSM không dựng được hình (Khánh Hòa, lần tạo 22/12/2026): xã nằm ngoài mọi
-  tỉnh được gán theo tên, ranh giới tỉnh là hình ghép các xã đã khớp (`geometry_method`).
+  tỉnh được gán theo tên.
+- **Hình tỉnh là hình ghép các xã của tỉnh** (`geometry_method`), không dùng hình quan hệ cấp tỉnh:
+  quan hệ đó trên OSM tính cả vùng biển, nên bờ biển thành đường thẳng, đảo ven bờ chìm trong biển,
+  quanh đảo xa (Bạch Long Vĩ) có vòng tròn lãnh hải, và diện tích tỉnh ven biển bị tính gấp nhiều lần.
+  Lỗ bên trong hình ghép (xã chưa có hình) được lấp. `osm_relation_id` vẫn ghi quan hệ cấp tỉnh để tra.
+- **Đặc khu Hoàng Sa (Đà Nẵng) và Đặc khu Trường Sa (Khánh Hòa)**: OSM chưa có quan hệ hành chính.
+  Hình là phần đất các đảo trong khung bao từng quần đảo (`natural=coastline`, `place=island|islet`,
+  bỏ `natural=reef`), tải bằng `scripts/fetch_islands.py`; feature ghi `geometry_source` và `map_label`.
+  Tỉnh chứa đơn vị này có `label_points` để vẽ nhãn quần đảo trên bản đồ.
