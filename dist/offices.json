@@ -55585,6 +55585,35 @@
   "address_full": "Khu 1 đặc khu Bạch Long Vĩ, Thành phố Hải Phòng"
  },
  {
+  "office_id": "11953-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "11953",
+  "unit_name": "Phố Hiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 01 đường Trương Định, phường Phố Hiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Số 01 đường Trương Định, phường Phố Hiến, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "11953-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -55617,6 +55646,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "số 568, đường Triệu Quang Phục, phường Phố Hiến, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "11977-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "11977",
+  "unit_name": "Tân Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ba Hàng, xã Tân Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(UBND xã Thủ Sỹ cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Ba Hàng, xã Tân Hưng, Tỉnh Hưng Yên"
  },
  {
   "office_id": "11977-ubnd-1",
@@ -55653,6 +55711,35 @@
   "address_full": "Thôn Phương Thượng, Xã Tân Hưng, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "11980-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "11980",
+  "unit_name": "Hồng Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "74 Phương Độ, phường Hồng Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "74 Phương Độ, phường Hồng Châu, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "11980-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -55685,6 +55772,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Số 01 Dương Hữu Miên, phường Hồng Châu, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "11983-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "11983",
+  "unit_name": "Sơn Nam",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cao, phường Sơn Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Cao, phường Sơn Nam, Tỉnh Hưng Yên"
  },
  {
   "office_id": "11983-ubnd-1",
@@ -55926,6 +56042,35 @@
   "address_full": "Nhà B, Tầng 1, 2, 3, Trung tâm Hành chính, Đại lộ Lê Lợi, Phường Tân Phong, Tỉnh Lai Châu"
  },
  {
+  "office_id": "12004-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12004",
+  "unit_name": "Như Quỳnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đình Dù, xã Như Quỳnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Đình Dù, xã Như Quỳnh, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12004-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -55965,6 +56110,35 @@
   "address_full": "Thôn Đình Dù, Xã Như Quỳnh, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12019-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12019",
+  "unit_name": "Văn Giang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đan Nhiễm, xã Văn Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(Trụ sở Công an huyện Văn Giang cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Đan Nhiễm, xã Văn Giang, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12019-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -56002,6 +56176,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn Công Luận, xã Văn Giang, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12025-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12025",
+  "unit_name": "Phụng Công",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 5, xã Phụng Công",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(trụ sở UBND xã Xuân Quan cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn 5, xã Phụng Công, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12025-ubnd-1",
@@ -56046,6 +56249,93 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn Vàng Hạ, xã Phụng Công, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12031-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12031",
+  "unit_name": "Nghĩa Trụ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phúc Thọ, xã Nghĩa Trụ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Phúc Thọ, xã Nghĩa Trụ, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12049-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12049",
+  "unit_name": "Mễ Sở",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thiết Trụ, xã Mễ Sở",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Thiết Trụ, xã Mễ Sở, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12064-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12064",
+  "unit_name": "Nguyễn Văn Linh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ngọc Tỉnh, xã Nguyễn Văn Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Ngọc Tỉnh, xã Nguyễn Văn Linh, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12064-ubnd-1",
@@ -56114,6 +56404,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "thôn Đại Hạnh, xã Hoàn Long, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12073-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12073",
+  "unit_name": "Yên Mỹ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Hòa, xã Yên Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trung Hòa, xã Yên Mỹ, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12073-ubnd-1",
@@ -56194,6 +56513,35 @@
   "address_full": "số 23, đường Nguyễn Thiện Thuật, phường Mỹ Hào, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12127-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12127",
+  "unit_name": "Thượng Hồng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Mão Chinh, phường Thượng Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Mão Chinh, phường Thượng Hồng, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12127-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -56236,6 +56584,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Số 1288, Đường Nguyễn Văn Linh, phường Thượng Hồng, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12133-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12133",
+  "unit_name": "Đường Hào",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Xuân Đào, phường Đường Hào",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Xuân Đào, phường Đường Hào, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12133-ubnd-1",
@@ -56309,6 +56686,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Đường 3/2, thôn Thổ Hoàng, xã Ân Thi, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12148-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12148",
+  "unit_name": "Phạm Ngũ Lão",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phần Hà, xã Phạm Ngũ Lão",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Phần Hà, xã Phạm Ngũ Lão, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12148-ubnd-1",
@@ -56421,6 +56827,64 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "NHÂN VŨ XÃ NGUYỄN TRÃI TỈNH HƯNG YÊN"
+ },
+ {
+  "office_id": "12196-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12196",
+  "unit_name": "Hồng Quang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Gạo Nam, Hồng Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(UBND xã Hồ Tùng Mậu cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Gạo Nam, Hồng Quang, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12205-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12205",
+  "unit_name": "Khoái Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thông Quan Thượng, xã Khoái Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(UBND thị trấn Khoái Châu cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Thông Quan Thượng, xã Khoái Châu, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12205-ubnd-1",
@@ -56598,6 +57062,35 @@
   "address_full": "thôn Sài Thị Thượng, xã Chí Minh, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12286-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12286",
+  "unit_name": "Nghĩa Dân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trương Xá, xã Nghĩa Dân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trương Xá, xã Nghĩa Dân, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12286-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -56705,6 +57198,35 @@
   "address_full": "Thôn Thanh Cù, xã Hiệp Cường, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12337-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12337",
+  "unit_name": "Hoàng Hoa Thám",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Phạm Ngũ Lão, xã Hoàng Hoa Thám",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(Trụ sở Công an huyện Tiên Lữ cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Phố Phạm Ngũ Lão, xã Hoàng Hoa Thám, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12337-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -56744,6 +57266,35 @@
   "address_full": "thôn Hòa Binh, xã Hoàng Hoa Thám; tỉnh Hưng Yên"
  },
  {
+  "office_id": "12361-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12361",
+  "unit_name": "Tiên Hoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Canh Hoạch, xã Tiên Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Canh Hoạch, xã Tiên Hoa, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12364-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -56776,6 +57327,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn An Lạc, xã Tiên Lữ, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12391-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12391",
+  "unit_name": "Quang Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cao Xá, xã Quang Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(UBND thị trấn Trần Cao cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Cao Xá, xã Quang Hưng, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12406-ubnd-1",
@@ -56854,6 +57434,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn Quang Trung, xã Tiên Tiến, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12427-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12427",
+  "unit_name": "Tống Trân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ngũ Phúc, xã Tống Trân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Ngũ Phúc, xã Tống Trân, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12427-ubnd-1",
@@ -57124,6 +57733,35 @@
   "address_full": "Thôn An Ký Tây, xã Minh Thọ, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12517-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12517",
+  "unit_name": "Ngọc Lâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ngọc Tiến, xã Ngọc Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Ngọc Tiến, xã Ngọc Lâm, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12517-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -57158,6 +57796,35 @@
   "address_full": "thôn Quỳnh Ngọc, xã Ngọc Lâm, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12523-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12523",
+  "unit_name": "Phụ Dực",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tô Đê, xã Phụ Dực",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(Trụ sở HĐND, UBND xã An Mỹ cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Tô Đê, xã Phụ Dực, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12523-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -57190,6 +57857,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Số 121, đường Trần Hưng Đạo, xã Phụ Dực, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12526-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12526",
+  "unit_name": "Đồng Bằng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Lai Ổn, xã Đồng Bằng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Lai Ổn, xã Đồng Bằng, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12526-ubnd-1",
@@ -57263,6 +57959,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn Quỳnh Sơn, xã Nguyễn Du, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12577-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12577",
+  "unit_name": "Quỳnh An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đồng Cừ, xã Quỳnh An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Đồng Cừ, xã Quỳnh An, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12577-ubnd-1",
@@ -57372,6 +58097,35 @@
   "address_full": "Số 112, Đường Long Hưng, xã Hưng Hà, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12595-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12595",
+  "unit_name": "Ngự Thiên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Vải, xã Ngự Thiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(Trụ sở HĐND, UBND xã Hoà Tiến cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Vải, xã Ngự Thiên, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12595-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -57450,6 +58204,35 @@
   "address_full": "Số 112, đường Lê Thái Tổ, thôn Hưng Nhân, xã Long Hưng, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12619-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12619",
+  "unit_name": "Diên Hà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Việt Yên 1, xã Diên Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Việt Yên 1, xã Diên Hà, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12619-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -57487,6 +58270,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "thôn Khả , xã Diên Hà, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12634-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12634",
+  "unit_name": "Tiên La",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trác Dương, xã Tiên La",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(Trụ sở HĐND, UBND xã Thái Phương cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trác Dương, xã Tiên La, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12634-ubnd-1",
@@ -57776,6 +58588,35 @@
   "address_full": "thôn Kim Bôi xã Nam Tiên Hưng tỉnh Hưng Yên"
  },
  {
+  "office_id": "12775-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12775",
+  "unit_name": "Nam Đông Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thái Hòa 1, xã Nam Đông Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Thái Hòa 1, xã Nam Đông Hưng, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12775-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -57808,6 +58649,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn Trung Thành xã Nam Đông Hưng, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12793-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12793",
+  "unit_name": "Đông Quan",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trưng Trắc A, xã Đông Quan",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trưng Trắc A, xã Đông Quan, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12793-ubnd-1",
@@ -57915,6 +58785,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Tổ dân phố số 6, xã Thái Thụy, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12850-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12850",
+  "unit_name": "Tây Thụy Anh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Chính, xã Tây Thụy Anh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Chính, xã Tây Thụy Anh, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12850-ubnd-1",
@@ -58029,6 +58928,35 @@
   "address_full": "Thôn Vạn Xuân Đông, xã Đông Thụy Anh, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12865-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12865",
+  "unit_name": "Thụy Anh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thuyền Đỗ, xã Thụy Anh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Thuyền Đỗ, xã Thụy Anh, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12865-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58061,6 +58989,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "THÔN LAI TRIỀU, XÃ THỤY ANH TỈNH HƯNG YÊN"
+ },
+ {
+  "office_id": "12904-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12904",
+  "unit_name": "Nam Thụy Anh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Diên Nghĩa, xã Nam Thụy Anh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(trụ sở UBND xã Thụy Duyên cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Diên Nghĩa, xã Nam Thụy Anh, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12904-ubnd-1",
@@ -58209,6 +59166,64 @@
   "address_full": "thôn Tử Các, xã Thái Ninh, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "12961-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12961",
+  "unit_name": "Nam Thái Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Độc Lập, xã Nam Thái Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(UBND xã Thái Thọ cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Độc Lập, xã Nam Thái Ninh, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12970-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12970",
+  "unit_name": "Tiền Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố số 3 xã Tiền Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Tổ dân phố số 3 xã Tiền Hải, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "12970-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58241,6 +59256,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Đường Hoàng Văn Thái, xã Tiền Hải, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "12988-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "12988",
+  "unit_name": "Đông Tiền Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Định Công Đông, xã Đông Tiền Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Định Công Đông, xã Đông Tiền Hải, Tỉnh Hưng Yên"
  },
  {
   "office_id": "12988-ubnd-1",
@@ -58277,6 +59321,35 @@
   "address_full": "Thôn Kênh Xuyên, xã Đông Tiền Hải, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "13003-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13003",
+  "unit_name": "Đồng Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trinh Cát, Xã Đồng Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trinh Cát, Xã Đồng Châu, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "13003-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58309,6 +59382,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn Minh Châu, Xã Đồng Châu, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "13021-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13021",
+  "unit_name": "Ái Quốc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đông, xã Ái Quốc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Đông, xã Ái Quốc, Tỉnh Hưng Yên"
  },
  {
   "office_id": "13021-ubnd-1",
@@ -58350,6 +59452,35 @@
   "address_full": "Thôn Bắc, Xã Ái Quốc, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "13039-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13039",
+  "unit_name": "Tây Tiền Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn An Phú, xã Tây Tiền Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(ắc Hải cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn An Phú, xã Tây Tiền Hải, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "13039-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58382,6 +59513,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn Quân Bác, xã Tây Tiền Hải, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "13057-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13057",
+  "unit_name": "Nam Cường",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nam Đồng Bắc, xã Nam Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Nam Đồng Bắc, xã Nam Cường, Tỉnh Hưng Yên"
  },
  {
   "office_id": "13057-ubnd-1",
@@ -58421,6 +59581,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "Thôn Ái Quốc, xã Nam Cường, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "13063-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13063",
+  "unit_name": "Nam Tiền Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Lang, xã Nam Tiền Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(Trụ sở HĐND, UBND xã Nam Hải cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trung Lang, xã Nam Tiền Hải, Tỉnh Hưng Yên"
  },
  {
   "office_id": "13063-ubnd-1",
@@ -58603,6 +59792,35 @@
   "address_full": "Thôn Quân Hành, xã Bình Nguyên, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "13120-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13120",
+  "unit_name": "Lê Lợi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Kinh, xã Lê Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(Trụ sở HĐND, UBND xã Lê Lợi cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trung Kinh, xã Lê Lợi, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "13120-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58671,6 +59889,35 @@
   "address_full": "Thôn Luật Nội Tây, xã Quang Lịch, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "13141-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13141",
+  "unit_name": "Vũ Quý",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 5b, xã Vũ Quý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn 5b, xã Vũ Quý, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "13141-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58703,6 +59950,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "THÔN 2 XÃ VŨ QUÝ, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "13159-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13159",
+  "unit_name": "Hồng Vũ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trà Vy Bắc, xã Hồng Vũ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trà Vy Bắc, xã Hồng Vũ, Tỉnh Hưng Yên"
  },
  {
   "office_id": "13159-ubnd-1",
@@ -58739,6 +60015,35 @@
   "address_full": "thôn 3, xã Hồng Vũ, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "13183-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13183",
+  "unit_name": "Bình Thanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hữu Tiệm, xã Bình Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Hữu Tiệm, xã Bình Thanh, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "13183-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58771,6 +60076,64 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "thôn Khả Phú, xã Bình Thanh, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "13186-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13186",
+  "unit_name": "Bình Định",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đông Tiến, xã Bình Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Đông Tiến, xã Bình Định, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "13192-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13192",
+  "unit_name": "Vũ Thư",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ Minh Hưng, xã Vũ Thư",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Tổ Minh Hưng, xã Vũ Thư, Tỉnh Hưng Yên"
  },
  {
   "office_id": "13192-ubnd-1",
@@ -58841,6 +60204,35 @@
   "address_full": "Thôn Mỹ Lộc 1, xã Vạn Xuân, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "13222-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13222",
+  "unit_name": "Thư Trì",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn An Để, xã Thư Trì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(Trụ sở HĐND, UBND xã Hiệp Hoà cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn An Để, xã Thư Trì, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "13222-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58880,6 +60272,35 @@
   "address_full": "Minh Lãng,xã Thư Trì, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "13225-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13225",
+  "unit_name": "Thái Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ô Mễ 2, phường Thái Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính.",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Ô Mễ 2, phường Thái Bình, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "13225-ubnd-1",
   "level": "xa",
   "province_code": "33",
@@ -58912,6 +60333,35 @@
   },
   "province_name": "Hưng Yên",
   "address_full": "SỐ 76A, ĐƯỜNG LÝ THƯỜNG KIỆT, PHƯỜNG THÁI BÌNH, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "13264-cong_an-1",
+  "level": "xa",
+  "province_code": "33",
+  "unit_code": "13264",
+  "unit_name": "Thư Vũ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung Lập, xã Thư Vũ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm \"(trụ sở UBND xã Vũ Hội cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "hy-ca-tthc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Thôn Trung Lập, xã Thư Vũ, Tỉnh Hưng Yên"
  },
  {
   "office_id": "13264-ubnd-1",
