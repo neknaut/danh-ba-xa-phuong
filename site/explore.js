@@ -61,25 +61,37 @@ export function explore(view, path, data, el) {
           .replace("{code}", name === "postal" ? "11120" : "00004");
         if (sample.endsWith(".json")) input.append(el("option", {value:sample}, path));
       }
-      const output = el("pre"), url = link("", "");
-      let counter = 0;
+      const output = el("pre"), url = link("", ""), info = el("p", {class:"note"});
+      const full = el("button", {type:"button"}, "Hiện toàn bộ");
+      let counter = 0, last = null;
+      function show(all) {
+        const sample = !all && Array.isArray(last) ? last.slice(0, 2) : last;
+        const raw = JSON.stringify(sample, null, 2);
+        const cut = !all && raw.length > 5000;
+        output.textContent = cut ? raw.slice(0, 5000) + "\n…" : raw;
+        const total = Array.isArray(last) ? last.length.toLocaleString("vi-VN") + " phần tử. " : "";
+        const partial = cut || (!all && Array.isArray(last) && last.length > 2);
+        info.textContent = total + (partial ? "Đang xem trước một phần; dữ liệu đầy đủ ở liên kết trên." : "Đang hiện toàn bộ.");
+        full.hidden = !partial;
+      }
+      full.onclick = () => show(true);
       async function run() {
         const id = ++counter;
         url.href = base + input.value;
         url.textContent = url.href;
         output.textContent = "Đang tải…";
+        info.textContent = ""; full.hidden = true;
         try {
           const response = await get(input.value);
           if (counter !== id) return;
-          const sample = Array.isArray(response) ? response.slice(0, 2) : response;
-          const raw = JSON.stringify(sample, null, 2);
-          output.textContent = raw.slice(0, 5000) + (raw.length > 5000 ? "\n…" : "");
+          last = response;
+          show(false);
         } catch { if (counter === id) output.textContent = "Không tải được tài nguyên."; }
       }
       input.value = "health.json";
       input.onchange = run;
-      body.replaceChildren(note("GET · JSON tĩnh · Không cần khóa. Xem trước tối đa 2 phần tử hoặc 5.000 ký tự."),
-        input, el("p", {}, url), output, link(base+"openapi.json", "OpenAPI 3.1"), " · ",
+      body.replaceChildren(note("GET · JSON tĩnh · Không cần khóa. Mặc định xem trước 2 phần tử hoặc 5.000 ký tự; bấm Hiện toàn bộ để xem đủ."),
+        input, el("p", {}, url), info, full, output, link(base+"openapi.json", "OpenAPI 3.1"), " · ",
         link(base+"index.json", "Danh mục API"));
       await run();
       return;
