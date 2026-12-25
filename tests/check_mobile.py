@@ -4,7 +4,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 ROUTES = {"": ".plist", "thon": ".hit", "lichsu": ".hit", "bando": "svg path",
-          "bando/01": "svg path", "chatluong": "tbody td", "api": "pre",
+          "bando/01": "svg path", "chatluong": "tbody td", "api": ".endpoint",
           "01": ".tabs", "01/ubnd": ".olist", "01-00004": ".jump",
           "79": ".tabs", "68-24781": ".jump", "downloads": ".package"}
 WIDTHS = [320, 360, 390, 430, 768, 960, 1024, 1280]
@@ -19,8 +19,8 @@ def run():
             page.goto(sys.argv[1].rstrip("/") + "/#" + route)
             page.wait_for_selector(ready, state="attached")
             if route == "api":
-                page.select_option(".explorer select", "openapi.json")
-                page.wait_for_function("document.querySelector('pre').textContent.includes('openapi')")
+                page.click("#openapi_json .try-btn")
+                page.wait_for_function("document.querySelector('#openapi_json .try-output').textContent.includes('openapi')")
             if route == "chatluong":
                 assert page.locator("tbody tr").count() == 34
             page.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")

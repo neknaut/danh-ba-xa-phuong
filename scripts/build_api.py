@@ -54,7 +54,7 @@ from common import (ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, 
 from domains.geography import export_boundaries
 from domains.villages import village_indexes, village_record
 
-from api.catalog import ROUTES, document, publish
+from api.catalog import ROUTES, annotate, document, publish
 from core.dates import last_observation
 
 VERSION = "v1"
@@ -297,7 +297,7 @@ def build(out_dir):
         "note": "Địa giới 2 cấp từ 1/7/2025. Mỗi cơ quan ghi nguồn; văn bản gốc luôn có giá trị cao hơn.",
         "links": LINKS,
     })
-    spec = openapi(counts)
+    spec = annotate(openapi(counts))
     write(root / "openapi.json", spec)
     write(root / "openapi.yaml", spec)  # JSON cũng là YAML 1.2 hợp lệ
     write(root / "office-types.json", [

@@ -116,6 +116,18 @@ class BuildApi(unittest.TestCase):
         for rel in self.load("index.json")["links"].values():
             self.assertIn("/" + rel, spec["paths"])
 
+    def test_openapi_documents_groups_and_fields(self):
+        spec = self.load("openapi.json")
+        tags = {t["name"] for t in spec["tags"]}
+        ids = [item["get"]["operationId"] for item in spec["paths"].values()]
+        self.assertEqual(len(ids), len(set(ids)))
+        for path, item in spec["paths"].items():
+            self.assertIn(item["get"]["tags"][0], tags, path)
+            for p in item["get"].get("parameters", []):
+                self.assertTrue(p.get("description") and p.get("example"), path)
+        props = spec["components"]["schemas"]["Province"]["properties"]
+        self.assertNotEqual(props["code"]["description"], props["name"]["description"])
+
 
 if __name__ == "__main__":
     unittest.main()

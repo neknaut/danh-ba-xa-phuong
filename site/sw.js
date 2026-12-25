@@ -1,7 +1,7 @@
 const prefix = "vn-admin-" + self.registration.scope;
 const version = prefix + "BUILD_REVISION";
 self.addEventListener("install", e => e.waitUntil(caches.open(version).then(cache =>
-  cache.addAll(["./","index.html","style.css","app.js","explore.js","search.js","icon.svg",
+  cache.addAll(["./","index.html","style.css","app.js","explore.js","apidocs.js","search.js","icon.svg",
     "manifest.webmanifest","site-data.json","api/v1/coverage.json","api/v1/quality.json"]))));
 self.addEventListener("activate", e => e.waitUntil((async () => {
   for (const name of await caches.keys()) if (name.startsWith(prefix) && name !== version) await caches.delete(name);
