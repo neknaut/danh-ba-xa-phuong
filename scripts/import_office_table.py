@@ -82,6 +82,13 @@ TABLES = [
      {"keep_other": True}),
     ("46", "46-hue.csv", "46-hue/ttpvhcc-hue-232-2025.csv", "hue-ttpvhcc-232-2025", {}, {"keep_other": True}),
     ("46", "46-hue.csv", "46-hue/tru-so-hue-237-2025.csv", "hue-tru-so-237-2025", {}, {"keep_other": True}),
+    ("52", "52-gia-lai.csv", "52-gia-lai/ttpvhcc-tinh-gia-lai-2025.csv", "gl-ttpvhcc-tinh-2025", {}, {"keep_other": True}),
+    ("52", "52-gia-lai.csv", "52-gia-lai/ttpvhcc-binh-dinh-cu-264-2025.csv", "ld-gl-ttpvhcc-58-2025", {}, {"keep_other": True}),
+    ("86", "86-vinh-long.csv", "86-vinh-long/ca-vinh-long-124-2025.csv", "ld-vl-ca-124-2025", {}, {"keep_other": True}),
+    ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-xuyenmoc-2025.csv", "ld-hcm-xuyenmoc-2025", {}, {"keep_other": True}),
+    ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-chauduc-2025.csv", "ld-hcm-chauduc-2025", {}, {"keep_other": True}),
+    ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-phumy-2025.csv", "ld-hcm-phumy-2025", {}, {"keep_other": True}),
+    ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-baria-2025.csv", "ld-hcm-baria-2025", {}, {"keep_other": True}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
@@ -207,11 +214,11 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
             name = r.get("ten_co_quan", "").strip()
             if top and not name:
                 name = f"{TYPE_NAMES[typ]} {prov['province_full_name'][0].lower() + prov['province_full_name'][1:]}"
-            oid = f"{owner}-{typ}-{seq.get((owner, typ), 0) + 1}"
+            seq[(owner, typ)] = seq.get((owner, typ), 0) + 1  # giữ số thứ tự theo bảng, kể cả dòng bị bỏ
+            oid = f"{owner}-{typ}-{seq[(owner, typ)]}"
             if oid in taken and taken[oid] != addr.strip(" ,."):
                 other.append(f"{oid} {r['ten_don_vi']}: '{addr.strip(' ,.')}', đã có '{taken[oid]}'")
                 continue
-            seq[(owner, typ)] = seq.get((owner, typ), 0) + 1
             rows.append(base | {"office_id": f"{owner}-{typ}-{seq[(owner, typ)]}", "office_type": typ, "name": name,
                                 "address": addr.strip(" ,."), "notes": row_notes})
     if problems:

@@ -1,247 +1,371 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+28756-cong_an-1,xa,86,28756,Phú Khương,cong_an,,"Số 838, Khu phố Phú Thành, phường Phú Khương",,,02753211334,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 28756-hcc-1,xa,86,28756,Phú Khương,hcc,,"Đại lộ Đồng Khởi, phường Phú Khương",,,02753 822 536,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28756-ubnd-1,xa,86,28756,Phú Khương,ubnd,,"Số 557E, Đường Nguyễn Thị Định, Phường Phú Khương",,,02753 829 455,phukhuong@vinhlong.gov.vn,https://phukhuong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28777-cong_an-1,xa,86,28777,An Hội,cong_an,,"05, Lê Quí Đôn, phường An Hội",,,02753829687,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 28777-hcc-1,xa,86,28777,An Hội,hcc,,"Đại lộ Đồng Khởi, phường An Hội",,,02753 827 114,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28777-ubnd-1,xa,86,28777,An Hội,ubnd,,"Số 7A, Đại lội Đồng Khởi, phường An Hội",,,02753.556677,anhoi@vinhlong.gov.vn,https://anhoi.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28783-cong_an-1,xa,86,28783,Sơn Đông,cong_an,,"868/A, Khu phố 2, phường Sơn Đông",,,02753824521,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 28783-hcc-1,xa,86,28783,Sơn Đông,hcc,,"Khu phố 2, phường Sơn Đông",,,02753 829 019,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28783-ubnd-1,xa,86,28783,Sơn Đông,ubnd,,"Số 99, Khu phố 3, phường Sơn Đông",,,02753.829.019,sondong@vinhlong.gov.vn,https://sondong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28789-cong_an-1,xa,86,28789,Bến Tre,cong_an,,"Số 379C1, Khu phố 3, phường Bến Tre",,,02753832066,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 28789-hcc-1,xa,86,28789,Bến Tre,hcc,,"Đường Võ Văn Khánh, khu phố Bình Thành, phường Bến Tre",,,02753 553 300,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28789-ubnd-1,xa,86,28789,Bến Tre,ubnd,,"09, Đường Võ Văn Khánh, khu phố Bình Thành, phường Bến Tre",,,02753.829.342,bentre@vinhlong.gov.vn,https://bentre.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28807-cong_an-1,xa,86,28807,Giao Long,cong_an,,"Ấp Quới Thạnh Đông, xã Giao Long",,,02753637102,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28807-hcc-1,xa,86,28807,Giao Long,hcc,,"Ấp Quới Thạnh Đông, xã Giao Long",,,02753 611 112,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28807-ubnd-1,xa,86,28807,Giao Long,ubnd,,"Ấp Quới Thạnh Đông, xã Giao Long",,,02753.623239,giaolong@vinhlong.gov.vn,https://giaolong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28810-cong_an-1,xa,86,28810,Phú Túc,cong_an,,"Ấp 2, xã Phú Túc",,,02753613613,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28810-hcc-1,xa,86,28810,Phú Túc,hcc,,"Khu phố 3, xã Phú Túc",,,02753 860 227,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28810-ubnd-1,xa,86,28810,Phú Túc,ubnd,,"Ấp Châu Thành, xã Phú Túc",,,02753.860.227,phutuc@vinhlong.gov.vn,https://phutuc.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28840-cong_an-1,xa,86,28840,Tân Phú,cong_an,,"Ấp Tân Bắc, xã Tân Phú",,,02753867955,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28840-hcc-1,xa,86,28840,Tân Phú,hcc,,"Ấp Tân Bắc, xã Tân Phú",,,02753 867 108,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28840-ubnd-1,xa,86,28840,Tân Phú,ubnd,,"ấp Tân Bắc, xã Tân Phú",,,02753.867108,tanphu@vinhlong.gov.vn,https://tanphu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28858-cong_an-1,xa,86,28858,Phú Tân,cong_an,,"Khu Phố 1, phường Phú Tân",,,02753561145,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 28858-hcc-1,xa,86,28858,Phú Tân,hcc,,"Ấp Hữu Thành, phường Phú Tân",,,02753 860 831,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28858-ubnd-1,xa,86,28858,Phú Tân,ubnd,,"ĐT.883, Khu phố Hữu Định, phường Phú Tân",,,02753.860.831,phutan@vinhlong.gov.vn,https://phutan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28861-cong_an-1,xa,86,28861,Tiên Thủy,cong_an,,"Ấp Chánh, xã Tiên Thủy",,,02753868403,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28861-hcc-1,xa,86,28861,Tiên Thủy,hcc,,"Khu phố Chánh, xã Tiên Thủy",,,02753 868 118,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28861-ubnd-1,xa,86,28861,Tiên Thủy,ubnd,,"ấp Chánh, xã Tiên Thủy",,,02753.868.118,Tienthuy@vinhlong.gov.vn,https://tienthuy.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28870-cong_an-1,xa,86,28870,Chợ Lách,cong_an,,"Khu Phố 1, xã Chợ Lách",,,02753871230,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 28870-hcc-1,xa,86,28870,Chợ Lách,hcc,,"Khu phố 2, xã Chợ Lách",,,02753 871 899,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28870-ubnd-1,xa,86,28870,Chợ Lách,ubnd,,"Ấp Bình Sơn, xã Chợ Lách",,,02753871225,cholach@vinhlong.gov.vn,https://cholach.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28879-cong_an-1,xa,86,28879,Phú Phụng,cong_an,,"Ấp Sơn Lân, xã Phú Phụng",,,02753871434,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28879-hcc-1,xa,86,28879,Phú Phụng,hcc,,"Ấp Lộc Hiệp, xã Phú Phụng",,,02753 712 779,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28879-ubnd-1,xa,86,28879,Phú Phụng,ubnd,,"ấp Vĩnh Bình, xã Phú Phụng",,,02753.712.779,nnan.phuphung@vinhlong.gov.vn,https://phuphung.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28894-cong_an-1,xa,86,28894,Vĩnh Thành,cong_an,,"Ấp Vĩnh Hưng 1, xã Vĩnh Thành",,,02753898028,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28894-hcc-1,xa,86,28894,Vĩnh Thành,hcc,,"Ấp Vĩnh Hưng 1, xã Vĩnh Thành",,,02753 692 678,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28894-ubnd-1,xa,86,28894,Vĩnh Thành,ubnd,,"ấp Vĩnh Hưng, xã Vĩnh Thành",,,02753.875.116,vinhthanh@vinhlong.gov.vn,https://vinhthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28901-cong_an-1,xa,86,28901,Hưng Khánh Trung,cong_an,,"Ấp Cái Tắc, xã Hưng Khánh Trung",,,02753692813,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28901-hcc-1,xa,86,28901,Hưng Khánh Trung,hcc,,"Ấp Cái Tắc, xã Hưng Khánh Trung",,,02753 875 169,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28901-ubnd-1,xa,86,28901,Hưng Khánh Trung,ubnd,,"ấp Cái Tắc, xã Hưng Khánh Trung",,,02753875169,ubnd.hungkhanhtrung@vinhlong.gov.vn,https://hungkhanhtrung.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28903-cong_an-1,xa,86,28903,Mỏ Cày,cong_an,,"Khu phố 3, xã Mỏ Cày",,,02753843293,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 28903-hcc-1,xa,86,28903,Mỏ Cày,hcc,,"Khu phố 5, xã Mỏ Cày",,,02753 662 333,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28903-ubnd-1,xa,86,28903,Mỏ Cày,ubnd,,"ấp Hội Yên, xã Mỏ Cày",,,0275.3.843.311,mocay@vinhlong.gov.vn,https://mocay.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28915-cong_an-1,xa,86,28915,Phước Mỹ Trung,cong_an,,"Ấp Phước Trung, xã Phước Mỹ Trung",,,02753845550,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28915-hcc-1,xa,86,28915,Phước Mỹ Trung,hcc,,"Ấp Phước Hậu, xã Phước Mỹ Trung",,,02753 669 952,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28915-ubnd-1,xa,86,28915,Phước Mỹ Trung,ubnd,,"đường tỉnh 882, ấp Phước Hậu, xã Phước Mỹ Trung",,,02753.669669,banbientap.phuocmytrung@vinhlong.gov.vn,https://phuocmytrung.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28921-cong_an-1,xa,86,28921,Tân Thành Bình,cong_an,,"Ấp Chợ Xếp, xã Tân Thành Bình",,,02753840115,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28921-hcc-1,xa,86,28921,Tân Thành Bình,hcc,,"Ấp Đông Thạnh, xã Tân Thành Bình",,,02753 840 144,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28921-ubnd-1,xa,86,28921,Tân Thành Bình,ubnd,,"ấp Đông Thạnh, xã Tân Thành Bình",,,02753840144,,https://tanthanhbinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28945-cong_an-1,xa,86,28945,Đồng Khởi,cong_an,,"Ấp Định Nhơn, xã Đồng Khởi",,,02753843060,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28945-hcc-1,xa,86,28945,Đồng Khởi,hcc,,"Ấp Phước Lý, xã Đồng Khởi",,,02753 847 153,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28945-ubnd-1,xa,86,28945,Đồng Khởi,ubnd,,"ấp Bình Khánh, xã Đồng Khởi",,,02753 847 153,dongkhoi@vinhlong.gov.vn,https://dongkhoi.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28948-cong_an-1,xa,86,28948,Nhuận Phú Tân,cong_an,,"Ấp Giồng Trôm, xã Nhuận Phú Tân",,,02753846122,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28948-hcc-1,xa,86,28948,Nhuận Phú Tân,hcc,,"Ấp Tân Nhuận, xã Nhuận Phú Tân",,,02753 846 102,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28948-ubnd-1,xa,86,28948,Nhuận Phú Tân,ubnd,,"ấp Tân Nhuận, xã Nhuận Phú Tân",,,02753.846.103,nvthanh.nhuanphutan@vinhlong.gov.vn,https://nhuanphutan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28957-cong_an-1,xa,86,28957,An Định,cong_an,,"ấp Phú Đông 1, xã An Định",,,02753847104,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 28957-hcc-1,xa,86,28957,An Định,hcc,,"Ấp Phú Đông 1, xã An Định",,,02753 847 103,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28957-ubnd-1,xa,86,28957,An Định,ubnd,,"Ấp Phú Đông, xã An Định tỉnh Vĩnh Long",,,02753847103,andinh@vinhlong.gov.vn,https://andinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28969-cong_an-1,xa,86,28969,Thành Thới,cong_an,,"Ấp An Lợi, xã Thành Thới",,,02753847240,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28969-hcc-1,xa,86,28969,Thành Thới,hcc,,"Ấp An Lợi, xã Thành Thới",,,02753 847 131,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28969-ubnd-1,xa,86,28969,Thành Thới,ubnd,,"ấp An Trạch Đông, xã Thành Thới",,,02753.847.130,thanhthoi@vinhlong.gov.vn,https://thanhthoi.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28981-cong_an-1,xa,86,28981,Hương Mỹ,cong_an,,"Ấp Thị, xã Hương Mỹ",,,02753684569,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28981-hcc-1,xa,86,28981,Hương Mỹ,hcc,,"Ấp Thị, xã Hương Mỹ",,,02753 849 111,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28981-ubnd-1,xa,86,28981,Hương Mỹ,ubnd,,"ấp Thị, xã Hương Mỹ",,,02753.849.111,ubnd.huongmy@vinhlong.gov.vn,https://huongmy.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28984-cong_an-1,xa,86,28984,Giồng Trôm,cong_an,,"Ấp Bình An, xã Giồng Trôm",,,02753640345,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28984-hcc-1,xa,86,28984,Giồng Trôm,hcc,,"Khu phố 2, xã Giồng Trôm",,,02753 861 039,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28984-ubnd-1,xa,86,28984,Giồng Trôm,ubnd,,"Ấp 2, xã Giồng Trôm",,,02753 861 039,giongtrom@vinhlong.gov.vn,https://giongtrom.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28987-cong_an-1,xa,86,28987,Lương Hòa,cong_an,,"Ấp Giồng Sậy, xã Lương Hòa",,,02753862700,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28987-hcc-1,xa,86,28987,Lương Hòa,hcc,,"Ấp Giồng Sậy, xã Lương Hòa",,,02753 862 276,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28987-ubnd-1,xa,86,28987,Lương Hòa,ubnd,,Ấp Giồng Sậy xã Lương Hòa tỉnh Vĩnh Long,,,02753.644.898,luonghoa@vinhlong.gov.vn,https://luonghoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28993-cong_an-1,xa,86,28993,Lương Phú,cong_an,,"Ấp Phú Thuận, xã Lương Phú",,,02753862387,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28993-hcc-1,xa,86,28993,Lương Phú,hcc,,"Ấp Căn Cứ, xã Lương Phú",,,02753 862 209,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28993-ubnd-1,xa,86,28993,Lương Phú,ubnd,,"Ấp Căn Cứ, Xã Lương Phú",,,02753 862209,luongphu@vinhlong.gov.vn,https://luongphu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+28996-cong_an-1,xa,86,28996,Châu Hòa,cong_an,,"Ấp Bình Phú, xã Châu Hòa",,,02753887175,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 28996-hcc-1,xa,86,28996,Châu Hòa,hcc,,"Ấp Phú Hòa, xã Châu Hòa",,,02753 882 003,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 28996-ubnd-1,xa,86,28996,Châu Hòa,ubnd,,"ấp Phú An, xã Châu Hòa",,,02753822003,chauhoa@vinhlong.gov.vn,https://chauhoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29020-cong_an-1,xa,86,29020,Phước Long,cong_an,,"Ấp Linh Long, xã Phước Long",,,02753656269,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29020-hcc-1,xa,86,29020,Phước Long,hcc,,"Ấp Long Thị, xã Phước Long",,,02753 863 102,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29020-ubnd-1,xa,86,29020,Phước Long,ubnd,,"ấp Long Thị, xã Phước Long",,,02753.863.102,phuoclong@vinhlong.gov.vn,https://phuoclong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29029-cong_an-1,xa,86,29029,Tân Hào,cong_an,,"ấp Giồng Chủ, xã Tân Hào",,,02753863626,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29029-hcc-1,xa,86,29029,Tân Hào,hcc,,"Ấp Tân Thị, xã Tân Hào",,,02753 863 501,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29029-ubnd-1,xa,86,29029,Tân Hào,ubnd,,"Ấp Tân Thị, xã Tân Hào",,,02753863501,ubnd.tanhao@vinhlong.gov.vn,https://tanhao.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29044-cong_an-1,xa,86,29044,Hưng Nhượng,cong_an,,"Ấp Hưng Hòa Tây, xã Hưng Nhượng",,,02753642213,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29044-hcc-1,xa,86,29044,Hưng Nhượng,hcc,,"Ấp Hưng Hòa Tây, xã Hưng Nhượng",,,02753 864 102,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29044-ubnd-1,xa,86,29044,Hưng Nhượng,ubnd,,"Ấp Hưng Hòa Tây, Xã Hưng Nhượng",,,02753864102,hungnhuong@vinhlong.gov.vn,https://hungnhuong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29050-cong_an-1,xa,86,29050,Bình Đại,cong_an,,"Khu Phố 1, xã Bình Đại",,,02753851514,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29050-hcc-1,xa,86,29050,Bình Đại,hcc,,"Khu phố 2, xã Bình Đại",,,02753 851 963,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29050-ubnd-1,xa,86,29050,Bình Đại,ubnd,,"QL57B, ấp Bình Đại, xã Bình Đại",,,02753.851.963,xabinhdai@vinhlong.gov.vn,https://binhdai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29062-cong_an-1,xa,86,29062,Phú Thuận,cong_an,,"Ấp Phú Thạnh, xã Phú Thuận",,,02753853991,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29062-hcc-1,xa,86,29062,Phú Thuận,hcc,,"Ấp Phú Thạnh, xã Phú Thuận",,,02753 853 113,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29062-ubnd-1,xa,86,29062,Phú Thuận,ubnd,,"Ấp Phú Thạnh, xã Phú Thuận",,,02753.853110,phuthuan@vinhlong.gov.vn,https://phuthuan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29077-cong_an-1,xa,86,29077,Lộc Thuận,cong_an,,"Ấp Phú Mỹ, xã Lộc Thuận",,,02753855533,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29077-hcc-1,xa,86,29077,Lộc Thuận,hcc,,"Ấp Lộc Hòa, xã Lộc Thuận",,,02753 855 109,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29077-ubnd-1,xa,86,29077,Lộc Thuận,ubnd,,"ấp Lộc Hòa, xã Lộc Thuận",,,02753.855.109,locthuan@vinhlong.gov.vn,https://locthuan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29083-cong_an-1,xa,86,29083,Châu Hưng,cong_an,,"Ấp Hưng Chánh, xã Châu Hưng",,,02753853720,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29083-hcc-1,xa,86,29083,Châu Hưng,hcc,,"Ấp Giồng Bông, xã Châu Hưng",,,02753 854 102,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29083-ubnd-1,xa,86,29083,Châu Hưng,ubnd,,"Ấp Giồng Bông, xã Châu Hưng",,,02753 854 102,chauhung@vinhlong.gov.vn,https://chauhung.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29089-cong_an-1,xa,86,29089,Thạnh Trị,cong_an,,"Ấp Ao Vuông, xã Thạnh Trị",,,02753855510,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29089-hcc-1,xa,86,29089,Thạnh Trị,hcc,,"Ấp Ao Vuông, xã Thạnh Trị",,,02753 855 147,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29089-ubnd-1,xa,86,29089,Thạnh Trị,ubnd,,"Ấp Ao Vuông, xã Thạnh Trị",,,02753 855 147,thanhtri@vinhlong.gov.vn,https://thanhtri.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29104-cong_an-1,xa,86,29104,Thạnh Phước,cong_an,,"Ấp Tân Long, xã Thạnh Phước",,,02753884016,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29104-hcc-1,xa,86,29104,Thạnh Phước,hcc,,"Ấp Tân Long, xã Thạnh Phước",,,02753 884 002,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29104-ubnd-1,xa,86,29104,Thạnh Phước,ubnd,,"Ấp Tân Long, xã Thạnh Phước",,,02753 884002,thanhphuoc@vinhlong.gov.vn,https://thanhphuoc.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29107-cong_an-1,xa,86,29107,Thới Thuận,cong_an,,"Ấp Thới Lợi 1, xã Thới Thuận",,,02753852903,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29107-hcc-1,xa,86,29107,Thới Thuận,hcc,,"Ấp Thới Lợi 1, xã Thới Thuận",,,02753 852 763,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29107-ubnd-1,xa,86,29107,Thới Thuận,ubnd,,"ấp Thới Lợi 1, xã Thới Thuận",,,02753852763,thoithuan@vinhlong.gov.vn,https://thoithuan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29110-cong_an-1,xa,86,29110,Ba Tri,cong_an,,"Khu phố 6, xã Ba Tri",,,02753850055,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29110-hcc-1,xa,86,29110,Ba Tri,hcc,,"Khu phố 2, xã Ba Tri",,,02753 850 006,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29110-ubnd-1,xa,86,29110,Ba Tri,ubnd,,"số 3A, đường Trần Hưng Đạo, ấp 2, xã Ba Tri",,,02753.850006,banbientap.batri@vinhlong.gov.vn,https://batri.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29122-cong_an-1,xa,86,29122,Mỹ Chánh Hòa,cong_an,,"Ấp Gò Da, xã Mỹ Chánh Hòa",,,02753858394,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29122-hcc-1,xa,86,29122,Mỹ Chánh Hòa,hcc,,"Ấp Gò Da, xã Mỹ Chánh Hòa",,,02753 858 106,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29122-ubnd-1,xa,86,29122,Mỹ Chánh Hòa,ubnd,,"ấp Mỹ Chánh, xã Mỹ Chánh Hòa",,,02753858106,bvda.mychanhhoa@vinhlong.gov.vn,https://mychanhhoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29125-cong_an-1,xa,86,29125,Bảo Thạnh,cong_an,,"Ấp Thạnh Khương, xã Bảo Thạnh",,,02753881315,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29125-hcc-1,xa,86,29125,Bảo Thạnh,hcc,,"Ấp Thạnh Nghĩa, xã Bảo Thạnh",,,02753 881 147,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29125-ubnd-1,xa,86,29125,Bảo Thạnh,ubnd,,"ấp Thạnh Nghĩa, xã Bảo Thạnh",,,02753 881 147,lvvthanh.baothanh@vinhlong.gov.vn,https://baothanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29137-cong_an-1,xa,86,29137,Tân Xuân,cong_an,,"Ấp Tân Thị, xã Tân Xuân",,,02753858811,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29137-hcc-1,xa,86,29137,Tân Xuân,hcc,,"Ấp Phú Thuận, xã Tân Xuân",,,02753 858 813,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29137-ubnd-1,xa,86,29137,Tân Xuân,ubnd,,"ấp Phú Thuận, xã Tân Xuân",,,0275.3858.813,tanxuan@vinhlong.gov.vn,https://tanxuan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29143-cong_an-1,xa,86,29143,An Ngãi Trung,cong_an,,"Ấp Mỹ Trung, xã An Ngãi Trung",,,02753858397,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29143-hcc-1,xa,86,29143,An Ngãi Trung,hcc,,"Ấp An Định 1, xã An Ngãi Trung",,,02753 857 102,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29143-ubnd-1,xa,86,29143,An Ngãi Trung,ubnd,,"Ấp An Định 1, xã An Ngãi Trung",,,02753. 857.102,anngaitrung@vinhlong.gov.vn,https://anngaitrung.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29158-cong_an-1,xa,86,29158,An Hiệp,cong_an,,"Ấp Giồng Quéo, xã An Hiệp",,,02753859871,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29158-hcc-1,xa,86,29158,An Hiệp,hcc,,"Ấp Giồng Quéo, xã An Hiệp",,,02753 857 126,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29158-ubnd-1,xa,86,29158,An Hiệp,ubnd,,"ấp Giồng Quéo, xã An Hiệp",,,02753 857 126,anhiep@vinhlong.gov.vn,https://anhiep.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29167-cong_an-1,xa,86,29167,Tân Thủy,cong_an,,"Ấp An Lợi, xã Tân Thủy",,,02753856596,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29167-hcc-1,xa,86,29167,Tân Thủy,hcc,,"Ấp Tân Bình, xã Tân Thủy",,,02753 850 026,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29167-ubnd-1,xa,86,29167,Tân Thủy,ubnd,,"Ấp Tân Bình, xã Tân Thủy",,,02753 850 026,,https://tanthuy.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29182-cong_an-1,xa,86,29182,Thạnh Phú,cong_an,,"Khu phố 4, xã Thạnh Phú",,,02753870805,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29182-hcc-1,xa,86,29182,Thạnh Phú,hcc,,"Khu phố 3, xã Thạnh Phú",,,02753 870 943,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29182-ubnd-1,xa,86,29182,Thạnh Phú,ubnd,,"Số 212/3, Đường Trần Thị Tiết, Ấp Thạnh Trị Hạ, Xã Thạnh Phú",,,02753 870 943,thanhphu@vinhlong.gov.vn,https://thanhphu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29191-cong_an-1,xa,86,29191,Quới Điền,cong_an,,"Ấp Quí Hòa, xã Quới Điền",,,02753739609,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29191-hcc-1,xa,86,29191,Quới Điền,hcc,,"Ấp Quí Đức B, xã Quới Điền",,,02753 877 145,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29191-ubnd-1,xa,86,29191,Quới Điền,ubnd,,"ấp Quí Đức B, xã Quới Điền",,,02753877145,,https://quoidien.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29194-cong_an-1,xa,86,29194,Đại Điền,cong_an,,"Ấp Khu phố, xã Đại Điền",,,02753727113,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29194-hcc-1,xa,86,29194,Đại Điền,hcc,,"Ấp Thạnh A, xã Đại Điền",,,02753 877 101,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29194-ubnd-1,xa,86,29194,Đại Điền,ubnd,,"ấp Thạnh A, xã Đại Điền",,,02753 877 101,,https://daidien.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29221-cong_an-1,xa,86,29221,Thạnh Hải,cong_an,,"Ấp Giang Hà, xã Thạnh Hải",,,02753889274,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29221-hcc-1,xa,86,29221,Thạnh Hải,hcc,,"Ấp Thạnh Hưng B, xã Thạnh Hải",,,02753 886 015,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29221-ubnd-1,xa,86,29221,Thạnh Hải,ubnd,,"Ấp Thạnh Thới A, xã Thạnh Hải",,,02753 886015,thanhhai@vinhlong.gov.vn,https://thanhhai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29224-cong_an-1,xa,86,29224,An Qui,cong_an,,"Ấp An Phú, Xã An Qui",,,02753889500,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29224-hcc-1,xa,86,29224,An Qui,hcc,,"Ấp An Hòa, xã An Qui",,,02753 822 215,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29224-ubnd-1,xa,86,29224,An Qui,ubnd,,"ấp An Hòa, xã An Qui",,,02753 889039,anqui@vinhlong.gov.vn,https://anqui.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29227-cong_an-1,xa,86,29227,Thạnh Phong,cong_an,,"Ấp Thạnh Phước, xã Thạnh Phong",,,02753886303,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29227-hcc-1,xa,86,29227,Thạnh Phong,hcc,,"Ấp Giao Hòa A, xã Thạnh Phong",,,02753 876 107,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29227-ubnd-1,xa,86,29227,Thạnh Phong,ubnd,,"ấp Giao Hòa A, xã Thạnh Phong",,,02753.876.107,,https://thanhphong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29242-cong_an-1,xa,86,29242,Trà Vinh,cong_an,,"15, Trần Quốc Tuấn, Khóm 4, P. Trà Vinh",,,02943856505,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
 29242-hcc-1,xa,86,29242,Trà Vinh,hcc,,"Số 09 Lê Thánh Tôn, phường Trà Vinh",,,0949 390 528,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29242-ubnd-1,xa,86,29242,Trà Vinh,ubnd,,"Số 09 Lê Thánh Tôn, phường Trà Vinh",,,,travinh@vinhlong.gov.vn,https://travinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29254-cong_an-1,xa,86,29254,Nguyệt Hóa,cong_an,,"Ấp Cổ Tháp B, phường Nguyệt Hoá",,,02943842692,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29254-hcc-1,xa,86,29254,Nguyệt Hóa,hcc,,"Số 52, đường Sơn Thông, Khóm 1, phường Nguyệt Hóa",,,0984 647 684,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29254-ubnd-1,xa,86,29254,Nguyệt Hóa,ubnd,,"Số 25, đường Võ Nguyên Giáp, phường Nguyệt Hóa",,,02943862431,nguyethoa@vinhlong.gov.vn,https://nguyethoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29263-cong_an-1,xa,86,29263,Long Đức,cong_an,,"07, Lý Tự Trọng, Khóm 1, phường Long Đức",,,02943852497,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
 29263-hcc-1,xa,86,29263,Long Đức,hcc,,"Số 62, đường 30/4, phường Long Đức",,,0919 328 528,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29263-ubnd-1,xa,86,29263,Long Đức,ubnd,,"Số 62, Đường 30/4, khóm Vĩnh Hội, phường Long Đức",,,,longduc@vinhlong.gov.vn,https://longduc.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29266-cong_an-1,xa,86,29266,Càng Long,cong_an,,"QL 53, Khóm 3, xã Càng Long",,,02943882381,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29266-hcc-1,xa,86,29266,Càng Long,hcc,,"Khóm 3, xã Càng Long",,,0383 399 319,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
+29275-cong_an-1,xa,86,29275,An Trường,cong_an,,"Ấp 9B, xã An Trường",,,02943887888,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29275-hcc-1,xa,86,29275,An Trường,hcc,,"Ấp 7A, xã An Trường",,,02943 575 447,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29275-ubnd-1,xa,86,29275,An Trường,ubnd,,"ấp 7, xã An Trường",,,0294 357 5447,antruong@vinhlong.gov.vn,https://antruong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29278-cong_an-1,xa,86,29278,Tân An,cong_an,,"Ấp Tân An Chợ, xã Tân An",,,02943886937,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29278-hcc-1,xa,86,29278,Tân An,hcc,,"Ấp Lưu Tư, xã Tân An",,,0939 987 372,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29278-ubnd-1,xa,86,29278,Tân An,ubnd,,"Ấp Lưu Tư, Xã Tân An",,,02943.552112,,https://tanan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29287-cong_an-1,xa,86,29287,Bình Phú,cong_an,,"Ấp Đầu Giồng, xã Bình Phú",,,02943880059,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29287-hcc-1,xa,86,29287,Bình Phú,hcc,,"Ấp Nguyệt Lãng A, xã Bình Phú",,,02943 888 339,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29287-ubnd-1,xa,86,29287,Bình Phú,ubnd,,Ấp Nguyệt Lãng A xã Bình Phú tỉnh Vĩnh Long,,,02943.888.139,,https://binhphu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29302-cong_an-1,xa,86,29302,Nhị Long,cong_an,,"Ấp Mỹ Hiệp, xã Nhị Long",,,02943889020,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29302-hcc-1,xa,86,29302,Nhị Long,hcc,,"Ấp Đon, xã Nhị Long",,,0888 942 929,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29302-ubnd-1,xa,86,29302,Nhị Long,ubnd,,"Ủy ban nhân dân xã Nhị Long, ấp Dừa Đỏ, xã Nhị Long",,,02943.881 124,,https://nhilong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29308-cong_an-1,xa,86,29308,Cầu Kè,cong_an,,"Khóm 4, xã Cầu Kè",,,02943834046,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29308-hcc-1,xa,86,29308,Cầu Kè,hcc,,"Khóm 4, xã Cầu Kè",,,0388 674 601,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29308-ubnd-1,xa,86,29308,Cầu Kè,ubnd,,"Số 27, Trần Phú, ấp 3, xã Cầu Kè",,,02943834027,cauke@vinhlong.gov.vn,https://cauke.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29317-cong_an-1,xa,86,29317,An Phú Tân,cong_an,,"Ấp Chông Nô 3, xã An Phú Tân",,,02943715113,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29317-hcc-1,xa,86,29317,An Phú Tân,hcc,,"Ấp An Trại, xã An Phú Tân",,,0982 995 252,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29317-ubnd-1,xa,86,29317,An Phú Tân,ubnd,,"ấp An Trại, xã An Phú Tân",,,02943.719.844,ttcuong.anphutan@vinhlong.gov.vn,https://anphutan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29329-cong_an-1,xa,86,29329,Phong Thạnh,cong_an,,"Ấp 3, xã Phong Thạnh",,,02943816656,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29329-hcc-1,xa,86,29329,Phong Thạnh,hcc,,"Ấp 1, xã Phong Thạnh",,,0988 654 182,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29329-ubnd-1,xa,86,29329,Phong Thạnh,ubnd,,"Ấp Chợ, xã Phong Thạnh",,,02943 811 295,phongthanh@vinhlong.gov.vn,https://phongthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29335-cong_an-1,xa,86,29335,Tam Ngãi,cong_an,,"Ấp Ngọc Hồ, xã Tam Ngãi",,,02943950368,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29335-hcc-1,xa,86,29335,Tam Ngãi,hcc,,"Ấp Ô Chích, xã Tam Ngãi",,,0987 785 234,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29335-ubnd-1,xa,86,29335,Tam Ngãi,ubnd,,"ấp Ô Chích, xã Tam Ngãi",,,02943950277,ntvu.tamngai@vinhlong.gov.vn,https://tamngai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29341-cong_an-1,xa,86,29341,Tiểu Cần,cong_an,,"Khóm 2, xã Tiểu Cần",,,02943614051,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29341-hcc-1,xa,86,29341,Tiểu Cần,hcc,,"Khóm 4, xã Tiểu Cần",,,0977 806 858,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29341-ubnd-1,xa,86,29341,Tiểu Cần,ubnd,,"Ấp Cần Chông, xã Tiểu Cần",,,02943 822070,ubnd.tieucan@vinhlong.gov.vn,https://tieucan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29362-cong_an-1,xa,86,29362,Hùng Hòa,cong_an,,"Ấp Từ Ô, xã Hùng Hoà",,,02943640618,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ; Nguồn viết ""Áp"""
 29362-hcc-1,xa,86,29362,Hùng Hòa,hcc,,"Ấp Chợ, xã Hùng Hòa",,,0962 369 139,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29362-ubnd-1,xa,86,29362,Hùng Hòa,ubnd,,"Ấp Rạch Lợp, xã Hùng Hòa",,,02943.636.765,hunghoa@vinhlong.gov.vn,https://hunghoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29365-cong_an-1,xa,86,29365,Tập Ngãi,cong_an,,"Ấp Tân Đại, xã Tập Ngãi",,,02943618641,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29365-hcc-1,xa,86,29365,Tập Ngãi,hcc,,"Ấp Ngãi Trung, xã Tập Ngãi",,,0909 218 799,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29365-ubnd-1,xa,86,29365,Tập Ngãi,ubnd,,"Ấp Ngãi Trung, xã Tập Ngãi",,,02943.618.455,ubnd.tapngai@vinhlong.gov.vn,https://tapngai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29371-cong_an-1,xa,86,29371,Tân Hòa,cong_an,,"Khóm 4, xã Tân Hoà",,,02943824113,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29371-hcc-1,xa,86,29371,Tân Hòa,hcc,,"Ấp Tân Thành Đông, xã Tân Hòa",,,0901 072 589,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29371-ubnd-1,xa,86,29371,Tân Hòa,ubnd,,"Ấp 7, xã Tân Hoà",,,0294.3616.868,ubnd.tanhoa@vinhlong.gov.vn,https://tanhoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29374-cong_an-1,xa,86,29374,Châu Thành,cong_an,,"Số 299, đường 2/9, Khóm 2, xã Châu Thành",,,02943872064,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
 29374-hcc-1,xa,86,29374,Châu Thành,hcc,,"Số 208, đường 2/9, Khóm 2, xã Châu Thành",,,02943 567 567,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29374-ubnd-1,xa,86,29374,Châu Thành,ubnd,,"Số 208, đường 2/9, Ấp Đa Lộc, xã Châu Thành",,,02943.872.072,chauthanh@vinhlong.gov.vn,https://chauthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29386-cong_an-1,xa,86,29386,Song Lộc,cong_an,,"Đường Lê Văn Tám, ấp Sâm Bua, xã Song Lộc",,,02943898006,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29386-hcc-1,xa,86,29386,Song Lộc,hcc,,"Ấp Hòa Lạc C, xã Song Lộc",,,02943 896 990,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29386-ubnd-1,xa,86,29386,Song Lộc,ubnd,,"ấp Hòa Lạc, xã Song Lộc",,,02943.896.990,songloc@vinhlong.gov.vn,https://songloc.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29398-cong_an-1,xa,86,29398,Hòa Thuận,cong_an,,"Số 01, đường Hùng Vương, phường Hoà Thuận",,,02943855107,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
 29398-hcc-1,xa,86,29398,Hòa Thuận,hcc,,"Số 244, đường Hùng Vương nối dài, ấp Đa Cần, phường Hòa Thuận",,,0839 470 999,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29398-ubnd-1,xa,86,29398,Hòa Thuận,ubnd,,"Số 151 đường Hùng Vương, khóm Bích Trì, phường Hòa Thuận",,,02943.844.110,hoathuan@vinhlong.gov.vn,https://hoathuan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29407-cong_an-1,xa,86,29407,Hưng Mỹ,cong_an,,"Ấp Đại Thôn, xã Hưng Mỹ",,,02943890539,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29407-hcc-1,xa,86,29407,Hưng Mỹ,hcc,,"Ấp Rạch Vồn, xã Hưng Mỹ",,,02943 599 236,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29407-ubnd-1,xa,86,29407,Hưng Mỹ,ubnd,,"ấp Rạch Vồn, xã Hưng Mỹ",,,02943.599236,hungmy@vinhlong.gov.vn,https://hungmy.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29410-cong_an-1,xa,86,29410,Hòa Minh,cong_an,,"Ấp Đại Thôn A, Xã Hoà Minh",,,02943899477,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29410-hcc-1,xa,86,29410,Hòa Minh,hcc,,"Ấp Đại Thôn A, xã Hòa Minh",,,0949 214 709,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29410-ubnd-1,xa,86,29410,Hòa Minh,ubnd,,"Ấp Đại Thôn A, xã Hòa Minh",,,02943899017,ntcan.hoaminh@vinhlong.gov.vn,https://hoaminh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29413-cong_an-1,xa,86,29413,Long Hòa,cong_an,,"Ấp Rạch Gốc, Xã Long Hoà",,,02943799319,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29413-hcc-1,xa,86,29413,Long Hòa,hcc,,"Ấp Rạch Gốc, xã Long Hòa",,,02943 799 102,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29413-ubnd-1,xa,86,29413,Long Hòa,ubnd,,"ấp Rạch Gốc, xã Long Hòa",,,02943799102,longhoa@vinhlong.gov.vn,https://longhoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29416-cong_an-1,xa,86,29416,Cầu Ngang,cong_an,,Ấp Mỹ Cẩm B,,,02943823893,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn ghi ""Cơ sở chính:"" trước địa chỉ; Nguồn viết ""Áp"""
 29416-hcc-1,xa,86,29416,Cầu Ngang,hcc,,"Khóm Minh Thuận A, xã Cầu Ngang",,,0917 455 315,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(TT Cầu Ngang cũ)""."
 29416-ubnd-1,xa,86,29416,Cầu Ngang,ubnd,,"Ấp Minh Thuận A, Xã Cầu Ngang",,,0294.3825.017,ubnd.caungang@vinhlong.gov.vn,https://caungang.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29419-cong_an-1,xa,86,29419,Mỹ Long,cong_an,,"Ấp Bến Kinh, xã Mỹ Long",,,02943531700,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29419-hcc-1,xa,86,29419,Mỹ Long,hcc,,"Khóm II, xã Mỹ Long",,,0984 132 756,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(TT Mỹ Long cũ)""."
 29419-ubnd-1,xa,86,29419,Mỹ Long,ubnd,,"Ấp Bến Đáy, xã Mỹ Long",,,02943.829.136,tvngoc.mylong@vinhlong.gov.vn,https://mylong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29431-cong_an-1,xa,86,29431,Vinh Kim,cong_an,,"Ấp Trà Cuôn, xã Vinh Kim",,,02943827888,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29431-hcc-1,xa,86,29431,Vinh Kim,hcc,,"Ấp Chà Và, xã Vinh Kim",,,0389 771 224,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29431-ubnd-1,xa,86,29431,Vinh Kim,ubnd,,"Ấp Chà Và, xã Vinh Kim",,,0294.3827.141,vinhkim@vinhlong.gov.vn,https://vinhkim.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29446-cong_an-1,xa,86,29446,Nhị Trường,cong_an,,"Ấp Sóc Cụt, xã Nhị Trường",,,02943720070,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29446-hcc-1,xa,86,29446,Nhị Trường,hcc,,"Ấp Nô Lựa A, xã Nhị Trường",,,0974 829 849,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29446-ubnd-1,xa,86,29446,Nhị Trường,ubnd,,"Ấp Nô Lựa A, xã Nhị Trường",,,02943.720.666,nhitruong@vinhlong.gov.vn,https://nhitruong.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29455-cong_an-1,xa,86,29455,Hiệp Mỹ,cong_an,,"Ấp Sơn Lang, xã Hiệp Mỹ",,,02943820155,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29455-hcc-1,xa,86,29455,Hiệp Mỹ,hcc,,"Ấp Chợ, xã Hiệp Mỹ",,,0979 179 046,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29455-ubnd-1,xa,86,29455,Hiệp Mỹ,ubnd,,"Ấp Ô Lắc, Xã Hiệp Mỹ",,,02943820444,,https://hiepmy.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29461-cong_an-1,xa,86,29461,Trà Cú,cong_an,,"Khóm 4, Xã Trà Cú",,,02943875050,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29461-hcc-1,xa,86,29461,Trà Cú,hcc,,"Khóm 5, xã Trà Cú",,,02943 875 070,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
+29467-cong_an-1,xa,86,29467,Tập Sơn,cong_an,,"Ấp Chợ Dưới, xã Trà Cú",,,02943877352,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp""; Nguồn ghi địa chỉ ở xã Trà Cú"
 29467-hcc-1,xa,86,29467,Tập Sơn,hcc,,"Ấp Đông Sơn, xã Tập Sơn",,,0294 879 090,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29467-ubnd-1,xa,86,29467,Tập Sơn,ubnd,,"ấp Ô, xã Tập Sơn",,,02943736789,tapson@vinhlong.gov.vn,https://tapson.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29476-cong_an-1,xa,86,29476,Lưu Nghiệp Anh,cong_an,,"Ấp Chợ, xã Lưu Nghiệp Anh",,,02943871279,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29476-hcc-1,xa,86,29476,Lưu Nghiệp Anh,hcc,,"Ấp Chợ, xã Lưu Nghiệp Anh",,,02943 871 007,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29476-ubnd-1,xa,86,29476,Lưu Nghiệp Anh,ubnd,,"ấp Chợ, xã Lưu Nghiệp Anh",,,02943871007,luunghiepanh@vinhlong.gov.vn,https://luunghiepanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29489-cong_an-1,xa,86,29489,Hàm Giang,cong_an,,"Ấp Chợ, xã Hàm Giang",,,02943550387,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29489-hcc-1,xa,86,29489,Hàm Giang,hcc,,"Ấp Vàm Ray A, xã Hàm Giang",,,02943 696 488,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29489-ubnd-1,xa,86,29489,Hàm Giang,ubnd,,"Ấp Vàm Ray, xã Hàm Giang",,,02943 737 777,hamgiang@vinhlong.gov.vn,https://hamgiang.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29491-cong_an-1,xa,86,29491,Đại An,cong_an,,"Khóm 3, xã Đại An",,,02943686614,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29491-hcc-1,xa,86,29491,Đại An,hcc,,"Ấp Chợ, xã Đại An",,,02943 878 137,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29491-ubnd-1,xa,86,29491,Đại An,ubnd,,"ấp Chợ, xã Đại An",,,02943.878.137,daian@vinhlong.gov.vn,https://daian.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29497-cong_an-1,xa,86,29497,Đôn Châu,cong_an,,"Ấp Lang Ban Chợ, xã Đôn Châu",,,02943776093,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29497-hcc-1,xa,86,29497,Đôn Châu,hcc,,"Ấp Chợ, xã Đôn Châu",,,0907 078 786,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29497-ubnd-1,xa,86,29497,Đôn Châu,ubnd,,"ấp Chợ, xã Đôn Châu, tỉnh Vinh Long",,,02943876289,donchau@vinhlong.gov.vn,https://donchau.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29506-cong_an-1,xa,86,29506,Long Hiệp,cong_an,,"Ấp Nô Men, xã Long Hiệp",,,02943675286,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29506-hcc-1,xa,86,29506,Long Hiệp,hcc,,"Ấp Chợ, xã Long Hiệp",,,02943 671 133,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29506-ubnd-1,xa,86,29506,Long Hiệp,ubnd,,"ấp Chợ, xã Long Hiệp",,,0294 3606 668,,https://longhiep.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29512-cong_an-1,xa,86,29512,Duyên Hải,cong_an,,"Số 23, đường 3/2, Khóm 1, phường Duyên Hải",,,02942216423,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
 29512-hcc-1,xa,86,29512,Duyên Hải,hcc,,"Khóm 1, phường Duyên Hải",,,0367 269 789,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29512-ubnd-1,xa,86,29512,Duyên Hải,ubnd,,"Số 14, Đường 3/2, Khóm 1, Phường Duyên Hải",,,0294 3832 016,duyenhai@vinhlong.gov.vn,https://duyenhai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29513-cong_an-1,xa,86,29513,Long Thành,cong_an,,"Khóm 6, xã Long Thành",,,02943837349,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29513-hcc-1,xa,86,29513,Long Thành,hcc,,"Khóm 3, xã Long Thành",,,0386 939 495,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29513-ubnd-1,xa,86,29513,Long Thành,ubnd,,"Ấp 3, xã Long Thành",,,02943.837.027,longthanh@vinhlong.gov.vn,https://longthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29516-cong_an-1,xa,86,29516,Trường Long Hòa,cong_an,,"Ấp Ba Động, phường Trường Long Hoà",,,02943839456,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29516-hcc-1,xa,86,29516,Trường Long Hòa,hcc,,"Khóm 1, phường Trường Long Hòa",,,0988 003 041,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29516-ubnd-1,xa,86,29516,Trường Long Hòa,ubnd,,"Số 265, khóm Bến Giá, phường Trường Long Hòa",,,02943836333,ubnd.truonglonghoa@vinhlong.gov.vn,https://truonglonghoa.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29518-cong_an-1,xa,86,29518,Long Hữu,cong_an,,"Ấp 17, xã Long Hữu",,,02943836346,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29518-hcc-1,xa,86,29518,Long Hữu,hcc,,"Ấp 17, xã Long Hữu",,,0919 895 656,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29518-ubnd-1,xa,86,29518,Long Hữu,ubnd,,"ấp 17, xã Long Hữu",,,02943.836.099,hvmau.longhuu@vinhlong.gov.vn,https://longhuu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29530-cong_an-1,xa,86,29530,Ngũ Lạc,cong_an,,"Ấp Mé Láng, xã Ngũ Lạc",,,,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp""; Nguồn ghi số trực ban 029438838428 (12 chữ số), không chép"
 29530-hcc-1,xa,86,29530,Ngũ Lạc,hcc,,"Ấp Mé Láng, xã Ngũ Lạc",,,02943 737 303,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29530-ubnd-1,xa,86,29530,Ngũ Lạc,ubnd,,"Ấp Mé Láng, xã Ngũ Lạc",,,0294 3738 345,,https://ngulac.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29533-cong_an-1,xa,86,29533,Long Vĩnh,cong_an,,"Ấp Kênh Đào, xã Long Vĩnh",,,02943830068,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29533-hcc-1,xa,86,29533,Long Vĩnh,hcc,,"Ấp Kinh Đào, xã Long Vĩnh",,,02943 738 005,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29533-ubnd-1,xa,86,29533,Long Vĩnh,ubnd,,"Ấp Kinh Đào, xã Long Vĩnh",,,02943830023,longvinh@vinhlong.gov.vn,https://longvinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29536-cong_an-1,xa,86,29536,Đông Hải,cong_an,,"Ấp Định An, xã Đông Hải",,,02943737342,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29536-hcc-1,xa,86,29536,Đông Hải,hcc,,"Ấp Định An, xã Đông Hải",,,02943 830 023,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29536-ubnd-1,xa,86,29536,Đông Hải,ubnd,,"ấp Định An, xã Đông Hải",,,02943737123,donghai@vinhlong.gov.vn,https://donghai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29551-cong_an-1,xa,86,29551,Long Châu,cong_an,,"78A, Lê Văn Tám, phường Long Châu",,,02703823536,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29551-hcc-1,xa,86,29551,Long Châu,hcc,,"Số 8, đường Võ Văn Kiệt, phường Long Châu",,,02703 823 446,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29551-ubnd-1,xa,86,29551,Long Châu,ubnd,,"Số 08 đường Võ Văn Kiệt, phường Long Châu",,,02703.836.883,longchau@vinhlong.gov.vn,https://longchau.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29557-cong_an-1,xa,86,29557,Phước Hậu,cong_an,,"54, Mậu Thân, phường Phước Hậu",,,02703829463,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29557-hcc-1,xa,86,29557,Phước Hậu,hcc,,"Số 54, đường Mậu Thân, phường Phước Hậu",,,02703 888 138,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29557-ubnd-1,xa,86,29557,Phước Hậu,ubnd,,"54 Mậu Thân, Phường Phước Hậu",,,02703.888080,phuochau@vinhlong.gov.vn,https://phuochau.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29566-cong_an-1,xa,86,29566,Tân Ngãi,cong_an,,"39B, Quốc lộ 80, Khóm Mỹ Phú, phường Tân Ngãi",,,02703822821,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29566-hcc-1,xa,86,29566,Tân Ngãi,hcc,,"Khóm Tân Phú, phường Tân Ngãi",,,02703 823 954,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29566-ubnd-1,xa,86,29566,Tân Ngãi,ubnd,,"38D Khóm Tân Phú, Phường Tân Ngãi",,,,tanngai@vinhlong.gov.vn,https://tanngai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29584-cong_an-1,xa,86,29584,An Bình,cong_an,,"Ấp Phú Mỹ 2, xã An Bình",,,02703859245,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29584-hcc-1,xa,86,29584,An Bình,hcc,,"Ấp Bình Thuận 1, xã An Bình",,,02703 859 901,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29584-ubnd-1,xa,86,29584,An Bình,ubnd,,"Ấp Hòa Ninh, xã An Bình",,,02703 859 901,anbinh@vinhlong.gov.vn,https://anbinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29590-cong_an-1,xa,86,29590,Thanh Đức,cong_an,,"19, đường 8 tháng 3, phường Thanh Đức",,,02703823508,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29590-hcc-1,xa,86,29590,Thanh Đức,hcc,,"Khóm Thanh Mỹ 1, phường Thanh Đức",,,02703 850 331,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
+29593-cong_an-1,xa,86,29593,Tân Hạnh,cong_an,,"39/13, Khóm Tân An, phường Tân Hạnh",,,02703811941,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29593-hcc-1,xa,86,29593,Tân Hạnh,hcc,,"Số 39/13, khóm Tân An, phường Tân Hạnh",,,02703 811 345,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29593-ubnd-1,xa,86,29593,Tân Hạnh,ubnd,,"Số 39/13 Khóm Tân An, phường Tân Hạnh",,,02703811870,bbtap.tanhanh@vinhlong.gov.vn,https://tanhanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29602-cong_an-1,xa,86,29602,Long Hồ,cong_an,,"Khóm 1, xã Long Hồ",,,02703851852,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29602-hcc-1,xa,86,29602,Long Hồ,hcc,,"Khóm 5, xã Long Hồ",,,02703 850 348,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29602-ubnd-1,xa,86,29602,Long Hồ,ubnd,,"ấp Phú Đức, xã Long Hồ",,,02703850250,longho@vinhlong.gov.vn,https://longho.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29611-cong_an-1,xa,86,29611,Phú Quới,cong_an,,"Ấp Phước Long, xã Phú Quới",,,02703811090,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29611-hcc-1,xa,86,29611,Phú Quới,hcc,,"Ấp Phú Long A, xã Phú Quới",,,02703 811 124,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29611-ubnd-1,xa,86,29611,Phú Quới,ubnd,,"Ấp Phú Long A, xã Phú Quới",,,02703.811.124,phuquoi@vinhlong.gov.vn,https://phuquoi.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29623-cong_an-1,xa,86,29623,Nhơn Phú,cong_an,,"Tổ 17, ấp Cái Kè, xã Nhơn Phú",,,02703849614,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29623-hcc-1,xa,86,29623,Nhơn Phú,hcc,,"Ấp Chợ, xã Nhơn Phú",,,02703 849 915,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29623-ubnd-1,xa,86,29623,Nhơn Phú,ubnd,,"Ấp Chợ, xã Nhơn Phú",,,02703.849.915,nhonphu@vinhlong.gov.vn,https://nhonphu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29638-cong_an-1,xa,86,29638,Bình Phước,cong_an,,"Ấp Phước Tường, xã Bình Phước",,,02703937233,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29638-hcc-1,xa,86,29638,Bình Phước,hcc,,"Ấp Bình Tịnh B, xã Bình Phước",,,02703 840 287,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29638-ubnd-1,xa,86,29638,Bình Phước,ubnd,,"ấp Phước Trinh, xã Bình Phước",,,02703940287,binhphuoc@vinhlong.gov.vn,https://binhphuoc.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29641-cong_an-1,xa,86,29641,Cái Nhum,cong_an,,"21, Nguyễn Trãi, Khóm 1, xã Cái Nhum",,,02703933339,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29641-hcc-1,xa,86,29641,Cái Nhum,hcc,,"Khóm 1, xã Cái Nhum",,,02703 840 941,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29641-ubnd-1,xa,86,29641,Cái Nhum,ubnd,,"Khóm 1, xã Cái Nhum",,,0270.3840232,tthdinh.cainhum@vinhlong.gov.vn,https://cainhum.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29653-cong_an-1,xa,86,29653,Tân Long Hội,cong_an,,"Tổ 12, ấp Tân Hiền, xã Tân Long Hội",,,02703841636,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29653-hcc-1,xa,86,29653,Tân Long Hội,hcc,,"Ấp Tân Hiệp, xã Tân Long Hội",,,02703 933 260,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29653-ubnd-1,xa,86,29653,Tân Long Hội,ubnd,,"Ấp Tân Hiệp, xã Tân Long Hội",,,02703.933.260,,https://tanlonghoi.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29659-cong_an-1,xa,86,29659,Trung Thành,cong_an,,"99, Nguyễn Thị Hồng, ấp Phong Thới, xã Trung Thành",,,02703976350,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29659-hcc-1,xa,86,29659,Trung Thành,hcc,,"Khóm 2, xã Trung Thành",,,02703 871 274,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29659-ubnd-1,xa,86,29659,Trung Thành,ubnd,,"Ấp Trung Thành, xã Trung Thành",,,0270 3870207,trungthanh@vinhlong.gov.vn,https://trungthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29668-cong_an-1,xa,86,29668,Quới An,cong_an,,"Ấp Rạch Đôi, xã Quới An",,,02703993158,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29668-hcc-1,xa,86,29668,Quới An,hcc,,"Ấp Vàm An, xã Quới An",,,0909 142 248,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29668-ubnd-1,xa,86,29668,Quới An,ubnd,,"ấp Vàm An, xã Quới An",,,02703 979 229,quoian@vinhlong.gov.vn,https://quoian.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29677-cong_an-1,xa,86,29677,Quới Thiện,cong_an,,"Ấp Thái Bình, xã Quới Thiện",,,02703980745,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29677-hcc-1,xa,86,29677,Quới Thiện,hcc,,"Ấp Thái Bình, xã Quới Thiện",,,02703 980 632,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29677-ubnd-1,xa,86,29677,Quới Thiện,ubnd,,ấp Thái Bình xã Quới Thiện tỉnh Vĩnh Long,,,02703 986 222,quoithien@vinhlong.gov.vn,https://quoithien.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29683-cong_an-1,xa,86,29683,Trung Hiệp,cong_an,,"Ấp 8, xã Trung Hiệp",,,02703874200,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29683-hcc-1,xa,86,29683,Trung Hiệp,hcc,,"Ấp Rạch Ngay, xã Trung Hiệp",,,0354 485 098,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29683-ubnd-1,xa,86,29683,Trung Hiệp,ubnd,,"Ấp Mướp Sát, xã Trung Hiệp",,,02703 870 503,trunghiep@vinhlong.gov.vn,https://trunghiep.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29698-cong_an-1,xa,86,29698,Trung Ngãi,cong_an,,"Ấp Phú Tiên, xã Trung Ngãi",,,02703978456,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29698-hcc-1,xa,86,29698,Trung Ngãi,hcc,,"Ấp Giồng Ké, xã Trung Ngãi",,,02703 870 403,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29698-ubnd-1,xa,86,29698,Trung Ngãi,ubnd,,"Ấp Giồng Ké, xã Trung Ngãi",,,,trungngai@vinhlong.gov.vn,https://trungngai.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+29701-cong_an-1,xa,86,29701,Hiếu Phụng,cong_an,,"Ấp Tân Quang, xã Hiếu Phụng",,,02703874354,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29701-hcc-1,xa,86,29701,Hiếu Phụng,hcc,,"Ấp Phú Cường, xã Hiếu Phụng",,,02703 987 550,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29701-ubnd-1,xa,86,29701,Hiếu Phụng,ubnd,,ấp Phú Cường xã Hiếu Phụng tỉnh Vĩnh Long,,,02703.987.055,hieuphung@vinhlong.gov.vn,https://hieuphung.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29713-cong_an-1,xa,86,29713,Hiếu Thành,cong_an,,"Ấp Hiếu Trung A, xã Hiếu Thành",,,02703990888,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29713-hcc-1,xa,86,29713,Hiếu Thành,hcc,,"Ấp Hiếu Xuân Tây, xã Hiếu Thành",,,02703 874 078,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29713-ubnd-1,xa,86,29713,Hiếu Thành,ubnd,,"ấp Hiếu Xuân, xã Hiếu Thành",,,02703.990151,hieuthanh@vinhlong.gov.vn,https://hieuthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29719-cong_an-1,xa,86,29719,Tam Bình,cong_an,,"19/7, Khóm 3, xã Tam Bình",,,02703860843,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29719-hcc-1,xa,86,29719,Tam Bình,hcc,,"Khóm 1, xã Tam Bình",,,02703 711 773,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29719-ubnd-1,xa,86,29719,Tam Bình,ubnd,,"Đường Lưu Văn Liệt, Ấp 1, xã Tam Bình",,,02703.860712,ubnd.tambinh@vinhlong.gov.vn,https://tambinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29728-cong_an-1,xa,86,29728,Cái Ngang,cong_an,,"Đường tỉnh 909, ấp 9, xã Cái Ngang",,,02703717616,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29728-hcc-1,xa,86,29728,Cái Ngang,hcc,,"Ấp 5B, xã Cái Ngang",,,02703 718 021,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29728-ubnd-1,xa,86,29728,Cái Ngang,ubnd,,"Ấp Rạch Gỗ, xã Cái Ngang",,,02703.718.721,caingang@vinhlong.gov.vn,https://caingang.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29734-cong_an-1,xa,86,29734,Hòa Hiệp,cong_an,,"Ấp 10, xã Hòa Hiệp",,,02703716198,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29734-hcc-1,xa,86,29734,Hòa Hiệp,hcc,,"Ấp 2A, xã Hòa Hiệp",,,02703 860 556,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29734-ubnd-1,xa,86,29734,Hòa Hiệp,ubnd,,"ấp Hòa Thuận, xã Hòa Hiệp",,,02703 860643,ubnd.hoahiep@vinhlong.gov.vn,https://hoahiep.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29740-cong_an-1,xa,86,29740,Song Phú,cong_an,,"Ấp Phú Sơn A, xã Song Phú",,,02703864543,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29740-hcc-1,xa,86,29740,Song Phú,hcc,,"Ấp Phú Trường Yên, xã Song Phú",,,02703 864 228,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29740-ubnd-1,xa,86,29740,Song Phú,ubnd,,"ấp Phú Trường Yên, xã Song Phú",,,02703.864.228,,https://songphu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29767-cong_an-1,xa,86,29767,Ngãi Tứ,cong_an,,"Ấp An Phong, xã Ngãi Tứ",,,02703720217,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29767-hcc-1,xa,86,29767,Ngãi Tứ,hcc,,"Ấp An Phú Tân, xã Ngãi Tứ",,,02703 719 888,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29767-ubnd-1,xa,86,29767,Ngãi Tứ,ubnd,,"Ấp An Phú Tân, xã Ngãi Tứ",,,02703719888,pvhxh.ngaitu@vinhlong.gov.vn,https://ngaitu.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29770-cong_an-1,xa,86,29770,Cái Vồn,cong_an,,"41, Nguyễn Văn Thành, Khóm 1, phường Cái Vồn",,,02703890325,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29770-hcc-1,xa,86,29770,Cái Vồn,hcc,,"Khóm 1, phường Cái Vồn",,,02703 543 567,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29770-ubnd-1,xa,86,29770,Cái Vồn,ubnd,,"Khóm 1, Phường Cái vồn",,,02703.897.979,vpubnd.caivon@vinhlong.gov.vn,https://caivon.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29771-cong_an-1,xa,86,29771,Bình Minh,cong_an,,"208 Nguyễn Văn Thành, Tổ 1, Khóm 5",,,02703742128,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29771-hcc-1,xa,86,29771,Bình Minh,hcc,,"Số 194, đường Nguyễn Văn Thảnh, Khóm 5, phường Bình Minh",,,02703 891 990,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29771-ubnd-1,xa,86,29771,Bình Minh,ubnd,,"số 194, đường Nguyễn Văn Thảnh, phường Bình Minh",,,02703.890322,binhminh@vinhlong.gov.vn,https://binhminh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29785-cong_an-1,xa,86,29785,Tân Lược,cong_an,,"ấp Tân Lộc, xã Tân Lược",,,02703754136,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29785-hcc-1,xa,86,29785,Tân Lược,hcc,,"Ấp Tân Vĩnh, xã Tân Lược",,,02703 754 666,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29785-ubnd-1,xa,86,29785,Tân Lược,ubnd,,"ẤP Tân Vĩnh, xã Tân Lược",,,02703.763368,tanluoc@vinhlong.gov.vn,https://tanluoc.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29788-cong_an-1,xa,86,29788,Mỹ Thuận,cong_an,,"Tổ 4, ấp Thành Thuận, xã Mỹ Thuận",,,02703764789,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29788-hcc-1,xa,86,29788,Mỹ Thuận,hcc,,"Ấp Hòa Thới, xã Mỹ Thuận",,,0909 101 114,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29788-ubnd-1,xa,86,29788,Mỹ Thuận,ubnd,,"ấp Hòa Thới, xã Mỹ Thuận",,,02703.763.666,mythuan@vinhlong.gov.vn,https://mythuan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29800-cong_an-1,xa,86,29800,Tân Quới,cong_an,,"Số 717, Tổ 16, ấp Tân Thuận, xã Tân Quới",,,02703760676,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29800-hcc-1,xa,86,29800,Tân Quới,hcc,,"Ấp Thành Quới, xã Tân Quới",,,02703 766 226,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29800-ubnd-1,xa,86,29800,Tân Quới,ubnd,,"ấp Thành Quới, xã Tân Quới",,,02703.759.333,tanquoi@vinhlong.gov.vn,https://tanquoi.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29812-cong_an-1,xa,86,29812,Đông Thành,cong_an,,"49, Lưu Nhơn Sâm, Khóm Đông Thuận, phường Đông Thành",,,02703722999,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29812-hcc-1,xa,86,29812,Đông Thành,hcc,,"Tổ 13, Đông Hậu, phường Đông Thành",,,02703 890 101,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29812-ubnd-1,xa,86,29812,Đông Thành,ubnd,,"Tổ 11, khóm Đông Hậu, phường Đông Thành",,,02703.890.101,dongthanh@vinhlong.gov.vn,https://dongthanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29821-cong_an-1,xa,86,29821,Trà Ôn,cong_an,,"99, Trưng Nhị, Khu 5, xã Trà Ôn",,,02703770268,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29821-hcc-1,xa,86,29821,Trà Ôn,hcc,,"Số 180, đường 30/4, Khu 5, xã Trà Ôn",,,02703 772 200,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29821-ubnd-1,xa,86,29821,Trà Ôn,ubnd,,"số 180, đường 30/4, xã Trà Ôn",,,0270.3770204,bbtap.traon@vinhlong.gov.vn,https://traon.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29830-cong_an-1,xa,86,29830,Hòa Bình,cong_an,,"Tổ 18, ấp Tường Hưng, xã Hòa Bình",,,02703722301,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,
 29830-hcc-1,xa,86,29830,Hòa Bình,hcc,,"Ấp Ngãi Hòa, xã Hòa Bình",,,02703 722 228,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29830-ubnd-1,xa,86,29830,Hòa Bình,ubnd,,"Ủy ban nhân dân xã Hòa Bình (ấp Hiệp Hòa, xã Hòa Bình, tỉnh Vĩnh Long)",,,02703 722228,ubnd.hoabinh@vinhlong.gov.vn,https://hoabinh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29836-cong_an-1,xa,86,29836,Trà Côn,cong_an,,"Tổ 8, Ấp Mỹ An, xã Trà Côn",,,02703723327,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29836-hcc-1,xa,86,29836,Trà Côn,hcc,,"Ấp Trà Ngoa, xã Trà Côn",,,0918 639 833,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29836-ubnd-1,xa,86,29836,Trà Côn,ubnd,,"Ấp Trà Ngoa, xã Trà Côn",,,02703 723 312,hvtkhuong.tracon@vinhlong.gov.vn,https://tracon.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29845-cong_an-1,xa,86,29845,Vĩnh Xuân,cong_an,,"Ấp Khu Phố, xã Vĩnh Xuân",,,02703884213,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp""; Văn bản ghi thêm 1 số điện thoại khác"
 29845-hcc-1,xa,86,29845,Vĩnh Xuân,hcc,,"Ấp Vĩnh Trinh, xã Vĩnh Xuân",,,02703 884 237,,,,,,,vl-ttpvhcc-124-2025,2026-12-25,transcribed,
 29845-ubnd-1,xa,86,29845,Vĩnh Xuân,ubnd,,"ấp Vĩnh Trinh, xã Vĩnh Xuân",,,0270.3884.237,vinhxuan@vinhlong.gov.vn,https://vinhxuan.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
+29857-cong_an-1,xa,86,29857,Lục Sĩ Thành,cong_an,,"Ấp Tân An, xã Lục Sĩ Thành",,,02703780708,,,,,,,ld-vl-ca-124-2025,2026-12-23,transcribed,"Nguồn viết ""Áp"""
 29857-ubnd-1,xa,86,29857,Lục Sĩ Thành,ubnd,,"Ấp Tân An, xã Lục Sĩ Thành",,,0270.3780216,ltdat.lucsithanh@vinhlong.gov.vn,https://lucsithanh.vinhlong.gov.vn,,,,,trang-xa-86-2026,2026-12-23,transcribed,
 86-cong_an-1,tinh,86,,,cong_an,Công an tỉnh Vĩnh Long,"71/22A, Phó Cơ Điều, Phường Phước Hậu",,,02703.823.328,bientap.ca@vinhlong.gov.vn,https://congan.vinhlong.gov.vn,,,,,congan-vinhlong-2026,2026-12-23,transcribed,
 86-hcc-1,tinh,86,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Vĩnh Long,"Số 68A, đường Nguyễn Đáng, Khóm 10, phường Long Châu",,,02703.838.616,,,,,,,vl-ttpvhcc-tinh-2026,2026-12-23,transcribed,"Làm việc tại địa chỉ này từ 12/1/2026 (cổng sau Trung tâm Hội nghị - Nhà khách tỉnh); trước đó ở số 12C đường Hoàng Thái Hiếu, phường Long Châu; Văn bản ghi thêm 2 số điện thoại khác"
