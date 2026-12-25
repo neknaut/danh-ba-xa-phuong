@@ -21,7 +21,7 @@ thay các dòng có source_id của nó.
 import re
 import sys
 from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_rows, load_ref
-from offices import PHONE_RE, OLD_LEVEL_RE, EMAIL_RE
+from offices import PHONE_RE, OLD_LEVEL_RE, EMAIL_RE, old_unit_names
 from vn_text import address_lacks_detail, norm_name
 
 CHECKED = "2026-12-23"
@@ -74,6 +74,10 @@ TABLES = [
      {"cols": {"dia_chi_ttpvhcc": "trung_tam_hcc"}}),
     ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ca-tphcm-tru-so-2025.csv", "hcm-ca-168-2025", {},
      {"cols": {"ten_cong_an": "ten_don_vi", "tru_so_chinh": "cong_an"}}),
+    ("19", "19-thai-nguyen.csv", "19-thai-nguyen/ttpvhcc-tinh-thai-nguyen-106-2025.csv", "tn-ttpvhcc-tinh-106-2025", {}),
+    ("46", "46-hue.csv", "46-hue/ca-hue-40-2025.csv", "hue-ca-40-2025", {}, {"paren_note": True}),
+    ("22", "22-quang-ninh.csv", "22-quang-ninh/tru-so-quang-ninh-166-2025.csv", "qni-tru-so-166-2025", {},
+     {"old_mid": True, "keep_other": True}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
@@ -83,6 +87,10 @@ OLD_PLACE_RE = re.compile(r"\s*\(([^()]*\b(?:cũ|huyện)\b[^()]*)\)\s*$", re.I)
 # Tên trong bảng công an: "Công an phường X", "CAP X" (công an phường), "CAX X" (công an xã)
 CA_RE = re.compile(r"^(?:công an|CA[PX])\s+", re.I)
 DESC_RE = re.compile(r"\.?\s*\((?=Tiếp nhận|Bộ phận|Trụ sở)")
+# "(phường X cũ)" giữa địa chỉ: văn bản còn tả nơi đặt theo đơn vị hoặc tòa nhà cũ
+# "(trụ sở Ủy ban nhân dân xã X)" cuối địa chỉ, kể cả khi không ghi "cũ"
+PAREN_NOTE_RE = re.compile(r"\s*\(((?:trụ sở|ủy ban)[^()]*)\)\s*\.?\s*$", re.I)
+OLD_MID_RE = re.compile(r"\([^()]*\bcũ\b[^()]*\)", re.I)
 TEMP_RE = re.compile(r"\s*\(tạm thời\)", re.I)
 PREFIX_RE = re.compile(r"^(xã|phường|đặc khu)\s+", re.I)
 
@@ -114,10 +122,15 @@ def clean(addr, province_name):
 
 def run(code, out_name, raw, source_id, alias, opts, provinces, units):
     """opts (không bắt buộc): cols = đổi tên cột của bản chép sang cột chuẩn; keep = (cột, {giá trị:
-    ghi chú}) chỉ nạp dòng có giá trị đó; phone_note = ghi chú thêm cho dòng có số điện thoại."""
+    ghi chú}) chỉ nạp dòng có giá trị đó; phone_note = ghi chú thêm cho dòng có số điện thoại;
+    paren_note = coi "(trụ sở ...)" cuối địa chỉ là ghi chú dù không ghi "cũ"; old_mid = bỏ (và in ra) địa chỉ còn "(... cũ)" ở giữa; keep_other = office_id đã có từ nguồn khác
+    với địa chỉ khác thì giữ dòng đã có, bỏ dòng của bảng này và in ra."""
     prov = provinces[code]
     by_name = {norm_name(u["unit_name"]): u for u in units.values() if u["province_code"] == code}
-    rows, problems, skipped, thin = [], [], [], []
+    rows, problems, skipped, thin, other = [], [], [], [], []
+    out = OFFICES_DIR / out_name
+    taken = {r["office_id"]: r["address"] for r in read_csv(out) if r["source_id"] != source_id} \
+        if opts.get("keep_other") and out.exists() else {}
     seq = {}
     pname = prov["province_name"]
     cols, keep = opts.get("cols", {}), opts.get("keep")
@@ -169,7 +182,7 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
                 continue
             addr, extra = main_site(addr)
             addr = clean(addr, pname)
-            m = OLD_PLACE_RE.search(addr)
+            m = OLD_PLACE_RE.search(addr) or (opts.get("paren_note") and PAREN_NOTE_RE.search(addr)) or None
             if m:
                 addr = clean(addr[:m.start()], pname)
             row_notes = base["notes"]
@@ -180,6 +193,9 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
             if OLD_LEVEL_RE.search(addr) or re.search(r"\bTT\b", addr):
                 skipped.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
+            if (opts.get("old_mid") and OLD_MID_RE.search(addr)) or list(old_unit_names(addr, code, units)):
+                skipped.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
+                continue
             if address_lacks_detail(addr, set(by_name) | {norm_name(pname)}):
                 thin.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
@@ -187,17 +203,23 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
             name = r.get("ten_co_quan", "").strip()
             if top and not name:
                 name = f"{TYPE_NAMES[typ]} {prov['province_full_name'][0].lower() + prov['province_full_name'][1:]}"
+            oid = f"{owner}-{typ}-{seq.get((owner, typ), 0) + 1}"
+            if oid in taken and taken[oid] != addr.strip(" ,."):
+                other.append(f"{oid} {r['ten_don_vi']}: '{addr.strip(' ,.')}', đã có '{taken[oid]}'")
+                continue
             seq[(owner, typ)] = seq.get((owner, typ), 0) + 1
             rows.append(base | {"office_id": f"{owner}-{typ}-{seq[(owner, typ)]}", "office_type": typ, "name": name,
                                 "address": addr.strip(" ,."), "notes": row_notes})
     if problems:
         sys.exit("\n".join(problems))
-    replace_source_rows(OFFICES_DIR / out_name, source_id, rows, OFFICE_FIELDS)
+    replace_source_rows(out, source_id, rows, OFFICE_FIELDS)
     print(f"{raw}: ghi {len(rows)} dòng vào data/offices/{out_name}")
     for s in skipped:
         print(f"  chưa nạp vì địa chỉ còn cấp cũ: {s}")
     for s in thin:
         print(f"  chưa nạp vì chỉ ghi tên xã hoặc cơ quan, chưa có số nhà, đường, thôn: {s}")
+    for s in other:
+        print(f"  chưa nạp vì lệch địa chỉ nguồn khác đã có (giữ nguồn đã có): {s}")
 
 
 def main(argv):

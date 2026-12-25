@@ -1,41 +1,80 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+19753-cong_an-1,xa,46,19753,Phú Xuân,cong_an,,"Số 138 Nguyễn Chí Thanh, phường Phú Xuân",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Gia Hội cũ
 19753-ubnd-1,xa,46,19753,Phú Xuân,ubnd,,"Số 394 đường Đinh Tiên Hoàng, phường Phú Xuân",,,0234.3557575,phuxuan@hue.gov.vn,https://phuxuan.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+19774-cong_an-1,xa,46,19774,Kim Long,cong_an,,"Số 08 Long Hồ, phường Kim Long",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Long Hồ cũ
 19774-ubnd-1,xa,46,19774,Kim Long,ubnd,,"Số 87 Phạm Thị Liên, phường Kim Long",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19777-cong_an-1,xa,46,19777,Vỹ Dạ,cong_an,,"Số 18 Lâm Hoằng, phường Vỹ Dạ",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: số 18 Lâm Hoằng (đăng ký phương tiện, cư trú) và TDP Dạ Lê (các lĩnh vực còn lại); Văn bản ghi đặt tại trụ sở Công an phường Vỹ Dạ cũ"
 19777-ubnd-1,xa,46,19777,Vỹ Dạ,ubnd,,"20 Lâm Hoằng, phường Vỹ Dạ",,,,vyda@hue.gov.vn,https://vyda.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+19789-cong_an-1,xa,46,19789,Thuận Hóa,cong_an,,"Số 138 Trần Phú, phường Thuận Hóa",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm nơi cấp Căn cước: số 01 Lê Viết Lượng; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Phước Vĩnh cũ"
 19789-ubnd-1,xa,46,19789,Thuận Hóa,ubnd,,"Số 02 Lê Hồng Phong, phường Thuận Hoá",,,,thuanhoa@hue.gov.vn,https://thuanhoa.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+19804-cong_an-1,xa,46,19804,Hương An,cong_an,,"Số 07 Nguyễn Văn Linh, phường Hương An",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường An Hòa cũ
 19804-ubnd-1,xa,46,19804,Hương An,ubnd,,"Số 143 Nguyễn Văn Linh, phường Hương An",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19813-cong_an-1,xa,46,19813,Thủy Xuân,cong_an,,"Số 38 Lê Ngô Cát, phường Thủy Xuân",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an phường Thủy Xuân cũ
 19813-ubnd-1,xa,46,19813,Thủy Xuân,ubnd,,"Số 38 Lê Ngô Cát, phường Thủy Xuân",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19815-cong_an-1,xa,46,19815,An Cựu,cong_an,,"Số 18 Hoàng Quốc Việt, phường An Cựu",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm nơi đăng ký phương tiện giao thông: số 191A Hùng Vương, phường An Cựu; Văn bản ghi đặt tại trụ sở Công an phường An Đông cũ"
 19815-ubnd-1,xa,46,19815,An Cựu,ubnd,,"Số 67A Hoàng Quốc Việt, phường An Cựu",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19819-cong_an-1,xa,46,19819,Phong Điền,cong_an,,"Số 24 Nguyễn Văn Chương, phường Phong Điền",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an thị xã Phong Điền cũ
 19819-ubnd-1,xa,46,19819,Phong Điền,ubnd,,"Số 31 Phò Trạch, phường Phong Điền",,,0234.3551221,phongdien@hue.gov.vn,https://phongdien.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+19828-cong_an-1,xa,46,19828,Phong Phú,cong_an,,"Thôn Thanh Hương Tây, xã Phong Phú",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Điền Hương cũ
 19828-ubnd-1,xa,46,19828,Phong Phú,ubnd,,"TDP Nhất Tây, phường Phong Phú",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19831-cong_an-1,xa,46,19831,Phong Dinh,cong_an,,"TDP Trung Thạnh, xã Phong Dinh",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phong Chương cũ
 19831-ubnd-1,xa,46,19831,Phong Dinh,ubnd,,"168 đường Phò Trạch Đệm, phường Phong Dinh",,,,phongdinh@hue.gov.vn,https://phongdinh.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+19858-cong_an-1,xa,46,19858,Phong Thái,cong_an,,"TDP An Lỗ, phường Phong Thái",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phong Hiền cũ
 19858-ubnd-1,xa,46,19858,Phong Thái,ubnd,,"TDP Bồ Điền, phường Phong Thái",,,,phongthai@hue.gov.vn,https://phongthai.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+19867-cong_an-1,xa,46,19867,Quảng Điền,cong_an,,"Số 172 Nguyễn Vịnh, xã Quảng Điền",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an huyện Quảng Điền cũ
+19873-cong_an-1,xa,46,19873,Phong Quảng,cong_an,,"TDP Hải Phú, phường Phong Quảng",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phong Hải cũ
 19873-ubnd-1,xa,46,19873,Phong Quảng,ubnd,,"Thôn 2, phường Phong Quảng",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19885-cong_an-1,xa,46,19885,Đan Điền,cong_an,,"Thôn Hạ Lang, xã Đan Điền",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Quảng Phú
 19885-ubnd-1,xa,46,19885,Đan Điền,ubnd,,"Thôn Lai Trung, xã Đan Điền",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19900-cong_an-1,xa,46,19900,Thuận An,cong_an,,"Số 135 Kinh Dương Vương, phường Thuận An",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an phường Thuận An cũ
 19900-ubnd-1,xa,46,19900,Thuận An,ubnd,,"Số 164 Kinh Dương Vương, phường Thuận An",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19918-cong_an-1,xa,46,19918,Phú Hồ,cong_an,,"Thôn Văn Giang, xã Phú Hồ",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phú Lương cũ
 19918-ubnd-1,xa,46,19918,Phú Hồ,ubnd,,"Thôn Quảng Xuyên, xã Phú Hồ",,,0234.3890909,phuho@hue.gov.vn,https://phuho.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+19930-cong_an-1,xa,46,19930,Mỹ Thượng,cong_an,,"Thôn Truyền Nam, phường Mỹ Thượng",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phú An cũ
 19930-ubnd-1,xa,46,19930,Mỹ Thượng,ubnd,,"449 Phạm Văn Đồng, TDP Nam Thượng, Phường Mỹ Thượng",,,0234.3850156,mythuong@hue.gov.vn,https://mythuong.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+19942-cong_an-1,xa,46,19942,Phú Vang,cong_an,,"Đường Võ Phi Trắng, TDP Hòa Tây, xã Phú Vang",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an huyện Phú Vang cũ
 19942-ubnd-1,xa,46,19942,Phú Vang,ubnd,,"Số 26 Đỗ Tram, thôn Hòa Tây, xã Phú Vang",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19945-cong_an-1,xa,46,19945,Phú Vinh,cong_an,,"Thôn Hà Úc 2, xã Phú Vinh",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Vinh An cũ
 19945-ubnd-1,xa,46,19945,Phú Vinh,ubnd,,"Thôn 3, xã Phú Vinh",,,02343.868056,phuvinh@hue.gov.vn,https://phuvinh.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+19960-cong_an-1,xa,46,19960,Phú Bài,cong_an,,"Số 78 Sóng Hồng, phường Phú Bài",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm nơi quản lý cư trú: 04 Đặng Tràm, phường Phú Bài; Văn bản ghi đặt tại trụ sở Công an thị xã Hương Thủy cũ"
 19960-ubnd-1,xa,46,19960,Phú Bài,ubnd,,"Số 1297 Nguyễn Tất Thành, phường Phú Bài",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19969-cong_an-1,xa,46,19969,Thanh Thủy,cong_an,,"Số 46-48 Nguyễn Tất Thành, phường Thanh Thủy",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Thủy Dương cũ
 19969-ubnd-1,xa,46,19969,Thanh Thủy,ubnd,,"Số 555 Nguyễn Tất Thành, phường Thanh Thủy",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19975-cong_an-1,xa,46,19975,Hương Thủy,cong_an,,"Số 56 Võ Trác, phường Hương Thủy",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: 829a Nguyễn Tất Thành; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Thủy Châu"
 19975-ubnd-1,xa,46,19975,Hương Thủy,ubnd,,"Số 749 Nguyễn Tất Thành, phường Hương Thủy",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+19996-cong_an-1,xa,46,19996,Hương Trà,cong_an,,"Số 05 đường Thống Nhất, phường Hương Trà",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an thị xã Hương Trà cũ
 19996-ubnd-1,xa,46,19996,Hương Trà,ubnd,,"Số 107 Cách mạng tháng Tám, phường Hương Trà",,,0234.3557220,huongtra@hue.gov.vn,https://huongtra.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+20014-cong_an-1,xa,46,20014,Hóa Châu,cong_an,,"TDP Vân Quật Thượng, phường Hóa Châu",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Hương Phong cũ
 20014-ubnd-1,xa,46,20014,Hóa Châu,ubnd,,"Đường Thanh Hà, TDP Địa Linh, P.Hóa Châu",,,0234.2462122,hoachau@hue.gov.vn,https://hoachau.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+20017-cong_an-1,xa,46,20017,Kim Trà,cong_an,,"TDP La Chữ Thượng, phường Kim Trà",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Hương Chữ cũ
 20017-ubnd-1,xa,46,20017,Kim Trà,ubnd,,"232 Lý Nhân Tông, Phường Kim Trà",,,0234.3888899,kimtra@hue.gov.vn,https://kimtra.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+20035-cong_an-1,xa,46,20035,Bình Điền,cong_an,,"Thôn Thuận Lợi, xã Bình Điền",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: thôn Hải Tân, xã Bình Điền; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Hương Bình cũ"
 20035-ubnd-1,xa,46,20035,Bình Điền,ubnd,,"Số 1, đường Phú Lợi, xã Bình Điền",,,0234.3550.222,binhdien@hue.gov.vn,https://binhdien.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+20044-cong_an-1,xa,46,20044,A Lưới 2,cong_an,,"Số 167 Hồ Chí Minh, TDP 4, xã A Lưới 2",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an huyện A Lưới cũ
 20044-ubnd-1,xa,46,20044,A Lưới 2,ubnd,,"Số 195, đường Hồ Chí Minh, xã A Lưới 2",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+20050-cong_an-1,xa,46,20050,A Lưới 5,cong_an,,"Thôn Pa Hy, xã A Lưới 5",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an xã Hồng Hạ cũ
 20050-ubnd-1,xa,46,20050,A Lưới 5,ubnd,,"Thôn Hồng Hạ 1, xã A Lưới 5",,,0234 3999808,aluoi5@hue.gov.vn,https://aluoi5.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+20056-cong_an-1,xa,46,20056,A Lưới 1,cong_an,,Thôn A Đeeng Par Lieeng 1,,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Trung Sơn cũ
 20056-ubnd-1,xa,46,20056,A Lưới 1,ubnd,,"Thôn A Niêng - Lê Triêng 1, xã A Lưới 1",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+20071-cong_an-1,xa,46,20071,A Lưới 3,cong_an,,"Thôn Hợp Thượng, xã A Lưới 3",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Hồng Thượng cũ
 20071-ubnd-1,xa,46,20071,A Lưới 3,ubnd,,"Thôn Quảng Phú, xã A Lưới 3",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+20101-cong_an-1,xa,46,20101,A Lưới 4,cong_an,,"Thôn Ba Lạch, xã A Lưới 4",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an xã Lâm Đớt cũ
 20101-ubnd-1,xa,46,20101,A Lưới 4,ubnd,,"Thôn A Đớt, xã A Lưới 4",,,,aluoi4@hue.gov.vn,https://aluoi4.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+20107-cong_an-1,xa,46,20107,Phú Lộc,cong_an,,"156 Lý Thánh Tông, xã Phú Lộc",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an huyện Phú Lộc cũ
 20107-ubnd-1,xa,46,20107,Phú Lộc,ubnd,,"116 Lý Thánh Tông, thôn Hòa Bình, xã Phú Lộc",,,0234.3871271,phuloc@hue.gov.vn,https://phuloc.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+20122-cong_an-1,xa,46,20122,Vinh Lộc,cong_an,,"Thôn Hiền Hòa 1, xã Vinh Lộc",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Vinh Hiền cũ
 20122-ubnd-1,xa,46,20122,Vinh Lộc,ubnd,,"Thôn Giang Chế, xã Vinh Lộc",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+20131-cong_an-1,xa,46,20131,Hưng Lộc,cong_an,,"Thôn Hưng Lộc, xã Hưng Lộc",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: thôn An Sơn, xã Hưng Lộc; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Xuân Lộc cũ"
 20131-ubnd-1,xa,46,20131,Hưng Lộc,ubnd,,"Thôn La Sơn, xã Hưng Lộc",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+20137-cong_an-1,xa,46,20137,Chân Mây - Lăng Cô,cong_an,,"Số 478 Lạc Long Quân, xã Chân Mây - Lăng Cô",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân thị trấn Lăng Cô cũ
 20137-ubnd-1,xa,46,20137,Chân Mây - Lăng Cô,ubnd,,"Thôn Bình An, xã Chân Mây - Lăng Cô",,,0234.3512222,cmlc@hue.gov.vn,https://chanmaylangco.hue.gov.vn,,,,,trang-xa-46-2026,2026-12-25,checked,
+20140-cong_an-1,xa,46,20140,Lộc An,cong_an,,"Thôn Nam Khe Dài, xã Lộc An",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: thôn Trung Chánh, xã Lộc An; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Lộc Hòa cũ"
 20140-ubnd-1,xa,46,20140,Lộc An,ubnd,,"Thôn An Lại, xã Lộc An",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+20161-cong_an-1,xa,46,20161,Khe Tre,cong_an,,"Số 178 Khe Tre, xã Khe Tre",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an huyện Nam Đông cũ
 20161-ubnd-1,xa,46,20161,Khe Tre,ubnd,,"189 đường Khe Tre, xã Khe Tre",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+20179-cong_an-1,xa,46,20179,Nam Đông,cong_an,,"Thôn 9, xã Nam Đông",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,"Địa chỉ ở mục ""Trụ sở làm việc""; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: thôn Hợp Hòa, xã Nam Đông; Văn bản ghi đặt tại Ủy ban nhân dân xã Hương Hòa cũ"
 20179-ubnd-1,xa,46,20179,Nam Đông,ubnd,,"Thôn Phú Thuận, xã Nam Đông",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+20182-cong_an-1,xa,46,20182,Long Quảng,cong_an,,"Thôn 1, xã Long Quảng",,,,,,,,,,hue-ca-40-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Thượng Quảng cũ
 20182-ubnd-1,xa,46,20182,Long Quảng,ubnd,,"Thôn A Chiếu, xã Long Quảng",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
 46-cong_an-1,tinh,46,,,cong_an,Công an thành phố Huế,"Đường Võ Chí Công, phường Vỹ Dạ",,,,,https://congan.hue.gov.vn,,,,,hue-ca-truso-2026,2026-12-25,transcribed,"Trụ sở chính từ 6/2/2026 (địa điểm cũ: 27 Trần Cao Vân, P. Thuận Hoá, ngưng hoạt động). Trung tâm tiếp công dân Công an thành phố: Số 56 Hùng Vương, P. Thuận Hoá (từ 9/2/2026). Cơ quan An ninh điều tra và Văn phòng Cơ quan CSĐT: Số 2 Nguyễn Thái Học, P. Thuận Hoá."
 46-thue-1,tinh,46,,,thue,Thuế thành phố Huế,"64 Đường Tố Hữu, Phường Vỹ Dạ",,,0234.3829000,,https://thuathienhue.gdt.gov.vn,,,,,gdt-dc-thuathienhue-2026,2026-12-23,transcribed,
