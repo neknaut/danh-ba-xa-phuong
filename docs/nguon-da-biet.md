@@ -171,3 +171,6 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Gia Lai (Bình Định cũ) | Lao Động "Bình Định công bố 58 địa điểm hành chính cấp xã"; Thông báo 264/TB-UBND tỉnh Bình Định | 0 | Trang báo trả về rỗng khi đọc tự động; chưa thấy bản gốc thông báo |
 | TP Hồ Chí Minh | Trang `<phường>.hochiminhcity.gov.vn` | 0 | Không phân giải được tên miền hoặc lỗi 503 (25/12/2026) |
 | TP Hồ Chí Minh | Địa điểm 38 tổ địa bàn tại TTPVHCC cấp xã (ảnh trong bài Tuổi Trẻ 24/7/2025) | 37 TTPVHCC | Vũng Tàu ghi "Phường 1"; 130 phường, xã còn lại chưa có danh sách theo địa giới mới |
+| TP Hồ Chí Minh | Báo Thanh Niên: bài 12 phường Thủ Đức (6/7/2025) và bài từng phường, xã (1/7–14/8/2025) | 17 UBND, 6 TTPVHCC | Bài đăng trước 1/7/2025 (Gia Định, Bảy Hiền, Chợ Lớn, Bến Thành, Chợ Quán, Sài Gòn, Quận 1 công bố 4 phường) còn ghi phường số, quận cũ |
+| TP Hồ Chí Minh | Tuổi Trẻ "Địa chỉ trụ sở 168 phường, xã, đặc khu" (30/6/2025); PLO "Địa chỉ 168 trụ sở UBND và TTHCC cấp xã" (3/7/2025) | 0 | Cột trụ sở ghi "theo địa chỉ cũ" (phường cũ, TP Thủ Đức, huyện, tỉnh Bình Dương cũ) |
+| TP Hồ Chí Minh | Lao Động: trụ sở xã ở Xuyên Mộc cũ, Phú Mỹ cũ | 0 | Trang báo yêu cầu chạy JavaScript, không đọc được từ máy làm việc |
