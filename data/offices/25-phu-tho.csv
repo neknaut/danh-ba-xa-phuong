@@ -7,7 +7,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 04894-hcc-1,xa,25,04894,Kỳ Sơn,hcc,,"Xóm Dụ Đồi, phường Kỳ Sơn",,,0915671918,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 04897-hcc-1,xa,25,04897,Thịnh Minh,hcc,,"Xóm Xạ Múc, xã Thịnh Minh",,,0336715762,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 04924-hcc-1,xa,25,04924,Lương Sơn,hcc,,"Tiểu khu 8, xã Lương Sơn",,,0967355566,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-04960-hcc-1,xa,25,04960,Liên Sơn,hcc,,"Xóm Rậm, xã Cư Yên",,,0913123556,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+04960-hcc-1,xa,25,04960,Liên Sơn,hcc,,,,,0913123556,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,"Văn bản ghi thêm 1 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Xóm Rậm, xã Cư Yên); chưa nạp."
 04960-ubnd-1,xa,25,04960,Liên Sơn,ubnd,,"Xóm Rậm, Xã Liên Sơn",,,,,https://lienson.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
 05014-hcc-1,xa,25,05014,Mường Động,hcc,,"Xóm Ve, xã Mường Động",,,0986368346,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05047-hcc-1,xa,25,05047,Cao Dương,hcc,,"Thôn Chợ Bến, xã Cao Dương",,,0988940389,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
@@ -15,7 +15,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 05068-hcc-1,xa,25,05068,Hợp Kim,hcc,,"Thôn Nam Thượng, xã Hợp Kim",,,0976546321,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05086-ubnd-1,xa,25,05086,Dũng Tiến,ubnd,,"Xóm Mý Thượng, xã Dũng Tiến",,,,,https://dungtien.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
 05092-hcc-1,xa,25,05092,Thung Nai,hcc,,"Xóm Lòn, xã Thung Nai",,,0975658407,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-05116-hcc-1,xa,25,05116,Mường Thàng,hcc,,"Xóm Bằng, xã Mường Thang",,,0945042639,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+05116-hcc-1,xa,25,05116,Mường Thàng,hcc,,"Xóm Bằng, xã Mường Thàng",,,0945042639,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05200-ubnd-1,xa,25,05200,Mai Châu,ubnd,,"Tiểu khu II, Xã Mai Châu",,,02183 868 899,,https://maichau.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
 05206-hcc-1,xa,25,05206,Tân Mai,hcc,,"Xóm Sạn Sộp, xã Tân Mai",,,0915694868,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05212-hcc-1,xa,25,05212,Pà Cò,hcc,,"Xóm Hang Kia, xã Pà Cò",,,0948974884,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
@@ -56,11 +56,11 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 08113-hcc-1,xa,25,08113,Yên Kỳ,hcc,,"Khu 5, xã Yên Kỳ",,,0984201124,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08134-hcc-1,xa,25,08134,Văn Lang,hcc,,"Khu 4, xã Văn Lang",,,0866727388,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08152-hcc-1,xa,25,08152,Thanh Ba,hcc,,"Số 54, đường Hàn Thuyên, xã Thanh Ba",,,0973315575,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-08152-ubnd-1,xa,25,08152,Thanh Ba,ubnd,,"Tổ dân phố Thanh Ba 5, xã Thanh Ba",,,,thanhba@phutho.gov.vn,https://thanhba.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
+08152-ubnd-1,xa,25,08152,Thanh Ba,ubnd,,"Tổ dân phố Thanh Ba 5, xã Thanh Ba",,,,thanhba@phutho.gov.vn,https://thanhba.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-25,checked,
 08203-hcc-1,xa,25,08203,Hoàng Cương,hcc,,Khu 8; xã Hoàng Cương,,,0987491091,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-08218-hcc-1,xa,25,08218,Chí Tiên,hcc,,Khu 5 xã Thanh Hà,,,0915152189,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở UBND xã Thanh Hà cũ
+08218-hcc-1,xa,25,08218,Chí Tiên,hcc,,,,,0915152189,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở UBND xã Thanh Hà cũ Nguồn ghi địa chỉ theo tên đơn vị cũ (Khu 5 xã Thanh Hà); chưa nạp.
 08227-hcc-1,xa,25,08227,Liên Minh,hcc,,Khu 5 Đỗ Xuyên (cũ); xã Liên Minh,,,0944553456,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-08230-ubnd-1,xa,25,08230,Phù Ninh,ubnd,,"Khu Đá Thờ, xã Phù Ninh",,,,ubphuninh@phutho.gov.vn,https://phuninh.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
+08230-ubnd-1,xa,25,08230,Phù Ninh,ubnd,,"Khu Đá Thờ, xã Phù Ninh",,,,ubphuninh@phutho.gov.vn,https://phuninh.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-25,checked,
 08275-hcc-1,xa,25,08275,Bình Phú,hcc,,"Khu Đình, xã Bình Phú",,,0963645666,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08290-hcc-1,xa,25,08290,Yên Lập,hcc,,"Khu Tân An 2, xã Yên Lập",,,0968822555,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08305-hcc-1,xa,25,08305,Xuân Viên,hcc,,"Khu 3, xã Xuân Viên",,,0981657495,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
@@ -75,7 +75,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 08434-hcc-1,xa,25,08434,Tam Nông,hcc,,"Số 9 đường Hồ Thiên Hương, Xã Tam Nông",,,,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
 08443-hcc-1,xa,25,08443,Hiền Quan,hcc,,"Khu 16 (xã Bắc Sơn cũ), xã Hiền Quan",,,,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
 08479-hcc-1,xa,25,08479,Thọ Văn,hcc,,"Khu 3, xã Thọ Văn",,,0379575688,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở xã Thọ Văn cũ
-08479-ubnd-1,xa,25,08479,Thọ Văn,ubnd,,"Số 11, xã Thọ Văn",,,,xathovan@phutho.gov.vn,https://thovan.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
+08479-ubnd-1,xa,25,08479,Thọ Văn,ubnd,,"Số 11, xã Thọ Văn",,,,xathovan@phutho.gov.vn,https://thovan.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-25,checked,
 08494-hcc-1,xa,25,08494,Lâm Thao,hcc,,"Khu Lâm Thao, xã Lâm Thao",,,0985141252,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08500-hcc-1,xa,25,08500,Xuân Lũng,hcc,,"Khu 8, xã Xuân Lũng",,,0967113666,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở xã Xuân Lũng cũ
 08515-hcc-1,xa,25,08515,Hy Cương,hcc,,"Khu 6, xã Hy Cương",,,0913282078,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại Trạm y tế xã Thanh Đình cũ

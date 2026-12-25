@@ -64,19 +64,18 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25633-cong_an-1,xa,80,25633,Thanh Điền,cong_an,,"số 18, hẻm 10, đường Số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
 25633-hcc-1,xa,80,25633,Thanh Điền,hcc,,"Số 18, hẻm 10, đường số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền",,,0918.585875,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25645-cong_an-1,xa,80,25645,Hòa Thành,cong_an,,"số 606 Quốc lộ 22B, khu phố Long Yên, phường Hòa Thành",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
-25645-hcc-1,xa,80,25645,Hòa Thành,hcc,,"Số 430 khu phố Long Chí, phường Long Thành Trung",,,0276.3843774,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Long Thành Trung, không có trong danh mục xã hiện hành; Văn bản ghi thêm 1 số điện thoại khác"
+25645-hcc-1,xa,80,25645,Hòa Thành,hcc,,,,,0276.3843774,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Long Thành Trung, không có trong danh mục xã hiện hành; Văn bản ghi thêm 1 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 430 khu phố Long Chí, phường Long Thành Trung); chưa nạp."
 25645-ubnd-1,xa,80,25645,Hòa Thành,ubnd,,"Số 18, đường 31, Phạm Hùng, Khu phố Long Chí, Phường Hòa Thành",,,02763843774,,https://hoathanh.tayninh.gov.vn,,,,,trang-xa-80-2026,2026-12-23,transcribed,
 25654-cong_an-1,xa,80,25654,Gò Dầu,cong_an,,"đường Nguyễn Hữu Thọ, khu phố Nội ô A, phường Gò Dầu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
 25657-cong_an-1,xa,80,25657,Thạnh Đức,cong_an,,"Quốc lộ 22B, ấp Trà Võ, xã Thạnh Đức",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
 25657-hcc-1,xa,80,25657,Thạnh Đức,hcc,,"Ấp Trà Võ, xã Thạnh Đức",,,0913010008,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25657-ubnd-1,xa,80,25657,Thạnh Đức,ubnd,,"Quốc lộ 22B, ấp Trà Võ, xã Thạnh Đức",,,02763.859.612,ubndthanhduc@tayninh.gov.vn,https://thanhduc.tayninh.gov.vn,,,,,trang-xa-80-2026,2026-12-23,transcribed,
 25663-cong_an-1,xa,80,25663,Phước Thạnh,cong_an,,"Quốc lộ 22B, ấp Giữa, xã Phước Thạnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
-25663-hcc-1,xa,80,25663,Phước Thạnh,hcc,,"Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh",,,0914.014082,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Hiệp Thạnh, không có trong danh mục xã hiện hành"
+25663-hcc-1,xa,80,25663,Phước Thạnh,hcc,,,,,0914.014082,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Hiệp Thạnh, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh); chưa nạp."
 25663-ubnd-1,xa,80,25663,Phước Thạnh,ubnd,,"QL 22B, ấp Giữa, xã Phước Thạnh",,,02763.533.066,ubndphuocthanh@tayninh.gov.vn,https://phuocthanh.tayninh.gov.vn,,,,,trang-xa-80-2026,2026-12-23,transcribed,
 25666-cong_an-1,xa,80,25666,Truông Mít,cong_an,,"ấp 7, xã Truông Mít",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
-25666-hcc-1,xa,80,25666,Truông Mít,hcc,,"Ấp 7, xã Bàu Đồn",,,0974.333440,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Bàu Đồn, không có trong danh mục xã hiện hành"
-25672-cong_an-1,xa,80,25672,Gia Lộc,cong_an,,"đường Hương lộ 1, ấp Suối Cao A, xã Phước Đông",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ theo tên xã cũ (Phước Đông)
-25672-hcc-1,xa,80,25672,Gia Lộc,hcc,,"Khu phố Suối Cao A, xã Phước Đông",,,0943416534,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Phước Đông, không có trong danh mục xã hiện hành"
+25666-hcc-1,xa,80,25666,Truông Mít,hcc,,,,,0974.333440,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Bàu Đồn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp 7, xã Bàu Đồn); chưa nạp."
+25672-hcc-1,xa,80,25672,Gia Lộc,hcc,,,,,0943416534,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Phước Đông, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Khu phố Suối Cao A, xã Phước Đông); chưa nạp."
 25672-ubnd-1,xa,80,25672,Gia Lộc,ubnd,,"Khu phố Phước Lộc, phường Gia Lộc",,,02763.859.004,ubndgialoc@tayninh.gov.vn,https://gialoc.tayninh.gov.vn,,,,,trang-xa-80-2026,2026-12-23,transcribed,
 25681-cong_an-1,xa,80,25681,Bến Cầu,cong_an,,"số 4 Nguyễn Trung Trực, khu phố 2, xã Bến Cầu",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
 25681-hcc-1,xa,80,25681,Bến Cầu,hcc,,"Đường Nguyễn Trung Trực, xã Bến Cầu",,,02763 761774,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
@@ -93,7 +92,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25711-hcc-1,xa,80,25711,Hưng Thuận,hcc,,"Đường 789, ấp Sóc Lào, xã Hưng Thuận",,,0937.511.203,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 25711-ubnd-1,xa,80,25711,Hưng Thuận,ubnd,,"ấp Đôn Thuận, xã Hưng Thuận",,,0276.3878.000,congdoan1978@tayninh.gov.vn,https://hungthuan.tayninh.gov.vn,,,,,trang-xa-80-2026,2026-12-23,transcribed,
 25729-cong_an-1,xa,80,25729,Phước Chỉ,cong_an,,"đường Hương lộ 8, ấp Phước Thành, xã Phước Chỉ",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
-25729-hcc-1,xa,80,25729,Phước Chỉ,hcc,,"Ấp Bình Hòa, xã Phước Bình",,,0976535363,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Phước Bình, không có trong danh mục xã hiện hành"
+25729-hcc-1,xa,80,25729,Phước Chỉ,hcc,,,,,0976535363,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Phước Bình, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Bình Hòa, xã Phước Bình); chưa nạp."
 25729-ubnd-1,xa,80,25729,Phước Chỉ,ubnd,,"Ấp Bình Hòa, xã Phước Chỉ",,,,vphdndubndphuocchi@tayninh.gov.vn,https://phuocchi.tayninh.gov.vn,,,,,trang-xa-80-2026,2026-12-23,transcribed,
 25732-cong_an-1,xa,80,25732,An Tịnh,cong_an,,"Quốc lộ 22, khu phố An Bình, phường An Tịnh",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
 25732-hcc-1,xa,80,25732,An Tịnh,hcc,,"QL22, khu phố An Bình, phường An Tịnh",,,0989745292,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
@@ -125,7 +124,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 27763-hcc-1,xa,80,27763,Khánh Hưng,hcc,,"Ấp Gò Châu Mai, xã Khánh Hưng",,,02723.978.196,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,
 27763-ubnd-1,xa,80,27763,Khánh Hưng,ubnd,,"ấp Gò Châu Mai, xã Khánh Hưng",,,02723.978.186,ubndkhanhhung@tayninh.gov.vn,https://khanhhung.tayninh.gov.vn,,,,,trang-xa-80-2026,2026-12-23,transcribed,
 27775-cong_an-1,xa,80,27775,Tuyên Bình,cong_an,,"ấp Rạch Mây, xã Tuyên Bình",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
-27775-hcc-1,xa,80,27775,Tuyên Bình,hcc,,"Ấp 1, xã Vĩnh Bình",,,02726.292.888,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Vĩnh Bình, không có trong danh mục xã hiện hành"
+27775-hcc-1,xa,80,27775,Tuyên Bình,hcc,,,,,02726.292.888,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Vĩnh Bình, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp 1, xã Vĩnh Bình); chưa nạp."
 27787-cong_an-1,xa,80,27787,Kiến Tường,cong_an,,"18 đường 30-4, khu phố 4, phường Kiến Tường",,,,,,,,,,tn-ca-96-2025,2026-12-23,transcribed,
 27787-hcc-1,xa,80,27787,Kiến Tường,hcc,,"Khu phố 10, phường Kiến Tường",,,02723.840.195,,,,,,,tn-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở cũ TTHCC thị xã Kiến Tường
 27787-ubnd-1,xa,80,27787,Kiến Tường,ubnd,,"Số 12, đường 30/4, Phường Kiến Tường",,,,ubndkientuong@tayninh.gov.vn,https://kientuong.tayninh.gov.vn,,,,,trang-xa-80-2026,2026-12-23,transcribed,

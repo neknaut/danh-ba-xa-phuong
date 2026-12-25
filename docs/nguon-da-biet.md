@@ -13,9 +13,9 @@ Chỉ nhận địa chỉ theo địa giới sau 1/7/2025 (xem [CONTRIBUTING.md]
 | Hà Tĩnh | Thông báo 354/TB-UBND năm 2025, phụ lục | Trụ sở Đảng ủy, UBND 69 xã, phường | Cổng hatinh.gov.vn báo "tạm thời gián đoạn" (12/2026); chỉ thấy bản chép trên trang luật, không dùng được |
 | Cao Bằng | Công văn 1826/UBND-KT ngày 20/6/2025 (Báo Cao Bằng đưa tin) | Trụ sở làm việc các xã, phường mới | Cần xem địa chỉ có theo địa giới mới không |
 | Tuyên Quang | Văn bản của tỉnh về các xã thuộc tỉnh Hà Giang cũ | Trung tâm phục vụ hành chính công | Thông báo 78/TB-UBND chỉ có 51 xã của Tuyên Quang cũ |
-| Cả nước | Cổng TTĐT Chính phủ, trang Thông tin tỉnh thành (`chinhphu.vn/thong-tin-tinh-thanh?city=<mã>`) | Trụ sở UBND tỉnh | Đã chép 30/34 tỉnh. Chưa đạt: Hà Nội ("Hoàn Kiếm", không ghi phường), Cao Bằng và Quảng Ninh (còn "thành phố Cao Bằng", "Thành phố Hạ Long"), Đồng Nai (ghi "Trần Biên", danh mục là "Trấn Biên") |
+| Cả nước | Cổng TTĐT Chính phủ, trang Thông tin tỉnh thành (`chinhphu.vn/thong-tin-tinh-thanh?city=<mã>`) | Trụ sở UBND tỉnh | Đã chép 30/34 tỉnh; Đồng Nai chép từ Công văn 1262/UBND-TH ngày 21/5/2026. Chưa đạt: Hà Nội ("Hoàn Kiếm", không ghi phường), Cao Bằng (còn "phường Đề Thám, thành phố Cao Bằng"), Quảng Ninh ("Phường Hồng Hà, Thành phố Hạ Long") |
 | Nhiều tỉnh | Trang `congan.<tỉnh>.gov.vn` | Trụ sở Công an tỉnh | Chưa có: Hà Nội, Huế, Đà Nẵng, Gia Lai, Đồng Tháp (chân trang không ghi hoặc trang lỗi); Phú Thọ (chỉ có địa chỉ Phòng Tham mưu); Nghệ An, Quảng Trị (không ghi phường); Khánh Hòa đã chép từ thông báo đấu giá trên cổng Công an tỉnh; TP Hồ Chí Minh (còn ghi quận) |
-| Nhiều tỉnh | Trang thông tin điện tử của từng xã (`<xã>.<tỉnh>.gov.vn`) | Trụ sở UBND xã | Đã chép 1.707 xã có địa chỉ đủ chi tiết, từ chân trang hoặc trang giới thiệu, liên hệ; bỏ các trang chỉ ghi tên xã (Quảng Ninh qua `quangninh.gov.vn/donvi/<xã>`). Còn ít hoặc chưa có: Thái Nguyên 0/92 (trang xã không ghi trụ sở), Quảng Ninh 33/54, TP Hồ Chí Minh 2/168 (không tìm thấy trang xã theo tên); An Giang 2/102, Gia Lai 16/135, Phú Thọ 18/148, Điện Biên 10/45 (trang xã chỉ ghi tên xã hoặc địa giới cũ); Tuyên Quang 44/124 |
+| Nhiều tỉnh | Trang thông tin điện tử của từng xã (`<xã>.<tỉnh>.gov.vn`) | Trụ sở UBND xã | Đã chép 1.707 xã có địa chỉ đủ chi tiết, từ chân trang hoặc trang giới thiệu, liên hệ; bỏ các trang chỉ ghi tên xã (Quảng Ninh qua `quangninh.gov.vn/donvi/<xã>`). Còn ít hoặc chưa có: Thái Nguyên 0/92 (trang xã không ghi trụ sở), Quảng Ninh 33/54, TP Hồ Chí Minh 10/168 (trang phường có ở `<xã>.hochiminhcity.gov.vn` hoặc `phuong<xã>.gov.vn`, phần lớn chưa truy cập được); An Giang 68/102 (25 trang chỉ ghi tên xã hoặc để "..."), Gia Lai 16/135, Phú Thọ 18/148, Điện Biên 10/45 (trang xã chỉ ghi tên xã hoặc địa giới cũ); Tuyên Quang 44/124 |
 | Ninh Bình, Nghệ An, Gia Lai, Hải Phòng, Phú Thọ và các tỉnh còn trống | Thông báo địa chỉ trụ sở Công an cấp xã | Trụ sở Công an xã | Báo có tin Công an Ninh Bình công bố 129 trụ sở nhưng cổng `congan.ninhbinh.gov.vn` không đăng danh sách; các tỉnh khác chưa thấy văn bản trên trang nhà nước. Danh sách trên trang công ty luật, trang tổng hợp không dùng |
 | Hà Tĩnh | Quyết định 1923/QĐ-UBND ngày 29/7/2026 | Tên thôn, tổ dân phố | Đã đối chiếu 41 tên còn lại tại Xuân Lộc, Việt Xuyên, Sông Trí. STT 167 ghi thôn Đồng Bình. Tiếp tục tìm nghị quyết gốc về các thôn cũ hợp thành. |
 | Lào Cai | Danh sách đầy đủ 1.609 thôn, tổ dân phố (1.377 thôn, 232 tổ dân phố) sau sắp xếp; QĐ 3453/QĐ-UBND ngày 24/9/2026 (1.408 thôn vùng DTTS và miền núi) | Tên thôn còn thiếu | Bảng tổng hợp có 1.572 dòng (233 tổ dân phố, 1.339 thôn, bản): thiếu khoảng 38 thôn ở các xã, chưa biết xã nào. Bảng lấy từ danh sách thôn vùng DTTS (QĐ 871/QĐ-BDTTG), có thể sót thôn không thuộc vùng này. Chưa tìm thấy phụ lục trên laocai.gov.vn (tìm 23/12/2026) |
@@ -65,3 +65,91 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 | 20965 Núi Thành | khối 3, xã Núi Thành (`dn-ubnd-94-2025`) | Số 184 Lê Thánh Tông, Thôn Thành Long, Xã Núi Thành (https://nuithanh.danang.gov.vn) |
 | 20977 Đức Phú | thôn Thuận Yên Đông, xã Đức Phú (`dn-ubnd-94-2025`) | Thôn Thuận Đông, Xã Đức Phú, TP Đà Nẵng (https://ducphu.danang.gov.vn) |
 | 20984 Tam Anh | thôn Nam Định, xã Tam Anh (`dn-ubnd-94-2025`) | Thôn Mỹ Sơn, Xã Tam Anh, Thành phố Đà Nẵng (https://tamanh.danang.gov.vn) |
+
+## Địa chỉ ghi tên xã, phường cũ, đã bỏ (25/12/2026)
+
+`validate.py` nay báo lỗi khi địa chỉ nêu tên xã, phường, đặc khu không có trong danh mục hiện hành của tỉnh (tên cũ chỉ được ghi kèm chữ "cũ" để chỉ đường). Rà lại toàn bộ dữ liệu: sửa 11 dòng chỉ viết khác danh mục (ví dụ Kì Lừa → Kỳ Lừa, Đắk Ơ → Đăk Ơ, Tân Quán → Tân Quan) và bỏ địa chỉ của các dòng dưới đây. Dòng không còn thông tin nào thì bỏ hẳn. Cần nguồn mới ghi theo địa giới sau 1/7/2025.
+
+| Mã cơ quan | Xã, phường | Địa chỉ trong nguồn | Nguồn |
+|---|---|---|---|
+| 00340-hcc-1 | Yên Sở | Số 8 Ngõ 6 Bùi Huy Bích, Phường Thịnh Liệt | `hn-ttpvhcc-2025` |
+| 00565-hcc-1 | Gia Lâm | Số 3 đường Phan Xích, xã Tân Hội | `hn-ttpvhcc-2025` |
+| 04136-hcc-1 | Tà Hộc | Tiểu khu 8, xã Nà Bó | `sl-tru-so-75-2025` |
+| 04136-ubnd-1 | Tà Hộc | Tiểu khu 8, xã Nà Bó | `sl-tru-so-75-2025` |
+| 04960-hcc-1 | Liên Sơn | Xóm Rậm, xã Cư Yên | `pt-ttpvhcc-148-2025` |
+| 06196-cong_an-1 | Ba Sơn | Thôn Bản Vàng, Xã Cao Lâu | `ls-ca-65-2025` |
+| 06856-hcc-1 | Lục Hồn | Thôn Nà Khau, xã Đồng Tâm | `qni-ttpvhcc-152-2025` |
+| 08218-hcc-1 | Chí Tiên | Khu 5 xã Thanh Hà | `pt-ttpvhcc-148-2025` |
+| 10126-hcc-1 | Bình Minh | Số 01, Đường Bờ Sông, Thôn Mùi, xã Bích Hòa | `hn-ttpvhcc-2025` |
+| 11506-hcc-1 | Lê Ích Mộc | Tổ dân phố 2, phường Quảng Thanh | `hp-ttpvhcc-2025` |
+| 16774-hcc-1 | Mường Quàng | Bản Mòng 1, xã Cắm Muộn | `na-ttpvhcc-513-2025` |
+| 16939-hcc-1 | Thái Hòa | Số 70, đường Chu Huy Mân, phường Hoa Hiếu | `na-ttpvhcc-513-2025` |
+| 17287-hcc-1 | Tiên Đồng | Xóm Tiến Đồng, xã Đồng Văn | `na-ttpvhcc-513-2025` |
+| 21136-hcc-1 | Cà Đam | Thôn Trường Giang, xã Trà Tân | `qng-ttpvhcc-391-2025` |
+| 21343-hcc-1 | Sơn Tây Hạ | Thôn Xà Ruông, xã Sơn Tinh | `qng-ttpvhcc-391-2025` |
+| 23128-hcc-1 | Hàm Kiệm | Thôn Phú Lộc, xã Hàm Cường | `ld-ttpvhcc-2025` |
+| 24760-hcc-1 | Quảng Tín | Thôn 4, xã Đắk Sin | `ld-ttpvhcc-2025` |
+| 25292-hcc-1 | Lộc Quang | ấp Vẻ Vang, xã Lộc Phú | `dni-hcc-95-2025` |
+| 25645-hcc-1 | Hòa Thành | Số 430 khu phố Long Chí, phường Long Thành Trung | `tn-ttpvhcc-2025` |
+| 25663-hcc-1 | Phước Thạnh | Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh | `tn-ttpvhcc-2025` |
+| 25666-hcc-1 | Truông Mít | Ấp 7, xã Bàu Đồn | `tn-ttpvhcc-2025` |
+| 25672-cong_an-1 | Gia Lộc | đường Hương lộ 1, ấp Suối Cao A, xã Phước Đông | `tn-ca-96-2025` |
+| 25672-hcc-1 | Gia Lộc | Khu phố Suối Cao A, xã Phước Đông | `tn-ttpvhcc-2025` |
+| 25729-hcc-1 | Phước Chỉ | Ấp Bình Hòa, xã Phước Bình | `tn-ttpvhcc-2025` |
+| 26188-hcc-1 | Tân Triều | đường 768, ấp 2, xã Thạnh Phú | `dni-hcc-95-2025` |
+| 26347-hcc-1 | Xuân Đường | ấp 3, xã Thừa Đức | `dni-hcc-95-2025` |
+| 26485-hcc-1 | Nhơn Trạch | đường Phạm Văn Thuận, ấp Xóm Hố, xã Phú Hội | `dni-hcc-95-2025` |
+| 27775-hcc-1 | Tuyên Bình | Ấp 1, xã Vĩnh Bình | `tn-ttpvhcc-2025` |
+| 31753-hcc-1 | Mỹ Quới | Ấp Vĩnh Thuận, phường Vĩnh Quới | `ct-ttpvhcc-2025` |
+| 32002-hcc-1 | An Xuyên | Số 07, Đường số 2, Khu Dân cư Phường 2 | `cm-ttpvhcc-2025` |
+| 32014-hcc-1 | Lý Văn Lâm | Số 01, đường Nguyễn Tất Thành, Phường 8 | `cm-ttpvhcc-2025` |
+| 32041-hcc-1 | Hòa Thành | Ấp Bùng Binh 1, xã Hòa Tân | `cm-ttpvhcc-2025` |
+| 32069-hcc-1 | Biển Bạch | Ấp Kinh 6, xã Tân Bằng | `cm-ttpvhcc-2025` |
+| 96-hcc-1 | cấp tỉnh | Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5 | `cm-ttpvhcc-2025` |
+
+## Giá trị mẫu ở chân trang xã, đã bỏ (25/12/2026)
+
+Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở chân trang của các xã không liên quan, nhiều khả năng là giá trị mẫu của giao diện. Không xác định được thuộc xã nào nên bỏ ở mọi xã có trùng, ghi lại ở cột `notes`.
+
+| Tỉnh | Xã, phường | Trường |
+|---|---|---|
+| Hưng Yên | Trần Lãm, Đông Tiền Hải, Hưng Phú | điện thoại 02213 863.542 |
+| Quảng Ngãi | Thanh Bồng, Trà Câu, Nguyễn Nghiêm | điện thoại 02553856504 |
+| Lâm Đồng | Quảng Hòa, Quảng Trực | điện thoại 02633.816.888 |
+| Lâm Đồng | Đạ Tẻh 2 | thư ubnddateh@lamdong.gov.vn (của xã Đạ Tẻh) |
+| Đồng Nai | Tân Tiến, Tân Triều | thư ubnd-tt@dongnai.gov.vn |
+| Đồng Nai | Xuân Đông, Xuân Định | thư ubnd-xd@dongnai.gov.vn |
+| Hà Tĩnh | Hương Xuân | địa chỉ "Thôn Phú phong, xã Hương Khê" (tên xã khác) |
+| Quảng Ngãi | Sơn Hạ | địa chỉ "Số 536 đường 17 tháng 3 - xã Sơn Hà" (tên xã khác) |
+| Đắk Lắk | Ea Kao | địa chỉ "358 Lê Duẩn - Thành phố Buôn Ma Thuột" (địa giới cũ) |
+
+## Trang xã chỉ ghi tên xã (rà 25/12/2026)
+
+Đọc chân trang của các xã còn thiếu trụ sở UBND (đọc qua công cụ đọc web vì cổng tỉnh không vào được trực tiếp):
+- Nghệ An: 102 trang. Không trang nào ghi thôn, số nhà hay đường; chỉ "xã X, tỉnh Nghệ An" hoặc chân trang chưa cập nhật. Chưa nạp.
+- Gia Lai: 119 trang. Chỉ 8 trang ghi địa chỉ đủ chi tiết (đã nạp). Nhiều trang còn giá trị mẫu "(0256).3822XXX – 08056XX", "banbientap@.gov.vn".
+- Huế: 23 trang chỉ ghi "P./X.<tên>, TP.Huế".
+- Tuyên Quang: chân trang để trống "Trụ sở:", "Điện thoại:".
+- Thái Nguyên: 90 trang. 47 trang ghi thôn, xóm, tổ hoặc số nhà (đã nạp); số còn lại chỉ ghi "Xã/Phường X, Tỉnh Thái Nguyên". Số điện thoại phần lớn là di động, không chép.
+- Cần Thơ, Điện Biên: đọc thêm 29 trang, nạp 16. An Lạc Thôn (Cần Thơ) ghi "thị trấn An Lạc Thôn" nên không nạp; Mường Nhé, Nậm Kè, Sáng Nhè còn giá trị mẫu "............".
+- Cao Bằng, Lào Cai, Tây Ninh: trang xã trả "Request Rejected"; Phú Thọ, Bắc Ninh, Ninh Bình, Khánh Hòa, Đồng Tháp: lỗi 503; Quảng Ninh: không phân giải được tên miền; Lâm Đồng, Đồng Nai: chân trang chỉ ghi tên tỉnh hoặc tên đơn vị.
+- Thanh Hóa: 85 trang. Chân trang chỉ ghi "UBND Xã X" hoặc "Xã X, tỉnh Thanh Hóa"; không nạp. 7 trang lỗi 503, quá dung lượng hoặc 404.
+
+## Trung tâm Phục vụ hành chính công cấp tỉnh chưa nạp (rà 25/12/2026)
+
+| Tỉnh | Đã thấy | Vì sao chưa nạp |
+|---|---|---|
+| Huế | Phụ lục Quyết định 1097/QĐ-UBND ngày 19/4/2025 ghi "Số 01 Lê Lai, P. Vĩnh Ninh, TP. Huế" | Văn bản trước 1/7/2025, ghi phường cũ; bản ghi "phường Thuận Hoá" chỉ thấy trên luatvietnam.vn |
+| An Giang | "Số 05 đường Mậu Thân, phường Rạch Giá"; cơ sở 2 "số 05 đường Lê Triệu Kiết, phường Long Xuyên" | Chỉ thấy trên thuvienphapluat.vn; chưa thấy văn bản của tỉnh |
+| Cà Mau | Thông báo 75/TB-UBND năm 2025 | Chưa tìm được bản gốc |
+| Đồng Tháp | Công văn 44/UBND-HCC ngày 27/6/2025; Công văn 1888/UBND-KSTT ngày 24/11/2025 | Chưa tìm được bản gốc |
+| Đắk Lắk | Công văn 9501/UBND-PVHCC, 05110/UBND-PVHCC | Không ghi địa chỉ Trung tâm |
+| Ninh Bình | hanhchinhcong.ninhbinh.gov.vn | Trang trả lỗi 503 |
+
+## Công an cấp tỉnh chưa nạp (rà 25/12/2026)
+
+| Tỉnh | Đã thấy | Vì sao chưa nạp |
+|---|---|---|
+| TP Hồ Chí Minh | "268 Trần Hưng Đạo, phường Nguyễn Cư Trinh, Quận 1"; một số đơn vị ở "258 Trần Hưng Đạo, phường Cầu Ông Lãnh" | Chỉ thấy trên trang công ty luật, tổng hợp; địa chỉ cũ hoặc là của đơn vị trực thuộc |
+| Đà Nẵng | "Số 80 Lê Lợi, quận Hải Châu" | Chỉ thấy trên luatduonggia.vn, ghi quận cũ |
+| Nghệ An | "148 Lê Hồng Phong, phường Trường Thi, TP. Vinh" | Ghi phường, thành phố cũ; các quyết định trên congan.nghean.gov.vn không ghi trụ sở |

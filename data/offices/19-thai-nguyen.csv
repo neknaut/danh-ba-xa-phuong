@@ -1,4 +1,51 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+01840-ubnd-1,xa,19,01840,Đức Xuân,ubnd,,"Tổ 4, phường Đức Xuân",,,0209 3870319,,https://ducxuan.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Nguồn ghi điện thoại ""02093870319""."
+01843-ubnd-1,xa,19,01843,Bắc Kạn,ubnd,,"Số 168, đường Trường Chinh, tổ 6A, phường Bắc Kạn",,,0209 3870325,backan@thainguyen.gov.vn,https://backan.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Chân trang ghi ""Trụ sở: số 168, đường Trường Chinh, tổ 6A phường Bắc Kạn""."
+01849-ubnd-1,xa,19,01849,Phong Quang,ubnd,,"Thôn Nà Ỏi, xã Phong Quang",,,0209 3871054,phongquang@thainguyen.gov.vn,https://phongquang.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01864-ubnd-1,xa,19,01864,Bằng Thành,ubnd,,"Thôn Nà Coóc, xã Bằng Thành",,,0209 3893120,bangthanh@thainguyen.gov.vn,https://bangthanh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01879-ubnd-1,xa,19,01879,Cao Minh,ubnd,,"Thôn Bản Sáng, xã Cao Minh",,,,caominh@thainguyen.gov.vn,https://caominh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01882-ubnd-1,xa,19,01882,Nghiên Loan,ubnd,,"Thôn Pác Liển, xã Nghiên Loan",,,,,https://nghienloan.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01894-ubnd-1,xa,19,01894,Phúc Lộc,ubnd,,"Thôn Thiêng Điểm, xã Phúc Lộc",,,,,https://phucloc.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01906-ubnd-1,xa,19,01906,Ba Bể,ubnd,,"Thôn Khang Ninh, xã Ba Bể",,,,babe@thainguyen.gov.vn,https://babe.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01912-ubnd-1,xa,19,01912,Chợ Rã,ubnd,,"Thôn Phố Cũ, xã Chợ Rã",,,,,https://chora.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Chân trang ghi ""Trụ sở: Thôn Phố Cũ, xã Chợ Rã""."
+01921-ubnd-1,xa,19,01921,Thượng Minh,ubnd,,"Thôn Bản Lùng, xã Thượng Minh",,,,thuongminh@thainguyen.gov.vn,https://thuongminh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01933-ubnd-1,xa,19,01933,Đồng Phúc,ubnd,,"Thôn Đoàn Kết, xã Đồng Phúc",,,,,https://dongphuc.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01936-ubnd-1,xa,19,01936,Nà Phặc,ubnd,,"Thôn 3, xã Nà Phặc",,,,naphac@thainguyen.gov.vn,https://naphac.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01942-ubnd-1,xa,19,01942,Bằng Vân,ubnd,,"Thôn Khu Chợ 2, xã Bằng Vân",,,0209 3507195,bangvan@thainguyen.gov.vn,https://bangvan.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Chân trang ghi ""Trụ sở: Thôn Khu Chợ 2, xã Bằng Vân""."
+01954-ubnd-1,xa,19,01954,Ngân Sơn,ubnd,,"Thôn Vân Tùng, xã Ngân Sơn",,,,,https://nganson.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Chân trang ghi ""Trụ sở: Thôn Vân Tùng, xã Ngân Sơn""."
+01957-ubnd-1,xa,19,01957,Thượng Quan,ubnd,,"Thôn Nà Ngần, xã Thượng Quan",,,0209 3874283,thuongquan@thainguyen.gov.vn,https://thuongquan.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01960-ubnd-1,xa,19,01960,Hiệp Lực,ubnd,,"Thôn Nà Lạn, xã Hiệp Lực",,,0209 3874174,hiepluc@thainguyen.gov.vn,https://hiepluc.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01969-ubnd-1,xa,19,01969,Phủ Thông,ubnd,,"Thôn Đèo Giàng, xã Phủ Thông",,,,,https://phuthong.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+01981-ubnd-1,xa,19,01981,Vĩnh Thông,ubnd,,"Thôn Bắc Sơn, xã Vĩnh Thông",,,,vinhthong@thainguyen.gov.vn,https://vinhthong.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02008-ubnd-1,xa,19,02008,Cẩm Giàng,ubnd,,"Thôn Nà Tu, xã Cẩm Giàng",,,,,https://camgiang.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02014-ubnd-1,xa,19,02014,Bạch Thông,ubnd,,"Thôn Tổng Ngay, xã Bạch Thông",,,,bachthong@thainguyen.gov.vn,https://bachthong.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02020-ubnd-1,xa,19,02020,Chợ Đồn,ubnd,,"Thôn 2, xã Chợ Đồn",,,0209 3882127,chodon@thainguyen.gov.vn,https://chodon.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Nguồn ghi điện thoại ""0209.388.2127""."
+02026-ubnd-1,xa,19,02026,Nam Cường,ubnd,,"Thôn Cốc Lùng Mới, xã Nam Cường",,,,,https://namcuong.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02038-ubnd-1,xa,19,02038,Quảng Bạch,ubnd,,"Thôn Nà Cà, xã Quảng Bạch",,,,quangbach@thainguyen.gov.vn,https://quangbach.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02044-ubnd-1,xa,19,02044,Yên Thịnh,ubnd,,"Thôn Nà Pját, xã Yên Thịnh",,,,yenthinh@thainguyen.gov.vn,https://yenthinh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02071-ubnd-1,xa,19,02071,Nghĩa Tá,ubnd,,"Thôn Thắng Lợi, xã Nghĩa Tá",,,,nghiata@thainguyen.gov.vn,https://nghiata.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02083-ubnd-1,xa,19,02083,Yên Phong,ubnd,,"Thôn 8, xã Yên Phong",,,,yenphong@thainguyen.gov.vn,https://yenphong.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02086-ubnd-1,xa,19,02086,Chợ Mới,ubnd,,"Thôn 1, xã Chợ Mới",,,,,https://chomoi.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02101-ubnd-1,xa,19,02101,Thanh Mai,ubnd,,"Thôn Trung tâm, xã Thanh Mai",,,0209 3508868,thanhmai@thainguyen.gov.vn,https://thanhmai.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02104-ubnd-1,xa,19,02104,Tân Kỳ,ubnd,,"Thôn Bản Phố, xã Tân Kỳ",,,0209 3506918,tanky@thainguyen.gov.vn,https://tanky.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02107-ubnd-1,xa,19,02107,Thanh Thịnh,ubnd,,"Thôn Đồng Tiến, xã Thanh Thịnh",,,0209 3862017,thanhthinh@thainguyen.gov.vn,https://thanhthinh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02116-ubnd-1,xa,19,02116,Yên Bình,ubnd,,"Thôn Yên Hân, xã Yên Bình",,,,,https://yenbinh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02143-ubnd-1,xa,19,02143,Văn Lang,ubnd,,"Thôn Bắc Giang, xã Văn Lang",,,0209 3883021,vanlang@thainguyen.gov.vn,https://vanlang.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02152-ubnd-1,xa,19,02152,Cường Lợi,ubnd,,"Thôn Nà Chè, xã Cường Lợi",,,,cuongloi@thainguyen.gov.vn,https://cuongloi.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Chân trang ghi ""Trụ sở: Thôn Nà Chè, xã Cường Lợi""."
+02155-ubnd-1,xa,19,02155,Na Rì,ubnd,,"Thôn Hát Deng, xã Na Rì",,,0209 3884393,,https://nari.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Nguồn ghi điện thoại ""02093884393""."
+02176-ubnd-1,xa,19,02176,Trần Phú,ubnd,,"Thôn Cư Lễ, xã Trần Phú",,,,tranphu@thainguyen.gov.vn,https://tranphu.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02185-ubnd-1,xa,19,02185,Côn Minh,ubnd,,"Thôn Quang Phong, xã Côn Minh",,,,conminh@thainguyen.gov.vn,https://conminh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+02191-ubnd-1,xa,19,02191,Xuân Dương,ubnd,,"Thôn Khu Chợ, xã Xuân Dương",,,,,https://xuanduong.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+05455-ubnd-1,xa,19,05455,Quyết Thắng,ubnd,,"TDP 1, phường Quyết Thắng",,,0208 3546007,quyetthang@thainguyen.gov.vn,https://quyetthang.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Nguồn ghi điện thoại ""02083.546.007""."
+05482-ubnd-1,xa,19,05482,Quan Triều,ubnd,,"Ngõ 139, tổ 28, đường Dương Tự Minh, phường Quan Triều",,,0208 3523678,quantrieu@thainguyen.gov.vn,https://quantrieu.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Nguồn ghi điện thoại ""02083.523.678""."
+05518-ubnd-1,xa,19,05518,Sông Công,ubnd,,"Số 1, đường Trần Phú, phường Sông Công",,,0208 3862238,ubndsongcong@thainguyen.gov.vn,https://songcong.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Chân trang ghi ""Phường Sông Công""; điện thoại ""0208 3 862 238"", fax ""0208 3 862 439""."
+05542-ubnd-1,xa,19,05542,Lam Vỹ,ubnd,,"Xóm Làng Há, xã Lam Vỹ",,,,ubnd.lamvy@thainguyen.gov.vn,https://lamvy.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+05563-ubnd-1,xa,19,05563,Phượng Tiến,ubnd,,"Thôn Trung Tâm, xã Phượng Tiến",,,,,https://phuongtien.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+05632-ubnd-1,xa,19,05632,Hợp Thành,ubnd,,"Xóm Phủ Lý, xã Hợp Thành",,,,,https://hopthanh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+05740-ubnd-1,xa,19,05740,La Hiên,ubnd,,"Xóm Phố, xã La Hiên",,,,,https://lahien.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Chân trang ghi ""Xóm phố, xã La Hiên""."
+05773-ubnd-1,xa,19,05773,Phú Xuyên,ubnd,,"Xóm Quyết Thắng, xã Phú Xuyên",,,,,https://phuxuyen.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+05809-ubnd-1,xa,19,05809,An Khánh,ubnd,,"Xóm Bãi Chè, xã An Khánh",,,,,https://ankhanh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,
+05908-ubnd-1,xa,19,05908,Phú Bình,ubnd,,"Xóm Hòa Bình 2, xã Phú Bình",,,0208 3867205,,https://phubinh.thainguyen.gov.vn,,,,,trang-xa-19-2026,2026-12-25,transcribed,"Chân trang ghi ""Trụ sở: Xóm Hòa Bình 2, xã Phú Bình""; điện thoại ""0208.3.867.205""."
 19-cong_an-1,tinh,19,,,cong_an,Công an tỉnh Thái Nguyên,"238/1, Đường Bắc Kạn, Phường Phan Đình Phùng Tỉnh Thái Nguyên",,,0692.666.109,congantinh@thainguyen.gov.vn,https://congan.thainguyen.gov.vn,,,,,congan-thainguyen-2026,2026-12-23,transcribed,
 19-thue-1,tinh,19,,,thue,Thuế tỉnh Thái Nguyên,"Số 11 – 13 đường Cách Mạng Tháng Tám, phường Phan Đình Phùng",,,,,https://thainguyen.gdt.gov.vn,,,,,gdt-thainguyen-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 19-ubnd-1,tinh,19,,,ubnd,Ủy ban nhân dân tỉnh Thái Nguyên,"Số 18 đường Nha Trang, phường Phan Đình Phùng",,,0208 3858543,vpubndt@thainguyen.gov.vn,https://thainguyen.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"

@@ -1,84 +1,86 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 31825-cong_an-1,xa,96,31825,Bạc Liêu,cong_an,,"Số 01, đường Hòa Bình, Phường Bạc Liêu",,,0291.3932118,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở Công an Phường 1, thành phố Bạc Liêu cũ"
 31825-hcc-1,xa,96,31825,Bạc Liêu,hcc,,"Số 12, Trần phú, phường Bạc Liêu",,,0918167976,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31825-ubnd-1,xa,96,31825,Bạc Liêu,ubnd,,"Số 11, đường Nguyễn Tất Thành, khóm 5, phường Bạc Liêu",,,,,https://baclieu.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31825-ubnd-1,xa,96,31825,Bạc Liêu,ubnd,,"Số 11, đường Nguyễn Tất Thành, khóm 5, phường Bạc Liêu",,,,,https://baclieu.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31834-cong_an-1,xa,96,31834,Vĩnh Trạch,cong_an,,"Ấp Công Điền, Phường Vĩnh Trạch",,,02913.821.094,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an xã Vĩnh Trạch cũ
 31834-hcc-1,xa,96,31834,Vĩnh Trạch,hcc,,"Tỉnh lộ 38, phường Vĩnh Trạch",,,0919957672,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31834-ubnd-1,xa,96,31834,Vĩnh Trạch,ubnd,,"Số 355, Quốc lộ 91B, khóm Công Điền, phường Vĩnh Trạch",,,,,https://vinhtrach.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31834-ubnd-1,xa,96,31834,Vĩnh Trạch,ubnd,,"Số 355, Quốc lộ 91B, khóm Công Điền, phường Vĩnh Trạch",,,,,https://vinhtrach.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31840-cong_an-1,xa,96,31840,Hiệp Thành,cong_an,,"Ấp Giồng Nhãn, Phường Hiệp Thành",,,0291.3836021,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31840-hcc-1,xa,96,31840,Hiệp Thành,hcc,,"Đường Giồng Nhãn, phường Hiệp Thành",,,0946707133,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31840-ubnd-1,xa,96,31840,Hiệp Thành,ubnd,,"Đường Giồng Nhãn - Gò Cát, khóm Giồng Nhãn, phường Hiệp Thành",,,,,https://hiepthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31840-ubnd-1,xa,96,31840,Hiệp Thành,ubnd,,"Đường Giồng Nhãn - Gò Cát, khóm Giồng Nhãn, phường Hiệp Thành",,,,,https://hiepthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31843-cong_an-1,xa,96,31843,Hồng Dân,cong_an,,"Ấp Nội Ô, xã Hồng Dân",,,0842.876959,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Hồng Dân cũ
 31843-hcc-1,xa,96,31843,Hồng Dân,hcc,,"Ấp Nội ô, xã Hồng Dân",,,0917795966,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31843-ubnd-1,xa,96,31843,Hồng Dân,ubnd,,"Ấp Nội Ô, xã Hồng Dân",,,,,https://hongdan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31843-ubnd-1,xa,96,31843,Hồng Dân,ubnd,,"Ấp Nội Ô, xã Hồng Dân",,,,,https://hongdan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31849-hcc-1,xa,96,31849,Ninh Quới,hcc,,"Ấp Ninh Thạnh, xã Ninh Quới",,,0947196500,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
+31849-ubnd-1,xa,96,31849,Ninh Quới,ubnd,,"Ấp Ninh Thạnh, xã Ninh Quới",,,,,https://ninhquoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,transcribed,"Chân trang trang của xã ghi ""Ấp Ninh Thạnh, tỉnh Cà Mau""."
 31858-cong_an-1,xa,96,31858,Vĩnh Lộc,cong_an,,"Ấp Cầu Đỏ, xã Vĩnh Lộc",,,0291.3875819,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31858-hcc-1,xa,96,31858,Vĩnh Lộc,hcc,,"Ấp Cầu đỏ, xã Vĩnh Lộc",,,0919811225,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31858-ubnd-1,xa,96,31858,Vĩnh Lộc,ubnd,,"Ấp Cầu Đỏ, xã Vĩnh Lộc",,,,,https://vinhloc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31858-ubnd-1,xa,96,31858,Vĩnh Lộc,ubnd,,"Ấp Cầu Đỏ, xã Vĩnh Lộc",,,,,https://vinhloc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31864-cong_an-1,xa,96,31864,Ninh Thạnh Lợi,cong_an,,"Ấp Ninh Thạnh Tây, xã Ninh Thạnh Lợi",,,0946.347.445,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31864-hcc-1,xa,96,31864,Ninh Thạnh Lợi,hcc,,"Ấp Ninh Thạnh Tây, xã Ninh Thạnh Lợi",,,,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi"
-31864-ubnd-1,xa,96,31864,Ninh Thạnh Lợi,ubnd,,"Ấp Kos Thum, xã Ninh Thạnh Lợi",,,,,https://ninhthanhloi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31864-ubnd-1,xa,96,31864,Ninh Thạnh Lợi,ubnd,,"Ấp Kos Thum, xã Ninh Thạnh Lợi",,,,,https://ninhthanhloi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31867-cong_an-1,xa,96,31867,Phước Long,cong_an,,"Ấp Hành Chính, xã Phước Long",,,0888.938838,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31867-hcc-1,xa,96,31867,Phước Long,hcc,,"Ấp Hành chính, xã Phước Long",,,0944625749,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31867-ubnd-1,xa,96,31867,Phước Long,ubnd,,"Ấp Hành Chính, xã Phước Long",,,,,https://phuoclong.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31867-ubnd-1,xa,96,31867,Phước Long,ubnd,,"Ấp Hành Chính, xã Phước Long",,,,,https://phuoclong.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31876-cong_an-1,xa,96,31876,Vĩnh Phước,cong_an,,"Ấp Phước Tân, xã Vĩnh Phước",,,02913.886634,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31876-hcc-1,xa,96,31876,Vĩnh Phước,hcc,,"Ấp Phước Tân, xã Vĩnh Phước",,,0916016224,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31876-ubnd-1,xa,96,31876,Vĩnh Phước,ubnd,,"Ấp Phước Tân, xã Vĩnh Phước",,,,,https://vinhphuoc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31876-ubnd-1,xa,96,31876,Vĩnh Phước,ubnd,,"Ấp Phước Tân, xã Vĩnh Phước",,,,,https://vinhphuoc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31882-cong_an-1,xa,96,31882,Vĩnh Thanh,cong_an,,"Ấp Vĩnh Hòa, xã Vĩnh Thanh",,,0291.3869222,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31882-hcc-1,xa,96,31882,Vĩnh Thanh,hcc,,"Ấp Vĩnh Hòa, xã Vĩnh Thanh",,,0838113900,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31882-ubnd-1,xa,96,31882,Vĩnh Thanh,ubnd,,"Ấp Vĩnh Hòa, xã Vĩnh Thanh",,,,,https://vinhthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31882-ubnd-1,xa,96,31882,Vĩnh Thanh,ubnd,,"Ấp Vĩnh Hòa, xã Vĩnh Thanh",,,,,https://vinhthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31885-cong_an-1,xa,96,31885,Phong Hiệp,cong_an,,"Ấp 1A, xã Phong Hiệp",,,02913.866134,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Phong Thạnh Tây A cũ
 31885-hcc-1,xa,96,31885,Phong Hiệp,hcc,,"Ấp 1A, xã Phong Hiệp",,,0944066078,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31885-ubnd-1,xa,96,31885,Phong Hiệp,ubnd,,"Ấp 1A, xã Phong Hiệp",,,,,https://phonghiep.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31885-ubnd-1,xa,96,31885,Phong Hiệp,ubnd,,"Ấp 1A, xã Phong Hiệp",,,,,https://phonghiep.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31891-cong_an-1,xa,96,31891,Hòa Bình,cong_an,,"Quốc lộ 1A, xã Hòa Bình",,,02913.880438,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Thị trấn Hòa Bình cũ
 31894-cong_an-1,xa,96,31894,Châu Thới,cong_an,,"Ấp Trung Hưng, xã Châu Thới",,,0291.3890723,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại trụ sở Công an xã Vĩnh Hưng A cũ
 31894-hcc-1,xa,96,31894,Châu Thới,hcc,,"Ấp Tam Hưng, xã Châu Thới",,,0854881345,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31894-ubnd-1,xa,96,31894,Châu Thới,ubnd,,"Ấp Vĩnh Hưng, xã Châu Thới",,,,,https://chauthoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31894-ubnd-1,xa,96,31894,Châu Thới,ubnd,,"Ấp Vĩnh Hưng, xã Châu Thới",,,,,https://chauthoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31900-cong_an-1,xa,96,31900,Vĩnh Lợi,cong_an,,"Đường Hoa Lư, xã Vĩnh Lợi",,,0291.3830661,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Thị trấn Châu Hưng cũ
 31900-hcc-1,xa,96,31900,Vĩnh Lợi,hcc,,"Ấp Xẻo Chích, xã Vĩnh Lợi",,,0949221807,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31900-ubnd-1,xa,96,31900,Vĩnh Lợi,ubnd,,"Ấp Xẻo Chích, xã Vĩnh Lợi",,,,,https://vinhloi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31900-ubnd-1,xa,96,31900,Vĩnh Lợi,ubnd,,"Ấp Xẻo Chích, xã Vĩnh Lợi",,,,,https://vinhloi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31906-cong_an-1,xa,96,31906,Hưng Hội,cong_an,,"Ấp Gia Hội, xã Hưng Hội",,,0949.464789,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 31906-hcc-1,xa,96,31906,Hưng Hội,hcc,,"Ấp Gia Hội, xã Hưng Hội",,,0853377988,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31906-ubnd-1,xa,96,31906,Hưng Hội,ubnd,,"Ấp Gia Hội, xã Hưng Hội, tỉnh Cà Mau. (Chánh Văn phòng HĐND-UBND xã: 0913.871.863)",,,,,https://hunghoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31906-ubnd-1,xa,96,31906,Hưng Hội,ubnd,,"Ấp Gia Hội, xã Hưng Hội, tỉnh Cà Mau. (Chánh Văn phòng HĐND-UBND xã: 0913.871.863)",,,,,https://hunghoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31918-cong_an-1,xa,96,31918,Vĩnh Mỹ,cong_an,,"Ấp 18, xã Vĩnh Mỹ",,,0291.3893811,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31918-hcc-1,xa,96,31918,Vĩnh Mỹ,hcc,,"Ấp 18, xã Vĩnh Mỹ",,,0945208926,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 31927-cong_an-1,xa,96,31927,Vĩnh Hậu,cong_an,,"Ấp Vĩnh Mẫu, xã Vĩnh Hậu",,,0291.3899007,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31927-hcc-1,xa,96,31927,Vĩnh Hậu,hcc,,"Ấp Vĩnh Mẫu, xã Vĩnh Hậu",,,0919990702,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31927-ubnd-1,xa,96,31927,Vĩnh Hậu,ubnd,,"Ấp Vĩnh Mẫu, xã Vĩnh Hậu",,,,,https://vinhhau.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31927-ubnd-1,xa,96,31927,Vĩnh Hậu,ubnd,,"Ấp Vĩnh Mẫu, xã Vĩnh Hậu",,,,,https://vinhhau.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31942-cong_an-1,xa,96,31942,Giá Rai,cong_an,,"Số 007, QL1A, Khóm 1, Phường Giá Rai",,,02913.850201,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31942-hcc-1,xa,96,31942,Giá Rai,hcc,,"Khóm 1, phường Giá Rai",,,0814585616,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31942-ubnd-1,xa,96,31942,Giá Rai,ubnd,,"Khóm 1, phường Giá Rai",,,,,https://giarai.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31942-ubnd-1,xa,96,31942,Giá Rai,ubnd,,"Khóm 1, phường Giá Rai",,,,,https://giarai.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31951-cong_an-1,xa,96,31951,Láng Tròn,cong_an,,"Khóm 2, Phường Láng Tròn",,,0291.3852731,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31951-hcc-1,xa,96,31951,Láng Tròn,hcc,,"Khóm 2, phường Láng Tròn",,,0918570720,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31951-ubnd-1,xa,96,31951,Láng Tròn,ubnd,,"Khóm 02, phường Láng Tròn",,,,,https://langtron.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31951-ubnd-1,xa,96,31951,Láng Tròn,ubnd,,"Khóm 02, phường Láng Tròn",,,,,https://langtron.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31957-cong_an-1,xa,96,31957,Phong Thạnh,cong_an,,"Ấp Khúc Tréo A, xã Phong Thạnh",,,0291.3853455,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31957-hcc-1,xa,96,31957,Phong Thạnh,hcc,,"Ấp Khúc Tréo A, xã Phong Thạnh",,,0916200400,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 31957-ubnd-1,xa,96,31957,Phong Thạnh,ubnd,,"Ấp Khúc Tréo A, xã Phong Thạnh",,,,,https://phongthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 31972-cong_an-1,xa,96,31972,Gành Hào,cong_an,,"Ấp 4, xã Gành Hào",,,0291.3845115,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31972-hcc-1,xa,96,31972,Gành Hào,hcc,,"Ấp 4, xã Gành Hào",,,0943676822,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31972-ubnd-1,xa,96,31972,Gành Hào,ubnd,,"Đường 19/5, ấp 4, xã Gành Hào",,,,,https://ganhhao.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31972-ubnd-1,xa,96,31972,Gành Hào,ubnd,,"Đường 19/5, ấp 4, xã Gành Hào",,,,,https://ganhhao.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31975-cong_an-1,xa,96,31975,Đông Hải,cong_an,,"Ấp Bửu 2, xã Đông Hải",,,0913.430743,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31975-hcc-1,xa,96,31975,Đông Hải,hcc,,"Ấp Bửu 2, xã Đông Hải",,,0915886996,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31975-ubnd-1,xa,96,31975,Đông Hải,ubnd,,"Ấp Mỹ Điền, xã Đông Hải",,,,,https://donghai.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31975-ubnd-1,xa,96,31975,Đông Hải,ubnd,,"Ấp Mỹ Điền, xã Đông Hải",,,,,https://donghai.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31985-cong_an-1,xa,96,31985,Long Điền,cong_an,,"Ấp Gò Cát, xã Long Điền",,,0291.3840686,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31985-hcc-1,xa,96,31985,Long Điền,hcc,,"Ấp Gò Cát, xã Long Điền",,,0913994383,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 31985-ubnd-1,xa,96,31985,Long Điền,ubnd,,"Ấp Gò Cát, xã Long Điền tỉnh Cà Mau",,,,,https://longdien.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 31988-cong_an-1,xa,96,31988,An Trạch,cong_an,,"Ấp Ba Mến A, xã An Trạch",,,0854.108.729,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31988-hcc-1,xa,96,31988,An Trạch,hcc,,"Ấp Ba Mến A, xã An Trạch",,,0946576975,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31988-ubnd-1,xa,96,31988,An Trạch,ubnd,,"Ấp Ba Mến A, xã An Trạch",,,,,https://antrach.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31988-ubnd-1,xa,96,31988,An Trạch,ubnd,,"Ấp Ba Mến A, xã An Trạch",,,,,https://antrach.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 31993-cong_an-1,xa,96,31993,Định Thành,cong_an,,"Ấp Lung Chim, xã Định Thành",,,0916.236969,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 31993-hcc-1,xa,96,31993,Định Thành,hcc,,"Ấp Lung Chim, xã Định Thành",,,0912177113,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-31993-ubnd-1,xa,96,31993,Định Thành,ubnd,,"Ấp Lung Chim, xã Định Thành",,,,,https://dinhthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+31993-ubnd-1,xa,96,31993,Định Thành,ubnd,,"Ấp Lung Chim, xã Định Thành",,,,,https://dinhthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32002-cong_an-1,xa,96,32002,An Xuyên,cong_an,,"Số 09, đường số 02, Phường An Xuyên",,,0290.3831107,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Phường 2 cũ
-32002-hcc-1,xa,96,32002,An Xuyên,hcc,,"Số 07, Đường số 2, Khu Dân cư Phường 2",,,0290.3832281,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ theo tên phường cũ (đánh số)
+32002-hcc-1,xa,96,32002,An Xuyên,hcc,,,,,0290.3832281,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 07, Đường số 2, Khu Dân cư Phường 2); chưa nạp."
+32002-ubnd-1,xa,96,32002,An Xuyên,ubnd,,"Số 07, Khu dân cư phường An Xuyên",,,,,https://anxuyen.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,transcribed,
 32014-cong_an-1,xa,96,32014,Lý Văn Lâm,cong_an,,"Đường Nguyễn Tất Thành, Phường Lý Văn Lâm",,,0290.3831050,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Phường 8 cũ
-32014-hcc-1,xa,96,32014,Lý Văn Lâm,hcc,,"Số 01, đường Nguyễn Tất Thành, Phường 8",,,02903818123,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ theo tên phường cũ (đánh số)
-32014-ubnd-1,xa,96,32014,Lý Văn Lâm,ubnd,,"Số 01, đường Nguyễn Tất Thành, Khóm 1, phường Lý Văn Lâm",,,,,https://lyvanlam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32014-hcc-1,xa,96,32014,Lý Văn Lâm,hcc,,,,,02903818123,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 01, đường Nguyễn Tất Thành, Phường 8); chưa nạp."
+32014-ubnd-1,xa,96,32014,Lý Văn Lâm,ubnd,,"Số 01, đường Nguyễn Tất Thành, Khóm 1, phường Lý Văn Lâm",,,,,https://lyvanlam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32025-cong_an-1,xa,96,32025,Tân Thành,cong_an,,"Số 17 Khu đô thị Happy Home, Khóm 2, Phường Tân Thành",,,02903.696.588,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32025-hcc-1,xa,96,32025,Tân Thành,hcc,,"Đường số 17, Khu Đô thị Happy Home, Khóm 2, phường Tân Thành",,,0290.3696587,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32025-ubnd-1,xa,96,32025,Tân Thành,ubnd,,"Khóm 2, phường Tân Thành",,,,,https://tanthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32041-cong_an-1,xa,96,32041,Hòa Thành,cong_an,,"Ấp Cái Nai, Phường Hoà Thành",,,0290.3675113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Hoà Tân cũ
-32041-hcc-1,xa,96,32041,Hòa Thành,hcc,,"Ấp Bùng Binh 1, xã Hòa Tân",,,0290.3675009,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Hòa Tân, không có trong danh mục xã hiện hành"
+32041-hcc-1,xa,96,32041,Hòa Thành,hcc,,,,,0290.3675009,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Hòa Tân, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Bùng Binh 1, xã Hòa Tân); chưa nạp."
 32041-ubnd-1,xa,96,32041,Hòa Thành,ubnd,,"Khóm Cái Nai, phường Hòa Thành",,,,,https://hoathanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32044-cong_an-1,xa,96,32044,Nguyễn Phích,cong_an,,"Khóm 3, xã Nguyễn Phích",,,0290.3863064,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện U Minh cũ
 32044-hcc-1,xa,96,32044,Nguyễn Phích,hcc,,"Khóm 3, xã Nguyễn Phích",,,0947490790,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
@@ -88,97 +90,99 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 32047-ubnd-1,xa,96,32047,U Minh,ubnd,,"Ấp 05, xã U Minh",,,,,https://uminh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32059-cong_an-1,xa,96,32059,Khánh An,cong_an,,"Ấp 1, xã Khánh An",,,0941.539852,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh An cũ
 32059-hcc-1,xa,96,32059,Khánh An,hcc,,"Ấp 01, Xã Khánh An",,,0290.3868222,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32059-ubnd-1,xa,96,32059,Khánh An,ubnd,,Ấp 01 xã Khánh An,,,,,https://khanhan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32059-ubnd-1,xa,96,32059,Khánh An,ubnd,,Ấp 01 xã Khánh An,,,,,https://khanhan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32062-cong_an-1,xa,96,32062,Khánh Lâm,cong_an,,"Ấp 3, xã Khánh Lâm",,,0290.386.5113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh Hội cũ
 32062-hcc-1,xa,96,32062,Khánh Lâm,hcc,,"Ấp 03, xã Khánh Lâm",,,0290.3865794,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32062-ubnd-1,xa,96,32062,Khánh Lâm,ubnd,,"Ấp 3, xã Khánh Lâm",,,,,https://khanhlam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32065-cong_an-1,xa,96,32065,Thới Bình,cong_an,,"Khóm 2, xã Thới Bình",,,0290.3610312,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Thới Bình cũ
+32065-ubnd-1,xa,96,32065,Thới Bình,ubnd,,"Đường Lê Duẩn, Khóm 1, xã Thới Bình",,,,,https://thoibinh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,transcribed,"Chân trang ghi ""xã trấn Thới Bình""."
 32069-cong_an-1,xa,96,32069,Biển Bạch,cong_an,,"Kinh 6, xã Biển Bạch",,,0290.3869213,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi cùng số điện thoại với Công an xã Hồ Thị Kỷ; Văn bản ghi đặt tại Trụ sở Công an xã Tân Bằng cũ
-32069-hcc-1,xa,96,32069,Biển Bạch,hcc,,"Ấp Kinh 6, xã Tân Bằng",,,0919624077,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành"
-32069-ubnd-1,xa,96,32069,Biển Bạch,ubnd,,"Đường Hành lang ven biển phía Nam, Ấp Kinh 6, xã Biển Bạch",,,,,https://bienbach.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32069-hcc-1,xa,96,32069,Biển Bạch,hcc,,,,,0919624077,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Kinh 6, xã Tân Bằng); chưa nạp."
+32069-ubnd-1,xa,96,32069,Biển Bạch,ubnd,,"Đường Hành lang ven biển phía Nam, Ấp Kinh 6, xã Biển Bạch",,,,,https://bienbach.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32071-cong_an-1,xa,96,32071,Trí Phải,cong_an,,"Ấp 2, xã Trí Phải",,,0290.3862081,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Trí Phải cũ
 32071-hcc-1,xa,96,32071,Trí Phải,hcc,,Ấp 2 xã Trí Phải,,,0918812388,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32071-ubnd-1,xa,96,32071,Trí Phải,ubnd,,"Quốc lộ 63, Ấp 2, xã Trí Phải",,,,,https://triphai.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32071-ubnd-1,xa,96,32071,Trí Phải,ubnd,,"Quốc lộ 63, Ấp 2, xã Trí Phải",,,,,https://triphai.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32083-cong_an-1,xa,96,32083,Tân Lộc,cong_an,,"Ấp 5, xã Tân Lộc",,,0290.3867103,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Tân Lộc Bắc cũ
 32083-hcc-1,xa,96,32083,Tân Lộc,hcc,,"Ấp 5, xã Tân Lộc Bắc",,,0917702276,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Tân Lộc Bắc, không có trong danh mục xã hiện hành"
-32083-ubnd-1,xa,96,32083,Tân Lộc,ubnd,,"Ấp 5, xã Tân Lộc",,,,,https://tanloc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32083-ubnd-1,xa,96,32083,Tân Lộc,ubnd,,"Ấp 5, xã Tân Lộc",,,,,https://tanloc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32092-cong_an-1,xa,96,32092,Hồ Thị Kỷ,cong_an,,"Ấp Tắc Thủ, xã Hồ Thị Kỷ",,,0290.3869213,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Hồ Thị Kỷ cũ
 32092-hcc-1,xa,96,32092,Hồ Thị Kỷ,hcc,,Ấp Tắc Thủ xã Hồ Thị Kỷ,,,0290.3868387,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32092-ubnd-1,xa,96,32092,Hồ Thị Kỷ,ubnd,,"ấp Tắc Thủ, xã Hồ Thị Kỷ",,,,,https://hothiky.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32095-cong_an-1,xa,96,32095,Trần Văn Thời,cong_an,,"Khóm 1, xã Trần Văn Thời",,,0949.913113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Trần Văn Thời cũ
 32095-hcc-1,xa,96,32095,Trần Văn Thời,hcc,,"Khóm 9, xã Trần Văn Thời",,,0290.3895775,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32095-ubnd-1,xa,96,32095,Trần Văn Thời,ubnd,,"Ấp 9, Xã Trần Văn Thời",,,,,https://tranvanthoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32095-ubnd-1,xa,96,32095,Trần Văn Thời,ubnd,,"Ấp 9, Xã Trần Văn Thời",,,,,https://tranvanthoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32098-cong_an-1,xa,96,32098,Sông Đốc,cong_an,,"Khóm 7, xã Sông Đốc",,,0290.3891113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an thị trấn Sông Đốc cũ
 32098-hcc-1,xa,96,32098,Sông Đốc,hcc,,"Khóm 9, xã Sông Đốc",,,0913315109,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32098-ubnd-1,xa,96,32098,Sông Đốc,ubnd,,"Ấp Rạch Ruộng, xã Sông Đốc",,,,,https://songdoc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32104-cong_an-1,xa,96,32104,Đá Bạc,cong_an,,"Ấp Đá Bạc, xã Đá Bạc",,,0290.3897382,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Khánh Bình Tây cũ
 32104-hcc-1,xa,96,32104,Đá Bạc,hcc,,"Ấp Đá Bạc A, xã Đá Bạc",,,0290.3897313,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32104-ubnd-1,xa,96,32104,Đá Bạc,ubnd,,"Ấp Đá Bạc A, xã Đá Bạc",,,,,https://dabac.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32104-ubnd-1,xa,96,32104,Đá Bạc,ubnd,,"Ấp Đá Bạc A, xã Đá Bạc",,,,,https://dabac.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32110-cong_an-1,xa,96,32110,Khánh Bình,cong_an,,"Ấp 19/5, xã Khánh Bình",,,0290.3912003,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32110-hcc-1,xa,96,32110,Khánh Bình,hcc,,"Ấp 19/5, xã Khánh Bình",,,0828575957,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32110-ubnd-1,xa,96,32110,Khánh Bình,ubnd,,"Ấp 19/5, xã Khánh Bình",,,,,https://khanhbinh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32110-ubnd-1,xa,96,32110,Khánh Bình,ubnd,,"Ấp 19/5, xã Khánh Bình",,,,,https://khanhbinh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32119-cong_an-1,xa,96,32119,Khánh Hưng,cong_an,,"Ấp Bình Minh 2, xã Khánh Hưng",,,0290.3920004,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
-32119-ubnd-1,xa,96,32119,Khánh Hưng,ubnd,,"Ấp Trùm Thuật B, xã Khánh Hưng",,,,,https://khanhhung.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32119-ubnd-1,xa,96,32119,Khánh Hưng,ubnd,,"Ấp Trùm Thuật B, xã Khánh Hưng",,,,,https://khanhhung.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32128-cong_an-1,xa,96,32128,Cái Nước,cong_an,,"Khóm 2, xã Cái Nước",,,0290.3883626,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Cái Nước cũ
 32128-hcc-1,xa,96,32128,Cái Nước,hcc,,"Khóm 2, xã Cái Nước",,,0918811821,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32128-ubnd-1,xa,96,32128,Cái Nước,ubnd,,"Đường 19/5, Ấp 2, xã Cái Nước",,,,,https://cainuoc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32128-ubnd-1,xa,96,32128,Cái Nước,ubnd,,"Đường 19/5, Ấp 2, xã Cái Nước",,,,,https://cainuoc.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32134-cong_an-1,xa,96,32134,Lương Thế Trân,cong_an,,"Ấp Lộ Xe, xã Lương Thế Trân",,,0290.3773113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Phú Hưng cũ
 32134-hcc-1,xa,96,32134,Lương Thế Trân,hcc,,"Ấp Lộ Xe, Xã Lương Thế Trân",,,0918607345,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32134-ubnd-1,xa,96,32134,Lương Thế Trân,ubnd,,"Ấp Lộ Xe, xã Lương Thế Trân",,,,,https://luongthetran.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32134-ubnd-1,xa,96,32134,Lương Thế Trân,ubnd,,"Ấp Lộ Xe, xã Lương Thế Trân",,,,,https://luongthetran.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32137-cong_an-1,xa,96,32137,Tân Hưng,cong_an,,"Ấp Phong Lưu, xã Tân Hưng",,,0290.3770113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32137-hcc-1,xa,96,32137,Tân Hưng,hcc,,"Ấp Phong Lưu, xã Tân Hưng",,,0290.3770456,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
-32137-ubnd-1,xa,96,32137,Tân Hưng,ubnd,,"Ấp Phong Lưu, xã Tân Hưng",,,,,https://tanhung.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32137-ubnd-1,xa,96,32137,Tân Hưng,ubnd,,"Ấp Phong Lưu, xã Tân Hưng",,,,,https://tanhung.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32140-cong_an-1,xa,96,32140,Hưng Mỹ,cong_an,,"Ấp Lý Ấn, xã Hưng Mỹ",,,0290.2224825,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32140-hcc-1,xa,96,32140,Hưng Mỹ,hcc,,"Ấp Lý Ấn, xã Hưng Mỹ",,,0918380650,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32140-ubnd-1,xa,96,32140,Hưng Mỹ,ubnd,,"Ấp Lý Ấn, xã Hưng Mỹ",,,,,https://hungmy.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32140-ubnd-1,xa,96,32140,Hưng Mỹ,ubnd,,"Ấp Lý Ấn, xã Hưng Mỹ",,,,,https://hungmy.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32152-cong_an-1,xa,96,32152,Đầm Dơi,cong_an,,"Khóm 1, xã Đầm Dơi",,,0290.3856722,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Đầm Dơi cũ
 32152-hcc-1,xa,96,32152,Đầm Dơi,hcc,,Đường Trần Văn Hy khóm 1 xã Đầm Dơi,,,0917702429,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
+32152-ubnd-1,xa,96,32152,Đầm Dơi,ubnd,,"Ấp 1, xã Đầm Dơi",,,,,https://damdoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,"Chân trang ghi thêm ""(trụ sở UBND huyện Đầm Dơi cũ)"""
 32155-cong_an-1,xa,96,32155,Tạ An Khương,cong_an,,"Ấp Mương Điều B, xã Tạ An Khương",,,0290.3858504,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32155-hcc-1,xa,96,32155,Tạ An Khương,hcc,,"Ấp Tân Điền B, xã Tạ An Khương",,,0290.3859749,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32155-ubnd-1,xa,96,32155,Tạ An Khương,ubnd,,"Ấp Tân Điền B, xã Tạ An Khương",,,,,https://taankhuong.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32155-ubnd-1,xa,96,32155,Tạ An Khương,ubnd,,"Ấp Tân Điền B, xã Tạ An Khương",,,,,https://taankhuong.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32161-cong_an-1,xa,96,32161,Trần Phán,cong_an,,"Ấp Chà Là, xã Trần Phán",,,0913.447790,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32161-hcc-1,xa,96,32161,Trần Phán,hcc,,"Ấp Chà Là, xã Trần Phán",,,0946802763,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32161-ubnd-1,xa,96,32161,Trần Phán,ubnd,,"Ấp Chà Là, xã Trần Phán",,,,,https://tranphan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32161-ubnd-1,xa,96,32161,Trần Phán,ubnd,,"Ấp Chà Là, xã Trần Phán",,,,,https://tranphan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32167-cong_an-1,xa,96,32167,Tân Thuận,cong_an,,"Ấp Lưu Hoa Thanh, xã Tân Thuận",,,0290.3853077,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32167-hcc-1,xa,96,32167,Tân Thuận,hcc,,"Ấp Lưu Hoa Thanh, xã Tân Thuận",,,0918053178,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32167-ubnd-1,xa,96,32167,Tân Thuận,ubnd,,"Ấp Lưu Hoa Thanh, xã Tân Thuận",,,,,https://tanthuan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32167-ubnd-1,xa,96,32167,Tân Thuận,ubnd,,"Ấp Lưu Hoa Thanh, xã Tân Thuận",,,,,https://tanthuan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32182-cong_an-1,xa,96,32182,Quách Phẩm,cong_an,,"Ấp Cái Keo, xã Quách Phẩm",,,0290.3850219,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32182-hcc-1,xa,96,32182,Quách Phẩm,hcc,,"Ấp Cái Keo, xã Quách Phẩm",,,0290.3850222,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32182-ubnd-1,xa,96,32182,Quách Phẩm,ubnd,,"Ấp Cái Keo, xã Quách Phẩm",,,,,https://quachpham.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32182-ubnd-1,xa,96,32182,Quách Phẩm,ubnd,,"Ấp Cái Keo, xã Quách Phẩm",,,,,https://quachpham.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32185-cong_an-1,xa,96,32185,Thanh Tùng,cong_an,,"Ấp Cái Ngay, xã Thanh Tùng",,,0918.906991,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32185-hcc-1,xa,96,32185,Thanh Tùng,hcc,,"Ấp Thanh Tùng, xã Thanh Tùng",,,0942917113,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32185-ubnd-1,xa,96,32185,Thanh Tùng,ubnd,,"Ấp Thanh Tùng, xã Thanh Tùng",,,,,https://thanhtung.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32185-ubnd-1,xa,96,32185,Thanh Tùng,ubnd,,"Ấp Thanh Tùng, xã Thanh Tùng",,,,,https://thanhtung.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32188-cong_an-1,xa,96,32188,Tân Tiến,cong_an,,"Ấp Vàm Đầm, xã Tân Tiến",,,0290.3859338,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Nguyễn Huân cũ
 32188-hcc-1,xa,96,32188,Tân Tiến,hcc,,"Ấp Vàm Đầm, xã Tân Tiến",,,0918396041,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32188-ubnd-1,xa,96,32188,Tân Tiến,ubnd,,"Ấp Vàm Đầm, xã Tân Tiến",,,,,https://tantien.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32188-ubnd-1,xa,96,32188,Tân Tiến,ubnd,,"Ấp Vàm Đầm, xã Tân Tiến",,,,,https://tantien.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32191-cong_an-1,xa,96,32191,Năm Căn,cong_an,,"Số 212 Đường Nguyễn Tất Thành, Khóm 6, xã Năm Căn",,,0290.3877163,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Năm Căn cũ
 32191-hcc-1,xa,96,32191,Năm Căn,hcc,,"Số 243, đường Hùng Vương, Khóm 1, xã Năm Căn",,,0918991043,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32191-ubnd-1,xa,96,32191,Năm Căn,ubnd,,"Đường Hùng Vương, Khóm 1, xã Năm Căn",,,,,https://namcan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32201-cong_an-1,xa,96,32201,Đất Mới,cong_an,,"Ấp Xẻo Sao, xã Đất Mới",,,0290.3740750,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Lâm Hải cũ
-32201-ubnd-1,xa,96,32201,Đất Mới,ubnd,,"Ấp Xẻo Sao, xã Đất Mới",,,,,https://datmoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32201-ubnd-1,xa,96,32201,Đất Mới,ubnd,,"Ấp Xẻo Sao, xã Đất Mới",,,,,https://datmoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32206-cong_an-1,xa,96,32206,Tam Giang,cong_an,,"Ấp Kinh 17, xã Tam Giang",,,0290.3875044,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32206-hcc-1,xa,96,32206,Tam Giang,hcc,,"Ấp Kinh 17, xã Tam Giang",,,0290.3875013,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32206-ubnd-1,xa,96,32206,Tam Giang,ubnd,,"Ấp Kinh 17, xã Tam Giang",,,,,https://tamgiang.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32206-ubnd-1,xa,96,32206,Tam Giang,ubnd,,"Ấp Kinh 17, xã Tam Giang",,,,,https://tamgiang.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32212-cong_an-1,xa,96,32212,Cái Đôi Vàm,cong_an,,"Khóm 8, xã Cái Đôi Vàm",,,0290.3889036,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Phú Tân cũ
-32212-ubnd-1,xa,96,32212,Cái Đôi Vàm,ubnd,,"Đường Phan Ngọc Hiển, Khóm 2, xã Cái Đôi Vàm",,,,,https://caidoivam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32212-ubnd-1,xa,96,32212,Cái Đôi Vàm,ubnd,,"Đường Phan Ngọc Hiển, Khóm 2, xã Cái Đôi Vàm",,,,,https://caidoivam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32214-cong_an-1,xa,96,32214,Phú Mỹ,cong_an,,"Ấp Vàm Đình, xã Phú Mỹ",,,0290.3886231,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Phú Thuận cũ
-32214-ubnd-1,xa,96,32214,Phú Mỹ,ubnd,,"Ấp Vàm Đình, xã Phú Mỹ",,,,,https://phumy.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32214-ubnd-1,xa,96,32214,Phú Mỹ,ubnd,,"Ấp Vàm Đình, xã Phú Mỹ",,,,,https://phumy.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32218-cong_an-1,xa,96,32218,Phú Tân,cong_an,,"Ấp Cái Đôi, xã Phú Tân",,,0290.3885472,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
-32218-ubnd-1,xa,96,32218,Phú Tân,ubnd,,"Ấp Cái Đôi, xã Phú Tân",,,,,https://phutan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32218-ubnd-1,xa,96,32218,Phú Tân,ubnd,,"Ấp Cái Đôi, xã Phú Tân",,,,,https://phutan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32227-cong_an-1,xa,96,32227,Nguyễn Việt Khái,cong_an,,"Ấp Cái Bát, xã Nguyễn Việt Khái",,,0290.3888105,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Tân Hưng Tây cũ
-32227-ubnd-1,xa,96,32227,Nguyễn Việt Khái,ubnd,,"Ấp Cái Bát, xã Nguyễn Việt Khái",,,,,https://nguyenvietkhai.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32227-ubnd-1,xa,96,32227,Nguyễn Việt Khái,ubnd,,"Ấp Cái Bát, xã Nguyễn Việt Khái",,,,,https://nguyenvietkhai.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32236-cong_an-1,xa,96,32236,Tân Ân,cong_an,,"Ấp Tân Tiến, xã Tân Ân",,,0290.2244109,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Tân Ân Tây cũ
 32236-hcc-1,xa,96,32236,Tân Ân,hcc,,"Ấp Tân Tiến, xã Tân Ân",,,0290.3900444,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32236-ubnd-1,xa,96,32236,Tân Ân,ubnd,,"ấp Tân Tiến, xã Tân Ân",,,,,https://tanan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32236-ubnd-1,xa,96,32236,Tân Ân,ubnd,,"ấp Tân Tiến, xã Tân Ân",,,,,https://tanan.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32244-cong_an-1,xa,96,32244,Phan Ngọc Hiển,cong_an,,"Khóm 8, xã Phan Ngọc Hiển",,,0290.3874093,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Ngọc Hiển cũ
 32244-hcc-1,xa,96,32244,Phan Ngọc Hiển,hcc,,"Số 02, Đường 13 tháng 12, xã Phan Ngọc Hiển",,,0290.3719026,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
-32244-ubnd-1,xa,96,32244,Phan Ngọc Hiển,ubnd,,"Số 01, Đường 13/12, Khóm 8, Xã Phan Ngọc Hiển",,,,,https://phanngochien.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
+32244-ubnd-1,xa,96,32244,Phan Ngọc Hiển,ubnd,,"Số 01, Đường 13/12, Khóm 8, Xã Phan Ngọc Hiển",,,,,https://phanngochien.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,checked,
 32248-cong_an-1,xa,96,32248,Đất Mũi,cong_an,,"Ấp Kinh Đào, xã Đất Mũi",,,02903870760,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32248-hcc-1,xa,96,32248,Đất Mũi,hcc,,"Ấp Kinh Đào, xã Đất Mũi",,,0290.3870.546,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32248-ubnd-1,xa,96,32248,Đất Mũi,ubnd,,"Ấp Kinh Đào, xã Đất Mũi",,,,,https://datmui.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 96-cong_an-1,tinh,96,,,cong_an,Công an tỉnh Cà Mau,"Số 47, Bùi Thị Trường, phường Tân Thành",,,0693.809.393,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 96-diem_tiep_nhan-1,tinh,96,,,diem_tiep_nhan,Trung tâm Phục vụ hành chính công tỉnh Cà Mau - Điểm tiếp nhận 2,"Đường Nguyễn Văn Linh, khóm 10, phường Bạc Liêu",,,0290.2220066,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi chung số điện thoại với trụ sở chính
-96-hcc-1,tinh,96,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Cà Mau,"Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5",,,0290.2220066,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đây là điểm tiếp nhận 1 (trụ sở chính); Văn bản ghi thêm 2 số điện thoại khác
+96-hcc-1,tinh,96,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Cà Mau,,,,0290.2220066,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi đây là điểm tiếp nhận 1 (trụ sở chính); Văn bản ghi thêm 2 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5); chưa nạp."
 96-thue-1,tinh,96,,,thue,Thuế tỉnh Cà Mau,"292 Trần Hưng Đạo, Phường Tân Thành",,,,,https://camau.gdt.gov.vn,,,,,gdt-camau-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 96-thue-101,tinh,96,,,thue,Thuế cơ sở 1 tỉnh Cà Mau,"Số 01, An Dương Vương, Phường Tân Thành",,,0290 3833220,,https://camau.gdt.gov.vn,,,,,gdt-dc-camau-2026,2026-12-23,transcribed,
 96-thue-201,tinh,96,,,thue,Thuế cơ sở 2 tỉnh Cà Mau,"Số 09, Võ Văn Kiệt, Phường Bạc Liêu",,,0291 3959679,,https://camau.gdt.gov.vn,,,,,gdt-dc-camau-2026,2026-12-23,transcribed,

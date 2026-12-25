@@ -37,7 +37,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 06832-ubnd-1,xa,22,06832,Yên Tử,ubnd,,"Khu Dốc Đỏ, phường Yên Tử",,,,ubnd.pyt@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/yentu,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 06838-hcc-1,xa,22,06838,Bình Liêu,hcc,,"Khu Co Nhan, xã Bình Liêu",,,,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,Văn bản không ghi số điện thoại
 06841-hcc-1,xa,22,06841,Hoành Mô,hcc,,"Thôn Đồng Mô, xã Hoành Mô",,,0358666381,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
-06856-hcc-1,xa,22,06856,Lục Hồn,hcc,,"Thôn Nà Khau, xã Đồng Tâm",,,0836824588,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đồng Tâm, không có trong danh mục xã hiện hành"
+06856-hcc-1,xa,22,06856,Lục Hồn,hcc,,,,,0836824588,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đồng Tâm, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Thôn Nà Khau, xã Đồng Tâm); chưa nạp."
 06856-ubnd-1,xa,22,06856,Lục Hồn,ubnd,,"Thôn Nà Khau, xã Lục Hồn",,,,ubndxaluchon@quangninh.gov.vn,https://www.quangninh.gov.vn/donvi/luchon,,,,,trang-xa-22-2026,2026-12-23,transcribed,
 06862-hcc-1,xa,22,06862,Tiên Yên,hcc,,"Phố Đông Tiến 1, xã Tiên Yên",,,0912427680,,,,,,,qni-ttpvhcc-152-2025,2026-12-23,transcribed,
 06862-ubnd-1,xa,22,06862,Tiên Yên,ubnd,,"Phố Đông Tiến 1, xã Tiên Yên",,,,,https://www.quangninh.gov.vn/donvi/tienyen,,,,,trang-xa-22-2026,2026-12-23,transcribed,

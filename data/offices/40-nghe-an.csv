@@ -11,7 +11,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 16750-hcc-1,xa,40,16750,Tiền Phong,hcc,,"bản Long Quang, xã Tiền Phong",,,0972570874,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tiền Phong
 16750-ubnd-1,xa,40,16750,Tiền Phong,ubnd,,"Bản Vinh Tiến, xã Tiền Phong",,,,tienphong@nghean.gov.vn,https://tienphong.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16756-hcc-1,xa,40,16756,Tri Lễ,hcc,,"bản Liên Hợp, xã Tri Lễ",,,0985625235,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Tri Lễ
-16774-hcc-1,xa,40,16774,Mường Quàng,hcc,,"Bản Mòng 1, xã Cắm Muộn",,,0968166636,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Cắm Muộn, không có trong danh mục xã hiện hành"
+16774-hcc-1,xa,40,16774,Mường Quàng,hcc,,,,,0968166636,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Cắm Muộn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Bản Mòng 1, xã Cắm Muộn); chưa nạp."
 16777-hcc-1,xa,40,16777,Quỳ Châu,hcc,,"khối 3, xã Quỳ Châu",,,0989689606,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Quỳ Châu
 16777-ubnd-1,xa,40,16777,Quỳ Châu,ubnd,,"Thôn 3, xã Quỳ Châu",,,,xaquychau@nghean.gov.vn,https://quychau.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16792-hcc-1,xa,40,16792,Châu Tiến,hcc,,Bản Hợp Tiến xã Châu tiến,,,0989689606,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
@@ -39,7 +39,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 16912-hcc-1,xa,40,16912,Yên Na,hcc,,"Bản Xiêng Nứa, xã Yên Na",,,0916870686,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16933-hcc-1,xa,40,16933,Tam Quang,hcc,,"Bản Sơn Hà, xã Tam Quang",,,02383879159,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 16936-hcc-1,xa,40,16936,Tam Thái,hcc,,"Bản Lũng, xã Tam Thái",,,0981757195,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-16939-hcc-1,xa,40,16939,Thái Hòa,hcc,,"Số 70, đường Chu Huy Mân, phường Hoa Hiếu",,,0982440506,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Hoa Hiếu, không có trong danh mục xã hiện hành"
+16939-hcc-1,xa,40,16939,Thái Hòa,hcc,,,,,0982440506,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Hoa Hiếu, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 70, đường Chu Huy Mân, phường Hoa Hiếu); chưa nạp."
 16941-hcc-1,xa,40,16941,Nghĩa Đàn,hcc,,"Khối Tân Hồng, xã Nghĩa Đàn",,,,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi đặt tại Trụ sở UBND huyện Nghĩa Đàn cũ; Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi"
 16941-ubnd-1,xa,40,16941,Nghĩa Đàn,ubnd,,"xóm Tân Hồng, xã Nghĩa Đàn",,,,nghiadan@nghean.gov.vn,https://nghiadan.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 16951-hcc-1,xa,40,16951,Nghĩa Lâm,hcc,,"làng Yên Phú, xã Nghĩa Lâm",,,0948119028,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Lâm
@@ -80,7 +80,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17272-hcc-1,xa,40,17272,Tân Phú,hcc,,"xóm Tân Thái, xã Tân Phú",,,0978662099,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17272-ubnd-1,xa,40,17272,Tân Phú,ubnd,,"Xóm Tân Thái, xã Tân Phú",,,,tanphu@nghean.gov.vn,https://tanphu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17284-hcc-1,xa,40,17284,Nghĩa Đồng,hcc,,"xóm 06, xã Nghĩa Đồng",,,0986230237,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
-17287-hcc-1,xa,40,17287,Tiên Đồng,hcc,,"Xóm Tiến Đồng, xã Đồng Văn",,,0941189777,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đồng Văn, không có trong danh mục xã hiện hành"
+17287-hcc-1,xa,40,17287,Tiên Đồng,hcc,,,,,0941189777,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đồng Văn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Xóm Tiến Đồng, xã Đồng Văn); chưa nạp."
 17305-hcc-1,xa,40,17305,Tân An,hcc,,"xóm Thị Tứ, xã Tân An",,,0919525037,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17329-hcc-1,xa,40,17329,Anh Sơn,hcc,,Tổ dân phố 3 xã Anh Sơn,,,0852487892,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi thêm: Tổ dân phố 3 thị trấn Kim Nhan (cũ), huyện Anh Sơn"
 17329-ubnd-1,xa,40,17329,Anh Sơn,ubnd,,"Thôn Kim Nhan 3, xã Anh Sơn",,,,anhson@nghean.gov.vn,https://anhson.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
