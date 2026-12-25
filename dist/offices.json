@@ -7673,6 +7673,1449 @@
   "address_full": "Xóm Nà Vai, xã Kim Đồng, Tỉnh Cao Bằng"
  },
  {
+  "office_id": "01840-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01840",
+  "unit_name": "Đức Xuân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 4, phường Đức Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3870319",
+  "email": "",
+  "website": "https://ducxuan.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi điện thoại \"02093870319\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Tổ 4, phường Đức Xuân, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01843-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01843",
+  "unit_name": "Bắc Kạn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 168, đường Trường Chinh, tổ 6A, phường Bắc Kạn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3870325",
+  "email": "backan@thainguyen.gov.vn",
+  "website": "https://backan.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Trụ sở: số 168, đường Trường Chinh, tổ 6A phường Bắc Kạn\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Số 168, đường Trường Chinh, tổ 6A, phường Bắc Kạn, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01849-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01849",
+  "unit_name": "Phong Quang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Ỏi, xã Phong Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3871054",
+  "email": "phongquang@thainguyen.gov.vn",
+  "website": "https://phongquang.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Nà Ỏi, xã Phong Quang, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01864-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01864",
+  "unit_name": "Bằng Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Coóc, xã Bằng Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3893120",
+  "email": "bangthanh@thainguyen.gov.vn",
+  "website": "https://bangthanh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Nà Coóc, xã Bằng Thành, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01879-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01879",
+  "unit_name": "Cao Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bản Sáng, xã Cao Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "caominh@thainguyen.gov.vn",
+  "website": "https://caominh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Bản Sáng, xã Cao Minh, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01882-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01882",
+  "unit_name": "Nghiên Loan",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Pác Liển, xã Nghiên Loan",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://nghienloan.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Pác Liển, xã Nghiên Loan, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01894-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01894",
+  "unit_name": "Phúc Lộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thiêng Điểm, xã Phúc Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://phucloc.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Thiêng Điểm, xã Phúc Lộc, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01906-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01906",
+  "unit_name": "Ba Bể",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Khang Ninh, xã Ba Bể",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "babe@thainguyen.gov.vn",
+  "website": "https://babe.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Khang Ninh, xã Ba Bể, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01912-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01912",
+  "unit_name": "Chợ Rã",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Phố Cũ, xã Chợ Rã",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://chora.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Trụ sở: Thôn Phố Cũ, xã Chợ Rã\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Phố Cũ, xã Chợ Rã, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01921-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01921",
+  "unit_name": "Thượng Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bản Lùng, xã Thượng Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "thuongminh@thainguyen.gov.vn",
+  "website": "https://thuongminh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Bản Lùng, xã Thượng Minh, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01933-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01933",
+  "unit_name": "Đồng Phúc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đoàn Kết, xã Đồng Phúc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://dongphuc.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Đoàn Kết, xã Đồng Phúc, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01936-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01936",
+  "unit_name": "Nà Phặc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 3, xã Nà Phặc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "naphac@thainguyen.gov.vn",
+  "website": "https://naphac.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn 3, xã Nà Phặc, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01942-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01942",
+  "unit_name": "Bằng Vân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Khu Chợ 2, xã Bằng Vân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3507195",
+  "email": "bangvan@thainguyen.gov.vn",
+  "website": "https://bangvan.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Trụ sở: Thôn Khu Chợ 2, xã Bằng Vân\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Khu Chợ 2, xã Bằng Vân, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01954-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01954",
+  "unit_name": "Ngân Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vân Tùng, xã Ngân Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://nganson.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Trụ sở: Thôn Vân Tùng, xã Ngân Sơn\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Vân Tùng, xã Ngân Sơn, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01957-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01957",
+  "unit_name": "Thượng Quan",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Ngần, xã Thượng Quan",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3874283",
+  "email": "thuongquan@thainguyen.gov.vn",
+  "website": "https://thuongquan.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Nà Ngần, xã Thượng Quan, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01960-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01960",
+  "unit_name": "Hiệp Lực",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Lạn, xã Hiệp Lực",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3874174",
+  "email": "hiepluc@thainguyen.gov.vn",
+  "website": "https://hiepluc.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Nà Lạn, xã Hiệp Lực, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01969-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01969",
+  "unit_name": "Phủ Thông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đèo Giàng, xã Phủ Thông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://phuthong.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Đèo Giàng, xã Phủ Thông, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "01981-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "01981",
+  "unit_name": "Vĩnh Thông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bắc Sơn, xã Vĩnh Thông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "vinhthong@thainguyen.gov.vn",
+  "website": "https://vinhthong.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Bắc Sơn, xã Vĩnh Thông, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02008-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02008",
+  "unit_name": "Cẩm Giàng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Tu, xã Cẩm Giàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://camgiang.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Nà Tu, xã Cẩm Giàng, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02014-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02014",
+  "unit_name": "Bạch Thông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tổng Ngay, xã Bạch Thông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "bachthong@thainguyen.gov.vn",
+  "website": "https://bachthong.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Tổng Ngay, xã Bạch Thông, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02020-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02020",
+  "unit_name": "Chợ Đồn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 2, xã Chợ Đồn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3882127",
+  "email": "chodon@thainguyen.gov.vn",
+  "website": "https://chodon.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi điện thoại \"0209.388.2127\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn 2, xã Chợ Đồn, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02026-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02026",
+  "unit_name": "Nam Cường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cốc Lùng Mới, xã Nam Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://namcuong.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Cốc Lùng Mới, xã Nam Cường, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02038-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02038",
+  "unit_name": "Quảng Bạch",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Cà, xã Quảng Bạch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "quangbach@thainguyen.gov.vn",
+  "website": "https://quangbach.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Nà Cà, xã Quảng Bạch, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02044-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02044",
+  "unit_name": "Yên Thịnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Pját, xã Yên Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "yenthinh@thainguyen.gov.vn",
+  "website": "https://yenthinh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Nà Pját, xã Yên Thịnh, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02071-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02071",
+  "unit_name": "Nghĩa Tá",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thắng Lợi, xã Nghĩa Tá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "nghiata@thainguyen.gov.vn",
+  "website": "https://nghiata.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Thắng Lợi, xã Nghĩa Tá, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02083-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02083",
+  "unit_name": "Yên Phong",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 8, xã Yên Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "yenphong@thainguyen.gov.vn",
+  "website": "https://yenphong.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn 8, xã Yên Phong, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02086-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02086",
+  "unit_name": "Chợ Mới",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 1, xã Chợ Mới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://chomoi.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn 1, xã Chợ Mới, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02101-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02101",
+  "unit_name": "Thanh Mai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trung tâm, xã Thanh Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3508868",
+  "email": "thanhmai@thainguyen.gov.vn",
+  "website": "https://thanhmai.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Trung tâm, xã Thanh Mai, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02104-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02104",
+  "unit_name": "Tân Kỳ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bản Phố, xã Tân Kỳ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3506918",
+  "email": "tanky@thainguyen.gov.vn",
+  "website": "https://tanky.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Bản Phố, xã Tân Kỳ, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02107-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02107",
+  "unit_name": "Thanh Thịnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đồng Tiến, xã Thanh Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3862017",
+  "email": "thanhthinh@thainguyen.gov.vn",
+  "website": "https://thanhthinh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Đồng Tiến, xã Thanh Thịnh, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02116-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02116",
+  "unit_name": "Yên Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Yên Hân, xã Yên Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://yenbinh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Yên Hân, xã Yên Bình, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02143-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02143",
+  "unit_name": "Văn Lang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bắc Giang, xã Văn Lang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3883021",
+  "email": "vanlang@thainguyen.gov.vn",
+  "website": "https://vanlang.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Bắc Giang, xã Văn Lang, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02152-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02152",
+  "unit_name": "Cường Lợi",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà Chè, xã Cường Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "cuongloi@thainguyen.gov.vn",
+  "website": "https://cuongloi.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Trụ sở: Thôn Nà Chè, xã Cường Lợi\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Nà Chè, xã Cường Lợi, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02155-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02155",
+  "unit_name": "Na Rì",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hát Deng, xã Na Rì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209 3884393",
+  "email": "",
+  "website": "https://nari.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi điện thoại \"02093884393\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Hát Deng, xã Na Rì, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02176-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02176",
+  "unit_name": "Trần Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cư Lễ, xã Trần Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "tranphu@thainguyen.gov.vn",
+  "website": "https://tranphu.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Cư Lễ, xã Trần Phú, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02185-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02185",
+  "unit_name": "Côn Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Quang Phong, xã Côn Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "conminh@thainguyen.gov.vn",
+  "website": "https://conminh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Quang Phong, xã Côn Minh, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "02191-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "02191",
+  "unit_name": "Xuân Dương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Khu Chợ, xã Xuân Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://xuanduong.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Khu Chợ, xã Xuân Dương, Tỉnh Thái Nguyên"
+ },
+ {
   "office_id": "02212-hcc-1",
   "level": "xa",
   "province_code": "08",
@@ -20021,6 +21464,386 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Thôn Liên Hòa, xã An Bình, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "05455-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05455",
+  "unit_name": "Quyết Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "TDP 1, phường Quyết Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0208 3546007",
+  "email": "quyetthang@thainguyen.gov.vn",
+  "website": "https://quyetthang.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi điện thoại \"02083.546.007\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "TDP 1, phường Quyết Thắng, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05482-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05482",
+  "unit_name": "Quan Triều",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ngõ 139, tổ 28, đường Dương Tự Minh, phường Quan Triều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0208 3523678",
+  "email": "quantrieu@thainguyen.gov.vn",
+  "website": "https://quantrieu.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi điện thoại \"02083.523.678\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Ngõ 139, tổ 28, đường Dương Tự Minh, phường Quan Triều, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05518-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05518",
+  "unit_name": "Sông Công",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 1, đường Trần Phú, phường Sông Công",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0208 3862238",
+  "email": "ubndsongcong@thainguyen.gov.vn",
+  "website": "https://songcong.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Phường Sông Công\"; điện thoại \"0208 3 862 238\", fax \"0208 3 862 439\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Số 1, đường Trần Phú, phường Sông Công, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05542-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05542",
+  "unit_name": "Lam Vỹ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Làng Há, xã Lam Vỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubnd.lamvy@thainguyen.gov.vn",
+  "website": "https://lamvy.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Xóm Làng Há, xã Lam Vỹ, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05563-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05563",
+  "unit_name": "Phượng Tiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Phượng Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://phuongtien.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Thôn Trung Tâm, xã Phượng Tiến, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05632-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05632",
+  "unit_name": "Hợp Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Phủ Lý, xã Hợp Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://hopthanh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Xóm Phủ Lý, xã Hợp Thành, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05740-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05740",
+  "unit_name": "La Hiên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Phố, xã La Hiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://lahien.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Xóm phố, xã La Hiên\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Xóm Phố, xã La Hiên, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05773-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05773",
+  "unit_name": "Phú Xuyên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Quyết Thắng, xã Phú Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://phuxuyen.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Xóm Quyết Thắng, xã Phú Xuyên, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05809-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05809",
+  "unit_name": "An Khánh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Bãi Chè, xã An Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://ankhanh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Xóm Bãi Chè, xã An Khánh, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "05908-ubnd-1",
+  "level": "xa",
+  "province_code": "19",
+  "unit_code": "05908",
+  "unit_name": "Phú Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Hòa Bình 2, xã Phú Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0208 3867205",
+  "email": "",
+  "website": "https://phubinh.thainguyen.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Trụ sở: Xóm Hòa Bình 2, xã Phú Bình\"; điện thoại \"0208.3.867.205\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-19-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Xóm Hòa Bình 2, xã Phú Bình, Tỉnh Thái Nguyên"
  },
  {
   "office_id": "05977-cong_an-1",

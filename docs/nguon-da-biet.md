@@ -130,6 +130,8 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 - Gia Lai: 119 trang. Chỉ 8 trang ghi địa chỉ đủ chi tiết (đã nạp). Nhiều trang còn giá trị mẫu "(0256).3822XXX – 08056XX", "banbientap@.gov.vn".
 - Huế: 23 trang chỉ ghi "P./X.<tên>, TP.Huế".
 - Tuyên Quang: chân trang để trống "Trụ sở:", "Điện thoại:".
+- Thái Nguyên: 90 trang. 47 trang ghi thôn, xóm, tổ hoặc số nhà (đã nạp); số còn lại chỉ ghi "Xã/Phường X, Tỉnh Thái Nguyên". Số điện thoại phần lớn là di động, không chép.
+- Thanh Hóa: 85 trang. Chân trang chỉ ghi "UBND Xã X" hoặc "Xã X, tỉnh Thanh Hóa"; không nạp. 7 trang lỗi 503, quá dung lượng hoặc 404.
 
 ## Trung tâm Phục vụ hành chính công cấp tỉnh chưa nạp (rà 25/12/2026)
 
