@@ -47,6 +47,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10882-hcc-1,xa,31,10882,Hà Đông,hcc,,"Thôn Vĩnh Ninh, Xã Hà Đông",,,0972.396.943,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 10888-hcc-1,xa,31,10888,Cẩm Giang,hcc,,"Khu La B, xã Cẩm Giang",,,0969.742.458,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10891-hcc-1,xa,31,10891,Tứ Minh,hcc,,"Khu Thống Nhất, phường Tứ Minh",,,0971.392.168,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+10891-ubnd-1,xa,31,10891,Tứ Minh,ubnd,,"294 đường Tuệ Tĩnh, Tổ dân phố Trung Lộc, phường Tứ Minh",,,,phuongtuminh@haiphong.gov.vn,https://tuminh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-25,transcribed,
 10903-hcc-1,xa,31,10903,Cẩm Giàng,hcc,,"Thôn Thu Lãng, xã Cẩm Giàng",,,0378.275.523,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10909-hcc-1,xa,31,10909,Tuệ Tĩnh,hcc,,"Thôn Nghĩa Phú, xã Tuệ Tĩnh",,,0985.770.833,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 10909-ubnd-1,xa,31,10909,Tuệ Tĩnh,ubnd,,"Thôn Nghĩa Phú, Xã Tuệ Tĩnh",,,02203.509.333,Xatuetinh@haiphong.gov.vn,https://tuetinh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
@@ -95,6 +96,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11443-hcc-1,xa,31,11443,Kiến An,hcc,,"Số 2 Cao Toàn, phường Kiến An",,,0912.545.568,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11443-ubnd-1,xa,31,11443,Kiến An,ubnd,,"Số 02, đường Cao Toàn, Phường Kiến An",,,,ubndpkienan@haiphong.gov.vn,https://kienan.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11446-hcc-1,xa,31,11446,Phù Liễn,hcc,,"Số 618, đường Nguyễn Lương Bằng, phường Phù Liễn",,,0827.286689,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11446-ubnd-1,xa,31,11446,Phù Liễn,ubnd,,"Số 618 Nguyễn Lương Bằng, phường Phù Liễn",,,,,https://phulien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-25,transcribed,"Chân trang ghi ""Số 618 Nguyễn Lương Bằng, Phù Liễn, Hải Phòng"""
 11455-hcc-1,xa,31,11455,Đồ Sơn,hcc,,"Số 242A, đường Lý Thánh Tông, phường Đồ Sơn",,,0936.692.999,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11455-ubnd-1,xa,31,11455,Đồ Sơn,ubnd,,"Số 195 Lý Thánh Tông, Phường Đồ Sơn",,,0225.3386554,,https://doson.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
 11473-hcc-1,xa,31,11473,Bạch Đằng,hcc,,"Số 21, 23 đường Trần Quốc Bảo, Tổ dân phố Hoàng Tôn, phường Bạch Đằng",,,0772.210975,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,

@@ -43723,6 +43723,45 @@
   "address_full": "Khu Thống Nhất, phường Tứ Minh, Thành phố Hải Phòng"
  },
  {
+  "office_id": "10891-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "10891",
+  "unit_name": "Tứ Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "294 đường Tuệ Tĩnh, Tổ dân phố Trung Lộc, phường Tứ Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "phuongtuminh@haiphong.gov.vn",
+  "website": "https://tuminh.haiphong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-31-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-31-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-31-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "294 đường Tuệ Tĩnh, Tổ dân phố Trung Lộc, phường Tứ Minh, Thành phố Hải Phòng"
+ },
+ {
   "office_id": "10903-hcc-1",
   "level": "xa",
   "province_code": "31",
@@ -45575,6 +45614,40 @@
   },
   "province_name": "Hải Phòng",
   "address_full": "Số 618, đường Nguyễn Lương Bằng, phường Phù Liễn, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "11446-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11446",
+  "unit_name": "Phù Liễn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 618 Nguyễn Lương Bằng, phường Phù Liễn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://phulien.haiphong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi \"Số 618 Nguyễn Lương Bằng, Phù Liễn, Hải Phòng\"",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-31-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-31-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Số 618 Nguyễn Lương Bằng, phường Phù Liễn, Thành phố Hải Phòng"
  },
  {
   "office_id": "11455-hcc-1",
@@ -67346,6 +67419,45 @@
   "address_full": "Thôn 1 Văn Giang, xã Mai Hoa, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18328-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18328",
+  "unit_name": "Thượng Đức",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hương Phố, xã Thượng Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubthuongduc@hatinh.gov.vn",
+  "website": "https://thuongduc.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Hương Phố, xã Thượng Đức, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18352-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -67541,6 +67653,45 @@
   "address_full": "Số 09 Đường Nguyễn Huy Tự, xã Can Lộc, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18409-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18409",
+  "unit_name": "Hồng Lộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tân Thượng, xã Hồng Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "hongloc@hatinh.gov.vn",
+  "website": "https://hongloc.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Tân Thượng, xã Hồng Lộc, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18418-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -67658,6 +67809,123 @@
   "address_full": "Thôn Bình Sơn, xã Hương Khê, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18502-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18502",
+  "unit_name": "Hà Linh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hương Hà, xã Hà Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "halinh@hatinh.gov.vn",
+  "website": "https://halinh.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Hương Hà, xã Hà Linh, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18523-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18523",
+  "unit_name": "Hương Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trung Hà, xã Hương Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xhuongbinh@hatinh.gov.vn",
+  "website": "https://huongbinh.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Trung Hà, xã Hương Bình, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18532-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18532",
+  "unit_name": "Hương Phố",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Gia Phố, xã Hương Phố",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "huongpho@hatinh.gov.vn",
+  "website": "https://huongpho.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Gia Phố, xã Hương Phố, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18550-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -67695,6 +67963,45 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Hương Trà, xã Hương Đô, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18562-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18562",
+  "unit_name": "Thạch Hà",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 83, đường Lý Tự Trọng, xã Thạch Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xthachha@hatinh.gov.vn",
+  "website": "https://thachha.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 83, đường Lý Tự Trọng, xã Thạch Hà, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18568-ubnd-1",
@@ -67770,6 +68077,45 @@
   "address_full": "Thôn Thạch Châu, xã Mai Phụ, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18586-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18586",
+  "unit_name": "Đông Kinh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tri Lễ, xã Đông Kinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "dongkinh@hatinh.gov.vn",
+  "website": "https://dongkinh.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Tri Lễ, xã Đông Kinh, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18601-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -67809,6 +68155,84 @@
   "address_full": "Thôn Thống Nhất, xã Việt Xuyên, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18604-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18604",
+  "unit_name": "Thạch Khê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đồng Giang, xã Thạch Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "thachkhe@hatinh.gov.vn",
+  "website": "https://thachkhe.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Đồng Giang, xã Thạch Khê, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18619-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18619",
+  "unit_name": "Đồng Tiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bắc Tiến, xã Đồng Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xdongtien@hatinh.gov.vn",
+  "website": "https://dongtien.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Bắc Tiến, xã Đồng Tiến, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18628-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -67846,6 +68270,84 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Sơn Hà, xã Thạch Lạc, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18634-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18634",
+  "unit_name": "Toàn Lưu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thạch Vĩnh, xã Toàn Lưu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xtoanluu@hatinh.gov.vn",
+  "website": "https://toanluu.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Thạch Vĩnh, xã Toàn Lưu, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18652-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18652",
+  "unit_name": "Hà Huy Tập",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố Bình Tiến, phường Hà Huy Tập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "hahuytap@hatinh.gov.vn",
+  "website": "https://hahuytap.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Tổ dân phố Bình Tiến, phường Hà Huy Tập, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18667-ubnd-1",
@@ -67919,6 +68421,45 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 175, đường Hà Huy Tập, Xã Cẩm Xuyên, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18676-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18676",
+  "unit_name": "Thiên Cầm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cẩm Long, xã Thiên Cầm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "thiencam@hatinh.gov.vn",
+  "website": "https://thiencam.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Cẩm Long, xã Thiên Cầm, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18682-ubnd-1",
@@ -68070,6 +68611,79 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Thôn Nam Trung, xã Cẩm Trung, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18748-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18748",
+  "unit_name": "Cẩm Lạc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Yên Lạc, xã Cẩm Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xacamlac@hatinh.gov.vn",
+  "website": "https://camlac.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Yên Lạc, xã Cẩm Lạc, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18754-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18754",
+  "unit_name": "Sông Trí",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 06 đường Nguyễn Trung Thiên, phường Sông Trí",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://songtri.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Số 06 đường Nguyễn Trung Thiên, phường Sông Trí, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18766-ubnd-1",
@@ -68262,6 +68876,45 @@
   "address_full": "Thôn Sơn Tây, Xã Kỳ Khang, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18814-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18814",
+  "unit_name": "Kỳ Hoa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Văn Miếu, xã Kỳ Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "kyhoa@hatinh.gov.vn",
+  "website": "https://kyhoa.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Văn Miếu, xã Kỳ Hoa, Tỉnh Hà Tĩnh"
+ },
+ {
   "office_id": "18823-ubnd-1",
   "level": "xa",
   "province_code": "42",
@@ -68338,6 +68991,45 @@
   },
   "province_name": "Hà Tĩnh",
   "address_full": "Số 16 Đường Nguyễn Biên, Tổ dân phố Kỳ Phương, Phường Hoành Sơn, Tỉnh Hà Tĩnh"
+ },
+ {
+  "office_id": "18844-ubnd-1",
+  "level": "xa",
+  "province_code": "42",
+  "unit_code": "18844",
+  "unit_name": "Kỳ Thượng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Mỹ Lợi, xã Kỳ Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "kythuong@hatinh.gov.vn",
+  "website": "https://kythuong.hatinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-42-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hà Tĩnh",
+  "address_full": "Thôn Mỹ Lợi, xã Kỳ Thượng, Tỉnh Hà Tĩnh"
  },
  {
   "office_id": "18871-ubnd-1",
@@ -76788,6 +77480,45 @@
   },
   "province_name": "Quảng Ngãi",
   "address_full": "Số 395 Phạm Văn Đồng, xã Bình Sơn, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "21040-ubnd-1",
+  "level": "xa",
+  "province_code": "51",
+  "unit_code": "21040",
+  "unit_name": "Bình Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "395 Phạm Văn Đồng, xã Bình Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "binhson@quangngai.gov.vn",
+  "website": "https://binhson.quangngai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-51-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-51-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-51-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ngãi",
+  "address_full": "395 Phạm Văn Đồng, xã Bình Sơn, Tỉnh Quảng Ngãi"
  },
  {
   "office_id": "21061-hcc-1",
@@ -106452,6 +107183,40 @@
   "address_full": "01 đường D27, KP. 1, phường Bình Dương, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "25760-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25760",
+  "unit_name": "Bình Dương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 357 đường Võ Nguyên Giáp, phường Bình Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://phuongbinhduong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 357 đường Võ Nguyên Giáp, phường Bình Dương, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "25768-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -107393,6 +108158,50 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "Đường An Phú 03, KP. 1A, phường An Phú, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "25975-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25975",
+  "unit_name": "An Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 9, đường ĐT 743, khu phố 1A, phường An Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02743 740021",
+  "email": "anphu@tphcm.gov.vn",
+  "website": "https://phuonganphu.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 9, đường ĐT 743, khu phố 1A, phường An Phú, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "25978-cong_an-1",
@@ -112721,6 +113530,45 @@
   "address_full": "Khu phố Tân Lộc, phường Tân Phước, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26713-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26713",
+  "unit_name": "Tân Phước",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 2102, Quốc lộ 51, KP. Tân Lộc, phường Tân Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0254 3936807",
+  "email": "",
+  "website": "https://phuongtanphuoc.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 2102, Quốc lộ 51, KP. Tân Lộc, phường Tân Phước, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26725-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -112837,6 +113685,45 @@
   "address_full": "62 Bà Lê Chân, phường Tân Định, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26737-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26737",
+  "unit_name": "Tân Định",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "58B Nguyễn Đình Chiểu, phường Tân Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028 3622 3922",
+  "email": "",
+  "website": "https://phuongtandinh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "58B Nguyễn Đình Chiểu, phường Tân Định, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26740-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -112893,6 +113780,45 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "82A Nguyễn Thái Học, phường Bến Thành, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26743-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26743",
+  "unit_name": "Bến Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "92 Nguyễn Trãi, phường Bến Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "benthanh@tphcm.gov.vn",
+  "website": "https://phuongbenthanh.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "92 Nguyễn Trãi, phường Bến Thành, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26758-cong_an-1",
@@ -113096,6 +114022,50 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "49 Hoàng Cầm, phường Linh Xuân, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26800-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26800",
+  "unit_name": "Linh Xuân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 1262 đường Kha Vạn Cân, khu phố 50, phường Linh Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02838965382",
+  "email": "linhxuan@tphcm.gov.vn",
+  "website": "https://phuonglinhxuan.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 1262 đường Kha Vạn Cân, khu phố 50, phường Linh Xuân, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26803-cong_an-1",
@@ -114896,6 +115866,45 @@
   "address_full": "276/66 Tân Hòa Đông, phường Bình Trị Đông, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27448-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27448",
+  "unit_name": "Bình Trị Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "162 Mã Lò, phường Bình Trị Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "binhtridong@tphcm.gov.vn",
+  "website": "https://phuongbinhtridong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "162 Mã Lò, phường Bình Trị Đông, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27457-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -115387,6 +116396,50 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "9 Nguyễn Thị Sóc, ấp Bắc Lân, xã Bà Điểm, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27592-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27592",
+  "unit_name": "Bà Điểm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 345, Phan Văn Hớn, xã Bà Điểm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028 35356532",
+  "email": "badiem@tphcm.gov.vn",
+  "website": "https://xabadiem.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 345, Phan Văn Hớn, xã Bà Điểm, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27595-cong_an-1",
@@ -129918,6 +130971,2522 @@
   "address_full": "ấp Tân An, xã Tân Phú Trung, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30301-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30301",
+  "unit_name": "Mỹ Thới",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 162 đường Trần Quang Khải, khóm Trung An, phường Mỹ Thới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 834 213",
+  "email": "mythoi@angiang.gov.vn",
+  "website": "https://mythoi.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 162 đường Trần Quang Khải, khóm Trung An, phường Mỹ Thới, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30313-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30313",
+  "unit_name": "Mỹ Hòa Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 03, ấp Mỹ Long 1, xã Mỹ Hòa Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 851 311",
+  "email": "myhoahung@angiang.gov.vn",
+  "website": "https://myhoahung.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Tổ 03, ấp Mỹ Long 1, xã Mỹ Hòa Hưng, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30316-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30316",
+  "unit_name": "Châu Đốc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 10 Đường Lê Lợi, phường Châu Đốc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 865 700",
+  "email": "chaudoc@angiang.gov.vn",
+  "website": "https://chaudoc.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 10 Đường Lê Lợi, phường Châu Đốc, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30341-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30341",
+  "unit_name": "Khánh Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khóm Tân Khánh, xã Khánh Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 825 504",
+  "email": "khanhbinh@angiang.gov.vn",
+  "website": "https://khanhbinh.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Khóm Tân Khánh, xã Khánh Bình, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30346-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30346",
+  "unit_name": "Nhơn Hội",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Đồng Ky, xã Nhơn Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "nhonhoi@angiang.gov.vn",
+  "website": "https://nhonhoi.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Đồng Ky, xã Nhơn Hội, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30352-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30352",
+  "unit_name": "Phú Hữu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phú Hiệp, xã Phú Hữu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 520 080",
+  "email": "phuhuu@angiang.gov.vn",
+  "website": "https://phuhuu.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Phú Hiệp, xã Phú Hữu, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30367-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30367",
+  "unit_name": "Vĩnh Hậu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Vĩnh Bình, xã Vĩnh Hậu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 826 555",
+  "email": "vinhhau@angiang.gov.vn",
+  "website": "https://vinhhau.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Vĩnh Bình, xã Vĩnh Hậu, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30376-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30376",
+  "unit_name": "Tân Châu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Trần Hưng Đạo, khóm Long Thạnh D, phường Tân Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "tanchau@angiang.gov.vn",
+  "website": "https://tanchau.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Trần Hưng Đạo, khóm Long Thạnh D, phường Tân Châu, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30385-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30385",
+  "unit_name": "Vĩnh Xương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Vĩnh Thạnh B, xã Vĩnh Xương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 524 736",
+  "email": "vinhxuong@angiang.gov.vn",
+  "website": "https://vinhxuong.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Vĩnh Thạnh B, xã Vĩnh Xương, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30388-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30388",
+  "unit_name": "Tân An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 4, ấp Tân Phú B, xã Tân An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 824 601",
+  "email": "tanan@angiang.gov.vn",
+  "website": "https://tanan.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Tổ 4, ấp Tân Phú B, xã Tân An, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30403-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30403",
+  "unit_name": "Châu Phong",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phú Hữu 1, xã Châu Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 547 252",
+  "email": "chauphong@angiang.gov.vn",
+  "website": "https://chauphong.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Phú Hữu 1, xã Châu Phong, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30406-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30406",
+  "unit_name": "Phú Tân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Trung 1, xã Phú Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0296 3827 227",
+  "email": "banbientap.phutan@angiang.gov.vn",
+  "website": "https://phutan.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Trung 1, xã Phú Tân, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30409-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30409",
+  "unit_name": "Chợ Vàm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phú Vinh, xã Chợ Vàm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 829 611",
+  "email": "chovam@angiang.gov.vn",
+  "website": "https://chovam.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Phú Vinh, xã Chợ Vàm, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30421-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30421",
+  "unit_name": "Phú Lâm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phú Thuận A, xã Phú Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 820 029",
+  "email": "phulam@angiang.gov.vn",
+  "website": "https://phulam.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Phú Thuận A, xã Phú Lâm, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30430-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30430",
+  "unit_name": "Hòa Lạc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Hòa Bình 3, xã Hòa Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 811 106",
+  "email": "hoalac@angiang.gov.vn",
+  "website": "https://hoalac.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Hòa Bình 3, xã Hòa Lạc, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30436-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30436",
+  "unit_name": "Phú An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phú Quới, xã Phú An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 829 621",
+  "email": "phuan@angiang.gov.vn",
+  "website": "https://phuan.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Phú Quới, xã Phú An, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30445-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30445",
+  "unit_name": "Bình Thạnh Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Bình Thành, xã Bình Thạnh Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 811 110",
+  "email": "binhthanhdong@angiang.gov.vn",
+  "website": "https://binhthanhdong.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Bình Thành, xã Bình Thạnh Đông, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30463-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30463",
+  "unit_name": "Châu Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc lộ 91, khóm Vĩnh Thành, xã Châu Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 688 314",
+  "email": "chauphu@angiang.gov.vn",
+  "website": "https://chauphu.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Quốc lộ 91, khóm Vĩnh Thành, xã Châu Phú, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30478-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30478",
+  "unit_name": "Vĩnh Thạnh Trung",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 555, Quốc lộ 91, ấp Vĩnh Thuận, xã Vĩnh Thạnh Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 688 269",
+  "email": "vinhthanhtrung@angiang.gov.vn",
+  "website": "https://vinhthanhtrung.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 555, Quốc lộ 91, ấp Vĩnh Thuận, xã Vĩnh Thạnh Trung, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30481-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30481",
+  "unit_name": "Thạnh Mỹ Tây",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Bờ Dâu, xã Thạnh Mỹ Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 815 200",
+  "email": "thanhmytay@angiang.gov.vn",
+  "website": "https://thanhmytay.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Bờ Dâu, xã Thạnh Mỹ Tây, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30487-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30487",
+  "unit_name": "Bình Mỹ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Bình Thành, xã Bình Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 889 678",
+  "email": "binhmy@angiang.gov.vn",
+  "website": "https://binhmy.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Bình Thành, xã Bình Mỹ, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30502-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30502",
+  "unit_name": "Thới Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường 30/4, khóm Sơn Đông, phường Thới Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "thoison@angiang.gov.vn",
+  "website": "https://thoison.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Đường 30/4, khóm Sơn Đông, phường Thới Sơn, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30505-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30505",
+  "unit_name": "Chi Lăng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Lê Thánh Tôn, khóm 1, phường Chi Lăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 877 102",
+  "email": "chilang@angiang.gov.vn",
+  "website": "https://chilang.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Đường Lê Thánh Tôn, khóm 1, phường Chi Lăng, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30520-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30520",
+  "unit_name": "Tịnh Biên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Thoại Ngọc Hầu, khóm Xuân Hòa, phường Tịnh Biên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 875 298",
+  "email": "banbientap.tinhbien@angiang.gov.vn",
+  "website": "https://tinhbien.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Đường Thoại Ngọc Hầu, khóm Xuân Hòa, phường Tịnh Biên, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30526-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30526",
+  "unit_name": "An Cư",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Pô Thi, xã An Cư",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 768 001",
+  "email": "ancu@angiang.gov.vn",
+  "website": "https://ancu.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Pô Thi, xã An Cư, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30538-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30538",
+  "unit_name": "Núi Cấm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Tỉnh 948, ấp An Hòa, xã Núi Cấm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 760 042",
+  "email": "nuicam@angiang.gov.vn",
+  "website": "https://nuicam.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Đường Tỉnh 948, ấp An Hòa, xã Núi Cấm, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30547-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30547",
+  "unit_name": "Ba Chúc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Ngô Tự Lợi, ấp An Hòa A, xã Ba Chúc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 872 106",
+  "email": "bachuc@angiang.gov.vn",
+  "website": "https://bachuc.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Đường Ngô Tự Lợi, ấp An Hòa A, xã Ba Chúc, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30568-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30568",
+  "unit_name": "Vĩnh Gia",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "ĐT958, ấp Giống Cát, xã Vĩnh Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 893 008",
+  "email": "vinhgia@angiang.gov.vn",
+  "website": "https://vinhgia.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "ĐT958, ấp Giống Cát, xã Vĩnh Gia, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30577-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30577",
+  "unit_name": "Ô Lâm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Ninh Thuận, xã Ô Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 873 345",
+  "email": "olam@angiang.gov.vn",
+  "website": "https://olam.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Ninh Thuận, xã Ô Lâm, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30580-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30580",
+  "unit_name": "Cô Tô",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Sóc Triết, xã Cô Tô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 873 725",
+  "email": "coto@angiang.gov.vn",
+  "website": "https://coto.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Sóc Triết, xã Cô Tô, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30595-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30595",
+  "unit_name": "Cần Đăng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Cần Thạnh, xã Cần Đăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 838 341",
+  "email": "candang@angiang.gov.vn",
+  "website": "https://candang.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Cần Thạnh, xã Cần Đăng, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30619-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30619",
+  "unit_name": "Vĩnh Hanh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 12, ấp Vĩnh Thuận, xã Vĩnh Hanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 838 321",
+  "email": "vinhhanh@angiang.gov.vn",
+  "website": "https://vinhhanh.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Tổ 12, ấp Vĩnh Thuận, xã Vĩnh Hanh, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30628-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30628",
+  "unit_name": "Chợ Mới",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 01 đường Nguyễn Huệ, ấp Thị, xã Chợ Mới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 883 269",
+  "email": "chomoi@angiang.gov.vn",
+  "website": "https://chomoi.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 01 đường Nguyễn Huệ, ấp Thị, xã Chợ Mới, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30631-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30631",
+  "unit_name": "Long Điền",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc lộ 80B, tổ 23, ấp Long Định, xã Long Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 615 456",
+  "email": "longdien@angiang.gov.vn",
+  "website": "https://longdien.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Quốc lộ 80B, tổ 23, ấp Long Định, xã Long Điền, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30643-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30643",
+  "unit_name": "Cù Lao Giêng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "ấp Bình Trung, xã Cù Lao Giêng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 880 011",
+  "email": "culaogieng@angiang.gov.vn",
+  "website": "https://culaogieng.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "ấp Bình Trung, xã Cù Lao Giêng, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30658-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30658",
+  "unit_name": "Nhơn Mỹ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 26, ấp Mỹ Hòa, xã Nhơn Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 882 112",
+  "email": "nhonmy@angiang.gov.vn",
+  "website": "https://nhonmy.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Tổ 26, ấp Mỹ Hòa, xã Nhơn Mỹ, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30664-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30664",
+  "unit_name": "Long Kiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Long Định, xã Long Kiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0296 3636 929",
+  "email": "longkien@angiang.gov.vn",
+  "website": "https://longkien.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Long Định, xã Long Kiến, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30673-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30673",
+  "unit_name": "Hội An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc lộ 80B, tổ 20, khóm Thị 1, xã Hội An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 884 313",
+  "email": "hoian@angiang.gov.vn",
+  "website": "https://hoian.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Quốc lộ 80B, tổ 20, khóm Thị 1, xã Hội An, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30682-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30682",
+  "unit_name": "Thoại Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Trưng Vương, ấp Đông Sơn 2, xã Thoại Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "thoaison@angiang.gov.vn",
+  "website": "https://thoaison.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Đường Trưng Vương, ấp Đông Sơn 2, xã Thoại Sơn, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30685-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30685",
+  "unit_name": "Phú Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 14, ấp Thanh Niên, xã Phú Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 878 034",
+  "email": "phuhoa@angiang.gov.vn",
+  "website": "https://phuhoa.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Tổ 14, ấp Thanh Niên, xã Phú Hòa, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30688-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30688",
+  "unit_name": "Óc Eo",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "ấp Trung Sơn, xã Óc Eo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 711 012",
+  "email": "oceo@angiang.gov.vn",
+  "website": "https://oceo.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "ấp Trung Sơn, xã Óc Eo, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30691-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30691",
+  "unit_name": "Tây Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phú Thuận, xã Tây Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 897 040",
+  "email": "tayphu@angiang.gov.vn",
+  "website": "https://tayphu.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Phú Thuận, xã Tây Phú, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30697-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30697",
+  "unit_name": "Vĩnh Trạch",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Trung Bình Tiến, xã Vĩnh Trạch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02962 245 864",
+  "email": "vinhtrach@angiang.gov.vn",
+  "website": "https://vinhtrach.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Trung Bình Tiến, xã Vĩnh Trạch, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30709-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30709",
+  "unit_name": "Định Mỹ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Hòa Long, xã Định Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963 711 009",
+  "email": "vhxh.dinhmy@angiang.gov.vn",
+  "website": "https://dinhmy.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Hòa Long, xã Định Mỹ, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30742-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30742",
+  "unit_name": "Rạch Giá",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 38 Lê Lợi, Phường Rạch Giá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "bbt.rachgia@angiang.gov.vn",
+  "website": "https://rachgia.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 38 Lê Lợi, Phường Rạch Giá, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30760-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30760",
+  "unit_name": "Vĩnh Thông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 1534 đường 30/4, khu phố 3, phường Vĩnh Thông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02973 863 333",
+  "email": "",
+  "website": "https://vinhthong.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 1534 đường 30/4, khu phố 3, phường Vĩnh Thông, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30766-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30766",
+  "unit_name": "Tô Châu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc Lộ N1, ấp Ngã Tư, phường Tô Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02973881898",
+  "email": "tochau@angiang.gov.vn",
+  "website": "https://tochau.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Quốc Lộ N1, ấp Ngã Tư, phường Tô Châu, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30769-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30769",
+  "unit_name": "Hà Tiên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 02 Mạc Tử Hoàng, Khu phố 3, phường Hà Tiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0297 3 852 085",
+  "email": "hatien@angiang.gov.vn",
+  "website": "https://hatien.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 02 Mạc Tử Hoàng, Khu phố 3, phường Hà Tiên, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30787-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30787",
+  "unit_name": "Kiên Lương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường ĐT 917, ấp Ba Hòn, xã Kiên Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02975 854 949",
+  "email": "kienluong@angiang.gov.vn",
+  "website": "https://kienluong.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Đường ĐT 917, ấp Ba Hòn, xã Kiên Lương, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30790-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30790",
+  "unit_name": "Hòa Điền",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc lộ 80, ấp Lung Lớn, xã Hòa Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02973 753 002",
+  "email": "hoadien@angiang.gov.vn",
+  "website": "https://hoadien.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Quốc lộ 80, ấp Lung Lớn, xã Hòa Điền, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30811-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30811",
+  "unit_name": "Sơn Hải",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 4, ấp Hòn Heo, xã Sơn Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02973 830 904",
+  "email": "sonhai@angiang.gov.vn",
+  "website": "https://sonhai.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Tổ 4, ấp Hòn Heo, xã Sơn Hải, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30823-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30823",
+  "unit_name": "Bình Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 1, ấp Thuận Tiến, xã Bình Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://binhson.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Tổ 1, ấp Thuận Tiến, xã Bình Sơn, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30838-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30838",
+  "unit_name": "Mỹ Thuận",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 367, Tổ 3, ấp Cản Đất, xã Mỹ Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "mythuan@angiang.gov.vn",
+  "website": "https://mythuan.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 367, Tổ 3, ấp Cản Đất, xã Mỹ Thuận, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30850-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30850",
+  "unit_name": "Tân Hiệp",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "1371 ấp Kinh 9, xã Tân Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0297 3834 107",
+  "email": "tanhiep@angiang.gov.vn",
+  "website": "https://tanhiep.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "1371 ấp Kinh 9, xã Tân Hiệp, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30874-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30874",
+  "unit_name": "Thạnh Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "215 ấp Đông Phước, xã Thạnh Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "thanhdong@angiang.gov.vn",
+  "website": "https://thanhdong.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "215 ấp Đông Phước, xã Thạnh Đông, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30904-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30904",
+  "unit_name": "Giồng Riềng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường 30/4 khu nội ô, xã Giồng Riềng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://giongrieng.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Đường 30/4 khu nội ô, xã Giồng Riềng, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30910-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30910",
+  "unit_name": "Thạnh Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Thạnh Đông, xã Thạnh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://thanhhung.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Thạnh Đông, xã Thạnh Hưng, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30943-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30943",
+  "unit_name": "Long Thạnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "ấp Đồng Tràm, Xã Long Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02966 516 789",
+  "email": "",
+  "website": "https://longthanh.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "ấp Đồng Tràm, Xã Long Thạnh, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30952-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30952",
+  "unit_name": "Gò Quao",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phước Hưng 1, xã Gò Quao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "goquao@angiang.gov.vn",
+  "website": "https://goquao.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Phước Hưng 1, xã Gò Quao, Tỉnh An Giang"
+ },
+ {
   "office_id": "30982-ubnd-1",
   "level": "xa",
   "province_code": "91",
@@ -129950,6 +133519,40 @@
   },
   "province_name": "An Giang",
   "address_full": "ấp Thắng Lợi, xã Vĩnh Tuy, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30988-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30988",
+  "unit_name": "Tây Yên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Thứ Nhất, xã Tây Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://tayyen.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Thứ Nhất, xã Tây Yên, Tỉnh An Giang"
  },
  {
   "office_id": "31-cong_an-1",
@@ -130160,6 +133763,245 @@
   },
   "province_name": "Hải Phòng",
   "address_full": "Tòa nhà B, Trung tâm Chính trị - Hành chính thành phố, phường Thủy Nguyên, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "31018-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "31018",
+  "unit_name": "An Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp 3, xã An Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "anminh@angiang.gov.vn",
+  "website": "https://anminh.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp 3, xã An Minh, Tỉnh An Giang"
+ },
+ {
+  "office_id": "31024-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "31024",
+  "unit_name": "Đông Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp 8 Xáng, Xã Đông Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "donghoa@angiang.gov.vn",
+  "website": "https://donghoa.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp 8 Xáng, Xã Đông Hòa, Tỉnh An Giang"
+ },
+ {
+  "office_id": "31031-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "31031",
+  "unit_name": "Tân Thạnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Xèo Nhàu, xã Tân Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://tanthanh.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Xèo Nhàu, xã Tân Thạnh, Tỉnh An Giang"
+ },
+ {
+  "office_id": "31036-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "31036",
+  "unit_name": "Đông Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ngã tư ấp Ngọc Hải, Xã Đông Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "vpubxadonghung@angiang.gov.vn",
+  "website": "https://donghung.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ngã tư ấp Ngọc Hải, Xã Đông Hưng, Tỉnh An Giang"
+ },
+ {
+  "office_id": "31069-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "31069",
+  "unit_name": "Vĩnh Thuận",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Vĩnh Trinh, xã Vĩnh Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02973 829 502",
+  "email": "vinhthuan@angiang.gov.vn",
+  "website": "https://vinhthuan.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Vĩnh Trinh, xã Vĩnh Thuận, Tỉnh An Giang"
+ },
+ {
+  "office_id": "31078-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "31078",
+  "unit_name": "Phú Quốc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 04 Đường 30/4, KP2, Đặc khu Phú Quốc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0297 3 848 352",
+  "email": "banbientap.pq@angiang.gov.vn",
+  "website": "https://phuquoc.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 04 Đường 30/4, KP2, Đặc khu Phú Quốc, Tỉnh An Giang"
  },
  {
   "office_id": "31108-ubnd-1",
