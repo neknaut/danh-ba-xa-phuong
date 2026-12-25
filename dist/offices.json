@@ -146594,7 +146594,7 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-80-2026",
+    "source_id": "ct-tn-ubnd-96-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -147191,6 +147191,35 @@
   "address_full": "Khu phố 3, xã Tân Châu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25516-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25516",
+  "unit_name": "Tân Châu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu phố 3, xã Tân Châu, tỉnh Tây Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Khu phố 3, xã Tân Châu, tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25522-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -147361,6 +147390,35 @@
   "address_full": "Ấp Hội An, xã Tân Hội, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25525-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25525",
+  "unit_name": "Tân Hội",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Hội An, xã Tân Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Hội An, xã Tân Hội, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25531-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -147523,6 +147581,35 @@
    },
    "phone": {
     "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp 4, xã Tân Thành, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25534-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25534",
+  "unit_name": "Tân Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp 4, xã Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -148435,6 +148522,35 @@
   "address_full": "Ấp Hiệp Phước, xã Hòa Hội, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "25606-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25606",
+  "unit_name": "Hòa Hội",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Hiệp Phước, xã Hòa Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Hiệp Phước, xã Hòa Hội, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "25621-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -148705,6 +148821,35 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "Số 18, hẻm 10, đường số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25633-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25633",
+  "unit_name": "Thanh Điền",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 18, hẻm 10, đường số 6, lạc long quân, khu phố hiệp hòa, phường Thanh Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 18, hẻm 10, đường số 6, lạc long quân, khu phố hiệp hòa, phường Thanh Điền, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25645-cong_an-1",
@@ -149438,6 +149583,35 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "Ấp Long Hòa, xã Long Thuận, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "25702-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "25702",
+  "unit_name": "Long Thuận",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp long Hoà, xã Long Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp long Hoà, xã Long Thuận, Tỉnh Tây Ninh"
  },
  {
   "office_id": "25708-cong_an-1",
@@ -162978,6 +163152,35 @@
   "address_full": "Ấp Gò Gòn, xã Vĩnh Thạnh, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27736-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27736",
+  "unit_name": "Vĩnh Thạnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Gò Gòn, xã Vĩnh Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Hưng Thạnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Gò Gòn, xã Vĩnh Thạnh, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27748-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -163058,10 +163261,10 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Vĩnh Đại cũ",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-80-2026",
+    "source_id": "ct-tn-ubnd-96-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -163512,6 +163715,35 @@
   "address_full": "Ấp Ông Nhan Tây, xã Bình Hiệp, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "27793-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27793",
+  "unit_name": "Bình Hiệp",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Ông Nhan Tây, xã Bình Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở cũ UBND xã Bình Hiệp",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Ông Nhan Tây, xã Bình Hiệp, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "27811-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -163592,10 +163824,10 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Bình Hòa Trung cũ",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-80-2026",
+    "source_id": "ct-tn-ubnd-96-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -163699,10 +163931,10 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Bài ghi kèm: trụ sở cũ UBND xã Thạnh Hưng cũ",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-80-2026",
+    "source_id": "ct-tn-ubnd-96-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -164302,6 +164534,35 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "Ấp Tuyên Nhơn, xã Thạnh Hóa, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "27865-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "27865",
+  "unit_name": "Thạnh Hóa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Tuyên Nhơn xã Thạnh Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở Huyện ủy Thạnh Hóa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Ấp Tuyên Nhơn xã Thạnh Hóa, Tỉnh Tây Ninh"
  },
  {
   "office_id": "27868-cong_an-1",
@@ -165945,6 +166206,35 @@
   "address_full": "Số 7, đường Kênh mới, xã Bình Đức, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28015-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28015",
+  "unit_name": "Bình Đức",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 7, đường Kênh mới, xã Bình Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Thạnh Đức cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Số 7, đường Kênh mới, xã Bình Đức, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28018-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -166222,6 +166512,35 @@
   "address_full": "đường tỉnh 817, ấp 4, xã Mỹ Thạnh, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28051-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28051",
+  "unit_name": "Mỹ Thạnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "đường tỉnh 817, ấp 4, xã Mỹ Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Mỹ Thạnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "đường tỉnh 817, ấp 4, xã Mỹ Thạnh, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28066-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -166356,6 +166675,35 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "đường tỉnh 817, ấp Long Thạnh, xã Tân Long, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28072-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28072",
+  "unit_name": "Tân Long",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "đường tỉnh 817, ấp 4, xã Tân Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Long Thạnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "đường tỉnh 817, ấp 4, xã Tân Long, Tỉnh Tây Ninh"
  },
  {
   "office_id": "28075-cong_an-1",
@@ -167165,6 +167513,35 @@
   "address_full": "Quốc lộ 50, ấp Nhà Thờ, xã Tân Lân, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28138-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28138",
+  "unit_name": "Tân Lân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc Lộ 50, ấp Nhà Thờ, xã Tân Lân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Tân Lân cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Quốc Lộ 50, ấp Nhà Thờ, xã Tân Lân, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28144-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -167855,6 +168232,35 @@
   "address_full": "307A Đỗ Tường Tự, khu phố 2, xã Tầm Vu, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28210-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28210",
+  "unit_name": "Tầm Vu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "307 A Đỗ Tường Tự, khu phố 2, xã Tầm Vu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND huyện Châu Thành cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "307 A Đỗ Tường Tự, khu phố 2, xã Tầm Vu, Tỉnh Tây Ninh"
+ },
+ {
   "office_id": "28222-cong_an-1",
   "level": "xa",
   "province_code": "80",
@@ -168119,6 +168525,35 @@
    },
    "phone": {
     "source_id": "tn-ttpvhcc-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tây Ninh",
+  "address_full": "Đường 827C, ấp Long Thành, xã An Lục Long, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "28243-ubnd-1",
+  "level": "xa",
+  "province_code": "80",
+  "unit_code": "28243",
+  "unit_name": "An Lục Long",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường 827C, ấp Long Thành, xã An Lục Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Long Trì cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ct-tn-ubnd-96-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
