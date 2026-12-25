@@ -2,6 +2,46 @@
 const MEDIA = {"application/json":"JSON","application/geo+json":"GeoJSON","text/csv":"CSV",
   "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet":"Excel"};
 
+// Tô màu cú pháp tối giản cho shell, JavaScript, Python và JSON; dựng bằng DOM, không dùng innerHTML.
+const KEYWORDS = {
+  sh: /^(curl)$/, js: /^(const|let|var|await|async|function|return|new|import|from|export)$/,
+  py: /^(import|from|as|def|return|with|for|in|if|else)$/, json: /^$/,
+};
+const TOKEN = new RegExp([
+  /(https?:\/\/[^\s"']+)/,                                    // 1 URL
+  /("(?:\\.|[^"\\\n])*"|'(?:\\.|[^'\\\n])*')(\s*:)?/,           // 2 chuỗi, 3 dấu hai chấm sau khóa JSON
+  /(\/\/[^\n]*|#[^\n]*)/,                                     // 4 chú thích
+  /(-?\b\d+(?:\.\d+)?(?:[eE][+-]?\d+)?\b)/,                   // 5 số
+  /\b(true|false|null|None|True|False)\b/,                    // 6 hằng
+  /(?<![\w/])(-{1,2}[a-zA-Z][\w-]*)/,                         // 7 cờ dòng lệnh
+  /([A-Za-z_$][\w$]*)(?=\s*\()/,                              // 8 lời gọi hàm
+  /([A-Za-z_$][\w$]*)/,                                       // 9 từ
+].map(r => r.source).join("|"), "g");
+export function highlight(text, lang, el) {
+  if (!KEYWORDS[lang]) return [text];
+  const out = [];
+  let at = 0;
+  for (const m of text.matchAll(TOKEN)) {
+    const [all, url, str, colon, comment, num, lit, flag, call, word] = m;
+    let cls = null;
+    if (url) cls = "tk-str";
+    else if (str) cls = colon && lang === "json" ? "tk-key" : "tk-str";
+    else if (comment) cls = lang === "json" || (comment.startsWith("#") && lang === "js") || (comment.startsWith("//") && lang !== "js") ? null : "tk-com";
+    else if (num) cls = "tk-num";
+    else if (lit) cls = "tk-lit";
+    else if (flag) cls = lang === "sh" ? "tk-flag" : null;
+    else if (call) cls = KEYWORDS[lang]?.test(call) ? "tk-kw" : "tk-fn";
+    else if (word) cls = KEYWORDS[lang]?.test(word) ? "tk-kw" : null;
+    if (!cls) continue;
+    if (m.index > at) out.push(text.slice(at, m.index));
+    const token = str && colon ? str : all;
+    out.push(el("span", {class:cls}, token));
+    at = m.index + token.length;
+  }
+  out.push(text.slice(at));
+  return out;
+}
+
 export async function apiDocs(panel, el, slug, base) {
   const res = await fetch(base + "openapi.json");
   if (!res.ok) throw Error(res.status);
@@ -19,7 +59,7 @@ export async function apiDocs(panel, el, slug, base) {
     };
     return b;
   };
-  const codeBox = (text, cls = "") => el("div", {class:"codebox " + cls}, el("pre", {}, el("code", {}, text)),
+  const codeBox = (text, cls = "", lang = "sh") => el("div", {class:"codebox " + cls}, el("pre", {}, el("code", {}, highlight(text, lang, el))),
     copyButton(() => text));
   const pathCode = path => el("code", {class:"path"}, path.split(/({\w+})/).map(part =>
     part.startsWith("{") ? el("span", {class:"param"}, part) : part));
@@ -99,7 +139,7 @@ export async function apiDocs(panel, el, slug, base) {
     el("ul", {class:"facts"}, ["GET", "Không cần khóa", "JSON tĩnh, UTF-8", "OpenAPI " + spec.openapi,
       "Phiên bản " + (info.version || "v1"), "Giấy phép " + (info.license?.name || "")].map(t => el("li", {}, t))),
     el("h2", {}, "Bắt đầu nhanh"),
-    el("p", {class:"label"}, "URL gốc"), codeBox(root, "inline"),
+    el("p", {class:"label"}, "URL gốc"), codeBox(root, "inline", "url"),
     el("p", {class:"label"}, "Ví dụ: lấy 34 tỉnh, thành phố"),
     codeBox(`curl ${root}provinces.json`),
     el("ul", {class:"api-notes"},
@@ -169,7 +209,7 @@ export async function apiDocs(panel, el, slug, base) {
     const sampleCode = el("code", {}), tabs = el("div", {class:"code-tabs", role:"tablist"});
     let lang = "cURL";
     const drawSample = () => {
-      sampleCode.textContent = samples[lang]();
+      sampleCode.replaceChildren(...highlight(samples[lang](), {"cURL":"sh", "JavaScript":"js", "Python":"py"}[lang], el));
       tabs.querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", String(b.textContent === lang)));
     };
     for (const name of Object.keys(samples)) tabs.append(el("button", {type:"button", role:"tab",
@@ -179,7 +219,9 @@ export async function apiDocs(panel, el, slug, base) {
 
     // Thử ngay
     const status = el("p", {class:"try-status", "aria-live":"polite"});
-    const output = el("pre", {class:"try-output", hidden:true});
+    const output = el("pre", {class:"try-output"});
+    const whole = () => typeof last === "string" ? last : JSON.stringify(last, null, 2);
+    const result = el("div", {class:"try-result", hidden:true}, output, copyButton(whole, "Chép kết quả"));
     const full = el("button", {type:"button", class:"ghost", hidden:true}, "Hiện toàn bộ");
     const inputs = params.map(p => el("label", {}, el("span", {}, p.name),
       el("input", {value: values[p.name], spellcheck:"false", autocomplete:"off", inputmode: p.name === "type" || p.name === "office" ? null : "numeric",
@@ -189,14 +231,16 @@ export async function apiDocs(panel, el, slug, base) {
       const isArray = Array.isArray(last);
       const raw = typeof last === "string" ? last : JSON.stringify(!all && isArray ? last.slice(0, 2) : last, null, 2);
       const cut = !all && raw.length > 5000;
-      output.textContent = cut ? raw.slice(0, 5000) + "\n…" : raw;
+      const text = cut ? raw.slice(0, 5000) + "\n…" : raw;
+      if (typeof last !== "string" && text.length < 300000) output.replaceChildren(...highlight(text, "json", el));
+      else output.textContent = text;
       full.hidden = all || !(cut || (isArray && last.length > 2));
     };
     full.onclick = () => show(true);
     const send = el("button", {type:"button", class:"primary try-btn"}, binary ? "Tải tệp" : "Gửi yêu cầu");
     send.onclick = async () => {
       if (binary) { location.href = url(); return; }
-      status.textContent = "Đang gửi…"; output.hidden = true; full.hidden = true;
+      status.textContent = "Đang gửi…"; result.hidden = true; full.hidden = true;
       const t0 = performance.now();
       try {
         const r = await fetch(url());
@@ -210,11 +254,11 @@ export async function apiDocs(panel, el, slug, base) {
         const count = Array.isArray(last) ? last.length.toLocaleString("vi-VN") + " phần tử · "
           : last?.features ? last.features.length.toLocaleString("vi-VN") + " vùng · " : "";
         status.replaceChildren(el("span", {class:"status ok"}, r.status), " " + count + kb + " · " + ms + " ms");
-        output.hidden = false; show(false);
+        result.hidden = false; show(false);
       } catch { status.textContent = "Không kết nối được."; }
     };
     section.append(el("div", {class:"try"}, el("h4", {}, "Thử ngay"),
-      el("div", {class:"try-row"}, inputs, send), status, full, output));
+      el("div", {class:"try-row"}, inputs, send), status, full, result));
     drawSample();
     return section;
   }
