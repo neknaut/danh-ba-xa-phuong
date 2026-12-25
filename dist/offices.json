@@ -80409,6 +80409,84 @@
   "address_full": "thôn Cát Hanh, xã Hòa Hội, Tỉnh Gia Lai"
  },
  {
+  "office_id": "21880-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21880",
+  "unit_name": "Cát Tiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cát Hải Nam, xã Cát Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "banbientap@cattien.gialai.gov.vn",
+  "website": "https://cattien.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Cát Hải Nam, xã Cát Tiến, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21907-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21907",
+  "unit_name": "Bình Định",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "78 Lê Hồng Phong, phường Bình Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0256 3822294",
+  "email": "",
+  "website": "https://binhdinh.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "78 Lê Hồng Phong, phường Bình Định, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "21934-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -90887,6 +90965,89 @@
   "address_full": "Số 48, đường Trần Hưng Đạo, thôn 7, xã Kbang, Tỉnh Gia Lai"
  },
  {
+  "office_id": "23701-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23701",
+  "unit_name": "Kon Gang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Ktu, xã Kon Gang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02693739229",
+  "email": "ubnd@kongang.gialai.gov.vn",
+  "website": "https://kongang.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Ktu, xã Kon Gang, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23749-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23749",
+  "unit_name": "Ia Phí",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Mrông Yố 2, xã Ia Phí",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubnd@iaphi.gialai.gov.vn",
+  "website": "https://iaphi.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Mrông Yố 2, xã Ia Phí, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "23788-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -90919,6 +91080,89 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Làng Lang, xã Ia Chia, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23799-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23799",
+  "unit_name": "Hra",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nhơn Tân, xã Hra",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02693839302",
+  "email": "hra@gialai.gov.vn",
+  "website": "https://hra.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Nhơn Tân, xã Hra, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23824-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23824",
+  "unit_name": "Kông Chro",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Lê Hồng Phong, xã Kông Chro",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubnd@kongchro.gialai.gov.vn",
+  "website": "https://kongchro.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điện thoại trên trang bị che (\"(0256).3822XXX\"), chưa ghi",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Đường Lê Hồng Phong, xã Kông Chro, Tỉnh Gia Lai"
  },
  {
   "office_id": "23833-ubnd-1",
@@ -90958,6 +91202,45 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Làng Hưnh Dơng, xã Ya Ma, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23941-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23941",
+  "unit_name": "Chư Sê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 761 Đường Hùng Vương, xã Chư Sê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0269 3851781",
+  "email": "",
+  "website": "https://chuse.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 761 Đường Hùng Vương, xã Chư Sê, Tỉnh Gia Lai"
  },
  {
   "office_id": "23954-ubnd-1",
@@ -91603,6 +91886,45 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "số 82 Hùng Vương, phường Bắc Giang, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "24007-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24007",
+  "unit_name": "Ya Hội",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn An Quý, xã Ya Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "vhxh@yahoi.gialai.gov.vn",
+  "website": "https://yahoi.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-52-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn An Quý, xã Ya Hội, Tỉnh Gia Lai"
  },
  {
   "office_id": "24061-ubnd-1",

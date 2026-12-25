@@ -119,3 +119,11 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Lâm Đồng | Đạ Tẻh 2 | thư ubnddateh@lamdong.gov.vn (của xã Đạ Tẻh) |
 | Đồng Nai | Tân Tiến, Tân Triều | thư ubnd-tt@dongnai.gov.vn |
 | Đồng Nai | Xuân Đông, Xuân Định | thư ubnd-xd@dongnai.gov.vn |
+
+## Trang xã chỉ ghi tên xã (rà 25/12/2026)
+
+Đọc chân trang của các xã còn thiếu trụ sở UBND (đọc qua công cụ đọc web vì cổng tỉnh không vào được trực tiếp):
+- Nghệ An: 102 trang. Không trang nào ghi thôn, số nhà hay đường; chỉ "xã X, tỉnh Nghệ An" hoặc chân trang chưa cập nhật. Chưa nạp.
+- Gia Lai: 119 trang. Chỉ 8 trang ghi địa chỉ đủ chi tiết (đã nạp). Nhiều trang còn giá trị mẫu "(0256).3822XXX – 08056XX", "banbientap@.gov.vn".
+- Huế: 23 trang chỉ ghi "P./X.<tên>, TP.Huế".
+- Tuyên Quang: chân trang để trống "Trụ sở:", "Điện thoại:".
