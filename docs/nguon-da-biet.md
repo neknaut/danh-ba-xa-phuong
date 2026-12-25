@@ -175,6 +175,7 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Cao Bằng | Danh sách trụ sở 56 xã, phường kèm Thông báo 1826/TB-UBND ngày 20/6/2025 (ảnh trên báo Cao Bằng 29/6/2025) | 0 | Mọi ô ghi "Trụ sở UBND phường/xã X, thành phố/huyện Y" theo địa giới cũ |
 | Vĩnh Long | Đồ họa "Địa chỉ trụ sở và số điện thoại đường dây nóng của TTPVHCC cấp tỉnh, cấp xã" (báo Vĩnh Long 4/7/2025, ảnh đã chỉnh) | 123 TTPVHCC xã | Lục Sĩ Thành: báo viết "Lục Sỹ Thành" |
 | An Giang | Trang "Thông tin đơn vị", "Giới thiệu", "Danh bạ" của 34 xã còn thiếu trụ sở (25/12/2026) | 3 UBND (Bình Đức, Long Xuyên, Thạnh Lộc) | 31 trang không ghi địa chỉ trụ sở |
+| Hải Phòng, Quảng Ngãi, Quảng Trị, Hưng Yên, Huế | Trang chủ và trang "Giới thiệu", "Liên hệ", "Cơ cấu tổ chức" của 198 xã còn thiếu trụ sở UBND (25/12/2026) | 1 UBND (Mao Điền) | Phần lớn không ghi địa chỉ; Bến Hải, Cồn Tiên ghi huyện Gio Linh; Quảng Điền, Dương Nỗ ghi "158 Nguyễn Huệ - Huế" (trụ sở chung); Sơn Hạ ghi xã Sơn Hà |
 | An Giang | Báo Đại biểu Nhân dân "Chi tiết địa chỉ 102 xã, phường và 3 đặc khu" (2/7/2025) | 0 | Gần như mọi dòng ghi "trụ sở UBND xã X (cũ/hiện nay)"; vài phường có số nhà nhưng tả theo trụ sở cũ |
 | Khánh Hòa | Phụ lục Thông báo 253/TB-UBND ngày 27/6/2025 (ảnh trong bài Tuổi Trẻ 28/6/2025) | 0 | Mọi ô ghi "Trụ sở UBND phường/xã X cũ (địa chỉ theo địa giới cũ)" |
 | An Giang, Hà Tĩnh | Bài Tuổi Trẻ 25–30/6/2025 | 0 | Chỉ ghi "trụ sở đặt tại xã X hiện nay" |
