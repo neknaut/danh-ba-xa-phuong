@@ -181789,6 +181789,45 @@
   "address_full": "06 Hùng Vương, phường Đồng Hới, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "46-cong_an-1",
+  "level": "tinh",
+  "province_code": "46",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an thành phố Huế",
+  "address": "Đường Võ Chí Công, phường Vỹ Dạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://congan.hue.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chính từ 6/2/2026 (địa điểm cũ: 27 Trần Cao Vân, P. Thuận Hoá, ngưng hoạt động). Trung tâm tiếp công dân Công an thành phố: Số 56 Hùng Vương, P. Thuận Hoá (từ 9/2/2026). Cơ quan An ninh điều tra và Văn phòng Cơ quan CSĐT: Số 2 Nguyễn Thái Học, P. Thuận Hoá.",
+  "provenance": {
+   "name": {
+    "source_id": "hue-ca-truso-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hue-ca-truso-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "hue-ca-truso-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Đường Võ Chí Công, phường Vỹ Dạ, Thành phố Huế"
+ },
+ {
   "office_id": "46-thue-1",
   "level": "tinh",
   "province_code": "46",
