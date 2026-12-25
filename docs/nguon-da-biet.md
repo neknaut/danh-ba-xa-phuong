@@ -166,6 +166,8 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Quảng Trị | Địa chỉ trụ sở, tên gọi phường xã (29/6/2025) | 0 | Ghi "Trụ sở đặt tại UBND xã X (cũ)" |
 | Thanh Hóa | Tên gọi, địa chỉ trụ sở 166 xã, phường (25/6/2025) | 0 | Danh sách là ảnh, không có chữ |
 | Đắk Lắk | Bài Tuổi Trẻ tên gọi xã phường mới (25/6/2025); thông báo UBND TP Buôn Ma Thuột 27/6/2025 (PLO) | 3 TTPVHCC phường (Buôn Ma Thuột, Tân Lập, Thành Nhất) | Bài tỉnh không ghi trụ sở xã; Ea Kao ghi "thôn 3, xã Ea Kao" trong khi đơn vị mới là phường; Tân An, Hòa Phú tả theo xã cũ |
-| Khánh Hòa, An Giang, Hà Tĩnh | Bài Tuổi Trẻ 25–30/6/2025 | 0 | Danh sách là ảnh hoặc chỉ ghi "trụ sở đặt tại xã X hiện nay" |
+| Khánh Hòa | Phụ lục Thông báo 253/TB-UBND ngày 27/6/2025 (ảnh trong bài Tuổi Trẻ 28/6/2025) | 0 | Mọi ô ghi "Trụ sở UBND phường/xã X cũ (địa chỉ theo địa giới cũ)" |
+| An Giang, Hà Tĩnh | Bài Tuổi Trẻ 25–30/6/2025 | 0 | Chỉ ghi "trụ sở đặt tại xã X hiện nay" |
 | Gia Lai (Bình Định cũ) | Lao Động "Bình Định công bố 58 địa điểm hành chính cấp xã"; Thông báo 264/TB-UBND tỉnh Bình Định | 0 | Trang báo trả về rỗng khi đọc tự động; chưa thấy bản gốc thông báo |
 | TP Hồ Chí Minh | Trang `<phường>.hochiminhcity.gov.vn` | 0 | Không phân giải được tên miền hoặc lỗi 503 (25/12/2026) |
+| TP Hồ Chí Minh | Địa điểm 38 tổ địa bàn tại TTPVHCC cấp xã (ảnh trong bài Tuổi Trẻ 24/7/2025) | 37 TTPVHCC | Vũng Tàu ghi "Phường 1"; 130 phường, xã còn lại chưa có danh sách theo địa giới mới |
