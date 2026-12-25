@@ -1,64 +1,133 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+18073-cong_an-1,xa,42,18073,Thành Sen,cong_an,,"Số 254, đường Vũ Quang, tổ dân phố Linh Tiến, phường Thành Sen",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở chính: Trụ sở Ủy ban nhân dân phường Trần Phú (cũ). Trụ sở 2: đối diện số 106, đường La Sơn Phu Tử, phường Thành Sen""."
 18073-ubnd-1,xa,42,18073,Thành Sen,ubnd,,"Số 172, đường Phan Đình Phùng, phường Thành Sen",,,,pthanhsen@hatinh.gov.vn,https://thanhsen.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18100-cong_an-1,xa,42,18100,Trần Phú,cong_an,,"Số 26A, ngõ 627, đường Dương Chấp Trung, tổ dân phố Đồng Thanh, phường Trần Phú",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an phường Đồng Môn (cũ)""."
 18100-ubnd-1,xa,42,18100,Trần Phú,ubnd,,"Số 546 đường Quang Trung, phường Trần Phú",,,,tranphu@hatinh.gov.vn,https://tranphu.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18115-cong_an-1,xa,42,18115,Bắc Hồng Lĩnh,cong_an,,"Tổ dân phố 5, phường Bắc Hồng Lĩnh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an phường Bắc Hồng (cũ)""."
 18115-ubnd-1,xa,42,18115,Bắc Hồng Lĩnh,ubnd,,"Số 102, đường Nguyễn Ái Quốc, phường Bắc Hồng Lĩnh",,,,,https://bachonglinh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18118-cong_an-1,xa,42,18118,Nam Hồng Lĩnh,cong_an,,"Số 02, Ngõ 28, Đường Lê Duẩn, tổ dân phố 5, phường Nam Hồng Lĩnh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an phường Nam Hồng (cũ)""."
 18118-ubnd-1,xa,42,18118,Nam Hồng Lĩnh,ubnd,,"Số 92, đường Nguyễn Xuân Linh, phường Nam Hồng Lĩnh",,,,,https://namhonglinh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18133-cong_an-1,xa,42,18133,Hương Sơn,cong_an,,"Số 199 đường Lê Lợi, TDP 5, xã Hương Sơn",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Phố Châu (cũ)""."
 18133-ubnd-1,xa,42,18133,Hương Sơn,ubnd,,"Thôn Hương Phố, xã Hương Sơn",,,02393.855641,huongson@hatinh.gov.vn,https://huongson.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18160-cong_an-1,xa,42,18160,Sơn Hồng,cong_an,,"Thôn 4, xã Sơn Hồng",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Sơn Hồng (cũ)""."
 18160-ubnd-1,xa,42,18160,Sơn Hồng,ubnd,,"Thôn 14, xã Sơn Hồng",,,,sonhong@hatinh.gov.vn,https://sonhong.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18163-cong_an-1,xa,42,18163,Sơn Tiến,cong_an,,"Thôn Đức Vừ, xã Sơn Tiến",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Sơn Lễ (cũ)""."
 18163-ubnd-1,xa,42,18163,Sơn Tiến,ubnd,,"UBND xã Sơn Tiến, thôn Bình Hòa, xã Sơn Tiến",,,,sontien@hatinh.gov.vn,https://sontien.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18172-cong_an-1,xa,42,18172,Sơn Tây,cong_an,,"Số 48, đường Trung tâm, tổ dân phố 2, xã Sơn Tây",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Tây Sơn (cũ)""."
 18172-ubnd-1,xa,42,18172,Sơn Tây,ubnd,,"UBND xã Sơn Tây, thôn Hoàng Nam, xã Sơn Tây",,,,sontay@hatinh.gov.vn,https://sontay.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18184-cong_an-1,xa,42,18184,Sơn Giang,cong_an,,"Thôn 2, xã Sơn Giang",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Sơn Giang (cũ)""."
 18184-ubnd-1,xa,42,18184,Sơn Giang,ubnd,,"Thôn Đông Hà, xã Sơn Giang",,,,Songiang@hatinh.gov.vn,https://songiang.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18196-cong_an-1,xa,42,18196,Sơn Kim 1,cong_an,,"Thôn An Sú, xã Sơn Kim 1",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Sơn Kim 1""."
 18196-ubnd-1,xa,42,18196,Sơn Kim 1,ubnd,,"Thôn Khe Sú, xã Sơn Kim 1",,,,,https://sonkim1.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18199-cong_an-1,xa,42,18199,Sơn Kim 2,cong_an,,"Thôn Chế Biến, xã Sơn Kim 2",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Sơn Kim 2""."
 18199-ubnd-1,xa,42,18199,Sơn Kim 2,ubnd,,"Thôn Chế Biến, xã Sơn Kim 2",,,,sonkim2@hatinh.gov.vn,https://sonkim2.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18202-cong_an-1,xa,42,18202,Tứ Mỹ,cong_an,,"Thôn 3, xã Tứ Mỹ",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Mỹ Long (cũ)""."
 18202-ubnd-1,xa,42,18202,Tứ Mỹ,ubnd,,"Thôn Trà Mỹ, xã Tứ Mỹ",,,,tumy@hatinh.gov.vn,https://tumy.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18223-cong_an-1,xa,42,18223,Kim Hoa,cong_an,,"Thôn 9, xã Kim Hoa",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Hàm Trường (cũ)""."
 18223-ubnd-1,xa,42,18223,Kim Hoa,ubnd,,"Thôn Sơn Trường, xã Kim Hoa",,,,kimhoa@hatinh.gov.vn,https://kimhoa.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18229-cong_an-1,xa,42,18229,Đức Thọ,cong_an,,"Số 80, đường Yên Trung, xã Đức Thọ",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Đức Thọ (cũ)""."
 18229-ubnd-1,xa,42,18229,Đức Thọ,ubnd,,"Số 72 đường Yên Trung, xã Đức Thọ",,,,,https://ductho.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18244-cong_an-1,xa,42,18244,Đức Minh,cong_an,,"Thôn Thọ Ninh, xã Đức Minh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Liên Minh (cũ)""."
 18244-ubnd-1,xa,42,18244,Đức Minh,ubnd,,"Thôn Trường Sơn, xã Đức Minh",,,,,https://ducminh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18262-cong_an-1,xa,42,18262,Đức Quang,cong_an,,"Thôn Trung Hậu, xã Đức Quang",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở 1: Công an xã Yên Hồ (cũ). Trụ sở 2: Công an xã Bùi La Nhân (cũ), Thôn Hạ Tứ, xã Đức Quang""."
+18277-cong_an-1,xa,42,18277,Đức Thịnh,cong_an,,"Thôn Quang Chiêm, xã Đức Thịnh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Thanh Bình Thịnh (cũ)""."
 18277-ubnd-1,xa,42,18277,Đức Thịnh,ubnd,,"Thôn Đức Hương Quang, xã Đức Thịnh",,,,ducthinh@hatinh.gov.vn,https://ducthinh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18304-cong_an-1,xa,42,18304,Đức Đồng,cong_an,,"Thôn Sơn Quang, xã Đức Đồng",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Đức Lạng (cũ)""."
 18304-ubnd-1,xa,42,18304,Đức Đồng,ubnd,,"Thôn Hồng Hoa, xã Đức Đồng",,,,ducdong@hatinh.gov.vn,https://ducdong.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18313-cong_an-1,xa,42,18313,Vũ Quang,cong_an,,"Tổ dân phố 4, xã Vũ Quang",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Vũ Quang (cũ)""."
 18313-ubnd-1,xa,42,18313,Vũ Quang,ubnd,,"Thôn Hợp Trí, xã Vũ Quang",,,,vuquang@hatinh.gov.vn,https://vuquang.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18322-cong_an-1,xa,42,18322,Mai Hoa,cong_an,,"Thôn 4, xã Mai Hoa",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Ân Phú (cũ)""."
 18322-ubnd-1,xa,42,18322,Mai Hoa,ubnd,,"Thôn 1 Văn Giang, xã Mai Hoa",,,,Maihoa@hatinh.gov.vn,https://maihoa.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18328-cong_an-1,xa,42,18328,Thượng Đức,cong_an,,"Thôn Đồn Thượng, xã Thượng Đức",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Đức Liên (cũ)""."
 18328-ubnd-1,xa,42,18328,Thượng Đức,ubnd,,"Thôn Hương Phố, xã Thượng Đức",,,,ubthuongduc@hatinh.gov.vn,https://thuongduc.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18352-cong_an-1,xa,42,18352,Nghi Xuân,cong_an,,"Thôn Hồng Tiến, xã Nghi Xuân",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Xuân Giang (cũ)""."
 18352-ubnd-1,xa,42,18352,Nghi Xuân,ubnd,,"Thôn An Hòa, xã Nghi Xuân",,,,ubxanghixuan@hatinh.gov.vn,https://nghixuan.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18364-cong_an-1,xa,42,18364,Đan Hải,cong_an,,"Thôn Trung Vân, xã Đan Hải",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở chính: Ủy ban nhân dân xã Xuân Hải (cũ). Trụ sở 2: Công an xã Xuân Hải (cũ), thôn Lam Long, xã Đan Hải""."
 18364-ubnd-1,xa,42,18364,Đan Hải,ubnd,,"Thôn Quý Hoa, xã Đan Hải",,,02393 828 999,,https://danhai.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18373-cong_an-1,xa,42,18373,Tiên Điền,cong_an,,"Số 196, đường Nguyễn Du, tổ dân phố Giang Thuỷ, xã Tiên Điền",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Tiên Điền (cũ)""."
 18373-ubnd-1,xa,42,18373,Tiên Điền,ubnd,,"Thôn Giang Thuỷ, Xã Tiên Điền",,,02393826.888,tiendien@hatinh.gov.vn,https://tiendien.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18394-cong_an-1,xa,42,18394,Cổ Đạm,cong_an,,"Thôn Nam Sơn, xã Cổ Đạm",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Cương Gián (cũ)""."
 18394-ubnd-1,xa,42,18394,Cổ Đạm,ubnd,,"Thôn Lâm Vượng, xã Cổ Đạm",,,,,https://codam.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18406-cong_an-1,xa,42,18406,Can Lộc,cong_an,,"Số 01, đường Nguyễn Huy Tự, tổ dân phố 1, xã Can Lộc",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Công an thị trấn Nghèn (cũ)""."
 18406-ubnd-1,xa,42,18406,Can Lộc,ubnd,,"Số 09 Đường Nguyễn Huy Tự, xã Can Lộc",,,,canloc@hatinh.gov.vn,https://canloc.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18409-cong_an-1,xa,42,18409,Hồng Lộc,cong_an,,"Thôn Tân Thượng, xã Hồng Lộc",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Tân Lộc (cũ)""."
 18409-ubnd-1,xa,42,18409,Hồng Lộc,ubnd,,"Thôn Tân Thượng, xã Hồng Lộc",,,,hongloc@hatinh.gov.vn,https://hongloc.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18418-cong_an-1,xa,42,18418,Tùng Lộc,cong_an,,"Thôn Minh Tiến, xã Tùng Lộc",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở tiếp dân Ủy ban nhân dân xã Tùng Lộc (cũ)""."
 18418-ubnd-1,xa,42,18418,Tùng Lộc,ubnd,,"Thôn Phúc Tiến, xã Tùng Lộc",,,,tungloc@hatinh.gov.vn,https://tungloc.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18436-cong_an-1,xa,42,18436,Trường Lưu,cong_an,,"Thôn Trung Hòa, xã Trường Lưu",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Thường Nga (cũ)""."
+18466-cong_an-1,xa,42,18466,Gia Hanh,cong_an,,"Thôn Hoà Bình, xã Gia Hanh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Thanh Lộc (cũ)""."
 18466-ubnd-1,xa,42,18466,Gia Hanh,ubnd,,"thôn Đại Bản, xã Gia Hanh",,,,giahanh@hatinh.gov.vn,https://giahanh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18481-cong_an-1,xa,42,18481,Xuân Lộc,cong_an,,"Thôn Khánh Sơn, xã Xuân Lộc",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Sơn Lộc (cũ)""."
+18484-cong_an-1,xa,42,18484,Đồng Lộc,cong_an,,"Tổ dân phố Bình Minh, xã Đồng Lộc",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Đồng Lộc (cũ)""."
+18496-cong_an-1,xa,42,18496,Hương Khê,cong_an,,"Tổ dân phố 7, xã Hương Khê",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Hương Khê (cũ)""."
 18496-ubnd-1,xa,42,18496,Hương Khê,ubnd,,"Thôn Bình Sơn, xã Hương Khê",,,,huongkhe@hatinh.gov.vn,https://huongkhe.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18502-cong_an-1,xa,42,18502,Hà Linh,cong_an,,"Thôn 3, xã Hà Linh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Hà Linh (cũ)""."
 18502-ubnd-1,xa,42,18502,Hà Linh,ubnd,,"Thôn Hương Hà, xã Hà Linh",,,,halinh@hatinh.gov.vn,https://halinh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18523-cong_an-1,xa,42,18523,Hương Bình,cong_an,,"Thôn 7, xã Hương Bình",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Hoà Hải (cũ)""."
 18523-ubnd-1,xa,42,18523,Hương Bình,ubnd,,"Thôn Trung Hà, xã Hương Bình",,,,xhuongbinh@hatinh.gov.vn,https://huongbinh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18532-cong_an-1,xa,42,18532,Hương Phố,cong_an,,"Thôn 9, xã Hương Phố",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Hương Thủy (cũ)""."
 18532-ubnd-1,xa,42,18532,Hương Phố,ubnd,,"Thôn Gia Phố, xã Hương Phố",,,,huongpho@hatinh.gov.vn,https://huongpho.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18544-cong_an-1,xa,42,18544,Hương Xuân,cong_an,,"Thôn Vĩnh Hương, xã Hương Xuân",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Hương Vĩnh (cũ)""."
+18547-cong_an-1,xa,42,18547,Phúc Trạch,cong_an,,"Thôn 4, xã Phúc Trạch",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Phúc Trạch (cũ)""."
+18550-cong_an-1,xa,42,18550,Hương Đô,cong_an,,"Thôn Tân Đình, xã Hương Đô",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Lộc Yên (cũ)""."
 18550-ubnd-1,xa,42,18550,Hương Đô,ubnd,,"Thôn Hương Trà, xã Hương Đô",,,,huongdo@hatinh.gov.vn,https://huongdo.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18562-cong_an-1,xa,42,18562,Thạch Hà,cong_an,,"Số 34, đường 19/8, tổ dân phố 7, xã Thạch Hà",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Thạch Hà (cũ)""."
 18562-ubnd-1,xa,42,18562,Thạch Hà,ubnd,,"Số 83, đường Lý Tự Trọng, xã Thạch Hà",,,,xthachha@hatinh.gov.vn,https://thachha.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18568-cong_an-1,xa,42,18568,Lộc Hà,cong_an,,"Tổ dân phố Phú Nghĩa, xã Lộc Hà",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Lộc Hà (cũ)""."
 18568-ubnd-1,xa,42,18568,Lộc Hà,ubnd,,"Thôn Thạch Bằng, xã Lộc Hà",,,,xlocha@hatinh.gov.vn,https://locha.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18583-cong_an-1,xa,42,18583,Mai Phụ,cong_an,,"Thôn Hợp Tiến, xã Mai Phụ",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Mai Phụ (cũ)""."
 18583-ubnd-1,xa,42,18583,Mai Phụ,ubnd,,"Thôn Thạch Châu, xã Mai Phụ",,,,,https://maiphu.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18586-cong_an-1,xa,42,18586,Đông Kinh,cong_an,,"Thôn Khang, xã Đông Kinh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Thạch Liên (cũ)""."
 18586-ubnd-1,xa,42,18586,Đông Kinh,ubnd,,"Thôn Tri Lễ, xã Đông Kinh",,,,dongkinh@hatinh.gov.vn,https://dongkinh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18601-cong_an-1,xa,42,18601,Việt Xuyên,cong_an,,"Thôn Bùi Xá, xã Việt Xuyên",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Việt Tiến (cũ)""."
 18601-ubnd-1,xa,42,18601,Việt Xuyên,ubnd,,"Thôn Thống Nhất, xã Việt Xuyên",,,,Vietxuyen@hatinh.gov.vn,https://vietxuyen.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18604-cong_an-1,xa,42,18604,Thạch Khê,cong_an,,"Thôn Vĩnh Hoà, xã Thạch Khê",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Đỉnh Bàn (cũ)""."
 18604-ubnd-1,xa,42,18604,Thạch Khê,ubnd,,"Thôn Đồng Giang, xã Thạch Khê",,,,thachkhe@hatinh.gov.vn,https://thachkhe.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18619-cong_an-1,xa,42,18619,Đồng Tiến,cong_an,,"Thôn Trung Văn, xã Đồng Tiến",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Thạch Văn (cũ)""."
 18619-ubnd-1,xa,42,18619,Đồng Tiến,ubnd,,"Thôn Bắc Tiến, xã Đồng Tiến",,,,xdongtien@hatinh.gov.vn,https://dongtien.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18628-cong_an-1,xa,42,18628,Thạch Lạc,cong_an,,"Thôn Thanh Quang, xã Thạch Lạc",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Thạch Lạc (cũ)""."
 18628-ubnd-1,xa,42,18628,Thạch Lạc,ubnd,,"Thôn Sơn Hà, xã Thạch Lạc",,,,xthachlac@hatinh.gov.vn,https://thachlac.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18634-cong_an-1,xa,42,18634,Toàn Lưu,cong_an,,"Thôn Lộc Ân, xã Toàn Lưu",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Lưu Vĩnh Sơn (cũ)""."
 18634-ubnd-1,xa,42,18634,Toàn Lưu,ubnd,,"Thôn Thạch Vĩnh, xã Toàn Lưu",,,,xtoanluu@hatinh.gov.vn,https://toanluu.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18652-cong_an-1,xa,42,18652,Hà Huy Tập,cong_an,,"Thôn Kỳ Phong, phường Hà Huy Tập",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Thạch Đài (cũ)""."
 18652-ubnd-1,xa,42,18652,Hà Huy Tập,ubnd,,"Tổ dân phố Bình Tiến, phường Hà Huy Tập",,,,hahuytap@hatinh.gov.vn,https://hahuytap.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,transcribed,
+18667-cong_an-1,xa,42,18667,Thạch Xuân,cong_an,,"Thôn Tân Thanh, xã Thạch Xuân",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Thạch Xuân (cũ)""."
 18667-ubnd-1,xa,42,18667,Thạch Xuân,ubnd,,"Thôn Trung Điền, xã Thạch Xuân",,,,thachxuan@hatinh.gov.vn,https://thachxuan.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18673-cong_an-1,xa,42,18673,Cẩm Xuyên,cong_an,,"Tổ dân phố 10, xã Cẩm Xuyên",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Cẩm Xuyên (cũ)""."
 18673-ubnd-1,xa,42,18673,Cẩm Xuyên,ubnd,,"Số 175, đường Hà Huy Tập, Xã Cẩm Xuyên",,,,,https://camxuyen.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18676-cong_an-1,xa,42,18676,Thiên Cầm,cong_an,,"Thôn Chùa, xã Thiên Cầm",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Cẩm Nhượng (cũ)""."
 18676-ubnd-1,xa,42,18676,Thiên Cầm,ubnd,,"Thôn Cẩm Long, xã Thiên Cầm",,,,thiencam@hatinh.gov.vn,https://thiencam.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18682-cong_an-1,xa,42,18682,Yên Hòa,cong_an,,"Thôn Quý Hoà, xã Yên Hoà",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Yên Hoà (cũ)""."
 18682-ubnd-1,xa,42,18682,Yên Hòa,ubnd,,"Thôn Trung Dương, xã Yên Hòa",,,,yenhoa@hatinh.gov.vn,https://yenhoa.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18685-cong_an-1,xa,42,18685,Cẩm Bình,cong_an,,"Thôn Bình Yên, xã Cẩm Bình",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Thạch Bình (cũ)""."
 18685-ubnd-1,xa,42,18685,Cẩm Bình,ubnd,,"Thôn Bình Tiến, xã Cẩm Bình",,,,xcambinh@hatinh.gov.vn,https://cambinh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18736-cong_an-1,xa,42,18736,Cẩm Hưng,cong_an,,"Thôn Tiến Thắng, xã Cẩm Hưng",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Cẩm Hà (cũ)""."
+18739-cong_an-1,xa,42,18739,Cẩm Duệ,cong_an,,"Thôn Na Trung, xã Cẩm Duệ",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Cẩm Thạch (cũ)""."
 18739-ubnd-1,xa,42,18739,Cẩm Duệ,ubnd,,"Thôn Mỹ Sơn, Xã Cẩm Duệ",,,,camdue@hatinh.gov.vn,https://camdue.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18742-cong_an-1,xa,42,18742,Cẩm Trung,cong_an,,"Thôn Minh Lộc, xã Cẩm Trung",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở UBND xã Cẩm Lộc (cũ)""."
 18742-ubnd-1,xa,42,18742,Cẩm Trung,ubnd,,"Thôn Nam Trung, xã Cẩm Trung",,,,,https://camtrung.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18748-cong_an-1,xa,42,18748,Cẩm Lạc,cong_an,,"Thôn Lĩnh Sơn, xã Cẩm Lạc",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Cẩm Sơn (cũ)""."
 18748-ubnd-1,xa,42,18748,Cẩm Lạc,ubnd,,"Thôn Yên Lạc, xã Cẩm Lạc",,,,xacamlac@hatinh.gov.vn,https://camlac.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18754-cong_an-1,xa,42,18754,Sông Trí,cong_an,,"Số 26, đường Lý Tự Trọng, phường Sông Trí",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an phường Hưng Trí (cũ)""."
 18754-ubnd-1,xa,42,18754,Sông Trí,ubnd,,"Số 06 đường Nguyễn Trung Thiên, phường Sông Trí",,,,,https://songtri.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18766-cong_an-1,xa,42,18766,Kỳ Xuân,cong_an,,"Thôn Hợp Tiến, xã Kỳ Xuân",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Kỳ Bắc (cũ)""."
 18766-ubnd-1,xa,42,18766,Kỳ Xuân,ubnd,,"Thôn Tuần Tượng, xã Kỳ Xuân",,,,kyxuan@hatinh.gov.vn,https://kyxuan.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18775-cong_an-1,xa,42,18775,Kỳ Anh,cong_an,,"Tổ dân phố Đồng Tiến, xã Kỳ Anh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an thị trấn Kỳ Đồng (cũ)""."
 18775-ubnd-1,xa,42,18775,Kỳ Anh,ubnd,,"thôn Đồng Tiến, xã Kỳ Anh",,,,kyanh@hatinh.gov.vn,https://kyanh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18781-cong_an-1,xa,42,18781,Hải Ninh,cong_an,,"Thôn Thượng Hải, phường Hải Ninh",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở chính: Trụ sở Ủy ban nhân dân xã Kỳ Hải (cũ). Trụ sở 2: Trụ sở Công an xã Kỳ Hà (cũ), thôn Nam Hà, phường Hải Ninh""."
 18781-ubnd-1,xa,42,18781,Hải Ninh,ubnd,,"Số 01, đường Hải Khẩu - TDP Hải Hà 1, phường Hải Ninh",,,,,https://haininh.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18787-cong_an-1,xa,42,18787,Kỳ Văn,cong_an,,"Thôn Mỹ Liên, xã Kỳ Văn",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Ủy ban nhân dân xã Kỳ Văn (cũ)""."
 18787-ubnd-1,xa,42,18787,Kỳ Văn,ubnd,,"Thôn Đất Đỏ, xã Kỳ Văn",,,,kyvan@hatinh.gov.vn,https://kyvan.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18790-cong_an-1,xa,42,18790,Kỳ Khang,cong_an,,"Thôn Đồng Tiến, xã Kỳ Khang",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Kỳ Khang (cũ)""."
 18790-ubnd-1,xa,42,18790,Kỳ Khang,ubnd,,"Thôn Sơn Tây, Xã Kỳ Khang",,,,kykhang@hatinh.gov.vn,https://kykhang.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18814-cong_an-1,xa,42,18814,Kỳ Hoa,cong_an,,"Thôn Tân Hoa, xã Kỳ Hoa",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Kỳ Hoa (cũ)""."
 18814-ubnd-1,xa,42,18814,Kỳ Hoa,ubnd,,"Thôn Văn Miếu, xã Kỳ Hoa",,,,kyhoa@hatinh.gov.vn,https://kyhoa.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18823-cong_an-1,xa,42,18823,Vũng Áng,cong_an,,"Tổ dân phố Tân Long, phường Vũng Áng",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an phường Kỳ Long (cũ)""."
 18823-ubnd-1,xa,42,18823,Vũng Áng,ubnd,,"Tổ dân phố Kỳ Thịnh, phường Vũng Áng",,,,vungang@hatinh.gov.vn,https://vungang.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18832-cong_an-1,xa,42,18832,Hoành Sơn,cong_an,,"Tổ dân phố Tân Tiến, phường Hoành Sơn",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Kỳ Nam (cũ)""."
 18832-ubnd-1,xa,42,18832,Hoành Sơn,ubnd,,"Số 16 Đường Nguyễn Biên, Tổ dân phố Kỳ Phương, Phường Hoành Sơn",,,,hoanhson@hatinh.gov.vn,https://hoanhson.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
+18838-cong_an-1,xa,42,18838,Kỳ Lạc,cong_an,,"Thôn Hải Hà, xã Kỳ Lạc",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Lâm Hợp (cũ)""."
+18844-cong_an-1,xa,42,18844,Kỳ Thượng,cong_an,,"Thôn Trung Tiến, xã Kỳ Thượng",,,,,,,,,,ht-ca-69-2025,2026-12-25,transcribed,"Địa điểm làm việc tạm thời. Nguồn ghi: ""Trụ sở Công an xã Kỳ Thượng (cũ)""."
 18844-ubnd-1,xa,42,18844,Kỳ Thượng,ubnd,,"Thôn Mỹ Lợi, xã Kỳ Thượng",,,,kythuong@hatinh.gov.vn,https://kythuong.hatinh.gov.vn,,,,,trang-xa-42-2026,2026-12-25,checked,
 42-cong_an-1,tinh,42,,,cong_an,Công an tỉnh Hà Tĩnh,"Số 04 Nguyễn Thiếp, phường Thành Sen",,,,,https://congan.hatinh.gov.vn,,,,,congan-hatinh-2026,2026-12-23,transcribed,
 42-thue-1,tinh,42,,,thue,Thuế tỉnh Hà Tĩnh,"179 đường Xuân Diệu, phường Thành Sen",,,,,https://hatinh.gdt.gov.vn,,,,,gdt-hatinh-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
