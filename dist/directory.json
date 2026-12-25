@@ -22900,7 +22900,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13291-cong_an-1",
+     "13291-ubnd-1"
+    ]
    },
    {
     "unit_code": "13318",
@@ -22916,7 +22919,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13318-ubnd-1"
+    ]
    },
    {
     "unit_code": "13324",
@@ -22932,7 +22937,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13324-ubnd-1"
+    ]
    },
    {
     "unit_code": "13330",
@@ -22948,7 +22955,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13330-ubnd-1"
+    ]
    },
    {
     "unit_code": "13336",
@@ -22964,7 +22973,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13336-ubnd-1"
+    ]
    },
    {
     "unit_code": "13348",
@@ -22980,7 +22991,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13348-ubnd-1"
+    ]
    },
    {
     "unit_code": "13363",
@@ -22996,7 +23009,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13363-ubnd-1"
+    ]
    },
    {
     "unit_code": "13366",
@@ -23028,7 +23043,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13384-cong_an-1",
+     "13384-ubnd-1"
+    ]
    },
    {
     "unit_code": "13393",
@@ -23044,7 +23062,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13393-ubnd-1"
+    ]
    },
    {
     "unit_code": "13396",
@@ -23060,7 +23080,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13396-ubnd-1"
+    ]
    },
    {
     "unit_code": "13402",
@@ -23076,7 +23098,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13402-cong_an-1"
+    ]
    },
    {
     "unit_code": "13420",
@@ -23108,7 +23132,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13435-ubnd-1"
+    ]
    },
    {
     "unit_code": "13444",
@@ -23124,7 +23150,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13444-cong_an-1",
+     "13444-ubnd-1"
+    ]
    },
    {
     "unit_code": "13456",
@@ -23176,7 +23205,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13483-ubnd-1"
+    ]
    },
    {
     "unit_code": "13489",
@@ -23192,7 +23223,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13489-ubnd-1"
+    ]
    },
    {
     "unit_code": "13495",
@@ -23208,7 +23241,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13495-cong_an-1",
+     "13495-ubnd-1"
+    ]
    },
    {
     "unit_code": "13501",
@@ -23224,7 +23260,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13501-cong_an-1",
+     "13501-ubnd-1"
+    ]
    },
    {
     "unit_code": "13504",
@@ -23240,7 +23279,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13504-ubnd-1"
+    ]
    },
    {
     "unit_code": "13531",
@@ -23274,7 +23315,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13540-ubnd-1"
+    ]
    },
    {
     "unit_code": "13558",
@@ -23290,7 +23333,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13558-cong_an-1",
+     "13558-ubnd-1"
+    ]
    },
    {
     "unit_code": "13573",
@@ -23306,7 +23352,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13573-ubnd-1"
+    ]
    },
    {
     "unit_code": "13579",
@@ -23340,7 +23388,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13591-ubnd-1"
+    ]
    },
    {
     "unit_code": "13594",
@@ -23356,7 +23406,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13594-cong_an-1",
+     "13594-ubnd-1"
+    ]
    },
    {
     "unit_code": "13597",
@@ -23372,7 +23425,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13597-cong_an-1",
+     "13597-ubnd-1"
+    ]
    },
    {
     "unit_code": "13609",
@@ -23388,7 +23444,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13609-cong_an-1",
+     "13609-ubnd-1"
+    ]
    },
    {
     "unit_code": "13627",
@@ -23404,7 +23463,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13627-cong_an-1",
+     "13627-ubnd-1"
+    ]
    },
    {
     "unit_code": "13669",
@@ -23421,6 +23483,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "13669-cong_an-1",
      "13669-ubnd-1"
     ]
    },
@@ -23439,6 +23502,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "13684-cong_an-1",
      "13684-ubnd-1"
     ]
    },
@@ -23456,7 +23520,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13693-ubnd-1"
+    ]
    },
    {
     "unit_code": "13699",
@@ -23472,7 +23538,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13699-cong_an-1",
+     "13699-ubnd-1"
+    ]
    },
    {
     "unit_code": "13708",
@@ -23489,6 +23558,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "13708-cong_an-1",
      "13708-ubnd-1"
     ]
    },
@@ -23507,6 +23577,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "13741-cong_an-1",
      "13741-ubnd-1"
     ]
    },
@@ -23524,7 +23595,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13750-cong_an-1",
+     "13750-ubnd-1"
+    ]
    },
    {
     "unit_code": "13753",
@@ -23540,7 +23614,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13753-cong_an-1",
+     "13753-ubnd-1"
+    ]
    },
    {
     "unit_code": "13777",
@@ -23572,7 +23649,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13786-cong_an-1",
+     "13786-ubnd-1"
+    ]
    },
    {
     "unit_code": "13795",
@@ -23589,6 +23669,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "13795-cong_an-1",
      "13795-ubnd-1"
     ]
    },
@@ -23622,7 +23703,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13822-cong_an-1",
+     "13822-ubnd-1"
+    ]
    },
    {
     "unit_code": "13834",
@@ -23638,7 +23722,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13834-cong_an-1",
+     "13834-ubnd-1"
+    ]
    },
    {
     "unit_code": "13864",
@@ -23670,7 +23757,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13870-cong_an-1",
+     "13870-ubnd-1"
+    ]
    },
    {
     "unit_code": "13879",
@@ -23686,7 +23776,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13879-cong_an-1",
+     "13879-ubnd-1"
+    ]
    },
    {
     "unit_code": "13891",
@@ -23702,7 +23795,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13891-cong_an-1",
+     "13891-ubnd-1"
+    ]
    },
    {
     "unit_code": "13894",
@@ -23718,7 +23814,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13894-cong_an-1",
+     "13894-ubnd-1"
+    ]
    },
    {
     "unit_code": "13900",
@@ -23735,6 +23834,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "13900-cong_an-1",
      "13900-ubnd-1"
     ]
    },
@@ -23752,7 +23852,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13918-cong_an-1",
+     "13918-ubnd-1"
+    ]
    },
    {
     "unit_code": "13927",
@@ -23768,7 +23871,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13927-cong_an-1",
+     "13927-ubnd-1"
+    ]
    },
    {
     "unit_code": "13939",
@@ -23785,6 +23891,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "13939-cong_an-1",
      "13939-ubnd-1"
     ]
    },
@@ -23803,6 +23910,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "13957-cong_an-1",
      "13957-ubnd-1"
     ]
    },
@@ -23820,7 +23928,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13966-cong_an-1",
+     "13966-ubnd-1"
+    ]
    },
    {
     "unit_code": "13972",
@@ -23836,7 +23947,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13972-cong_an-1",
+     "13972-ubnd-1"
+    ]
    },
    {
     "unit_code": "13984",
@@ -23852,7 +23966,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13984-cong_an-1",
+     "13984-ubnd-1"
+    ]
    },
    {
     "unit_code": "13987",
@@ -23868,7 +23985,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "13987-cong_an-1",
+     "13987-ubnd-1"
+    ]
    },
    {
     "unit_code": "14005",
@@ -23884,7 +24004,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14005-cong_an-1",
+     "14005-ubnd-1"
+    ]
    },
    {
     "unit_code": "14011",
@@ -23917,6 +24040,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14014-cong_an-1",
      "14014-ubnd-1"
     ]
    },
@@ -23934,7 +24058,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14026-cong_an-1",
+     "14026-ubnd-1"
+    ]
    },
    {
     "unit_code": "14038",
@@ -23966,7 +24093,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14053-cong_an-1"
+    ]
    },
    {
     "unit_code": "14056",
@@ -23998,7 +24127,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14062-cong_an-1",
+     "14062-ubnd-1"
+    ]
    },
    {
     "unit_code": "14071",
@@ -24015,6 +24147,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14071-cong_an-1",
      "14071-ubnd-1"
     ]
    },
@@ -24033,6 +24166,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14077-cong_an-1",
      "14077-ubnd-1"
     ]
    },
@@ -24083,6 +24217,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14104-cong_an-1",
      "14104-ubnd-1"
     ]
    },
@@ -24118,7 +24253,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14161-cong_an-1",
+     "14161-ubnd-1"
+    ]
    },
    {
     "unit_code": "14167",
@@ -24134,7 +24272,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14167-cong_an-1",
+     "14167-ubnd-1"
+    ]
    },
    {
     "unit_code": "14179",
@@ -24166,7 +24307,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14182-cong_an-1",
+     "14182-ubnd-1"
+    ]
    },
    {
     "unit_code": "14194",
@@ -24182,7 +24326,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14194-cong_an-1",
+     "14194-ubnd-1"
+    ]
    },
    {
     "unit_code": "14203",
@@ -24198,7 +24345,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14203-cong_an-1",
+     "14203-ubnd-1"
+    ]
    },
    {
     "unit_code": "14212",
@@ -24214,7 +24364,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14212-cong_an-1",
+     "14212-ubnd-1"
+    ]
    },
    {
     "unit_code": "14215",
@@ -24249,6 +24402,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14218-cong_an-1",
      "14218-ubnd-1"
     ]
    },
@@ -24266,7 +24420,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14221-cong_an-1",
+     "14221-ubnd-1"
+    ]
    },
    {
     "unit_code": "14236",
@@ -24283,6 +24440,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14236-cong_an-1",
      "14236-ubnd-1"
     ]
    },
@@ -24301,6 +24459,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14248-cong_an-1",
      "14248-ubnd-1"
     ]
    },
@@ -24319,6 +24478,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14281-cong_an-1",
      "14281-ubnd-1"
     ]
    },
@@ -24337,6 +24497,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14287-cong_an-1",
      "14287-ubnd-1"
     ]
    },
@@ -24355,6 +24516,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14308-cong_an-1",
      "14308-ubnd-1"
     ]
    },
@@ -24372,7 +24534,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14329-cong_an-1",
+     "14329-ubnd-1"
+    ]
    },
    {
     "unit_code": "14359",
@@ -24389,6 +24554,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14359-cong_an-1",
      "14359-ubnd-1"
     ]
    },
@@ -24407,6 +24573,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14362-cong_an-1",
      "14362-ubnd-1"
     ]
    },
@@ -24424,7 +24591,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14365-cong_an-1",
+     "14365-ubnd-1"
+    ]
    },
    {
     "unit_code": "14371",
@@ -24441,6 +24611,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14371-cong_an-1",
      "14371-ubnd-1"
     ]
    },
@@ -24458,7 +24629,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14389-cong_an-1",
+     "14389-ubnd-1"
+    ]
    },
    {
     "unit_code": "14401",
@@ -24475,6 +24649,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14401-cong_an-1",
      "14401-ubnd-1"
     ]
    },
@@ -24493,6 +24668,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14404-cong_an-1",
      "14404-ubnd-1"
     ]
    },
@@ -24510,7 +24686,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14407-cong_an-1",
+     "14407-ubnd-1"
+    ]
    },
    {
     "unit_code": "14428",
@@ -24527,6 +24706,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14428-cong_an-1",
      "14428-ubnd-1"
     ]
    },
@@ -24544,7 +24724,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14434-cong_an-1",
+     "14434-ubnd-1"
+    ]
    },
    {
     "unit_code": "14452",
@@ -24560,7 +24743,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14452-cong_an-1",
+     "14452-ubnd-1"
+    ]
    },
    {
     "unit_code": "14458",
@@ -24577,6 +24763,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14458-cong_an-1",
      "14458-ubnd-1"
     ]
    },
@@ -24595,6 +24782,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14464-cong_an-1",
      "14464-ubnd-1"
     ]
    },
@@ -24613,6 +24801,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14482-cong_an-1",
      "14482-ubnd-1"
     ]
    },
@@ -24631,6 +24820,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14488-cong_an-1",
      "14488-ubnd-1"
     ]
    },
@@ -24648,7 +24838,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14494-cong_an-1",
+     "14494-ubnd-1"
+    ]
    },
    {
     "unit_code": "14500",
@@ -24665,6 +24858,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14500-cong_an-1",
      "14500-ubnd-1"
     ]
    },
@@ -24683,6 +24877,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14524-cong_an-1",
      "14524-ubnd-1"
     ]
    },
@@ -24701,6 +24896,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14533-cong_an-1",
      "14533-ubnd-1"
     ]
    },
@@ -24719,6 +24915,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14560-cong_an-1",
      "14560-ubnd-1"
     ]
    },
@@ -24737,6 +24934,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14563-cong_an-1",
      "14563-ubnd-1"
     ]
    },
@@ -24755,6 +24953,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14566-cong_an-1",
      "14566-ubnd-1"
     ]
    },
@@ -24772,7 +24971,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14608-cong_an-1",
+     "14608-ubnd-1"
+    ]
    },
    {
     "unit_code": "14611",
@@ -24789,6 +24991,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14611-cong_an-1",
      "14611-ubnd-1"
     ]
    },
@@ -24807,6 +25010,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14614-cong_an-1",
      "14614-ubnd-1"
     ]
    },
@@ -24824,7 +25028,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14620-cong_an-1"
+    ]
    },
    {
     "unit_code": "14623",
@@ -24840,7 +25046,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14623-cong_an-1",
+     "14623-ubnd-1"
+    ]
    },
    {
     "unit_code": "14638",
@@ -24856,7 +25065,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14638-cong_an-1",
+     "14638-ubnd-1"
+    ]
    },
    {
     "unit_code": "14647",
@@ -24873,6 +25085,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14647-cong_an-1",
      "14647-ubnd-1"
     ]
    },
@@ -24890,7 +25103,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14653-cong_an-1",
+     "14653-ubnd-1"
+    ]
    },
    {
     "unit_code": "14674",
@@ -24906,7 +25122,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14674-cong_an-1",
+     "14674-ubnd-1"
+    ]
    },
    {
     "unit_code": "14677",
@@ -24923,6 +25142,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14677-cong_an-1",
      "14677-ubnd-1"
     ]
    },
@@ -24940,7 +25160,10 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "14698-cong_an-1",
+     "14698-ubnd-1"
+    ]
    },
    {
     "unit_code": "14701",
@@ -24957,6 +25180,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14701-cong_an-1",
      "14701-ubnd-1"
     ]
    },
@@ -24975,6 +25199,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14725-cong_an-1",
      "14725-ubnd-1"
     ]
    },
@@ -24993,6 +25218,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14728-cong_an-1",
      "14728-ubnd-1"
     ]
    },
@@ -25011,6 +25237,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14743-cong_an-1",
      "14743-ubnd-1"
     ]
    },
@@ -25029,6 +25256,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
+     "14746-cong_an-1",
      "14746-ubnd-1"
     ]
    }
