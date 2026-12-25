@@ -176,6 +176,18 @@ class Pipeline(unittest.TestCase):
     def test_rejects_old_district_level(self):
         self.expect_error([self.office(address="Số 1, phường A, quận B")], "địa chính 2 cấp")
 
+    def test_accepts_huyen_lo_road_name(self):
+        self.import_units()
+        write(self.tmp / "data/offices/99-thu-nghiem.csv", [
+            self.office(address="Huyện Lộ 98, khu phố 1, phường Mẫu Một"),
+            self.office(office_id="99002-ubnd-1", unit_code="99002", unit_name="Mẫu Hai",
+                        address="Đường huyện 16C, ấp 1, xã Mẫu Hai")], self.c.OFFICE_FIELDS)
+        r = self.run_script("validate.py")
+        self.assertEqual(r.returncode, 0, r.stdout)
+
+    def test_rejects_district_after_road_name(self):
+        self.expect_error([self.office(address="Huyện lộ 5, xã A, huyện B")], "địa chính 2 cấp")
+
     def test_rejects_former_commune_name(self):
         self.expect_error([self.office(address="Thôn 2, xã Lạ Xa")], "không nạp tên đơn vị cũ")
 
