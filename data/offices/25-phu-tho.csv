@@ -1,5 +1,6 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 04792-hcc-1,xa,25,04792,Tân Hòa,hcc,,"Tổ 6, phường Tân Hòa",,,0965177563,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+04795-ubnd-1,xa,25,04795,Hòa Bình,ubnd,,"Đường Lý Nam Đế, phường Hòa Bình",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND TP Hòa Bình cũ)""."
 04828-hcc-1,xa,25,04828,Thống Nhất,hcc,,"Tổ 6, phường Thống Nhất",,,0986756079,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 04831-hcc-1,xa,25,04831,Đà Bắc,hcc,,"Tiểu khu Liên Phương, xã Đà Bắc",,,0981823399,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 04849-ubnd-1,xa,25,04849,Tân Pheo,ubnd,,"Thôn Tân Chung, xã Tân Pheo",,,,,https://tanpheo.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
@@ -7,6 +8,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 04894-hcc-1,xa,25,04894,Kỳ Sơn,hcc,,"Xóm Dụ Đồi, phường Kỳ Sơn",,,0915671918,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 04897-hcc-1,xa,25,04897,Thịnh Minh,hcc,,"Xóm Xạ Múc, xã Thịnh Minh",,,0336715762,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 04924-hcc-1,xa,25,04924,Lương Sơn,hcc,,"Tiểu khu 8, xã Lương Sơn",,,0967355566,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+04924-ubnd-1,xa,25,04924,Lương Sơn,ubnd,,"543 đường Trần Phú, xã Lương Sơn",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND huyện Lương Sơn)""."
 04960-hcc-1,xa,25,04960,Liên Sơn,hcc,,,,,0913123556,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,"Văn bản ghi thêm 1 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Xóm Rậm, xã Cư Yên); chưa nạp."
 04960-ubnd-1,xa,25,04960,Liên Sơn,ubnd,,"Xóm Rậm, Xã Liên Sơn",,,,,https://lienson.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
 05014-hcc-1,xa,25,05014,Mường Động,hcc,,"Xóm Ve, xã Mường Động",,,0986368346,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
@@ -14,6 +16,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 05047-ubnd-1,xa,25,05047,Cao Dương,ubnd,,"thôn Chợ Bến, xã Cao Dương",,,,,https://caoduong.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
 05068-hcc-1,xa,25,05068,Hợp Kim,hcc,,"Thôn Nam Thượng, xã Hợp Kim",,,0976546321,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05086-ubnd-1,xa,25,05086,Dũng Tiến,ubnd,,"Xóm Mý Thượng, xã Dũng Tiến",,,,,https://dungtien.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
+05089-ubnd-1,xa,25,05089,Cao Phong,ubnd,,"Khu 2, xã Cao Phong",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(trụ sở HĐND - UBND huyện Cao Phong cũ)""."
 05092-hcc-1,xa,25,05092,Thung Nai,hcc,,"Xóm Lòn, xã Thung Nai",,,0975658407,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05116-hcc-1,xa,25,05116,Mường Thàng,hcc,,"Xóm Bằng, xã Mường Thàng",,,0945042639,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05200-ubnd-1,xa,25,05200,Mai Châu,ubnd,,"Tiểu khu II, Xã Mai Châu",,,02183 868 899,,https://maichau.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
@@ -33,6 +36,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 05329-hcc-1,xa,25,05329,Ngọc Sơn,hcc,,"Xóm Hầu, xã Ngọc Sơn",,,0988483791,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05347-ubnd-1,xa,25,05347,Đại Đồng,ubnd,,"Xóm Re, xã Đại Đồng",,,,,https://daidong.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
 05353-hcc-1,xa,25,05353,Yên Thủy,hcc,,"Số 26, đường Hùng Vương, Khu phố Tân Bình, xã Yên Thủy",,,0974369228,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+05353-ubnd-1,xa,25,05353,Yên Thủy,ubnd,,"Khu phố Tân Bình, số 26 đường Hùng Vương, xã Yên Thủy",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND huyện Yên Thủy cũ)""."
 05362-hcc-1,xa,25,05362,Lạc Lương,hcc,,"Xóm Hợp Thành, xã Lạc Lương",,,0974369375,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 3 số điện thoại khác
 05386-hcc-1,xa,25,05386,Yên Trị,hcc,,"Xóm Đồng Mai, xã Yên Trị",,,0979144197,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 2 số điện thoại khác
 05392-hcc-1,xa,25,05392,Lạc Thủy,hcc,,"Khu 3, Xã Lạc Thủy",,,0986723378,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
@@ -40,19 +44,29 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 05425-hcc-1,xa,25,05425,An Bình,hcc,,"Thôn Liên Phú 3, xã An Bình",,,0917677878,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 05425-ubnd-1,xa,25,05425,An Bình,ubnd,,"Thôn Liên Hòa, xã An Bình",,,,,https://anbinh.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
 07894-hcc-1,xa,25,07894,Nông Trang,hcc,,"Số 26A, phố Đốc Ngữ, phường Nông Trang",,,0912367372,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+07894-ubnd-1,xa,25,07894,Nông Trang,ubnd,,"- Trụ sở UBND và Trung tâm Hành chính công: Phố Đốc Ngữ, phường Nông Trang, tỉnh Phú Thọ (Trụ sở phường Minh Phương cũ) - Trụ sở Đảng ủy: 1686 đại lộ Hùng Vương, phường Nông Trang",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở phường Nông Trang cũ)""."
 07900-hcc-1,xa,25,07900,Việt Trì,hcc,,Số 1508 đường Hùng Vương - phường Việt Trì,,,0944686999,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 07900-ubnd-1,xa,25,07900,Việt Trì,ubnd,,"Số 1508 đường Hùng Vương, phường Việt Trì",,,,,https://viettri.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-23,transcribed,
 07909-hcc-1,xa,25,07909,Thanh Miếu,hcc,,"Đường Nguyễn Tất Thành, phường Thanh Miếu",,,0967416767,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+07909-ubnd-1,xa,25,07909,Thanh Miếu,ubnd,,"Đường Nguyễn Tất Thành, phường Thanh Miếu",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trung tâm Thanh thiếu nhi Hùng Vương)""."
 07918-hcc-1,xa,25,07918,Vân Phú,hcc,,"Khu 3, phường Vân Phú",,,0983835584,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+07918-ubnd-1,xa,25,07918,Vân Phú,ubnd,,"Đường Trường Chinh, khu 3, phường Vân Phú",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(trụ sở UBND phường Vân Phú)""."
 07942-hcc-1,xa,25,07942,Phú Thọ,hcc,,"Số 210, tổ 23, KDC Tân Thành, phường Phú Thọ",,,0973111119,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+07942-ubnd-1,xa,25,07942,Phú Thọ,ubnd,,"Đảng ủy và MTTQ: Số 198 đường Nguyễn Tất Thành, phường Phú Thọ (Trụ sở Thị ủy Phú Thọ cũ) HĐND và UBND: Số 200 đường Nguyễn Tất Thành, phường Phú Thọ (Trường Đại học Hùng Vương cũ) Trung tâm hành chính công: Số 210 đường Nguyễn Tất Thành, phường Phú Thọ",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND phường Hùng Vương cũ)""."
 07948-hcc-1,xa,25,07948,Âu Cơ,hcc,,"Số 64 Bạch Đằng, phường Âu Cơ",,,0978255981,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+07948-ubnd-1,xa,25,07948,Âu Cơ,ubnd,,"Số 64 Bạch Đằng, phường Âu Cơ",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND thị xã Phú Thọ cũ)""."
 07954-hcc-1,xa,25,07954,Phong Châu,hcc,,"KDC Phú Hà, phường Phong Châu",,,0916123693,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+07954-ubnd-1,xa,25,07954,Phong Châu,ubnd,,"Đảng ủy-HĐND-UBND-MTTQ: Đường quốc lộ 2, phường Phong Châu (Trụ sở UBND xã Phú Hộ cũ) Trung tâm Hành chính công: Đường sông Hồng, khu dân cư Phú Hà, phường Phong Châu",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND phường Phong Châu cũ)""."
+07969-ubnd-1,xa,25,07969,Đoan Hùng,ubnd,,"Ngõ 592 đường Đồng Tâm, xã Đoan Hùng",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND Huyện Đoan Hùng cũ)""."
 07996-hcc-1,xa,25,07996,Bằng Luân,hcc,,"Khu 6, xã Bằng Luân",,,0912267608,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08023-hcc-1,xa,25,08023,Tây Cốc,hcc,,"Khu Hợp Lai, xã Tây Cốc",,,0919489222,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở Công an xã Tây Cốc cũ
 08038-hcc-1,xa,25,08038,Chân Mộng,hcc,,"Khu 6, xã Chân Mộng",,,0986468195,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại UBND xã Tiêu Sơn cũ
 08053-hcc-1,xa,25,08053,Hạ Hòa,hcc,,"Khu 10, xã Hạ Hòa",,,0983912968,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+08053-ubnd-1,xa,25,08053,Hạ Hòa,ubnd,,"Đường Hàn Thuyên - Âu Cơ, xã Hạ Hòa",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở Huyện ủy - UBND huyện Hạ Hòa cũ)""."
 08071-hcc-1,xa,25,08071,Đan Thượng,hcc,,"Khu 8, (xã Tứ Hiệp cũ), xã Đan Thượng",,,0984418278,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+08071-ubnd-1,xa,25,08071,Đan Thượng,ubnd,,"Khu 8, xã Đan Thượng",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND xã Tứ Hiệp cũ)""."
 08110-hcc-1,xa,25,08110,Hiền Lương,hcc,,"Khu 10 (xã Xuân Áng cũ), xã Hiền Lương",,,0982838272,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+08110-ubnd-1,xa,25,08110,Hiền Lương,ubnd,,"Khu 10, xã Hiền Lương",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(trụ sở UBND xã Xuân Áng cũ)""."
 08113-hcc-1,xa,25,08113,Yên Kỳ,hcc,,"Khu 5, xã Yên Kỳ",,,0984201124,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08134-hcc-1,xa,25,08134,Văn Lang,hcc,,"Khu 4, xã Văn Lang",,,0866727388,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08152-hcc-1,xa,25,08152,Thanh Ba,hcc,,"Số 54, đường Hàn Thuyên, xã Thanh Ba",,,0973315575,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
@@ -79,6 +93,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 08494-hcc-1,xa,25,08494,Lâm Thao,hcc,,"Khu Lâm Thao, xã Lâm Thao",,,0985141252,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08500-hcc-1,xa,25,08500,Xuân Lũng,hcc,,"Khu 8, xã Xuân Lũng",,,0967113666,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở xã Xuân Lũng cũ
 08515-hcc-1,xa,25,08515,Hy Cương,hcc,,"Khu 6, xã Hy Cương",,,0913282078,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại Trạm y tế xã Thanh Đình cũ
+08515-ubnd-1,xa,25,08515,Hy Cương,ubnd,,"Khu 6, xã Hy Cương",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND xã Thanh Đình cũ)""."
 08521-hcc-1,xa,25,08521,Phùng Nguyên,hcc,,"Khu 2 (ngã 5), xã Phùng Nguyên",,,0984825785,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08527-hcc-1,xa,25,08527,Bản Nguyên,hcc,,"Khu 3 (xã Cao Xá cũ), xã Bản Nguyên",,,0914234363,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
 08545-hcc-1,xa,25,08545,Thu Cúc,hcc,,"Khu Trung tâm 1, xã Thu Cúc",,,,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
@@ -99,9 +114,13 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 08662-hcc-1,xa,25,08662,Đào Xá,hcc,,"Khu 5, xã Đào Xá",,,0868324555,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở xã Đào Xá cũ
 08686-hcc-1,xa,25,08686,Tu Vũ,hcc,,"Khu 10 (xã Đồng Trung cũ), xã Tu Vũ",,,0363669779,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08707-hcc-1,xa,25,08707,Vĩnh Yên,hcc,,"Số 5, Lê Lợi, phường Vĩnh Yên",,,0968512668,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+08707-ubnd-1,xa,25,08707,Vĩnh Yên,ubnd,,"Đảng ủy-HĐND-UBND: Số 9A, đường Lê Lợi, phường Vĩnh Yên, tỉnh Phú Thọ (Trụ sở UBND TP Vĩnh Yên cũ) Trung tâm Hành chính công: Số 5 đường Lê Lợi, phường Vĩnh Yên",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,
 08716-hcc-1,xa,25,08716,Vĩnh Phúc,hcc,,"Số 159, đường Trần Phú, phường Vĩnh Phúc",,,,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,"Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi; Văn bản ghi thêm 2 số điện thoại khác"
+08716-ubnd-1,xa,25,08716,Vĩnh Phúc,ubnd,,"Đảng ủy-HĐND-UBND: Số 9A, đường Lê Lợi, phường Vĩnh Yên, tỉnh Phú Thọ (Trụ sở Thành ủy Vĩnh Yên cũ) Trung tâm hành chính công: 159 đường Trần Phú",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(trụ sở phường Liên Bảo cũ)""."
 08740-hcc-1,xa,25,08740,Phúc Yên,hcc,,"Số 21-23 phố Trưng Trắc, phường Phúc Yên",,,0911221718,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
+08740-ubnd-1,xa,25,08740,Phúc Yên,ubnd,,"145 Trần Hưng Đạo, phường Phúc Yên",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND TP Phúc Yên cũ)""."
 08746-hcc-1,xa,25,08746,Xuân Hòa,hcc,,"Đường Phùng Chí Kiên, phường Xuân Hòa",,,0912235829,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
+08746-ubnd-1,xa,25,08746,Xuân Hòa,ubnd,,"Đường Lê Duẩn, khu Đồng Đầm, phường Xuân Hòa",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở xã Ngọc Thanh cũ)""."
 08761-hcc-1,xa,25,08761,Lập Thạch,hcc,,"Tổ dân phố Vĩnh Thịnh, xã Lập Thạch",,,0982395885,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 08770-hcc-1,xa,25,08770,Hợp Lý,hcc,,"Thôn Sơn Kịch, xã Hợp Lý",,,0912790209,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,
 08773-hcc-1,xa,25,08773,Yên Lãng,hcc,,"Thôn Phú Cường, xã Yên Lãng",,,,,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,"Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi; Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở UBND xã Lãng Công cũ"

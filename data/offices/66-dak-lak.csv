@@ -52,11 +52,14 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 22319-cong_an-1,xa,66,22319,Phú Hòa 1,cong_an,,"Khu phố Định Thọ 1, xã Phú Hoà 1",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 22319-ubnd-1,xa,66,22319,Phú Hòa 1,ubnd,,"thôn Định Thọ 1, xã Phú Hòa 1",,,0257.388.6548,phuhoa@phuyen.gov.vn,https://phuhoa1.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
 24121-cong_an-1,xa,66,24121,Tân Lập,cong_an,,"204 Nguyễn Thái Bình, phường Tân Lập",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-24121-ubnd-1,xa,66,24121,Tân Lập,ubnd,,"166 Phạm Văn Đồng, phường Tân Lập",,,0262.3.865050,vanthu@tanlap.daklak.gov.vn,https://tanlap.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
+24121-hcc-1,xa,66,24121,Tân Lập,hcc,,Số 166 Phạm Văn Đồng,,,,,,,,,,dl-bmt-tru-so-2025,2026-12-25,transcribed,"Nguồn ghi ""tại trụ sở UBND phường Tân Hòa hiện nay (số 166 Phạm Văn Đồng)"", cùng trụ sở HĐND, UBND phường."
+24121-ubnd-1,xa,66,24121,Tân Lập,ubnd,,"166 Phạm Văn Đồng, phường Tân Lập",,,0262.3.865050,vanthu@tanlap.daklak.gov.vn,https://tanlap.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,Khớp với thông báo của UBND TP Buôn Ma Thuột ngày 27/6/2025 (nguồn dl-bmt-tru-so-2025).
 24133-cong_an-1,xa,66,24133,Buôn Ma Thuột,cong_an,,"127 Hai Bà Trưng, 50 Trần Phú, Buôn Ma Thuột",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,"Văn bản ghi hai số nhà (127 Hai Bà Trưng, 50 Trần Phú)"
-24133-ubnd-1,xa,66,24133,Buôn Ma Thuột,ubnd,,"01 Lý Nam Đế, Phường Buôn Ma Thuột - Đắk·Lắk",,,,banbientap@bmt.daklak.gov.vn,https://buonmathuot.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
+24133-hcc-1,xa,66,24133,Buôn Ma Thuột,hcc,,Số 27 Trường Chinh,,,,,,,,,,dl-bmt-tru-so-2025,2026-12-25,transcribed,
+24133-ubnd-1,xa,66,24133,Buôn Ma Thuột,ubnd,,"01 Lý Nam Đế, Phường Buôn Ma Thuột - Đắk·Lắk",,,,banbientap@bmt.daklak.gov.vn,https://buonmathuot.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,Khớp với thông báo của UBND TP Buôn Ma Thuột ngày 27/6/2025 (nguồn dl-bmt-tru-so-2025).
 24154-cong_an-1,xa,66,24154,Thành Nhất,cong_an,,"08 Nguyễn Thị Định, phường Thành Nhất",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
-24154-ubnd-1,xa,66,24154,Thành Nhất,ubnd,,"178 Phan Huy Chú, phường Thành Nhất",,,,,https://thanhnhat.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
+24154-hcc-1,xa,66,24154,Thành Nhất,hcc,,Số 178 Phan Huy Chú,,,,,,,,,,dl-bmt-tru-so-2025,2026-12-25,transcribed,"Nguồn ghi ""tại trụ sở UBND phường Khánh Xuân hiện nay (số 178 Phan Huy Chú)"", cùng trụ sở HĐND, UBND phường."
+24154-ubnd-1,xa,66,24154,Thành Nhất,ubnd,,"178 Phan Huy Chú, phường Thành Nhất",,,,,https://thanhnhat.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,Khớp với thông báo của UBND TP Buôn Ma Thuột ngày 27/6/2025 (nguồn dl-bmt-tru-so-2025).
 24163-cong_an-1,xa,66,24163,Tân An,cong_an,,"78 Nguyễn Chí Thanh, phường Tân An",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
 24163-ubnd-1,xa,66,24163,Tân An,ubnd,,"105 đường nối dài, Quốc lộ 14 – 26 phường Tân An",,,0262.3.953090,tanan@daklak.gov.vn,https://tanan.daklak.gov.vn,,,,,trang-xa-66-2026,2026-12-25,checked,
 24169-cong_an-1,xa,66,24169,Ea Kao,cong_an,,"300 Lê Duẩn, phường Ea Kao",,,,,,,,,,dlk-ca-102-2025,2026-12-23,transcribed,
