@@ -80355,6 +80355,35 @@
   "address_full": "Phố Hà Tây, phường Nghi Sơn, Tỉnh Thanh Hóa"
  },
  {
+  "office_id": "16681-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16681",
+  "unit_name": "Thành Vinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 77, 79 đường Lý Thường Kiệt, phường Thành Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND phường Lê Lợi (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 77, 79 đường Lý Thường Kiệt, phường Thành Vinh, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16681-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -80387,6 +80416,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Số 152 đường Đinh Công Tráng, phường Thành Vinh, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16690-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16690",
+  "unit_name": "Trường Vinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 99 đường Nguyễn Duy Trinh, phường Trường Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND phường Hưng Dũng (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 99 đường Nguyễn Duy Trinh, phường Trường Vinh, Tỉnh Nghệ An"
  },
  {
   "office_id": "16690-hcc-1",
@@ -80462,6 +80520,35 @@
   "address_full": "Số 80, đường Trần Phú, phường Trường Vinh, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16702-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16702",
+  "unit_name": "Vinh Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 95, đường Phạm Đình Toái, phường Vinh Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 95, đường Phạm Đình Toái, phường Vinh Phú, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16702-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -80494,6 +80581,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Đường Trương Văn Lĩnh (giao nhau đường Hoàng Phan Thái), phường Vinh Phú, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16708-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16708",
+  "unit_name": "Vinh Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 4, phường Vinh Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Nghi Phong (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 4, phường Vinh Lộc, Tỉnh Nghệ An"
  },
  {
   "office_id": "16708-hcc-1",
@@ -80562,6 +80678,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Số 19 A, đường Hoàng Văn Tâm, phường Cửa Lò, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16738-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16738",
+  "unit_name": "Quế Phong",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối Đông Sơn, xã Quế Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối Đông Sơn, xã Quế Phong, Tỉnh Nghệ An"
  },
  {
   "office_id": "16738-hcc-1",
@@ -80807,6 +80952,35 @@
   "address_full": ""
  },
  {
+  "office_id": "16777-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16777",
+  "unit_name": "Quỳ Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 2, xã Quỳ Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 2, xã Quỳ Châu, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16777-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -81019,6 +81193,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Bản Đồng Phầu, Xã Châu Bình, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16813-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16813",
+  "unit_name": "Mường Xén",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 5, xã Mường Xén",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 5, xã Mường Xén, Tỉnh Nghệ An"
  },
  {
   "office_id": "16813-hcc-1",
@@ -81449,6 +81652,35 @@
   "address_full": "bản Tổng Khư, xã Na Ngoi, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16876-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16876",
+  "unit_name": "Tương Dương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối Hòa Tây, xã Tương Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối Hòa Tây, xã Tương Dương, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16876-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -81755,6 +81987,35 @@
   "address_full": "Bản Lũng, xã Tam Thái, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16939-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16939",
+  "unit_name": "Thái Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối Long Thượng, phường Thái Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối Long Thượng, phường Thái Hòa, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16939-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -81782,6 +82043,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": ""
+ },
+ {
+  "office_id": "16941-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16941",
+  "unit_name": "Nghĩa Đàn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối Tân Hồng, xã Nghĩa Đàn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối Tân Hồng, xã Nghĩa Đàn, Tỉnh Nghệ An"
  },
  {
   "office_id": "16941-hcc-1",
@@ -81852,6 +82142,35 @@
   "address_full": "xóm Tân Hồng, xã Nghĩa Đàn, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16951-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16951",
+  "unit_name": "Nghĩa Lâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Làng Chong, xã Nghĩa Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Nghĩa Yên (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Làng Chong, xã Nghĩa Lâm, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16951-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -81918,6 +82237,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Trống, xã Nghĩa Thọ, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16972-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16972",
+  "unit_name": "Nghĩa Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Tân An, xã Nghĩa Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Nghĩa Thịnh (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Tân An, xã Nghĩa Hưng, Tỉnh Nghệ An"
  },
  {
   "office_id": "16972-hcc-1",
@@ -81988,6 +82336,35 @@
   "address_full": "Xóm Tân An, xã Tây Hiếu, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17029-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17029",
+  "unit_name": "Nghĩa Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Thọ Đông, xã Nghĩa Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Nghĩa Lộc (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Thọ Đông, xã Nghĩa Lộc, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17032-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -82020,6 +82397,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Hợp Khánh, xã Nghĩa Khánh, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17035-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17035",
+  "unit_name": "Quỳ Hợp",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối Hợp Hòa, xã Quỳ Hợp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối Hợp Hòa, xã Quỳ Hợp, Tỉnh Nghệ An"
  },
  {
   "office_id": "17035-hcc-1",
@@ -82124,6 +82530,35 @@
   "address_full": "xóm Khục, xã Châu Lộc, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17059-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17059",
+  "unit_name": "Tam Hợp",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Hợp Thuận, xã Tam Hợp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Đồng Hợp (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Hợp Thuận, xã Tam Hợp, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17059-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -82156,6 +82591,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Quyết Tiến, xã Tam Hợp, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17071-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17071",
+  "unit_name": "Minh Hợp",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Trường Xá, xã Minh Hợp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở Công an xã Minh Hợp (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Trường Xá, xã Minh Hợp, Tỉnh Nghệ An"
  },
  {
   "office_id": "17071-hcc-1",
@@ -82260,6 +82724,35 @@
   "address_full": "xóm Pục Nháo, xã Mường Chọng, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17110-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17110",
+  "unit_name": "Hoàng Mai",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối Thịnh Mỹ, phường Hoàng Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở Công an xã Quỳnh Thiện (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối Thịnh Mỹ, phường Hoàng Mai, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17110-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -82333,6 +82826,35 @@
   "address_full": "Khối 14, Phường Hoàng Mai, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17125-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17125",
+  "unit_name": "Quỳnh Mai",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Liên Hải, phường Quỳnh Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở Công an xã Quỳnh Liên (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Thôn Liên Hải, phường Quỳnh Mai, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17125-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -82367,6 +82889,35 @@
   "address_full": "tổ Dân phố Toàn Thắng, phường Quỳnh Mai, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17128-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17128",
+  "unit_name": "Tân Mai",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Trần Anh Tông, khối Sỹ Tân, phường Tân Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Đường Trần Anh Tông, khối Sỹ Tân, phường Tân Mai, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17128-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -82399,6 +82950,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "đường Lê Hồng Phong, khối Sỹ Tân, phường Tân Mai, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17143-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17143",
+  "unit_name": "Quỳnh Văn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 5, xã Quỳnh Văn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Quỳnh Tân (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Thôn 5, xã Quỳnh Văn, Tỉnh Nghệ An"
  },
  {
   "office_id": "17143-hcc-1",
@@ -82613,6 +83193,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "(Xóm 2, xã Minh Lương cũ), xã Quỳnh Anh, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17179-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17179",
+  "unit_name": "Quỳnh Lưu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 11, xã Quỳnh Lưu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 11, xã Quỳnh Lưu, Tỉnh Nghệ An"
  },
  {
   "office_id": "17179-hcc-1",
@@ -83023,6 +83632,35 @@
   "address_full": "bản Thái Sơn 1, xã Môn Sơn, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17266-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17266",
+  "unit_name": "Tân Kỳ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 3, xã Tân Kỳ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 3, xã Tân Kỳ, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17266-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -83225,6 +83863,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Thị Tứ, xã Tân An, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17329-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17329",
+  "unit_name": "Anh Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân số 3, xã Anh Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Tổ dân số 3, xã Anh Sơn, Tỉnh Nghệ An"
  },
  {
   "office_id": "17329-hcc-1",
@@ -83611,6 +84278,35 @@
   "address_full": "xóm 3, xã Quảng Châu, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17464-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17464",
+  "unit_name": "Diễn Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 3, xã Diễn Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 3, xã Diễn Châu, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17464-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -83786,6 +84482,35 @@
   "address_full": "xóm Tùng Lâm, xã Tân Châu, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17506-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17506",
+  "unit_name": "Yên Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 3, xã Yên Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 3, xã Yên Thành, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17506-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -83854,6 +84579,35 @@
   "address_full": "Xóm Thị Tứ, xã Bình Minh, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17521-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17521",
+  "unit_name": "Quang Đồng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Nhân Sơn, xã Quang Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Quang Thành (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Nhân Sơn, xã Quang Đồng, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17521-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -83888,6 +84642,35 @@
   "address_full": "xóm Đồng Bản xã Quang Đồng, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17524-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17524",
+  "unit_name": "Giai Lạc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Làng Danh, xã Giai Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sơ UBND xã Lăng Thành (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Làng Danh, xã Giai Lạc, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17524-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -83920,6 +84703,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Xóm Chợ Mõ, xã Giai Lạc, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17530-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17530",
+  "unit_name": "Đông Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Kim Chi, xã Đông Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sơ UBND xã Đô Thành (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Kim Chi, xã Đông Thành, Tỉnh Nghệ An"
  },
  {
   "office_id": "17530-hcc-1",
@@ -84102,6 +84914,64 @@
   "address_full": "Xóm 3, xã Quan Thành, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17605-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17605",
+  "unit_name": "Hợp Minh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 4, xã Hợp Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Viên Thành (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 4, xã Hợp Minh, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17611-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17611",
+  "unit_name": "Vân Tụ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Đông Phú, xã Vân Tụ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sơ UBND xã Khánh Thành (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Đông Phú, xã Vân Tụ, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17611-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -84170,6 +85040,35 @@
   "address_full": "Xóm Lam Sơn 2, xã Bạch Ngọc, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17641-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17641",
+  "unit_name": "Lương Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 4, xã Lương Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở Công an xã Tràng Sơn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 4, xã Lương Sơn, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17641-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -84202,6 +85101,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm 4, xã Lương Sơn, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17662-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17662",
+  "unit_name": "Đô Lương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 3, xã Đô Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 3, xã Đô Lương, Tỉnh Nghệ An"
  },
  {
   "office_id": "17662-hcc-1",
@@ -84272,6 +85200,35 @@
   "address_full": "Xóm Yên Sơn 1, Xã Đô Lương, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17677-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17677",
+  "unit_name": "Văn Hiến",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 5, xã Văn Hiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Quang Sơn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 5, xã Văn Hiến, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17689-ubnd-1",
   "level": "xa",
   "province_code": "40",
@@ -84309,6 +85266,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xãThuần Trung, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17713-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17713",
+  "unit_name": "Đại Đồng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 2A, xã Đại Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 2A, xã Đại Đồng, Tỉnh Nghệ An"
  },
  {
   "office_id": "17713-ubnd-1",
@@ -84382,6 +85368,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Xóm Liên Chung, xã Cát Ngạn, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17743-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17743",
+  "unit_name": "Tam Đồng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Long Biên, xã Tam Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Thanh Mỹ (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Long Biên, xã Tam Đồng, Tỉnh Nghệ An"
  },
  {
   "office_id": "17743-hcc-1",
@@ -84520,6 +85535,35 @@
   "address_full": "Xóm Xuân Tường, xã Xuân Lâm, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17791-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17791",
+  "unit_name": "Kim Bảng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Long Biên, xã Kim Bảng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Thanh Long (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Long Biên, xã Kim Bảng, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17791-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -84591,6 +85635,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Thôn Võ Liệt, Xã Kim Bảng, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17827-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17827",
+  "unit_name": "Nghi Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 6, xã Nghi Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 6, xã Nghi Lộc, Tỉnh Nghệ An"
  },
  {
   "office_id": "17827-hcc-1",
@@ -84768,6 +85841,35 @@
   "address_full": "xóm 7, xã Thần Lĩnh, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17854-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17854",
+  "unit_name": "Văn Kiều",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 6, xã Văn Kiều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Nghi Văn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 6, xã Văn Kiều, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17854-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -84800,6 +85902,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Xóm 5, xã Văn Kiều, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17857-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17857",
+  "unit_name": "Phúc Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 6, xã Phúc Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Nghi Lâm (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 6, xã Phúc Lộc, Tỉnh Nghệ An"
  },
  {
   "office_id": "17857-hcc-1",
@@ -84899,6 +86030,35 @@
   "address_full": "xóm Hoàng Tâm, xã Đông Lộc, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17920-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17920",
+  "unit_name": "Vinh Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 239 đường Nguyễn Trường Tộ, phường Vinh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND phường Hưng Đông (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 239 đường Nguyễn Trường Tộ, phường Vinh Hưng, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17920-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -84967,6 +86127,35 @@
   "address_full": "xóm 3, xã Nam Đàn, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17944-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17944",
+  "unit_name": "Đại Huệ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 4, xã Đại Huệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Nam Anh (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 4, xã Đại Huệ, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17944-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -84999,6 +86188,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Xuân Mai, xã Đại Huệ, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17950-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17950",
+  "unit_name": "Vạn An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối Quang trung, xã Vạn An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối Quang trung, xã Vạn An, Tỉnh Nghệ An"
  },
  {
   "office_id": "17950-hcc-1",
@@ -85035,6 +86253,35 @@
   "address_full": "số 7, Phan Bội Châu, xã Vạn An, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17971-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17971",
+  "unit_name": "Kim Liên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm Bố Đức, xã Kim Liên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Hùng Tiến (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Bố Đức, xã Kim Liên, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17971-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -85069,6 +86316,35 @@
   "address_full": "xóm Liên Hồng , xã Kim Liên, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17989-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17989",
+  "unit_name": "Thiên Nhẫn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 6, xã Thiên Nhẫn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở UBND xã Khánh Sơn (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 6, xã Thiên Nhẫn, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17989-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -85101,6 +86377,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Tân Hoa, xã Thiên Nhẫn, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "18001-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "18001",
+  "unit_name": "Hưng Nguyên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khối 5, xã Hưng Nguyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 5, xã Hưng Nguyên, Tỉnh Nghệ An"
  },
  {
   "office_id": "18001-hcc-1",
@@ -85203,6 +86508,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Hồng Lĩnh, xã Hưng Nguyên Nam, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "18040-cong_an-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "18040",
+  "unit_name": "Lam Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 4, xã Lam Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi \"Trụ sở Công an xã Phúc Lợi (cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "na-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 4, xã Lam Thành, Tỉnh Nghệ An"
  },
  {
   "office_id": "18040-hcc-1",
@@ -170496,6 +171830,40 @@
   "address_full": "Số 256, ấp Thạnh Quới 1, xã Trung Hưng, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31258-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31258",
+  "unit_name": "Thới Lai",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Thới Thuận A, xã Thới Lai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02923.689.711",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: \"UBND Thị trấn Thới Lai, huyện Thới Lai, thành phố Cần Thơ cũ\".",
+  "provenance": {
+   "address": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Thới Thuận A, xã Thới Lai, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31258-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -171531,6 +172899,40 @@
   "address_full": "Ấp Phước Thạnh, xã Đông Phước, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31378-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31378",
+  "unit_name": "Phú Hữu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Đông Lợi, xã Phú Hữu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02936.299.779",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: \"UBND xã Đông Phước, huyện Châu Thành, tỉnh Hậu Giang cũ\".",
+  "provenance": {
+   "address": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Đông Lợi, xã Phú Hữu, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31378-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -171612,6 +173014,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "ấp Hòa Phụng B, xã Hòa An, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31396-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31396",
+  "unit_name": "Hiệp Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Mỹ Quới, xã Hiệp Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: \"Công an huyện Phụng Hiệp, tỉnh Hậu Giang cũ\".",
+  "provenance": {
+   "address": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Mỹ Quới, xã Hiệp Hưng, Thành phố Cần Thơ"
  },
  {
   "office_id": "31396-ubnd-1",
@@ -171912,6 +173343,40 @@
   "address_full": "Ấp Mỹ Thạnh, Xã Tân Phước Hưng, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31441-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31441",
+  "unit_name": "Vị Thủy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 5, xã Vị Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02936.518.887",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: \"Công an huyện Vị Thủy, tỉnh Hậu Giang cũ\".",
+  "provenance": {
+   "address": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 5, xã Vị Thủy, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31441-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -172164,6 +173629,40 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Quốc lộ 61B, khu vực Bình An, phường Long Bình, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31480-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31480",
+  "unit_name": "Long Phú 1",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu vực 2, phường Long Phú 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02933.502.255",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: \"UBND phường Trà Lồng, thị xã Long Mỹ, tỉnh Hậu Giang cũ\".",
+  "provenance": {
+   "address": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "ct-ca-cancuoc-bs-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Khu vực 2, phường Long Phú 1, Thành phố Cần Thơ"
  },
  {
   "office_id": "31480-ubnd-1",

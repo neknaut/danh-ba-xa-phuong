@@ -38,6 +38,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31246-ubnd-1,xa,92,31246,Thạnh Quới,ubnd,,"ấp Qui Lân 6, xã Thạnh Quới",,,02923.907.040,xathanhquoi@cantho.gov.vn,https://thanhquoi.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31249-hcc-1,xa,92,31249,Thạnh Phú,hcc,,"Phước Lộc, xã Thạnh Phú",,,0292.3694642,xathanhphu@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31255-ubnd-1,xa,92,31255,Trung Hưng,ubnd,,"Số 256, ấp Thạnh Quới 1, xã Trung Hưng",,,02923.857.357,xatrunghung@cantho.gov.vn,https://trunghung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
+31258-cong_an-1,xa,92,31258,Thới Lai,cong_an,,"Ấp Thới Thuận A, xã Thới Lai",,,02923.689.711,,,,,,,ct-ca-cancuoc-bs-2025,2026-12-25,transcribed,"Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: ""UBND Thị trấn Thới Lai, huyện Thới Lai, thành phố Cần Thơ cũ""."
 31258-hcc-1,xa,92,31258,Thới Lai,hcc,,"Thới Thuận B, Xã Thới Lai",,,0292.3689129,xathoilai@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
 31258-ubnd-1,xa,92,31258,Thới Lai,ubnd,,"ấp Thới Thuận B, xã Thới Lai",,,02923689129,xathoilai@cantho.gov.vn,https://thoilai.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31261-hcc-1,xa,92,31261,Cờ Đỏ,hcc,,"Thới Hòa, xã Cờ Đỏ",,,0292.3695324,xacodo@cantho.gov.vn,,,,,,ct-ttpvhcc-2025,2026-12-23,transcribed,
@@ -63,8 +64,10 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31360-ubnd-1,xa,92,31360,Thạnh Xuân,ubnd,,"Đường Nguyễn Việt Hồng, Xã Thạnh Xuân",,,02933.936399,xathanhxuan@cantho.gov.vn,https://thanhxuan.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31366-ubnd-1,xa,92,31366,Châu Thành,ubnd,,"ấp Ngã Sáu, xã Châu Thành",,,02933900279,xachauthanh@cantho.gov.vn,https://chauthanh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31369-ubnd-1,xa,92,31369,Đông Phước,ubnd,,"Ấp Phước Thạnh, xã Đông Phước",,,,xadongphuoc@cantho.gov.vn,https://dongphuoc.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
+31378-cong_an-1,xa,92,31378,Phú Hữu,cong_an,,"Ấp Đông Lợi, xã Phú Hữu",,,02936.299.779,,,,,,,ct-ca-cancuoc-bs-2025,2026-12-25,transcribed,"Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: ""UBND xã Đông Phước, huyện Châu Thành, tỉnh Hậu Giang cũ""."
 31378-ubnd-1,xa,92,31378,Phú Hữu,ubnd,,"Ấp Phú Lợi A, xã Phú Hữu",,,,xaphuhuu@cantho.gov.vn,https://phuhuu.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-25,transcribed,
 31393-ubnd-1,xa,92,31393,Hòa An,ubnd,,"ấp Hòa Phụng B, xã Hòa An",,,02933 869 300,xahoaan@cantho.gov.vn,https://hoaan.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
+31396-cong_an-1,xa,92,31396,Hiệp Hưng,cong_an,,"Ấp Mỹ Quới, xã Hiệp Hưng",,,,,,,,,,ct-ca-cancuoc-bs-2025,2026-12-25,transcribed,"Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: ""Công an huyện Phụng Hiệp, tỉnh Hậu Giang cũ""."
 31396-ubnd-1,xa,92,31396,Hiệp Hưng,ubnd,,"Ấp Mỹ Lợi, xã Hiệp Hưng",,,02933994004,xahiephung@cantho.gov.vn,https://hiephung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31399-ubnd-1,xa,92,31399,Tân Bình,ubnd,,"Ấp Tân Phú, xã Tân Bình",,,,xatanbinh@cantho.gov.vn,https://tanbinh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31408-ubnd-1,xa,92,31408,Thạnh Hòa,ubnd,,"Số 12, ấp Trường Khánh, xã Thạnh Hòa",,,02933868211,xathanhhoa@cantho.gov.vn,https://thanhhoa.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
@@ -72,12 +75,14 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31420-ubnd-1,xa,92,31420,Phụng Hiệp,ubnd,,"Số 359, tỉnh lộ 928, ấp Mỹ Thành, xã Phụng Hiệp",,,,xaphunghiep@cantho.gov.vn,https://phunghiep.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31426-ubnd-1,xa,92,31426,Phương Bình,ubnd,,"Ấp Phương Lạc, xã Phương Bình",,,02933 995199,xaphuongbinh@cantho.gov.vn,https://phuongbinh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31432-ubnd-1,xa,92,31432,Tân Phước Hưng,ubnd,,"Ấp Mỹ Thạnh, Xã Tân Phước Hưng",,,02933900059,xatanphuochung@cantho.gov.vn,https://tanphuochung.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
+31441-cong_an-1,xa,92,31441,Vị Thủy,cong_an,,"Ấp 5, xã Vị Thủy",,,02936.518.887,,,,,,,ct-ca-cancuoc-bs-2025,2026-12-25,transcribed,"Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: ""Công an huyện Vị Thủy, tỉnh Hậu Giang cũ""."
 31441-ubnd-1,xa,92,31441,Vị Thủy,ubnd,,"số 1 Đường Ngô Quốc Trị, xã Vị Thủy",,,02933571292,vphdnd.xavithuy@cantho.gov.vn,https://vithuy.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31453-ubnd-1,xa,92,31453,Vĩnh Thuận Đông,ubnd,,ấp 11 xã Vĩnh Thuận Đông,,,02933.568 614,vphdnd.xavinhthuandong@cantho.gov.vn,https://vinhthuandong.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31459-ubnd-1,xa,92,31459,Vĩnh Tường,ubnd,,"ấp Vĩnh Thuận, xã Vĩnh Tường",,,,lvson5@cantho.gov.vn,https://vinhtuong.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31465-ubnd-1,xa,92,31465,Vị Thanh 1,ubnd,,"Ấp 1, xã Vị Thanh 1",,,,xavithanh1@cantho.gov.vn,https://vithanh1.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-25,transcribed,
 31471-ubnd-1,xa,92,31471,Long Mỹ,ubnd,,"Đường 3/2, Khu vực 2, Phường Long Mỹ",,,02933872203,phuonglongmy@cantho.gov.vn,https://longmy.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31473-ubnd-1,xa,92,31473,Long Bình,ubnd,,"Quốc lộ 61B, khu vực Bình An, phường Long Bình",,,02933871247,phuonglongbinh@cantho.gov.vn,https://longbinh.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
+31480-cong_an-1,xa,92,31480,Long Phú 1,cong_an,,"Khu vực 2, phường Long Phú 1",,,02933.502.255,,,,,,,ct-ca-cancuoc-bs-2025,2026-12-25,transcribed,"Điểm thu nhận căn cước. Nguồn ghi trong ngoặc: ""UBND phường Trà Lồng, thị xã Long Mỹ, tỉnh Hậu Giang cũ""."
 31480-ubnd-1,xa,92,31480,Long Phú 1,ubnd,,"Khu vực Long Hòa, phường Long Phú 1",,,02933.511.567,phuonglongphu1@cantho.gov.vn,https://longphu1.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31489-ubnd-1,xa,92,31489,Vĩnh Viễn,ubnd,,"Ấp 1, xã Vĩnh Viễn",,,02933.874.567,vphdnd.xavinhvien@cantho.gov.vn,https://vinhvien.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
 31492-ubnd-1,xa,92,31492,Lương Tâm,ubnd,,"Ấp 3, xã Lương Tâm",,,02933556668,xaluongtam@cantho.gov.vn,https://luongtam.cantho.gov.vn,,,,,trang-xa-92-2026,2026-12-23,transcribed,
