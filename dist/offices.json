@@ -8446,6 +8446,40 @@
   "address_full": "Xóm Phiêng Sáng, Xã Cô Ba, Tỉnh Cao Bằng"
  },
  {
+  "office_id": "01339-ubnd-1",
+  "level": "xa",
+  "province_code": "04",
+  "unit_code": "01339",
+  "unit_name": "Xuân Trường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xóm Nà Đoỏng, xã Xuân Trường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://xuantruong.caobang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-04-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-04-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cao Bằng",
+  "address_full": "xóm Nà Đoỏng, xã Xuân Trường, Tỉnh Cao Bằng"
+ },
+ {
   "office_id": "01360-ubnd-1",
   "level": "xa",
   "province_code": "04",
@@ -30582,6 +30616,40 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Tổ 6, phường Tân Hòa, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "04792-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "04792",
+  "unit_name": "Tân Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Triệu Phúc Lịch, tổ 4, phường Tân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://tanhoa.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Đường Triệu Phúc Lịch, tổ 4, phường Tân Hòa, Tỉnh Phú Thọ"
  },
  {
   "office_id": "04795-ubnd-1",
@@ -123518,6 +123586,40 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Số 176, đường Thống Nhất, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22390-ubnd-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22390",
+  "unit_name": "Tây Nha Trang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "480 Lương Định Của, phường Tây Nha Trang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://taynhatrang.khanhhoa.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-56-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-56-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "480 Lương Định Của, phường Tây Nha Trang, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22402-cong_an-1",
