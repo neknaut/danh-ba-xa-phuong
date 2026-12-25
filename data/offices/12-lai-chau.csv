@@ -1,6 +1,6 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 03388-hcc-1,xa,12,03388,Đoàn Kết,hcc,,"Số 68, đường Võ Nguyên Giáp, phường Đoàn Kết",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
-03388-ubnd-1,xa,12,03388,Đoàn Kết,ubnd,,"68- Võ Nguyên Giáp -Tổ dân phố Quyết Tiến 7, phường Đoàn Kết - Lai Châu",,,02313.877.760,vp.doanket@laichau.gov.vn,https://doanket.laichau.gov.vn,,,,,trang-xa-12-2026,2026-12-23,transcribed,
+03388-ubnd-1,xa,12,03388,Đoàn Kết,ubnd,,"68- Võ Nguyên Giáp -Tổ dân phố Quyết Tiến 7, phường Đoàn Kết - Lai Châu",,,02313.877.760,vp.doanket@laichau.gov.vn,https://doanket.laichau.gov.vn,,,,,trang-xa-12-2026,2026-12-25,checked,
 03390-hcc-1,xa,12,03390,Bình Lư,hcc,,"Số 170 đường Võ Nguyên Giáp, xã Bình Lư",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03390-ubnd-1,xa,12,03390,Bình Lư,ubnd,,"Số 2 đường Lê Hồng Phong, xã Bình Lư",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03394-hcc-1,xa,12,03394,Sin Suối Hồ,hcc,,"Bản Đông Phong, xã Sin Suối Hồ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
@@ -72,3 +72,4 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 03640-ubnd-1,xa,12,03640,Khoen On,ubnd,,"Bản Củng, xã Khoen On",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 12-cong_an-1,tinh,12,,,cong_an,Công an tỉnh Lai Châu,"Đường Nguyễn Hữu Thọ, Tổ 16, phường Tân Phong",,,069.2469.502,,https://congan.laichau.gov.vn,,,,,congan-laichau-2026,2026-12-23,transcribed,Chân trang ghi địa chỉ không có nhãn
 12-ubnd-1,tinh,12,,,ubnd,Ủy ban nhân dân tỉnh Lai Châu,"Nhà B, Tầng 1, 2, 3, Trung tâm Hành chính, Đại lộ Lê Lợi, Phường Tân Phong",,,0213 3876337,laichau@chinhphu.vn,https://laichau.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"
+12-hcc-1,tinh,12,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Lai Châu,"Tầng 1, Tòa nhà số 2, Khu hợp khối các đơn vị sự nghiệp tỉnh Lai Châu, phường Tân Phong",,,0213 3796888,,,,,,,lc-tthc-sxd-2026,2026-12-25,checked,"Nguồn ghi điện thoại ""02133.796.888"". Phụ lục danh mục TTHC của Sở Khoa học và Công nghệ (tháng 11/2025, skhcn.laichau.gov.vn) ghi cùng địa chỉ và số điện thoại."

@@ -1,8 +1,8 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 22333-cong_an-1,xa,56,22333,Bắc Nha Trang,cong_an,,"Số 01, đường Nguyễn Thượng Hiền",,,02583.550022,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
-22333-ubnd-1,xa,56,22333,Bắc Nha Trang,ubnd,,"744 Đường 2/4, phường Bắc Nha Trang",,,,,https://bacnhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
+22333-ubnd-1,xa,56,22333,Bắc Nha Trang,ubnd,,"744 Đường 2/4, phường Bắc Nha Trang",,,,,https://bacnhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-25,checked,
 22366-cong_an-1,xa,56,22366,Nha Trang,cong_an,,"Số 17, đường Yersin",,,02583.819494,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
-22366-ubnd-1,xa,56,22366,Nha Trang,ubnd,,"Số 42 Lê Thánh Tôn, Phường Nha Trang",,,,,https://nhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
+22366-ubnd-1,xa,56,22366,Nha Trang,ubnd,,"Số 42 Lê Thánh Tôn, Phường Nha Trang",,,,,https://nhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-25,checked,
 22390-cong_an-1,xa,56,22390,Tây Nha Trang,cong_an,,"Số 176, đường Thống Nhất",,,02583.822294,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22402-cong_an-1,xa,56,22402,Nam Nha Trang,cong_an,,"Số 1109, đường Lê Hồng Phong",,,02583.884966,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22402-ubnd-1,xa,56,22402,Nam Nha Trang,ubnd,,"KĐT Mỹ Gia, TDP Thủy Tú;, phường Nam Nha Trang",,,,,https://namnhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
@@ -20,7 +20,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 22480-cong_an-1,xa,56,22480,Nam Cam Ranh,cong_an,,Thôn Thịnh Sơn,,,02583.865770,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22480-ubnd-1,xa,56,22480,Nam Cam Ranh,ubnd,,"3238, Quốc lộ 1A, Thôn Hoà sơn, xã Nam Cam Ranh, tỉnh Khánh Hoà",,,0258 3865 051,,https://namcamranh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22489-cong_an-1,xa,56,22489,Vạn Ninh,cong_an,,Số 471 Hùng Vương,,,02583.840313,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
-22489-ubnd-1,xa,56,22489,Vạn Ninh,ubnd,,"469 Hùng Vương, Thôn số 8, xã Vạn Ninh",,,,,https://vanninh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
+22489-ubnd-1,xa,56,22489,Vạn Ninh,ubnd,,"469 Hùng Vương, Thôn số 8, xã Vạn Ninh",,,,,https://vanninh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-25,checked,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 22498-cong_an-1,xa,56,22498,Tu Bông,cong_an,,Thôn Tân Phước Trung,,,02583.930015,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản viết “Thông Tân Phước Trung”; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22498-ubnd-1,xa,56,22498,Tu Bông,ubnd,,"thôn Long Hòa, xã Tu Bông",,,,,https://tubong.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22504-cong_an-1,xa,56,22504,Đại Lãnh,cong_an,,Thôn Đông Nam,,,02583.842223,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi cùng số điện thoại với Công an xã Suối Hiệp; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"

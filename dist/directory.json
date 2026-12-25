@@ -6412,6 +6412,7 @@
   "updated_by": "",
   "offices": [
    "12-cong_an-1",
+   "12-hcc-1",
    "12-ubnd-1"
   ],
   "units": [
@@ -24763,6 +24764,7 @@
   "updated_by": "",
   "offices": [
    "38-cong_an-1",
+   "38-hcc-1",
    "38-thue-1",
    "38-thue-1001",
    "38-thue-101",
@@ -46672,6 +46674,7 @@
   "source_id": "qd-19-2025",
   "updated_by": "",
   "offices": [
+   "79-hcc-1",
    "79-thue-1",
    "79-ubnd-1"
   ],
