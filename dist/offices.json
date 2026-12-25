@@ -13337,6 +13337,35 @@
   "address_full": "Thôn Thắng Lợi, xã Trường Sinh, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "02647-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02647",
+  "unit_name": "Lào Cai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 591 đường Hoàng Liên, phường Lào Cai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Số 591 đường Hoàng Liên, phường Lào Cai, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02647-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13376,6 +13405,35 @@
   "address_full": "Số 591, đường Hoàng Liên, phường Lào Cai, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02671-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02671",
+  "unit_name": "Cam Đường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Nguyễn Hữu An, phường Cam Đường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Đường Nguyễn Hữu An, phường Cam Đường, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02671-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13403,6 +13461,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Đường Nguyễn Hữu An, phường Cam Đường, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02680-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02680",
+  "unit_name": "Hợp Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cóc 2, xã Hợp Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Cóc 2, xã Hợp Thành, Tỉnh Lào Cai"
  },
  {
   "office_id": "02680-ubnd-1",
@@ -13502,6 +13589,35 @@
   "address_full": "479, đường Hùng Vương, xã Bát Xát, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02686-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02686",
+  "unit_name": "A Mú Sung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Y Giang, xã A Mú Sung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Y Giang, xã A Mú Sung, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02686-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13541,6 +13657,93 @@
   "address_full": "thôn Y Giang, xã A Mú Sung, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02695-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02695",
+  "unit_name": "Trịnh Tường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phố Mới 1, xã Trịnh Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Phố Mới 1, xã Trịnh Tường, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02695-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02695",
+  "unit_name": "Trịnh Tường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Phố Mới 1, xã Trịnh Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Phố Mới 1, xã Trịnh Tường, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02701-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02701",
+  "unit_name": "Y Tý",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ngải Trồ, xã Y Tý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Ngải Trồ, xã Y Tý, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02701-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13573,6 +13776,93 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Choản Thèn, xã Y Tý, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02707-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02707",
+  "unit_name": "Dền Sáng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Dền Sáng, xã Dền Sáng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Dền Sáng, xã Dền Sáng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02707-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02707",
+  "unit_name": "Dền Sáng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Dền Sáng, xã Dền Sáng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Dền Sáng, xã Dền Sáng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02725-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02725",
+  "unit_name": "Bản Xèo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Xèo, xã Bản Xèo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Bản Xèo, xã Bản Xèo, Tỉnh Lào Cai"
  },
  {
   "office_id": "02725-ubnd-1",
@@ -13609,6 +13899,35 @@
   "address_full": "Thôn Thành Sơn, xã Bản Xèo, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02728-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02728",
+  "unit_name": "Mường Hum",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mường Hum, xã Mường Hum",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Mường Hum, xã Mường Hum, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02728-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13641,6 +13960,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Mường Hum, xã Mường Hum, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02746-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02746",
+  "unit_name": "Cốc San",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tòng Chú 3, xã Cốc San",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Tòng Chú 3, xã Cốc San, Tỉnh Lào Cai"
  },
  {
   "office_id": "02746-ubnd-1",
@@ -13677,6 +14025,35 @@
   "address_full": "Thôn Tòng Chú 3, Xã Cốc San, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02752-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02752",
+  "unit_name": "Pha Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pha Long 1, xã Pha Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi \"(Trụ sở Đảng ủy - HĐND - UBND xã Pha Long cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Pha Long 1, xã Pha Long, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02752-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13704,6 +14081,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Pha Long 1, xã Pha Long mới, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02761-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02761",
+  "unit_name": "Mường Khương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Na Khui, xã Mường Khương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận 1 (nguồn ghi \"Trụ sở UBND thị trấn Mường Khương cũ\"); còn điểm thôn Pạc Ngam và thôn Cốc Ngù.",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố Na Khui, xã Mường Khương, Tỉnh Lào Cai"
  },
  {
   "office_id": "02761-ubnd-1",
@@ -13735,6 +14141,35 @@
   "address_full": "Tổ dân phố Sảng Chải, xã Mường Khương mới, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02782-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02782",
+  "unit_name": "Cao Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lồ Suối Tủng, xã Cao Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi \"(Trụ sở Đảng ủy - HĐND - UBND xã Cao Sơn cũ)\". TTPVHCC còn 2 điểm tiếp nhận: thôn Tả Thàng và thôn Sín Lùng Chải.",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lồ Suối Tủng, xã Cao Sơn, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02782-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13762,6 +14197,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Lồ Suối Tủng, xã Cao Sơn mới, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02788-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02788",
+  "unit_name": "Bản Lầu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Sen, xã Bản Lầu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi \"(Trụ sở Đảng ủy - HĐND - UBND xã Bản Sen cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Bản Sen, xã Bản Lầu, Tỉnh Lào Cai"
  },
  {
   "office_id": "02788-ubnd-1",
@@ -13856,6 +14320,35 @@
   "address_full": "Thôn Hoàng Thu Phố, xã Si Ma Cai, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02824-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02824",
+  "unit_name": "Sín Chéng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mào Sao Chải, xã Sín Chéng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi \"(Trụ sở xã Sín Chéng cũ)\"; trụ sở HĐND ở thôn Na Pá.",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Mào Sao Chải, xã Sín Chéng, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02824-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13890,6 +14383,35 @@
   "address_full": "Thôn Mào Sao Chải, xã Sín Chéng, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02839-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02839",
+  "unit_name": "Bắc Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Nậm Sắt 2, xã Bắc Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố Nậm Sắt 2, xã Bắc Hà, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02839-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -13922,6 +14444,151 @@
   },
   "province_name": "Lào Cai",
   "address_full": "thôn Na Quang, xã Bắc Hà, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02842-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02842",
+  "unit_name": "Tả Củ Tỷ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Sín Chải Lùng Chín, xã Tả Củ Tỷ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Sín Chải Lùng Chín, xã Tả Củ Tỷ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02842-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02842",
+  "unit_name": "Tả Củ Tỷ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Sín Chải Lùng Chín, xã Tả Củ Tỷ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Sín Chải Lùng Chín, xã Tả Củ Tỷ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02848-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02848",
+  "unit_name": "Lùng Phình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lùng Phình, xã Lùng Phình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lùng Phình, xã Lùng Phình, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02848-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02848",
+  "unit_name": "Lùng Phình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lùng Phình, xã Lùng Phình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lùng Phình, xã Lùng Phình, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02869-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02869",
+  "unit_name": "Bản Liền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đội 2, xã Bản Liền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Đội 2, xã Bản Liền, Tỉnh Lào Cai"
  },
  {
   "office_id": "02869-ubnd-1",
@@ -14016,6 +14683,35 @@
   "address_full": "Thôn Bảo Tân 1, xã Bảo Nhai, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02896-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02896",
+  "unit_name": "Cốc Lầu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nậm Kha 2, xã Cốc Lầu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Nậm Kha 2, xã Cốc Lầu, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02896-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14043,6 +14739,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Nậm Kha 2, xã Cốc Lầu, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02902-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02902",
+  "unit_name": "Phong Hải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố số 4, xã Phong Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố số 4, xã Phong Hải, Tỉnh Lào Cai"
  },
  {
   "office_id": "02902-ubnd-1",
@@ -14084,6 +14809,35 @@
   "address_full": "Thôn 4, xã Phong Hải, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02905-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02905",
+  "unit_name": "Bảo Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số nhà 72, đường 19/5, xã Bảo Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Số nhà 72, đường 19/5, xã Bảo Thắng, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02905-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14111,6 +14865,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Số 85, đường 19/5, Tổ dân phố Phú Thành 3, xã Bảo Thắng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02908-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02908",
+  "unit_name": "Tằng Loỏng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố số 6, xã Tằng Loỏng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố số 6, xã Tằng Loỏng, Tỉnh Lào Cai"
  },
  {
   "office_id": "02908-ubnd-1",
@@ -14152,6 +14935,35 @@
   "address_full": "Thôn Trung Tâm, Xã Tằng Loỏng, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02923-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02923",
+  "unit_name": "Gia Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phú Xuân, xã Gia Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Phú Xuân, xã Gia Phú, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02923-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14184,6 +14996,93 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Phú Xuân, xã Gia Phú, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02926-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02926",
+  "unit_name": "Xuân Quang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hang Đá, xã Xuân Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Hang Đá, xã Xuân Quang, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02926-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02926",
+  "unit_name": "Xuân Quang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hang Đá, xã Xuân Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Hang Đá, xã Xuân Quang, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02947-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02947",
+  "unit_name": "Bảo Yên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố 3A, xã Bảo Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố 3A, xã Bảo Yên, Tỉnh Lào Cai"
  },
  {
   "office_id": "02947-ubnd-1",
@@ -14220,6 +15119,93 @@
   "address_full": "Khu hành chính mới, xã Bảo Yên, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02953-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02953",
+  "unit_name": "Nghĩa Đô",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản Nà Đình, xã Nghĩa Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Nà Đình, xã Nghĩa Đô, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02953-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02953",
+  "unit_name": "Nghĩa Đô",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Nà Đình, xã Nghĩa Đô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Nà Đình, xã Nghĩa Đô, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02962-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02962",
+  "unit_name": "Xuân Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản Mai Thượng, xã Xuân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Mai Thượng, xã Xuân Hòa, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02962-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14254,6 +15240,35 @@
   "address_full": "thôn Mai Thượng, xã Xuân Hòa, Tỉnh Lào Cai"
  },
  {
+  "office_id": "02968-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02968",
+  "unit_name": "Thượng Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản 3 Vài Siêu, xã Thượng Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản 3 Vài Siêu, xã Thượng Hà, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "02968-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14286,6 +15301,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn 3 Vài Siêu, Xã Thượng Hà, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02989-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02989",
+  "unit_name": "Bảo Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản Lâm Sản, xã Bảo Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Lâm Sản, xã Bảo Hà, Tỉnh Lào Cai"
  },
  {
   "office_id": "02989-ubnd-1",
@@ -14325,6 +15369,122 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Bảo Vinh, xã Bảo Hà, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02998-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02998",
+  "unit_name": "Phúc Khánh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cầu Cóc, xã Phúc Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Cầu Cóc, xã Phúc Khánh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "02998-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "02998",
+  "unit_name": "Phúc Khánh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cầu Cóc, xã Phúc Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Cầu Cóc, xã Phúc Khánh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03004-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03004",
+  "unit_name": "Ngũ Chỉ Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Can Hồ B, xã Ngũ Chỉ Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Can Hồ B, xã Ngũ Chỉ Sơn, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03004-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03004",
+  "unit_name": "Ngũ Chỉ Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Can Hồ B, xã Ngũ Chỉ Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Can Hồ B, xã Ngũ Chỉ Sơn, Tỉnh Lào Cai"
  },
  {
   "office_id": "03006-hcc-1",
@@ -14390,6 +15550,35 @@
   "address_full": "Số nhà 091, đường Xuân Viên, phường Sa Pa, Tỉnh Lào Cai"
  },
  {
+  "office_id": "03013-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03013",
+  "unit_name": "Tả Phìn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Sả Xéng, xã Tả Phìn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Sả Xéng, xã Tả Phìn, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "03013-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14453,6 +15642,122 @@
   "address_full": "Thôn Tả Van Dáy 2, xã Tả Van, Tỉnh Lào Cai"
  },
  {
+  "office_id": "03037-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03037",
+  "unit_name": "Tả Van",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hòa Sử Pán 1, xã Tả Van",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Hòa Sử Pán 1, xã Tả Van, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03043-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03043",
+  "unit_name": "Mường Bo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mường Bo 1, xã Mường Bo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Mường Bo 1, xã Mường Bo, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03043-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03043",
+  "unit_name": "Mường Bo",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Mường Bo 1, xã Mường Bo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Mường Bo 1, xã Mường Bo, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03046-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03046",
+  "unit_name": "Bản Hồ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Sái, xã Bản Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Bản Sái, xã Bản Hồ, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "03046-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14480,6 +15785,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Bản Sái, Xã Bản Hồ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03061-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03061",
+  "unit_name": "Võ Lao",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Là 1, xã Võ Lao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Là 1, xã Võ Lao, Tỉnh Lào Cai"
  },
  {
   "office_id": "03061-ubnd-1",
@@ -14521,6 +15855,35 @@
   "address_full": "Thôn Là , Xã Võ Lao, Tỉnh Lào Cai"
  },
  {
+  "office_id": "03076-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03076",
+  "unit_name": "Nậm Chày",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hỏm Dưới, xã Nậm Chày",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Hỏm Dưới, xã Nậm Chày, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "03076-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14548,6 +15911,93 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Hỏm Dưới, xã Nậm Chày, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03082-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03082",
+  "unit_name": "Văn Bàn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Văn Tiến, xã Văn Bàn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Văn Tiến, xã Văn Bàn, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03082-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03082",
+  "unit_name": "Văn Bàn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Văn Tiến, xã Văn Bàn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Văn Tiến, xã Văn Bàn, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03085-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03085",
+  "unit_name": "Nậm Xé",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tu Hạ, xã Nậm Xé",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Tu Hạ, xã Nậm Xé, Tỉnh Lào Cai"
  },
  {
   "office_id": "03085-ubnd-1",
@@ -14582,6 +16032,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Tu Hạ, xã Nậm Xé, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03091-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03091",
+  "unit_name": "Chiềng Ken",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bè 3, xã Chiềng Ken",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Bè 3, xã Chiềng Ken, Tỉnh Lào Cai"
  },
  {
   "office_id": "03091-ubnd-1",
@@ -14647,6 +16126,35 @@
   "address_full": "Thôn Đ ộc L ập, Xã Khánh Yên H ạ, Tỉnh Lào Cai"
  },
  {
+  "office_id": "03106-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03106",
+  "unit_name": "Dương Quỳ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tông Hốc, xã Dương Quỳ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Tông Hốc, xã Dương Quỳ, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "03106-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -14679,6 +16187,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Trung Tâm, Xã Dương Quỳ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "03121-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "03121",
+  "unit_name": "Minh Lương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nậm Van, xã Minh Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Nậm Van, xã Minh Lương, Tỉnh Lào Cai"
  },
  {
   "office_id": "03121-ubnd-1",
@@ -25136,6 +26673,35 @@
   "address_full": "Bản Mường Lạn, xã Mường Lạn, Tỉnh Sơn La"
  },
  {
+  "office_id": "04252-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04252",
+  "unit_name": "Yên Bái",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 2, phường Yên Bái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi \"Tổ 2 (Yên Ninh cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 2, phường Yên Bái, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04252-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25168,6 +26734,93 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Số 1, Hoàng Hoa Thám, TDP Yên Ninh 2, Phường Yên Bái, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04273-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04273",
+  "unit_name": "Nam Cường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Nam Thọ, phường Nam Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố Nam Thọ, phường Nam Cường, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04273-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04273",
+  "unit_name": "Nam Cường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố Nam Thọ, phường Nam Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố Nam Thọ, phường Nam Cường, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04279-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04279",
+  "unit_name": "Văn Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thanh Hùng, phường Văn Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Thanh Hùng, phường Văn Phú, Tỉnh Lào Cai"
  },
  {
   "office_id": "04279-ubnd-1",
@@ -25207,6 +26860,64 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Tổ dân phố Thanh Hùng, Phường Văn Phú, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04288-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04288",
+  "unit_name": "Nghĩa Lộ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường An Hòa, tổ 1, phường Nghĩa Lộ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Đường An Hòa, tổ 1, phường Nghĩa Lộ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04288-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04288",
+  "unit_name": "Nghĩa Lộ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường An Hòa, tổ 1, phường Nghĩa Lộ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Đường An Hòa, tổ 1, phường Nghĩa Lộ, Tỉnh Lào Cai"
  },
  {
   "office_id": "04303-hcc-1",
@@ -25267,6 +26978,35 @@
   "address_full": "Tổ dân phố 4, xã Lục Yên, Tỉnh Lào Cai"
  },
  {
+  "office_id": "04309-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04309",
+  "unit_name": "Lâm Thượng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hin Lạn, xã Lâm Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Hin Lạn, xã Lâm Thượng, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04309-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25294,6 +27034,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Hin Lạn, xã Lâm Thượng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04336-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04336",
+  "unit_name": "Tân Lĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Tân Lĩnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Tân Lĩnh, Tỉnh Lào Cai"
  },
  {
   "office_id": "04336-ubnd-1",
@@ -25333,6 +27102,35 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Trung Tâm, Xã Tân Lĩnh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04342-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04342",
+  "unit_name": "Khánh Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Nộc, xã Khánh Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Làng Nộc, xã Khánh Hòa, Tỉnh Lào Cai"
  },
  {
   "office_id": "04342-ubnd-1",
@@ -25393,6 +27191,35 @@
   "address_full": "Thôn Yên Thịnh, xã Mường Lai, Tỉnh Lào Cai"
  },
  {
+  "office_id": "04363-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04363",
+  "unit_name": "Phúc Lợi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3 Túc, xã Phúc Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn 3 Túc, xã Phúc Lợi, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04363-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25420,6 +27247,93 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn 3 Túc, xã Phúc Lợi, xã Phúc Lợi, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04375-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04375",
+  "unit_name": "Mậu A",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố số 5, xã Mậu A",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố số 5, xã Mậu A, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04375-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04375",
+  "unit_name": "Mậu A",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố số 5, xã Mậu A",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố số 5, xã Mậu A, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04381-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04381",
+  "unit_name": "Lâm Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bãi Khay, xã Lâm Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Bãi Khay, xã Lâm Giang, Tỉnh Lào Cai"
  },
  {
   "office_id": "04381-ubnd-1",
@@ -25461,6 +27375,93 @@
   "address_full": "Thôn Bãi Khay, xã Lâm Giang, Tỉnh Lào Cai"
  },
  {
+  "office_id": "04387-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04387",
+  "unit_name": "Châu Quế",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ngọc Châu, xã Châu Quế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Ngọc Châu, xã Châu Quế, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04387-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04387",
+  "unit_name": "Châu Quế",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Ngọc Châu, xã Châu Quế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Ngọc Châu, xã Châu Quế, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04399-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04399",
+  "unit_name": "Đông Cuông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Đông Cuông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Đông Cuông, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04399-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25498,6 +27499,64 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn Trung Tâm, xã Đông Cuông, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04402-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04402",
+  "unit_name": "Phong Dụ Hạ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lắc Mường, xã Phong Dụ Hạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lắc Mường, xã Phong Dụ Hạ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04402-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04402",
+  "unit_name": "Phong Dụ Hạ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lắc Mường, xã Phong Dụ Hạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lắc Mường, xã Phong Dụ Hạ, Tỉnh Lào Cai"
  },
  {
   "office_id": "04423-ubnd-1",
@@ -25539,6 +27598,209 @@
   "address_full": "thôn Làng Chạng Xã Phong Dụ Thượng, Tỉnh Lào Cai"
  },
  {
+  "office_id": "04429-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04429",
+  "unit_name": "Tân Hợp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Mới, xã Tân Hợp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Làng Mới, xã Tân Hợp, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04429-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04429",
+  "unit_name": "Tân Hợp",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Làng Mới, xã Tân Hợp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Làng Mới, xã Tân Hợp, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04441-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04441",
+  "unit_name": "Xuân Ái",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Xuân Ái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Xuân Ái, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04441-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04441",
+  "unit_name": "Xuân Ái",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Xuân Ái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Xuân Ái, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04450-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04450",
+  "unit_name": "Mỏ Vàng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Mỏ Vàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Mỏ Vàng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04450-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04450",
+  "unit_name": "Mỏ Vàng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Mỏ Vàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Mỏ Vàng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04456-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04456",
+  "unit_name": "Mù Cang Chải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, xã Mù Cang Chải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn 3, xã Mù Cang Chải, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04456-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25571,6 +27833,93 @@
   },
   "province_name": "Lào Cai",
   "address_full": "Thôn 3, Xã Mù Cang Chải, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04462-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04462",
+  "unit_name": "Nậm Có",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản Có Thái, xã Nậm Có",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Có Thái, xã Nậm Có, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04462-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04462",
+  "unit_name": "Nậm Có",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Có Thái, xã Nậm Có",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Có Thái, xã Nậm Có, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04465-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04465",
+  "unit_name": "Khao Mang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khao Mang, xã Khao Mang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Khao Mang, xã Khao Mang, Tỉnh Lào Cai"
  },
  {
   "office_id": "04465-ubnd-1",
@@ -25612,6 +27961,35 @@
   "address_full": "thôn Khao Mang, xã Khao Mang, Tỉnh Lào Cai"
  },
  {
+  "office_id": "04474-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04474",
+  "unit_name": "Lao Chải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Dào Xa, xã Lao Chải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Dào Xa, xã Lao Chải, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04474-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25649,6 +28027,209 @@
   },
   "province_name": "Lào Cai",
   "address_full": "thôn Dào Xa, xã Lao Chải, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04489-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04489",
+  "unit_name": "Chế Tạo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Chế Tạo, xã Chế Tạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Chế Tạo, xã Chế Tạo, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04489-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04489",
+  "unit_name": "Chế Tạo",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Chế Tạo, xã Chế Tạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Chế Tạo, xã Chế Tạo, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04492-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04492",
+  "unit_name": "Púng Luông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản Mí Háng Tâu, xã Púng Luông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Mí Háng Tâu, xã Púng Luông, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04492-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04492",
+  "unit_name": "Púng Luông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Mí Háng Tâu, xã Púng Luông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Mí Háng Tâu, xã Púng Luông, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04498-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04498",
+  "unit_name": "Trấn Yên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 6, xã Trấn Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 6, xã Trấn Yên, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04498-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04498",
+  "unit_name": "Trấn Yên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 6, xã Trấn Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 6, xã Trấn Yên, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04531-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04531",
+  "unit_name": "Quy Mông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thắng Lợi, xã Quy Mông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Thắng Lợi, xã Quy Mông, Tỉnh Lào Cai"
  },
  {
   "office_id": "04531-ubnd-1",
@@ -25690,6 +28271,441 @@
   "address_full": "Thôn Thắng Lợi, xã Quy Mông, Tỉnh Lào Cai"
  },
  {
+  "office_id": "04537-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04537",
+  "unit_name": "Lương Thịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lương Thiện, xã Lương Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lương Thiện, xã Lương Thịnh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04537-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04537",
+  "unit_name": "Lương Thịnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lương Thiện, xã Lương Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lương Thiện, xã Lương Thịnh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04543-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04543",
+  "unit_name": "Âu Lâu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 2, phường Âu Lâu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 2, phường Âu Lâu, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04543-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04543",
+  "unit_name": "Âu Lâu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 2, phường Âu Lâu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 2, phường Âu Lâu, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04564-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04564",
+  "unit_name": "Việt Hồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3A, xã Việt Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn 3A, xã Việt Hồng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04564-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04564",
+  "unit_name": "Việt Hồng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 3A, xã Việt Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn 3A, xã Việt Hồng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04576-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04576",
+  "unit_name": "Hưng Khánh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lương An, xã Hưng Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lương An, xã Hưng Khánh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04576-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04576",
+  "unit_name": "Hưng Khánh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lương An, xã Hưng Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Lương An, xã Hưng Khánh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04585-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04585",
+  "unit_name": "Hạnh Phúc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố 2, xã Hạnh Phúc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố 2, xã Hạnh Phúc, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04585-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04585",
+  "unit_name": "Hạnh Phúc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố 2, xã Hạnh Phúc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ dân phố 2, xã Hạnh Phúc, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04603-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04603",
+  "unit_name": "Tà Xi Láng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Xá Nhù, xã Tà Xi Láng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Xá Nhù, xã Tà Xi Láng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04603-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04603",
+  "unit_name": "Tà Xi Láng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Xá Nhù, xã Tà Xi Láng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Xá Nhù, xã Tà Xi Láng, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04630-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04630",
+  "unit_name": "Tú Lệ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pom Ban, xã Tú Lệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Pom Ban, xã Tú Lệ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04630-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04630",
+  "unit_name": "Tú Lệ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Pom Ban, xã Tú Lệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Pom Ban, xã Tú Lệ, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04636-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04636",
+  "unit_name": "Gia Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà Kè, xã Gia Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Nà Kè, xã Gia Hội, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04636-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25727,6 +28743,93 @@
   },
   "province_name": "Lào Cai",
   "address_full": "thôn Bản Đồn, Xã Gia Hội, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04651-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04651",
+  "unit_name": "Sơn Lương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà La, xã Sơn Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Nà La, xã Sơn Lương, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04651-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04651",
+  "unit_name": "Sơn Lương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nà La, xã Sơn Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Nà La, xã Sơn Lương, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04660-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04660",
+  "unit_name": "Liên Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản Viềng, xã Liên Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Bản Viềng, xã Liên Sơn, Tỉnh Lào Cai"
  },
  {
   "office_id": "04660-ubnd-1",
@@ -25768,6 +28871,93 @@
   "address_full": "Thôn bản Viềng, xã Liên Sơn, Tỉnh Lào Cai"
  },
  {
+  "office_id": "04663-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04663",
+  "unit_name": "Trung Tâm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 11, phường Trung Tâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 11, phường Trung Tâm, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04663-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04663",
+  "unit_name": "Trung Tâm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 11, phường Trung Tâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 11, phường Trung Tâm, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04672-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04672",
+  "unit_name": "Văn Chấn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Văn Chấn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Văn Chấn, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04672-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25807,6 +28997,35 @@
   "address_full": "thôn Sơn Thịnh, xã Văn Chấn, Tỉnh Lào Cai"
  },
  {
+  "office_id": "04681-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04681",
+  "unit_name": "Cầu Thia",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đình Cại, phường Cầu Thia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Đình Cại, phường Cầu Thia, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04681-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25841,6 +29060,383 @@
   "address_full": "Tổ dân phố Đình Cại, Phường Cầu Thia, tỉnh Lào Cai, Số"
  },
  {
+  "office_id": "04693-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04693",
+  "unit_name": "Cát Thịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ngã Ba, xã Cát Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Ngã Ba, xã Cát Thịnh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04693-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04693",
+  "unit_name": "Cát Thịnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Ngã Ba, xã Cát Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Ngã Ba, xã Cát Thịnh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04699-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04699",
+  "unit_name": "Chấn Thịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cao 2, xã Chấn Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Cao 2, xã Chấn Thịnh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04699-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04699",
+  "unit_name": "Chấn Thịnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cao 2, xã Chấn Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Cao 2, xã Chấn Thịnh, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04705-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04705",
+  "unit_name": "Thượng Bằng La",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Vằm, xã Thượng Bằng La",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Vằm, xã Thượng Bằng La, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04705-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04705",
+  "unit_name": "Thượng Bằng La",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vằm, xã Thượng Bằng La",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Vằm, xã Thượng Bằng La, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04711-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04711",
+  "unit_name": "Nghĩa Tâm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khe Chì, xã Nghĩa Tâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Khe Chì, xã Nghĩa Tâm, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04711-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04711",
+  "unit_name": "Nghĩa Tâm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Khe Chì, xã Nghĩa Tâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Khe Chì, xã Nghĩa Tâm, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04714-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04714",
+  "unit_name": "Yên Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 6, xã Yên Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn 6, xã Yên Bình, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04714-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04714",
+  "unit_name": "Yên Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 6, xã Yên Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn 6, xã Yên Bình, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04717-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04717",
+  "unit_name": "Thác Bà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 2, xã Thác Bà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 2, xã Thác Bà, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04717-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04717",
+  "unit_name": "Thác Bà",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 2, xã Thác Bà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Tổ 2, xã Thác Bà, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04726-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04726",
+  "unit_name": "Cảm Nhân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phạ 1, xã Cảm Nhân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Phạ 1, xã Cảm Nhân, Tỉnh Lào Cai"
+ },
+ {
   "office_id": "04726-ubnd-1",
   "level": "xa",
   "province_code": "15",
@@ -25873,6 +29469,93 @@
   },
   "province_name": "Lào Cai",
   "address_full": "thôn Phạ, xã Cảm Nhân, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04744-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04744",
+  "unit_name": "Yên Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Yên Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Yên Thành, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04744-ubnd-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04744",
+  "unit_name": "Yên Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Yên Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Trung Tâm, xã Yên Thành, Tỉnh Lào Cai"
+ },
+ {
+  "office_id": "04750-hcc-1",
+  "level": "xa",
+  "province_code": "15",
+  "unit_code": "04750",
+  "unit_name": "Bảo Ái",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đoàn Kết, xã Bảo Ái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "blc-truso-99-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lào Cai",
+  "address_full": "Thôn Đoàn Kết, xã Bảo Ái, Tỉnh Lào Cai"
  },
  {
   "office_id": "04750-ubnd-1",
