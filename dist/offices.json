@@ -31346,6 +31346,113 @@
   "address_full": "Xóm Bằng, xã Mường Thàng, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "05128-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05128",
+  "unit_name": "Tân Lạc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "khu Tân Thịnh, xã Tân Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://tanlac.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "khu Tân Thịnh, xã Tân Lạc, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "05152-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05152",
+  "unit_name": "Vân Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lũng Vân, xã Vân Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://vanson.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Thôn Lũng Vân, xã Vân Sơn, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "05158-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05158",
+  "unit_name": "Mường Bi",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Chù Bụa, xã Mường Bi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "muongbi@phutho.gov.vn",
+  "website": "https://muongbi.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Xóm Chù Bụa, xã Mường Bi, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "05200-ubnd-1",
   "level": "xa",
   "province_code": "25",
@@ -48686,6 +48793,40 @@
   "address_full": "Khu Hợp Lai, xã Tây Cốc, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08023-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08023",
+  "unit_name": "Tây Cốc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hợp Lai, xã Tây Cốc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://taycoc.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Thôn Hợp Lai, xã Tây Cốc, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08038-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -48977,6 +49118,40 @@
   "address_full": "Khu 4, xã Văn Lang, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08143-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08143",
+  "unit_name": "Vĩnh Chân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 12, xã Vĩnh Chân tỉnh Phú Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://vinhchan.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Thôn 12, xã Vĩnh Chân tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08152-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -49225,6 +49400,40 @@
   "address_full": "Khu Tân An 2, xã Yên Lập, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08290-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08290",
+  "unit_name": "Yên Lập",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tân Long xã Yên Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://yenlap.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Thôn Tân Long xã Yên Lập, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08305-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -49252,6 +49461,40 @@
    "email": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu 3, xã Xuân Viên, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08305-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08305",
+  "unit_name": "Xuân Viên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu 3, xã Xuân Viên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://xuanvien.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
     "verification": "transcribed"
    }
   },
@@ -50725,6 +50968,40 @@
   "address_full": "Tổ dân phố Vĩnh Thịnh, xã Lập Thạch, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08761-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08761",
+  "unit_name": "Lập Thạch",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vĩnh Thịnh, Xã Lập Thạch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://lapthach.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Thôn Vĩnh Thịnh, Xã Lập Thạch, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08770-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -50861,6 +51138,40 @@
   "address_full": "Thôn Đình Tre, xã Thái Hòa, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08788-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08788",
+  "unit_name": "Thái Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đình Tre, xã Thái Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://thaihoa.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Thôn Đình Tre, xã Thái Hòa, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08812-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -50893,6 +51204,40 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Thôn Phú Khánh, xã Liên Hòa, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08824-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08824",
+  "unit_name": "Tam Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Lạc Kiều, xã tam Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://tamson.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "thôn Lạc Kiều, xã tam Sơn, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08842-hcc-1",
@@ -50961,6 +51306,40 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Thôn Lạc Kiều, xã Tam Sơn, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08848-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08848",
+  "unit_name": "Sông Lô",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Chiến Thắng, Xã Sông Lô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://songlo.phutho.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Thôn Chiến Thắng, Xã Sông Lô, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08866-hcc-1",

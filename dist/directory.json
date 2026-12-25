@@ -17086,7 +17086,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "05128-ubnd-1"
+    ]
    },
    {
     "unit_code": "05134",
@@ -17118,7 +17120,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "05152-ubnd-1"
+    ]
    },
    {
     "unit_code": "05158",
@@ -17134,7 +17138,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "05158-ubnd-1"
+    ]
    },
    {
     "unit_code": "05191",
@@ -17698,7 +17704,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "08023-hcc-1"
+     "08023-hcc-1",
+     "08023-ubnd-1"
     ]
    },
    {
@@ -17826,7 +17833,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "08143-ubnd-1"
+    ]
    },
    {
     "unit_code": "08152",
@@ -18030,7 +18039,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "08290-hcc-1"
+     "08290-hcc-1",
+     "08290-ubnd-1"
     ]
    },
    {
@@ -18064,7 +18074,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "08305-hcc-1"
+     "08305-hcc-1",
+     "08305-ubnd-1"
     ]
    },
    {
@@ -18767,7 +18778,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "08761-hcc-1"
+     "08761-hcc-1",
+     "08761-ubnd-1"
     ]
    },
    {
@@ -18839,7 +18851,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "08788-hcc-1"
+     "08788-hcc-1",
+     "08788-ubnd-1"
     ]
    },
    {
@@ -18874,7 +18887,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "08824-ubnd-1"
+    ]
    },
    {
     "unit_code": "08842",
@@ -18909,7 +18924,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "08848-hcc-1"
+     "08848-hcc-1",
+     "08848-ubnd-1"
     ]
    },
    {
