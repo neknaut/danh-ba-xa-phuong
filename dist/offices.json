@@ -171062,6 +171062,45 @@
   "address_full": "Ấp Tân Phong, xã Tân Phú, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28468-ubnd-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28468",
+  "unit_name": "Tân Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường huyện 53, ấp Tân Phong, xã Tân Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "xatanphu@dongthap.gov.vn",
+  "website": "https://tanphu.dongthap.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-82-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-82-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-82-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường huyện 53, ấp Tân Phong, xã Tân Phú, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28471-cong_an-1",
   "level": "xa",
   "province_code": "82",

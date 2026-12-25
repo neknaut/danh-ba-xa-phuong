@@ -10,6 +10,10 @@ Hai bản chép, mỗi dòng một trang (cột trang là tên miền):
   hay hộp thư cá nhân.
 Cơ quan đã có từ nguồn khác thì không nạp đè.
 
+Chạy lại không xóa, không ghi đè dòng đã có trong data/offices: nhiều dòng của các nguồn này được
+chép hoặc sửa tay thẳng trong data/offices (ghi chú, ngày kiểm tra, xác minh). Script chỉ thêm dòng
+chưa có; dòng bản chép lệch với dòng đã có thì in ra để sửa tay.
+
 Chỉ nạp địa chỉ theo địa giới sau 1/7/2025 (xem CLAUDE.md); dòng bị bỏ được in ra.
 
     python scripts/import_chan_trang.py
@@ -37,12 +41,30 @@ def row_source(r):
     return source_id(r.get("nguon") or r["trang"])
 
 
+def addr_key(a):
+    return " ".join(a.casefold().replace(",", " ").split()).strip(" .")
+
+
 def existing_ids(src_ids):
     """office_id đã có từ nguồn khác (không phải các nguồn của bản chép này)."""
     ids = set()
     for p in Path(OFFICES_DIR).glob("*.csv"):
         ids |= {r["office_id"] for r in read_csv(p) if r["source_id"] not in src_ids}
     return ids
+
+
+def merge_rows(existing, new):
+    """Giữ nguyên mọi dòng đã có của nguồn, chỉ thêm dòng mới. Trả về (dòng, các dòng lệch)."""
+    have = {r["office_id"]: r for r in existing}
+    out, diffs = list(existing), []
+    for r in new:
+        old = have.get(r["office_id"])
+        if old is None:
+            out.append(r)
+        elif addr_key(old["address"]) != addr_key(r["address"]):
+            diffs.append(f"{r['office_id']} ({r['source_id']}): bản chép '{r['address']}', "
+                         f"giữ dòng đã có '{old['address']}'")
+    return out, diffs
 
 
 def office(oid, level, code, unit, otype, name, addr, phone, email, site, src, notes):
@@ -95,15 +117,22 @@ def main():
             phone = re.split(r"\s*[;,]\s*|\s+-\s+", r["dien_thoai"])[0].strip()
             rows[(code, src)].append(office(oid, "xa", code, u, "ubnd", "", addr, phone, r["email"],
                                             r["trang"], src, notes))
-    total = 0
+    added, diffs = 0, []
     for (code, src), rs in sorted(rows.items()):
         out = OFFICES_DIR / f"{code}-{slug(provinces[code]['province_name'])}.csv"
-        if rs or out.exists():
-            replace_source_rows(out, src, rs, OFFICE_FIELDS)
-        total += len(rs)
-    print(f"Nạp {total} cơ quan từ chân trang trang chính thức; chưa nạp {len(skipped)} dòng:")
+        existing = [r for r in read_csv(out) if r["source_id"] == src] if out.exists() else []
+        merged, d = merge_rows(existing, rs)
+        diffs += d
+        if len(merged) != len(existing):
+            replace_source_rows(out, src, merged, OFFICE_FIELDS)
+            added += len(merged) - len(existing)
+    print(f"Thêm {added} cơ quan mới từ chân trang trang chính thức; chưa nạp {len(skipped)} dòng:")
     for s in skipped:
         print("  " + s)
+    if diffs:
+        print(f"{len(diffs)} dòng bản chép lệch với dòng đã có (giữ dòng đã có, sửa tay nếu cần):")
+        for d in diffs:
+            print("  " + d)
 
 
 if __name__ == "__main__":
