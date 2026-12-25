@@ -113494,6 +113494,35 @@
   "address_full": "26 đường Võ Thành Long, KP. 5, phường Thủ Dầu Một, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "25747-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25747",
+  "unit_name": "Thủ Dầu Một",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01, đường Quang Trung, phường Thủ Dầu Một",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Đường dây nóng ghi \"1900.866.665\" (tổng đài, không chép vào cột điện thoại).",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 01, đường Quang Trung, phường Thủ Dầu Một, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "25750-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -113673,6 +113702,40 @@
   "address_full": "56 đường Hùng Vương, KP. 4B, xã Dầu Tiếng, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "25777-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25777",
+  "unit_name": "Dầu Tiếng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 5, đường Lê Lợi, xã Dầu Tiếng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0974.666.499",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 5, đường Lê Lợi, xã Dầu Tiếng, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "25780-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -113789,6 +113852,40 @@
   "address_full": "Quốc lộ 13, Số 318, KP. 2, phường Bến Cát, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "25813-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25813",
+  "unit_name": "Bến Cát",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 30 Tháng 4, phường Bến Cát",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02743.559.732",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Đường 30 Tháng 4, phường Bến Cát, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "25819-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -113845,6 +113942,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "Đường N8, xã Bàu Bàng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "25822-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25822",
+  "unit_name": "Bàu Bàng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường N17-5A, xã Bàu Bàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0913.473.975",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Đường N17-5A, xã Bàu Bàng, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "25837-cong_an-1",
@@ -114065,6 +114196,40 @@
   "address_full": "14 đường Trần Quang Diệu, xã Phú Giáo, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "25858-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25858",
+  "unit_name": "Phú Giáo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 16A, đường Trần Quang Diệu, xã Phú Giáo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0964.809.126",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 16A, đường Trần Quang Diệu, xã Phú Giáo, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "25864-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -114181,6 +114346,40 @@
   "address_full": "DT747, KP. 7, phường Tân Uyên, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "25888-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25888",
+  "unit_name": "Tân Uyên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 1, phường Tân Uyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02743.686.970",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Khu phố 1, phường Tân Uyên, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "25891-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -114237,6 +114436,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "HL415, xã Bắc Tân Uyên, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "25906-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25906",
+  "unit_name": "Bắc Tân Uyên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 5, xã Bắc Tân Uyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02743.620.260",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Khu phố 5, xã Bắc Tân Uyên, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "25909-cong_an-1",
@@ -114384,6 +114617,40 @@
   "address_full": "Đường số 4, Khu Trung Tâm, phường Dĩ An, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "25942-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25942",
+  "unit_name": "Dĩ An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường số 10, phường Dĩ An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0789.269.979",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Đường số 10, phường Dĩ An, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "25945-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -114469,6 +114736,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "Đường Nguyễn Văn Tiết, phường Lái Thiêu, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "25966-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25966",
+  "unit_name": "Lái Thiêu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Phan Đình Phùng, phường Lái Thiêu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02743.787357",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Đường Phan Đình Phùng, phường Lái Thiêu, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "25969-cong_an-1",
@@ -119246,6 +119547,40 @@
   "address_full": "163 Bạch Đằng, phường Bà Rịa, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26560-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26560",
+  "unit_name": "Bà Rịa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "221 Cách mạng Tháng Tám, phường Bà Rịa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02543.711.781",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "221 Cách mạng Tháng Tám, phường Bà Rịa, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26566-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -119331,6 +119666,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "354 Hùng Vương, xã Ngãi Giao, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26575-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26575",
+  "unit_name": "Ngãi Giao",
+  "office_type": "hcc",
+  "name": "",
+  "address": "70 Trần Hưng Đạo, xã Ngãi Giao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0254.3881125",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "70 Trần Hưng Đạo, xã Ngãi Giao, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26584-cong_an-1",
@@ -119505,6 +119874,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "284 Quốc lộ 55, xã Hồ Tràm, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26620-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26620",
+  "unit_name": "Hồ Tràm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Hẻm 147, Quốc lộ 55, xã Hồ Tràm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918.509160",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Hẻm 147, Quốc lộ 55, xã Hồ Tràm, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26632-cong_an-1",
@@ -119739,6 +120142,40 @@
   "address_full": "Quốc lộ 55, Khu phố Thanh Bình, xã Đất Đỏ, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26680-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26680",
+  "unit_name": "Đất Đỏ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Lê Hồng Phong, ấp Hiệp Hòa, xã Đất Đỏ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982.919.392",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Đường Lê Hồng Phong, ấp Hiệp Hòa, xã Đất Đỏ, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26686-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -119839,6 +120276,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "Trường Chinh, Khu phố Vạn Hạnh, phường Phú Mỹ, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26704-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26704",
+  "unit_name": "Phú Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 412 Độc lập, phường Phú Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "025.43822239",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 412 Độc lập, phường Phú Mỹ, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26710-cong_an-1",
@@ -120025,6 +120496,40 @@
   "address_full": "10 Nguyễn Huệ, Đặc khu Côn Đảo, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26732-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26732",
+  "unit_name": "Côn Đảo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 28, Tôn Đức Thắng, đặc khu Côn Đảo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0254.3830.176",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 28, Tôn Đức Thắng, đặc khu Côn Đảo, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26737-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -120120,6 +120625,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "74 Hồ Tùng Mậu, phường Sài Gòn, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26740-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26740",
+  "unit_name": "Sài Gòn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "45 - 47 Lê Duẩn, phường Sài Gòn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.38234223",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "45 - 47 Lê Duẩn, phường Sài Gòn, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26743-cong_an-1",
@@ -120364,6 +120903,40 @@
   "address_full": "3 đường DN6, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26791-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26791",
+  "unit_name": "Đông Hưng Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 68, đường TTN14, phường Đông Hưng Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.38833587",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 68, đường TTN14, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26800-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -120522,6 +121095,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "371 Đoàn Kết, phường Thủ Đức, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26824-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26824",
+  "unit_name": "Thủ Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "2 Nguyễn Công Trứ, phường Thủ Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0903.131.683",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "2 Nguyễn Công Trứ, phường Thủ Đức, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26833-cong_an-1",
@@ -120785,6 +121392,40 @@
   "address_full": "338 Quang Trung, phường Gò Vấp, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26884-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26884",
+  "unit_name": "Gò Vấp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "332 (Số cũ 19) Quang Trung, phường Gò Vấp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.38941929",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "332 (Số cũ 19) Quang Trung, phường Gò Vấp, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26890-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -120928,6 +121569,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "182 Phan Văn Trị, phường Bình Thạnh, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26929-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26929",
+  "unit_name": "Bình Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 6 Phan Đăng Lưu, phường Bình Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.38417902",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 6 Phan Đăng Lưu, phường Bình Thạnh, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26944-cong_an-1",
@@ -121133,6 +121808,40 @@
   "address_full": "316 Trường Chinh, phường Tân Bình, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27004-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27004",
+  "unit_name": "Tân Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "387A Trường Chinh, phường Tân Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918.224.417",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "387A Trường Chinh, phường Tân Bình, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27007-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -121307,6 +122016,40 @@
   "address_full": "1 Huỳnh Văn Chính, phường Tân Phú, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27031-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27031",
+  "unit_name": "Tân Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "70A Thoại Ngọc Hầu, phường Tân Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.39739900",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "70A Thoại Ngọc Hầu, phường Tân Phú, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27043-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -121392,6 +122135,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "238 Nguyễn Đình Chính, phường Đức Nhuận, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27073-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27073",
+  "unit_name": "Phú Nhuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "159 Nguyễn Văn Trỗi, phường Phú Nhuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.38443921",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "159 Nguyễn Văn Trỗi, phường Phú Nhuận, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27094-cong_an-1",
@@ -121510,6 +122287,40 @@
   "address_full": "38 Nguyễn Thị Diệu, phường Xuân Hòa, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27139-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27139",
+  "unit_name": "Xuân Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "99 Trần Quốc Thảo (số cũ 101), phường Xuân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.39326868",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "99 Trần Quốc Thảo (số cũ 101), phường Xuân Hòa, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27142-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -121624,6 +122435,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "592 Bà Hạt, phường Diên Hồng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27169-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27169",
+  "unit_name": "Diên Hồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "1A Thành Thái, phường Diên Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983.035.141",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "1A Thành Thái, phường Diên Hồng, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27190-cong_an-1",
@@ -121742,6 +122587,40 @@
   "address_full": "117 Lạc Long Quân, phường Bình Thới, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27232-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27232",
+  "unit_name": "Bình Thới",
+  "office_type": "hcc",
+  "name": "",
+  "address": "270 Bình Thới, phường Bình Thới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.38580500",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "270 Bình Thới, phường Bình Thới, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27238-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -121798,6 +122677,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "51-53 Lê Quốc Hưng, phường Xóm Chiếu, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27259-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27259",
+  "unit_name": "Xóm Chiếu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "18 Đoàn Như Hài, phường Xóm Chiếu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.39431124",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "18 Đoàn Như Hài, phường Xóm Chiếu, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27265-cong_an-1",
@@ -121914,6 +122827,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "78-80-82 Bùi Hữu Nghĩa, phường An Đông, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27316-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27316",
+  "unit_name": "An Đông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "45 Phước Hưng, phường An Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0938.801.979",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "45 Phước Hưng, phường An Đông, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27343-cong_an-1",
@@ -122061,6 +123008,40 @@
   "address_full": "1470 Võ Văn Kiệt, phường Bình Tiên, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27373-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27373",
+  "unit_name": "Bình Tiên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "107 Cao Văn Lầu, phường Bình Tiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.38552700",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "107 Cao Văn Lầu, phường Bình Tiên, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27418-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -122088,6 +123069,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "93-95 Đào Cam Mộc, phường Chánh Hưng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27418-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27418",
+  "unit_name": "Chánh Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "39 Dương Bạch Mai, phường Chánh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.22206789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chính. Điểm tiếp nhận thứ nhất: 210-212 Âu Dương Lân, phường Chánh Hưng; điểm tiếp nhận thứ hai: 625-625A Hưng Phú, phường Chánh Hưng.",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "39 Dương Bạch Mai, phường Chánh Hưng, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27424-cong_an-1",
@@ -122332,6 +123347,40 @@
   "address_full": "2A đường số 1A, KDC Nam Hùng Vương, phường An Lạc, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27460-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27460",
+  "unit_name": "An Lạc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "521 Kinh Dương Vương, phường An Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983.132.123",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "521 Kinh Dương Vương, phường An Lạc, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27475-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -122448,6 +123497,40 @@
   "address_full": "39A đường số 8, phường Tân Mỹ, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27487-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27487",
+  "unit_name": "Tân Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 7 đường Tân Phú, phường Tân Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0902.157.779",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 7 đường Tân Phú, phường Tân Mỹ, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27496-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -122475,6 +123558,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "93 Nguyễn Văn Nì, xã Tân An Hội, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27496-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27496",
+  "unit_name": "Tân An Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "77 Tỉnh lộ 8, xã Tân An Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.38920318",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "77 Tỉnh lộ 8, xã Tân An Hội, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27508-cong_an-1",
@@ -122680,6 +123797,40 @@
   "address_full": "122 Lê Thị Hà, xã Hóc Môn, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27559-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27559",
+  "unit_name": "Hóc Môn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01, Lý Thường Kiệt, xã Hóc Môn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0901.345.346",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 01, Lý Thường Kiệt, xã Hóc Môn, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27568-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -122838,6 +123989,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "571 Nguyễn Hữu Trí, xã Tân Nhựt, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27595-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27595",
+  "unit_name": "Tân Nhựt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 79, đường Tân Túc, xã Tân Nhựt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0908.856.970",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 79, đường Tân Túc, xã Tân Nhựt, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27601-cong_an-1",
@@ -123043,6 +124228,40 @@
   "address_full": "1979 Huỳnh Tấn Phát, xã Nhà Bè, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27655-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27655",
+  "unit_name": "Nhà Bè",
+  "office_type": "hcc",
+  "name": "",
+  "address": "330 Nguyễn Bình, xã Nhà Bè",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028.36222444",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "330 Nguyễn Bình, xã Nhà Bè, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27658-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -123099,6 +124318,40 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "Đường Đào Cử, KP. Miễu Ba, xã Cần Giờ, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27664-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27664",
+  "unit_name": "Cần Giờ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 48 đường Lương Văn Nho, xã Cần Giờ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0906.869.606",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hcm-to-dia-ban-38-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Số 48 đường Lương Văn Nho, xã Cần Giờ, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27667-cong_an-1",
