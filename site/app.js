@@ -534,6 +534,9 @@ function setupSearch() {
   });
 }
 
+// Trang dùng hash làm đường dẫn nên liên kết bỏ qua chỉ chuyển tiêu điểm, không đổi hash.
+$("#skip").addEventListener("click", (e) => { e.preventDefault(); $("#main").focus(); });
+
 load().then(() => { setupSearch(); window.addEventListener("hashchange", route); route(); })
   .catch((err) => { $("#view").replaceChildren(el("p", {}, "Không tải được dữ liệu (" + err.message + "). Hãy tải lại trang.")); });
 
