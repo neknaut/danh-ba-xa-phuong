@@ -4480,7 +4480,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 25450-ubnd-1,xa,75,Đồng Nai,25450,Nha Bích,ubnd,,"QL 14, Ấp 2, xã Nha Bích",,,,ubnd-nhabich@dongnai.gov.vn,https://nhabich.dongnai.gov.vn,,,,,"QL 14, Ấp 2, xã Nha Bích, Thành phố Đồng Nai",trang-xa-75-2026,2026-12-23,
 25459-cong_an-1,xa,80,Tây Ninh,25459,Tân Ninh,cong_an,,"số 2 Trần Quốc Toàn, khu phố 15, phường Tân Ninh",,,,,,,,,,"số 2 Trần Quốc Toàn, khu phố 15, phường Tân Ninh, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25459-hcc-1,xa,80,Tây Ninh,25459,Tân Ninh,hcc,,"Số 82, đường Phạm Tung, phường Tân Ninh",,,02763811346,,,,,,,"Số 82, đường Phạm Tung, phường Tân Ninh, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
-25459-ubnd-1,xa,80,Tây Ninh,25459,Tân Ninh,ubnd,,"Số 381, đường 30/4, phường Tân Ninh",,,0276.3822157,ubndtanninh@tayninh.gov.vn,https://tanninh.tayninh.gov.vn,,,,,"Số 381, đường 30/4, phường Tân Ninh, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
+25459-ubnd-1,xa,80,Tây Ninh,25459,Tân Ninh,ubnd,,"Số 381, đường 30/4, phường Tân Ninh",,,0276.3822157,ubndtanninh@tayninh.gov.vn,https://tanninh.tayninh.gov.vn,,,,,"Số 381, đường 30/4, phường Tân Ninh, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025;trang-xa-80-2026,2026-12-23,
 25480-cong_an-1,xa,80,Tây Ninh,25480,Bình Minh,cong_an,,"đường lộ 10, khu phố Thạnh Trung, phường Bình Minh",,,,,,,,,,"đường lộ 10, khu phố Thạnh Trung, phường Bình Minh, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25480-hcc-1,xa,80,Tây Ninh,25480,Bình Minh,hcc,,"Số 601, đường Bời Lời, khu phố Ninh Thọ, phường Bình Minh",,,02763822293,,,,,,,"Số 601, đường Bời Lời, khu phố Ninh Thọ, phường Bình Minh, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,Văn bản ghi thêm 1 số điện thoại khác
 25480-ubnd-1,xa,80,Tây Ninh,25480,Bình Minh,ubnd,,"Số 601, Đường Bời Lời, Khu phố Ninh Lộc, phường Bình Minh",,,02763.828.287,ubndbinhminh@tayninh.gov.vn,https://binhminh.tayninh.gov.vn,,,,,"Số 601, Đường Bời Lời, Khu phố Ninh Lộc, phường Bình Minh, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -4498,16 +4498,19 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 25510-ubnd-1,xa,80,Tây Ninh,25510,Trà Vong,ubnd,,"ấp Dinh, xã Trà Vong",,,,,https://travong.tayninh.gov.vn,,,,,"ấp Dinh, xã Trà Vong, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 25516-cong_an-1,xa,80,Tây Ninh,25516,Tân Châu,cong_an,,"138 Lê Duẩn, ấp 4, xã Tân Châu",,,,,,,,,,"138 Lê Duẩn, ấp 4, xã Tân Châu, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25516-hcc-1,xa,80,Tây Ninh,25516,Tân Châu,hcc,,"Khu phố 3, xã Tân Châu",,,0963.334.698,,,,,,,"Khu phố 3, xã Tân Châu, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+25516-ubnd-1,xa,80,Tây Ninh,25516,Tân Châu,ubnd,,"Khu phố 3, xã Tân Châu, tỉnh Tây Ninh",,,,,,,,,,"Khu phố 3, xã Tân Châu, tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,
 25522-cong_an-1,xa,80,Tây Ninh,25522,Tân Đông,cong_an,,"tổ 19, ấp Đông Tiến, xã Tân Đông",,,,,,,,,,"tổ 19, ấp Đông Tiến, xã Tân Đông, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25522-hcc-1,xa,80,Tây Ninh,25522,Tân Đông,hcc,,"Ấp Đông Tiến, xã Tân Đông",,,0385703718,,,,,,,"Ấp Đông Tiến, xã Tân Đông, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 25522-ubnd-1,xa,80,Tây Ninh,25522,Tân Đông,ubnd,,"ấp Đông Tiến, xã Tân Đông",,,0276 3751126,ubndxtandong@tayninh.gov.vn,https://tandong.tayninh.gov.vn,,,,,"ấp Đông Tiến, xã Tân Đông, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 25525-cong_an-1,xa,80,Tây Ninh,25525,Tân Hội,cong_an,,"đường ĐT 785, tổ 2, ấp Hội An, xã Tân Hội",,,,,,,,,,"đường ĐT 785, tổ 2, ấp Hội An, xã Tân Hội, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25525-hcc-1,xa,80,Tây Ninh,25525,Tân Hội,hcc,,"Ấp Hội An, xã Tân Hội",,,0931796600,,,,,,,"Ấp Hội An, xã Tân Hội, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+25525-ubnd-1,xa,80,Tây Ninh,25525,Tân Hội,ubnd,,"Ấp Hội An, xã Tân Hội",,,,,,,,,,"Ấp Hội An, xã Tân Hội, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,
 25531-cong_an-1,xa,80,Tây Ninh,25531,Tân Hòa,cong_an,,"đường ĐT 794, tổ 8, ấp 2, xã Tân Hòa",,,,,,,,,,"đường ĐT 794, tổ 8, ấp 2, xã Tân Hòa, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25531-hcc-1,xa,80,Tây Ninh,25531,Tân Hòa,hcc,,"ĐT 794, ấp 2, xã Tân Hòa",,,02763.750.404,,,,,,,"ĐT 794, ấp 2, xã Tân Hòa, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 25531-ubnd-1,xa,80,Tây Ninh,25531,Tân Hòa,ubnd,,"Đường ĐT794, Ấp 2, xã Tân Hòa",,,02763.750404,xatanhoa@tayninh.gov.vn,https://tanhoa.tayninh.gov.vn,,,,,"Đường ĐT794, Ấp 2, xã Tân Hòa, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 25534-cong_an-1,xa,80,Tây Ninh,25534,Tân Thành,cong_an,,"tổ 11, ấp 4, xã Tân Thành",,,,,,,,,,"tổ 11, ấp 4, xã Tân Thành, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25534-hcc-1,xa,80,Tây Ninh,25534,Tân Thành,hcc,,"Ấp 4, xã Tân Thành",,,0986303364,,,,,,,"Ấp 4, xã Tân Thành, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+25534-ubnd-1,xa,80,Tây Ninh,25534,Tân Thành,ubnd,,"Ấp 4, xã Tân Thành",,,,,,,,,,"Ấp 4, xã Tân Thành, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,
 25549-cong_an-1,xa,80,Tây Ninh,25549,Tân Phú,cong_an,,"tổ 7, ấp Tân Hòa, xã Tân Phú",,,,,,,,,,"tổ 7, ấp Tân Hòa, xã Tân Phú, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25549-hcc-1,xa,80,Tây Ninh,25549,Tân Phú,hcc,,"Ấp Tân Tây, xã Tân Phú",,,0385837570,,,,,,,"Ấp Tân Tây, xã Tân Phú, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 25549-ubnd-1,xa,80,Tây Ninh,25549,Tân Phú,ubnd,,"ấp Tân Tây, xã Tân Phú",,,0276.3757.661,ubndtanphu@tayninh.gov.vn,https://tanphu.tayninh.gov.vn,,,,,"ấp Tân Tây, xã Tân Phú, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -4534,6 +4537,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 25591-ubnd-1,xa,80,Tây Ninh,25591,Phước Vinh,ubnd,,"Đường 788, ấp Phước Hưng, xã Phước Vinh",,,,ubndphuocvinh@tayninh.gov.vn,https://phuocvinh.tayninh.gov.vn,,,,,"Đường 788, ấp Phước Hưng, xã Phước Vinh, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 25606-cong_an-1,xa,80,Tây Ninh,25606,Hòa Hội,cong_an,,"ấp Hiệp Phước, xã Hòa Hội",,,,,,,,,,"ấp Hiệp Phước, xã Hòa Hội, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25606-hcc-1,xa,80,Tây Ninh,25606,Hòa Hội,hcc,,"Ấp Hiệp Phước, xã Hòa Hội",,,02763.784103,,,,,,,"Ấp Hiệp Phước, xã Hòa Hội, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+25606-ubnd-1,xa,80,Tây Ninh,25606,Hòa Hội,ubnd,,"Ấp Hiệp Phước, xã Hòa Hội",,,,,,,,,,"Ấp Hiệp Phước, xã Hòa Hội, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,
 25621-cong_an-1,xa,80,Tây Ninh,25621,Ninh Điền,cong_an,,"đường ĐT 781, ấp Thành Tây, xã Ninh Điền",,,,,,,,,,"đường ĐT 781, ấp Thành Tây, xã Ninh Điền, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25621-hcc-1,xa,80,Tây Ninh,25621,Ninh Điền,hcc,,"Tỉnh lộ 781, ấp Thành Tây, xã Ninh Điền",,,02763.783217,,,,,,,"Tỉnh lộ 781, ấp Thành Tây, xã Ninh Điền, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 25621-ubnd-1,xa,80,Tây Ninh,25621,Ninh Điền,ubnd,,"Tỉnh Lộ 781, ấp Thành Tây, xã Ninh Điền",,,02763878217,,https://ninhdien.tayninh.gov.vn,,,,,"Tỉnh Lộ 781, ấp Thành Tây, xã Ninh Điền, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -4542,6 +4546,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 25630-ubnd-1,xa,80,Tây Ninh,25630,Long Hoa,ubnd,,"Số 4, đường Phạm Văn Đồng, khu phố 4, phường Long Hoa",,,0276 3841238,ubndplonghoa@tayninh.gov.vn,https://longhoa.tayninh.gov.vn,,,,,"Số 4, đường Phạm Văn Đồng, khu phố 4, phường Long Hoa, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 25633-cong_an-1,xa,80,Tây Ninh,25633,Thanh Điền,cong_an,,"số 18, hẻm 10, đường Số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền",,,,,,,,,,"số 18, hẻm 10, đường Số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25633-hcc-1,xa,80,Tây Ninh,25633,Thanh Điền,hcc,,"Số 18, hẻm 10, đường số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền",,,0918.585875,,,,,,,"Số 18, hẻm 10, đường số 6, Lạc Long Quân, khu phố Hiệp Hòa, phường Thanh Điền, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+25633-ubnd-1,xa,80,Tây Ninh,25633,Thanh Điền,ubnd,,"Số 18, hẻm 10, đường số 6, lạc long quân, khu phố hiệp hòa, phường Thanh Điền",,,,,,,,,,"Số 18, hẻm 10, đường số 6, lạc long quân, khu phố hiệp hòa, phường Thanh Điền, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,
 25645-cong_an-1,xa,80,Tây Ninh,25645,Hòa Thành,cong_an,,"số 606 Quốc lộ 22B, khu phố Long Yên, phường Hòa Thành",,,,,,,,,,"số 606 Quốc lộ 22B, khu phố Long Yên, phường Hòa Thành, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25645-hcc-1,xa,80,Tây Ninh,25645,Hòa Thành,hcc,,,,,0276.3843774,,,,,,,,tn-ttpvhcc-2025,2026-12-23,"Văn bản ghi địa chỉ ở phường Long Thành Trung, không có trong danh mục xã hiện hành; Văn bản ghi thêm 1 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 430 khu phố Long Chí, phường Long Thành Trung); chưa nạp."
 25645-ubnd-1,xa,80,Tây Ninh,25645,Hòa Thành,ubnd,,"Số 18, đường 31, Phạm Hùng, Khu phố Long Chí, Phường Hòa Thành",,,02763843774,,https://hoathanh.tayninh.gov.vn,,,,,"Số 18, đường 31, Phạm Hùng, Khu phố Long Chí, Phường Hòa Thành, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -4564,6 +4569,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 25684-ubnd-1,xa,80,Tây Ninh,25684,Long Chữ,ubnd,,"ấp Long Hòa, xã Long Chữ",,,,,https://longchu.tayninh.gov.vn,,,,,"ấp Long Hòa, xã Long Chữ, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 25702-cong_an-1,xa,80,Tây Ninh,25702,Long Thuận,cong_an,,"ấp Long Hòa, xã Long Thuận",,,,,,,,,,"ấp Long Hòa, xã Long Thuận, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25702-hcc-1,xa,80,Tây Ninh,25702,Long Thuận,hcc,,"Ấp Long Hòa, xã Long Thuận",,,02763760339,,,,,,,"Ấp Long Hòa, xã Long Thuận, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+25702-ubnd-1,xa,80,Tây Ninh,25702,Long Thuận,ubnd,,"Ấp long Hoà, xã Long Thuận",,,,,,,,,,"Ấp long Hoà, xã Long Thuận, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,
 25708-cong_an-1,xa,80,Tây Ninh,25708,Trảng Bàng,cong_an,,"6 Lãnh Binh Tòng, khu phố Lộc An, phường Trảng Bàng",,,,,,,,,,"6 Lãnh Binh Tòng, khu phố Lộc An, phường Trảng Bàng, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 25708-hcc-1,xa,80,Tây Ninh,25708,Trảng Bàng,hcc,,"Số 3 đường Gia Long, khu phố Lộc An, phường Trảng Bàng",,,0918.353608,,,,,,,"Số 3 đường Gia Long, khu phố Lộc An, phường Trảng Bàng, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 25708-ubnd-1,xa,80,Tây Ninh,25708,Trảng Bàng,ubnd,,"Khu phố Lộc An, phường Trảng Bàng",,,02763.880.218,ubndtrangbang@tayninh.gov.vn,https://trangbang.tayninh.gov.vn,,,,,"Khu phố Lộc An, phường Trảng Bàng, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -5001,9 +5007,10 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 27727-ubnd-1,xa,80,Tây Ninh,27727,Hưng Điền,ubnd,,"Ấp Gò Pháo, xã Hưng Điền",,,,ubndhungdien@tayninh.gov.vn,https://hungdien.tayninh.gov.vn,,,,,"Ấp Gò Pháo, xã Hưng Điền, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 27736-cong_an-1,xa,80,Tây Ninh,27736,Vĩnh Thạnh,cong_an,,"đường Tân Hưng - Tân Thạnh, ấp Lò Gò, xã Vĩnh Thạnh",,,,,,,,,,"đường Tân Hưng - Tân Thạnh, ấp Lò Gò, xã Vĩnh Thạnh, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27736-hcc-1,xa,80,Tây Ninh,27736,Vĩnh Thạnh,hcc,,"Ấp Gò Gòn, xã Vĩnh Thạnh",,,02723.670.118,,,,,,,"Ấp Gò Gòn, xã Vĩnh Thạnh, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+27736-ubnd-1,xa,80,Tây Ninh,27736,Vĩnh Thạnh,ubnd,,"Ấp Gò Gòn, xã Vĩnh Thạnh",,,,,,,,,,"Ấp Gò Gòn, xã Vĩnh Thạnh, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở UBND xã Hưng Thạnh cũ
 27748-cong_an-1,xa,80,Tây Ninh,27748,Vĩnh Châu,cong_an,,"ấp Cà Dăm, xã Vĩnh Châu",,,,,,,,,,"ấp Cà Dăm, xã Vĩnh Châu, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27748-hcc-1,xa,80,Tây Ninh,27748,Vĩnh Châu,hcc,,"Ấp Vĩnh Ân, xã Vĩnh Châu",,,02723.987.450,,,,,,,"Ấp Vĩnh Ân, xã Vĩnh Châu, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
-27748-ubnd-1,xa,80,Tây Ninh,27748,Vĩnh Châu,ubnd,,"Ấp Vĩnh Ân, xã Vĩnh Châu",,,,mennv@tayninh.gov.vn,https://vinhchau.tayninh.gov.vn,,,,,"Ấp Vĩnh Ân, xã Vĩnh Châu, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
+27748-ubnd-1,xa,80,Tây Ninh,27748,Vĩnh Châu,ubnd,,"Ấp Vĩnh Ân, xã Vĩnh Châu",,,,mennv@tayninh.gov.vn,https://vinhchau.tayninh.gov.vn,,,,,"Ấp Vĩnh Ân, xã Vĩnh Châu, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025;trang-xa-80-2026,2026-12-23,Bài ghi kèm: trụ sở UBND xã Vĩnh Đại cũ
 27757-cong_an-1,xa,80,Tây Ninh,27757,Vĩnh Hưng,cong_an,,"46 Long Khốt, khu phố Măng Đa, xã Vĩnh Hưng",,,,,,,,,,"46 Long Khốt, khu phố Măng Đa, xã Vĩnh Hưng, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27757-hcc-1,xa,80,Tây Ninh,27757,Vĩnh Hưng,hcc,,"Đường 30/4 khu phố Măng Đa, xã Vĩnh Hưng",,,02723.848.510,,,,,,,"Đường 30/4 khu phố Măng Đa, xã Vĩnh Hưng, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 27757-ubnd-1,xa,80,Tây Ninh,27757,Vĩnh Hưng,ubnd,,"số 16, đường 30/4, ấp Măng Đa, xã Vĩnh Hưng",,,,camhuyen@tayninh.gov.vn,https://vinhhung.tayninh.gov.vn,,,,,"số 16, đường 30/4, ấp Măng Đa, xã Vĩnh Hưng, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -5017,12 +5024,13 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 27787-ubnd-1,xa,80,Tây Ninh,27787,Kiến Tường,ubnd,,"Số 12, đường 30/4, Phường Kiến Tường",,,,ubndkientuong@tayninh.gov.vn,https://kientuong.tayninh.gov.vn,,,,,"Số 12, đường 30/4, Phường Kiến Tường, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 27793-cong_an-1,xa,80,Tây Ninh,27793,Bình Hiệp,cong_an,,"ấp Ông Nhan Tây, xã Bình Hiệp",,,,,,,,,,"ấp Ông Nhan Tây, xã Bình Hiệp, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27793-hcc-1,xa,80,Tây Ninh,27793,Bình Hiệp,hcc,,"Ấp Ông Nhan Tây, xã Bình Hiệp",,,02723.951.085,,,,,,,"Ấp Ông Nhan Tây, xã Bình Hiệp, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,Văn bản ghi đặt tại trụ sở UBND xã Bình Hiệp
+27793-ubnd-1,xa,80,Tây Ninh,27793,Bình Hiệp,ubnd,,"Ấp Ông Nhan Tây, xã Bình Hiệp",,,,,,,,,,"Ấp Ông Nhan Tây, xã Bình Hiệp, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở cũ UBND xã Bình Hiệp
 27811-cong_an-1,xa,80,Tây Ninh,27811,Bình Hòa,cong_an,,ấp 1 xã Bình Hòa,,,,,,,,,,"ấp 1 xã Bình Hòa, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27811-hcc-1,xa,80,Tây Ninh,27811,Bình Hòa,hcc,,"Ấp Bình Nam, xã Bình Hòa",,,0945.484.539,,,,,,,"Ấp Bình Nam, xã Bình Hòa, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
-27811-ubnd-1,xa,80,Tây Ninh,27811,Bình Hòa,ubnd,,"Ấp Bình Nam, xã Bình Hòa",,,02723 841 545,ubndbinhhoa@tayninh.gov.vn,https://binhhoa.tayninh.gov.vn,,,,,"Ấp Bình Nam, xã Bình Hòa, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
+27811-ubnd-1,xa,80,Tây Ninh,27811,Bình Hòa,ubnd,,"Ấp Bình Nam, xã Bình Hòa",,,02723 841 545,ubndbinhhoa@tayninh.gov.vn,https://binhhoa.tayninh.gov.vn,,,,,"Ấp Bình Nam, xã Bình Hòa, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025;trang-xa-80-2026,2026-12-23,Bài ghi kèm: trụ sở UBND xã Bình Hòa Trung cũ
 27817-cong_an-1,xa,80,Tây Ninh,27817,Tuyên Thạnh,cong_an,,"ấp Sồ Đô, xã Tuyên Thạnh",,,,,,,,,,"ấp Sồ Đô, xã Tuyên Thạnh, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27817-hcc-1,xa,80,Tây Ninh,27817,Tuyên Thạnh,hcc,,"Ấp Sồ Đô, xã Tuyên Thạnh",,,02723.957.710,,,,,,,"Ấp Sồ Đô, xã Tuyên Thạnh, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,"Văn bản ghi đặt tại Trung tâm Văn hóa, thể thao và học tập cộng đồng xã Thạnh Hưng cũ"
-27817-ubnd-1,xa,80,Tây Ninh,27817,Tuyên Thạnh,ubnd,,"Ấp Sồ Đô, xã Tuyên Thạnh",,,,nhnhut@tayninh.gov.vn,https://tuyenthanh.tayninh.gov.vn,,,,,"Ấp Sồ Đô, xã Tuyên Thạnh, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
+27817-ubnd-1,xa,80,Tây Ninh,27817,Tuyên Thạnh,ubnd,,"Ấp Sồ Đô, xã Tuyên Thạnh",,,,nhnhut@tayninh.gov.vn,https://tuyenthanh.tayninh.gov.vn,,,,,"Ấp Sồ Đô, xã Tuyên Thạnh, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025;trang-xa-80-2026,2026-12-23,Bài ghi kèm: trụ sở cũ UBND xã Thạnh Hưng cũ
 27823-cong_an-1,xa,80,Tây Ninh,27823,Mộc Hóa,cong_an,,"đường Thủ Hoa Khuân, ấp Cả Đá, xã Mộc Hóa",,,,,,,,,,"đường Thủ Hoa Khuân, ấp Cả Đá, xã Mộc Hóa, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27823-hcc-1,xa,80,Tây Ninh,27823,Mộc Hóa,hcc,,"Ấp Bình Phong Thạnh 2, xã Mộc Hóa",,,0914.496.359,,,,,,,"Ấp Bình Phong Thạnh 2, xã Mộc Hóa, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 27823-ubnd-1,xa,80,Tây Ninh,27823,Mộc Hóa,ubnd,,"Đường 30/4, Ấp Cả Đá, xã Mộc Hóa",,,02723. 956 312,ubndmochoa@tayninh.gov.vn,https://mochoa.tayninh.gov.vn,,,,,"Đường 30/4, Ấp Cả Đá, xã Mộc Hóa, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -5040,6 +5048,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 27856-ubnd-1,xa,80,Tây Ninh,27856,Nhơn Ninh,ubnd,,"Ấp Bằng Lăng, xã Nhơn Ninh",,,02723767777,ubndnhonninh@tayninh.gov.vn,https://nhonninh.tayninh.gov.vn,,,,,"Ấp Bằng Lăng, xã Nhơn Ninh, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 27865-cong_an-1,xa,80,Tây Ninh,27865,Thạnh Hóa,cong_an,,"ấp Cái Vòm, xã Thạnh Hóa",,,,,,,,,,"ấp Cái Vòm, xã Thạnh Hóa, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27865-hcc-1,xa,80,Tây Ninh,27865,Thạnh Hóa,hcc,,"Ấp Tuyên Nhơn, xã Thạnh Hóa",,,02723.858.144,,,,,,,"Ấp Tuyên Nhơn, xã Thạnh Hóa, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+27865-ubnd-1,xa,80,Tây Ninh,27865,Thạnh Hóa,ubnd,,Ấp Tuyên Nhơn xã Thạnh Hóa,,,,,,,,,,"Ấp Tuyên Nhơn xã Thạnh Hóa, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở Huyện ủy Thạnh Hóa cũ
 27868-cong_an-1,xa,80,Tây Ninh,27868,Bình Thành,cong_an,,"ấp Thuận Hiệp, xã Bình Thành",,,,,,,,,,"ấp Thuận Hiệp, xã Bình Thành, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 27868-hcc-1,xa,80,Tây Ninh,27868,Bình Thành,hcc,,"Ấp Thuận Hiệp, xã Bình Thành",,,0911.256.881,,,,,,,"Ấp Thuận Hiệp, xã Bình Thành, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 27868-ubnd-1,xa,80,Tây Ninh,27868,Bình Thành,ubnd,,"ấp Thuận Hiệp, xã Bình Thành",,,,,https://binhthanh.tayninh.gov.vn,,,,,"ấp Thuận Hiệp, xã Bình Thành, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -5089,6 +5098,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 28003-ubnd-1,xa,80,Tây Ninh,28003,Lương Hòa,ubnd,,"Số 69, Đường tỉnh 830, ấp Xáng Lớn, xã Lương Hòa",,,02723 873064,ubnd_xaluonghoa@tayninh.gov.vn,https://luonghoa.tayninh.gov.vn,,,,,"Số 69, Đường tỉnh 830, ấp Xáng Lớn, xã Lương Hòa, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 28015-cong_an-1,xa,80,Tây Ninh,28015,Bình Đức,cong_an,,"ấp 3, xã Bình Đức",,,,,,,,,,"ấp 3, xã Bình Đức, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28015-hcc-1,xa,80,Tây Ninh,28015,Bình Đức,hcc,,"Số 7, đường Kênh mới, xã Bình Đức",,,02723.871.278,,,,,,,"Số 7, đường Kênh mới, xã Bình Đức, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+28015-ubnd-1,xa,80,Tây Ninh,28015,Bình Đức,ubnd,,"Số 7, đường Kênh mới, xã Bình Đức",,,,,,,,,,"Số 7, đường Kênh mới, xã Bình Đức, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở UBND xã Thạnh Đức cũ
 28018-cong_an-1,xa,80,Tây Ninh,28018,Mỹ Yên,cong_an,,"ấp Chánh, xã Mỹ Yên",,,,,,,,,,"ấp Chánh, xã Mỹ Yên, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28018-hcc-1,xa,80,Tây Ninh,28018,Mỹ Yên,hcc,,"Khu 1, Ấp Chợ-Phước Lợi, xã Mỹ Yên",,,02723.870.404,,,,,,,"Khu 1, Ấp Chợ-Phước Lợi, xã Mỹ Yên, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 28018-ubnd-1,xa,80,Tây Ninh,28018,Mỹ Yên,ubnd,,"Số 1, ĐT 835, Ấp Gò Đen, xã Mỹ Yên",,,02723.642.402,ubnd_xamyyen@tayninh.gov.vn,https://myyen.tayninh.gov.vn,,,,,"Số 1, ĐT 835, Ấp Gò Đen, xã Mỹ Yên, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -5097,10 +5107,12 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 28036-ubnd-1,xa,80,Tây Ninh,28036,Thủ Thừa,ubnd,,"ấp Thủ Khoa Thừa 5, xã Thủ Thừa",,,02723.864.215,ubndthuthua@tayninh.gov.vn,https://thuthua.tayninh.gov.vn,,,,,"ấp Thủ Khoa Thừa 5, xã Thủ Thừa, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 28051-cong_an-1,xa,80,Tây Ninh,28051,Mỹ Thạnh,cong_an,,"ấp Vàm Kinh, xã Mỹ Thạnh",,,,,,,,,,"ấp Vàm Kinh, xã Mỹ Thạnh, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28051-hcc-1,xa,80,Tây Ninh,28051,Mỹ Thạnh,hcc,,"đường tỉnh 817, ấp 4, xã Mỹ Thạnh",,,0853 864 472,,,,,,,"đường tỉnh 817, ấp 4, xã Mỹ Thạnh, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+28051-ubnd-1,xa,80,Tây Ninh,28051,Mỹ Thạnh,ubnd,,"đường tỉnh 817, ấp 4, xã Mỹ Thạnh",,,,,,,,,,"đường tỉnh 817, ấp 4, xã Mỹ Thạnh, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở UBND xã Mỹ Thạnh cũ
 28066-cong_an-1,xa,80,Tây Ninh,28066,Mỹ An,cong_an,,"Quốc lộ 62, ấp 3, xã Mỹ An",,,,,,,,,,"Quốc lộ 62, ấp 3, xã Mỹ An, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28066-hcc-1,xa,80,Tây Ninh,28066,Mỹ An,hcc,,"ấp 3, xã Mỹ An",,,02723 802204,,,,,,,"ấp 3, xã Mỹ An, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,Văn bản ghi đặt tại Khu dân cư vượt lũ xã Mỹ Phú
 28066-ubnd-1,xa,80,Tây Ninh,28066,Mỹ An,ubnd,,"Ấp 7, xã Mỹ An",,,,nbky@tayninh.gov.vn,https://myan.tayninh.gov.vn,,,,,"Ấp 7, xã Mỹ An, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 28072-hcc-1,xa,80,Tây Ninh,28072,Tân Long,hcc,,"đường tỉnh 817, ấp Long Thạnh, xã Tân Long",,,0916620757,,,,,,,"đường tỉnh 817, ấp Long Thạnh, xã Tân Long, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+28072-ubnd-1,xa,80,Tây Ninh,28072,Tân Long,ubnd,,"đường tỉnh 817, ấp 4, xã Tân Long",,,,,,,,,,"đường tỉnh 817, ấp 4, xã Tân Long, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở UBND xã Long Thạnh cũ
 28075-cong_an-1,xa,80,Tây Ninh,28075,Tân Trụ,cong_an,,"đường tỉnh 833, ấp Bình Điện, xã Tân Trụ",,,,,,,,,,"đường tỉnh 833, ấp Bình Điện, xã Tân Trụ, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28075-hcc-1,xa,80,Tây Ninh,28075,Tân Trụ,hcc,,"Đường Trương Gia Mô, Ấp Bình Hòa, xã Tân Trụ",,,02723.725.999,,,,,,,"Đường Trương Gia Mô, Ấp Bình Hòa, xã Tân Trụ, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 28075-ubnd-1,xa,80,Tây Ninh,28075,Tân Trụ,ubnd,,"Đường Trương Gia Mô, ấp Bình Hòa, xã Tân Trụ",,,02723 867130,ubndtantru@tayninh.gov.vn,https://tantru.tayninh.gov.vn,,,,,"Đường Trương Gia Mô, ấp Bình Hòa, xã Tân Trụ, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -5124,6 +5136,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 28132-ubnd-1,xa,80,Tây Ninh,28132,Mỹ Lệ,ubnd,,"Tỉnh lộ 830, xã Mỹ Lệ",,,,ubndxmyle@tayninh.gov.vn,https://myle.tayninh.gov.vn,,,,,"Tỉnh lộ 830, xã Mỹ Lệ, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 28138-cong_an-1,xa,80,Tây Ninh,28138,Tân Lân,cong_an,,"quốc lộ 50, ấp Nhà Thờ, xã Tân Lân",,,,,,,,,,"quốc lộ 50, ấp Nhà Thờ, xã Tân Lân, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28138-hcc-1,xa,80,Tây Ninh,28138,Tân Lân,hcc,,"Quốc lộ 50, ấp Nhà Thờ, xã Tân Lân",,,02723.881.031,,,,,,,"Quốc lộ 50, ấp Nhà Thờ, xã Tân Lân, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
+28138-ubnd-1,xa,80,Tây Ninh,28138,Tân Lân,ubnd,,"Quốc Lộ 50, ấp Nhà Thờ, xã Tân Lân",,,,,,,,,,"Quốc Lộ 50, ấp Nhà Thờ, xã Tân Lân, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở UBND xã Tân Lân cũ
 28144-cong_an-1,xa,80,Tây Ninh,28144,Long Hựu,cong_an,,"ấp Cầu Ngang, xã Long Hựu",,,,,,,,,,"ấp Cầu Ngang, xã Long Hựu, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28144-hcc-1,xa,80,Tây Ninh,28144,Long Hựu,hcc,,"ĐT 826B, ấp Cầu Ngang, xã Long Hựu",,,02723.884.012,,,,,,,"ĐT 826B, ấp Cầu Ngang, xã Long Hựu, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,
 28144-ubnd-1,xa,80,Tây Ninh,28144,Long Hựu,ubnd,,"Ấp Cầu Ngang, xã Long Hựu",,,0272 3884 012,ubndlonghuu@tayninh.gov.vn,https://longhuu.tayninh.gov.vn,,,,,"Ấp Cầu Ngang, xã Long Hựu, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -5144,6 +5157,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 28207-ubnd-1,xa,80,Tây Ninh,28207,Tân Tập,ubnd,,"Đường tỉnh 830, ấp Tân Đông, xã Tân Tập",,,02723.876.026,ubndtantap@tayninh.gov.vn,https://tantap.tayninh.gov.vn,,,,,"Đường tỉnh 830, ấp Tân Đông, xã Tân Tập, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 28210-cong_an-1,xa,80,Tây Ninh,28210,Tầm Vu,cong_an,,"2 Trần Văn Giàu, khu phố 2, xã Tầm Vu",,,,,,,,,,"2 Trần Văn Giàu, khu phố 2, xã Tầm Vu, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28210-hcc-1,xa,80,Tây Ninh,28210,Tầm Vu,hcc,,"307A Đỗ Tường Tự, khu phố 2, xã Tầm Vu",,,02723.877.060,,,,,,,"307A Đỗ Tường Tự, khu phố 2, xã Tầm Vu, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,Văn bản ghi đặt tại TTHCC huyện Châu Thành cũ
+28210-ubnd-1,xa,80,Tây Ninh,28210,Tầm Vu,ubnd,,"307 A Đỗ Tường Tự, khu phố 2, xã Tầm Vu",,,,,,,,,,"307 A Đỗ Tường Tự, khu phố 2, xã Tầm Vu, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở UBND huyện Châu Thành cũ
 28222-cong_an-1,xa,80,Tây Ninh,28222,Vĩnh Công,cong_an,,"đường Lộ Dừa, ấp Vĩnh Bình",,,,,,,,,,"đường Lộ Dừa, ấp Vĩnh Bình, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28222-hcc-1,xa,80,Tây Ninh,28222,Vĩnh Công,hcc,,"đường tỉnh 827, ấp 8, xã Vĩnh Công",,,02723.877.097,,,,,,,"đường tỉnh 827, ấp 8, xã Vĩnh Công, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,Văn bản ghi đặt tại UBND xã Vĩnh Công cũ
 28222-ubnd-1,xa,80,Tây Ninh,28222,Vĩnh Công,ubnd,,"Đường 827, ấp Bình Công, xã Vĩnh Công",,,02723 877 097,bbtxvcong@tayninh.gov.vn,https://vinhcong.tayninh.gov.vn,,,,,"Đường 827, ấp Bình Công, xã Vĩnh Công, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
@@ -5152,6 +5166,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 28225-ubnd-1,xa,80,Tây Ninh,28225,Thuận Mỹ,ubnd,,"Ấp Bình Trị 1, xã Thuận Mỹ",,,,ubndthuanmy@tayninh.gov.vn,https://thuanmy.tayninh.gov.vn,,,,,"Ấp Bình Trị 1, xã Thuận Mỹ, Tỉnh Tây Ninh",trang-xa-80-2026,2026-12-23,
 28243-cong_an-1,xa,80,Tây Ninh,28243,An Lục Long,cong_an,,"đường TL 827c, ấp Mỹ Xuân, xã An Lục Long",,,,,,,,,,"đường TL 827c, ấp Mỹ Xuân, xã An Lục Long, Tỉnh Tây Ninh",tn-ca-96-2025,2026-12-23,
 28243-hcc-1,xa,80,Tây Ninh,28243,An Lục Long,hcc,,"Đường 827C, ấp Long Thành, xã An Lục Long",,,02723.877.013,,,,,,,"Đường 827C, ấp Long Thành, xã An Lục Long, Tỉnh Tây Ninh",tn-ttpvhcc-2025,2026-12-23,Văn bản ghi đặt tại UBND xã Long Trì cũ
+28243-ubnd-1,xa,80,Tây Ninh,28243,An Lục Long,ubnd,,"Đường 827C, ấp Long Thành, xã An Lục Long",,,,,,,,,,"Đường 827C, ấp Long Thành, xã An Lục Long, Tỉnh Tây Ninh",ct-tn-ubnd-96-2025,2026-12-23,Bài ghi kèm: trụ sở UBND xã Long Trì cũ
 28249-cong_an-1,xa,82,Đồng Tháp,28249,Đạo Thạnh,cong_an,,"Số 143, đường Tết Mậu Thân, phường Đạo Thạnh",,,02733 874 088,,,,,,,"Số 143, đường Tết Mậu Thân, phường Đạo Thạnh, Tỉnh Đồng Tháp",dt-ca-102-2025,2026-12-25,
 28249-hcc-1,xa,82,Đồng Tháp,28249,Đạo Thạnh,hcc,,"555A Lý Thường Kiệt, phường Đạo Thạnh",,,0273 387 2791,,,,,,,"555A Lý Thường Kiệt, phường Đạo Thạnh, Tỉnh Đồng Tháp",dt-ttpvhcc-103-2025,2026-12-25,
 28249-ubnd-1,xa,82,Đồng Tháp,28249,Đạo Thạnh,ubnd,,"555A đường Lý Thường Kiệt, phường Đạo Thạnh",,,02733.872791,phuongdaothanh@dongthap.gov.vn,https://daothanh.dongthap.gov.vn,,,,,"555A đường Lý Thường Kiệt, phường Đạo Thạnh, Tỉnh Đồng Tháp",trang-xa-82-2026,2026-12-23,
