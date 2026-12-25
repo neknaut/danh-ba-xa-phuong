@@ -103100,6 +103100,151 @@
   "address_full": "Số 09 Thuận Ninh, phường Quy Nhơn Bắc, Tỉnh Gia Lai"
  },
  {
+  "office_id": "21583-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21583",
+  "unit_name": "Quy Nhơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 32 Nguyễn Huệ, phường Quy Nhơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 32 Nguyễn Huệ, phường Quy Nhơn, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21589-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21589",
+  "unit_name": "Quy Nhơn Tây",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 242 Âu cơ, phường Quy Nhơn Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 242 Âu cơ, phường Quy Nhơn Tây, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21592-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21592",
+  "unit_name": "Quy Nhơn Nam",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 146-148 Cần Vương, phường Quy Nhơn Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 146-148 Cần Vương, phường Quy Nhơn Nam, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21601-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21601",
+  "unit_name": "Quy Nhơn Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Trụ sở Ban Quản lý Khu kinh tế tỉnh Bình Định trước đây (Số 281 Trần Hưng Đạo)",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Trụ sở Ban Quản lý Khu kinh tế tỉnh Bình Định trước đây (Số 281 Trần Hưng Đạo), Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21609-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21609",
+  "unit_name": "An Lão",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 35 Nguyễn Lữ, xã An Lão",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 35 Nguyễn Lữ, xã An Lão, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "21616-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -103137,6 +103282,151 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Thôn 3, xã An Vinh, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21622-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21622",
+  "unit_name": "An Toàn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 1, xã An Toàn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn 1, xã An Toàn, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21628-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21628",
+  "unit_name": "An Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Xuân Phong Bắc, xã An Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Xuân Phong Bắc, xã An Hòa, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21640-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21640",
+  "unit_name": "Bồng Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 6 đường 28/3, phường Bồng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 6 đường 28/3, phường Bồng Sơn, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21655-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21655",
+  "unit_name": "Hoài Nhơn Bắc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 282 Nguyễn Chí Thanh, khu phố Tân Thành 1, phường Hoài Nhơn Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 282 Nguyễn Chí Thanh, khu phố Tân Thành 1, phường Hoài Nhơn Bắc, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21661-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21661",
+  "unit_name": "Hoài Nhơn Tây",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 214 đường Bùi Đức Sơn, khu phố Tấn Thạnh 1, phường Hoài Nhơn Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 214 đường Bùi Đức Sơn, khu phố Tấn Thạnh 1, phường Hoài Nhơn Tây, Tỉnh Gia Lai"
  },
  {
   "office_id": "21664-ubnd-1",
@@ -103183,6 +103473,35 @@
   "address_full": "Tổ dân phố Tài Lương, phường Hoài Nhơn, Tỉnh Gia Lai"
  },
  {
+  "office_id": "21670-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21670",
+  "unit_name": "Hoài Nhơn Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 50 Văn Tiến Dũng, khu phố Nhuận An Đông, phường Hoài Nhơn Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 50 Văn Tiến Dũng, khu phố Nhuận An Đông, phường Hoài Nhơn Đông, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "21673-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -103222,6 +103541,644 @@
   "address_full": "Số 2376 Quang Trung, phường Hoài Nhơn Nam, Tỉnh Gia Lai"
  },
  {
+  "office_id": "21688-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21688",
+  "unit_name": "Hoài Ân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 4 Lê Duẩn, xã Hoài Ân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 4 Lê Duẩn, xã Hoài Ân, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21697-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21697",
+  "unit_name": "Ân Hảo",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vạn Hòa, xã Ân Hảo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Vạn Hòa, xã Ân Hảo, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21703-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21703",
+  "unit_name": "Vạn Đức",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thế Thạnh 2, xã Vạn Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Thế Thạnh 2, xã Vạn Đức, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21715-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21715",
+  "unit_name": "Ân Tường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Liên Hội, xã Ân Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Liên Hội, xã Ân Tường, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21727-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21727",
+  "unit_name": "Kim Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Kim Sơn, xã Kim Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Kim Sơn, xã Kim Sơn, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21730-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21730",
+  "unit_name": "Phù Mỹ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 09 đường 02 tháng 9, xã Phù Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 09 đường 02 tháng 9, xã Phù Mỹ, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21733-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21733",
+  "unit_name": "Bình Dương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 78 đường Nguyễn Nhạc, xã Bình Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 78 đường Nguyễn Nhạc, xã Bình Dương, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21739-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21739",
+  "unit_name": "Phù Mỹ Bắc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vạn An, xã Phù Mỹ Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Vạn An, xã Phù Mỹ Bắc, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21751-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21751",
+  "unit_name": "Phù Mỹ Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Chánh Giáo, xã Phù Mỹ Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Chánh Giáo, xã Phù Mỹ Đông, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21757-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21757",
+  "unit_name": "Phù Mỹ Tây",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trung Hội, xã Phù Mỹ Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Trung Hội, xã Phù Mỹ Tây, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21769-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21769",
+  "unit_name": "An Lương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Chánh Thiện, xã An Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Chánh Thiện, xã An Lương, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21775-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21775",
+  "unit_name": "Phù Mỹ Nam",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đại Thuận, xã Phù Mỹ Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Đại Thuận, xã Phù Mỹ Nam, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21786-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21786",
+  "unit_name": "Vĩnh Thạnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 140 Nguyễn Huệ, xã Vĩnh Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 140 Nguyễn Huệ, xã Vĩnh Thạnh, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21787-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21787",
+  "unit_name": "Vĩnh Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn K2, xã Vĩnh Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn K2, xã Vĩnh Sơn, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21796-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21796",
+  "unit_name": "Vĩnh Thịnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vĩnh Khương, xã Vĩnh Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Vĩnh Khương, xã Vĩnh Thịnh, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21805-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21805",
+  "unit_name": "Vĩnh Quang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Định Thái, xã Vĩnh Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Định Thái, xã Vĩnh Quang, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21808-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21808",
+  "unit_name": "Tây Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 59 Phan Đình Phùng, xã Tây Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 59 Phan Đình Phùng, xã Tây Sơn, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21817-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21817",
+  "unit_name": "Bình Hiệp",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thuận Nhứt, xã Bình Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Thuận Nhứt, xã Bình Hiệp, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21820-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21820",
+  "unit_name": "Bình Khê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thượng Giang 2, xã Bình Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Thượng Giang 2, xã Bình Khê, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21829-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21829",
+  "unit_name": "Bình An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trường Định 2, xã Bình An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Trường Định 2, xã Bình An, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21835-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21835",
+  "unit_name": "Bình Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hòa Trung, xã Bình Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Hòa Trung, xã Bình Phú, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21853-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21853",
+  "unit_name": "Phù Cát",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 141 Quang Trung, xã Phù Cát",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 141 Quang Trung, xã Phù Cát, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "21859-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -103254,6 +104211,35 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Thôn Gia Thạnh, xã Đề Gi, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21868-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21868",
+  "unit_name": "Hội Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn An Điềm, xã Hội Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn An Điềm, xã Hội Sơn, Tỉnh Gia Lai"
  },
  {
   "office_id": "21871-ubnd-1",
@@ -103334,6 +104320,64 @@
   "address_full": "Thôn Cát Hải Nam, xã Cát Tiến, Tỉnh Gia Lai"
  },
  {
+  "office_id": "21892-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21892",
+  "unit_name": "Xuân An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Xuân An, xã Xuân An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Xuân An, xã Xuân An, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21901-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21901",
+  "unit_name": "Ngô Mây",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vĩnh Phú, xã Ngô Mây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Vĩnh Phú, xã Ngô Mây, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "21907-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -103373,6 +104417,64 @@
   "address_full": "78 Lê Hồng Phong, phường Bình Định, Tỉnh Gia Lai"
  },
  {
+  "office_id": "21910-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21910",
+  "unit_name": "An Nhơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 82 Huỳnh Đăng Thơ, tổ dân phố Đông Phương Danh, phường An Nhơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 82 Huỳnh Đăng Thơ, tổ dân phố Đông Phương Danh, phường An Nhơn, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21925-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21925",
+  "unit_name": "An Nhơn Bắc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố Trung Lý, phường An Nhơn Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Tổ dân phố Trung Lý, phường An Nhơn Bắc, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "21934-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -103405,6 +104507,238 @@
   },
   "province_name": "Gia Lai",
   "address_full": "244 Trường Chinh, phường An Nhơn Đông, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21940-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21940",
+  "unit_name": "An Nhơn Tây",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 331 đường ĐT638, thôn Tân Lập, xã An Nhơn Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 331 đường ĐT638, thôn Tân Lập, xã An Nhơn Tây, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21943-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21943",
+  "unit_name": "An Nhơn Nam",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "182 Lê Quý Đôn, phường An Nhơn Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "182 Lê Quý Đôn, phường An Nhơn Nam, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21952-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21952",
+  "unit_name": "Tuy Phước",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "290 Nguyễn Huệ, xã Tuy Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "290 Nguyễn Huệ, xã Tuy Phước, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21964-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21964",
+  "unit_name": "Tuy Phước Bắc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Định Thiện Tây, xã Tuy Phước Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Định Thiện Tây, xã Tuy Phước Bắc, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21970-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21970",
+  "unit_name": "Tuy Phước Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Phụng Sơn, xã Tuy Phước Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Phụng Sơn, xã Tuy Phước Đông, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21985-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21985",
+  "unit_name": "Tuy Phước Tây",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn An Sơn 1, xã Tuy Phước Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn An Sơn 1, xã Tuy Phước Tây, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21994-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21994",
+  "unit_name": "Vân Canh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 525 Quang Trung, Thịnh Văn 2, xã Vân Canh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 525 Quang Trung, Thịnh Văn 2, xã Vân Canh, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "21997-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "21997",
+  "unit_name": "Canh Liên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Hà Giao, xã Canh Liên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Hà Giao, xã Canh Liên, Tỉnh Gia Lai"
  },
  {
   "office_id": "22-cong_an-1",
@@ -113700,6 +115034,35 @@
   "address_full": "Thôn Ya Xiêr, Xã Ya Ly, Tỉnh Quảng Ngãi"
  },
  {
+  "office_id": "23563-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23563",
+  "unit_name": "Diên Hồng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 18B đường Wừu, phường Diên Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 18B đường Wừu, phường Diên Hồng, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "23575-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -113773,6 +115136,151 @@
   "address_full": "811 Phạm Văn Đồng, Phường Thống Nhất, Tỉnh Gia Lai"
  },
  {
+  "office_id": "23586-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23586",
+  "unit_name": "Hội Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 188 đường Trường Chinh, phường Hội Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 188 đường Trường Chinh, phường Hội Phú, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23590-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23590",
+  "unit_name": "Biển Hồ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "303 Tôn Đức Thắng - Thôn 3 xã Biển Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "303 Tôn Đức Thắng - Thôn 3 xã Biển Hồ, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23602-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23602",
+  "unit_name": "An Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc lộ 19, phường An Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Quốc lộ 19, phường An Phú, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23611-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23611",
+  "unit_name": "Gào",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng C, xã Gào",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng C, xã Gào, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23614-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23614",
+  "unit_name": "An Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 1610 đường Quang Trung, phường An Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 1610 đường Quang Trung, phường An Bình, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "23617-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -113812,6 +115320,35 @@
   "address_full": "1356 Quang Trung, phường An Khê, Tỉnh Gia Lai"
  },
  {
+  "office_id": "23629-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23629",
+  "unit_name": "Cửu An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn An Điền Nam, xã Cửu An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn An Điền Nam, xã Cửu An, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "23638-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -113849,6 +115386,151 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Số 48, đường Trần Hưng Đạo, thôn 7, xã Kbang, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23644-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23644",
+  "unit_name": "Đak Rong",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Kon Lanh, xã Đak Rong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Kon Lanh, xã Đak Rong, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23647-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23647",
+  "unit_name": "Sơn Lang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 6, xã Sơn Lang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn 6, xã Sơn Lang, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23650-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23650",
+  "unit_name": "Krong",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Sơ Lam, xã Krong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Sơ Lam, xã Krong, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23674-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23674",
+  "unit_name": "Kông Bơ La",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tỉnh lộ 669, xã Kông Bơ La",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Tỉnh lộ 669, xã Kông Bơ La, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23677-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23677",
+  "unit_name": "Đak Đoa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "68 Trần Hưng Đạo, xã Đak Đoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "68 Trần Hưng Đạo, xã Đak Đoa, Tỉnh Gia Lai"
  },
  {
   "office_id": "23701-ubnd-1",
@@ -113895,6 +115577,180 @@
   "address_full": "Thôn Ktu, xã Kon Gang, Tỉnh Gia Lai"
  },
  {
+  "office_id": "23710-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23710",
+  "unit_name": "Ia Băng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Broch, xã Ia Băng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Broch, xã Ia Băng, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23714-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23714",
+  "unit_name": "KDang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Botgrek, xã KDang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Botgrek, xã KDang, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23722-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23722",
+  "unit_name": "Chư Păh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "31 Trần phú, xã Chư Păh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "31 Trần phú, xã Chư Păh, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23728-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23728",
+  "unit_name": "Ia Khươl",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đại an, xã Ia Khươl",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Đại an, xã Ia Khươl, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23734-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23734",
+  "unit_name": "Ia Ly",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố 2, xã Ia Ly",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Tổ dân phố 2, xã Ia Ly, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23737-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23737",
+  "unit_name": "Ia Mơ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Klăh, xã Ia Mơ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Klăh, xã Ia Mơ, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "23749-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -113934,6 +115790,64 @@
   "address_full": "Làng Mrông Yố 2, xã Ia Phí, Tỉnh Gia Lai"
  },
  {
+  "office_id": "23764-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23764",
+  "unit_name": "Ia Grai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 298 đường Hùng Vương, xã Ia Grai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 298 đường Hùng Vương, xã Ia Grai, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23767-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23767",
+  "unit_name": "Ia Hrung",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tân Lập, xã Ia Hrung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Tân Lập, xã Ia Hrung, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "23788-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -113966,6 +115880,64 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Làng Lang, xã Ia Chia, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23794-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23794",
+  "unit_name": "Mang Yang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "26 Trần Phú, xã Mang Yang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "26 Trần Phú, xã Mang Yang, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23798-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23798",
+  "unit_name": "Ayun",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 3, xã Ayun",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn 3, xã Ayun, Tỉnh Gia Lai"
  },
  {
   "office_id": "23799-ubnd-1",
@@ -114012,6 +115984,35 @@
   "address_full": "Thôn Nhơn Tân, xã Hra, Tỉnh Gia Lai"
  },
  {
+  "office_id": "23812-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23812",
+  "unit_name": "Lơ Pang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Chuk, xã Lơ Pang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Chuk, xã Lơ Pang, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "23824-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -114049,6 +116050,35 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Đường Lê Hồng Phong, xã Kông Chro, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23830-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23830",
+  "unit_name": "Chư Krey",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 6, xã Chư Krey",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn 6, xã Chư Krey, Tỉnh Gia Lai"
  },
  {
   "office_id": "23833-ubnd-1",
@@ -114090,6 +116120,441 @@
   "address_full": "Làng Hưnh Dơng, xã Ya Ma, Tỉnh Gia Lai"
  },
  {
+  "office_id": "23839-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23839",
+  "unit_name": "SRó",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Quel, xã SRó",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Quel, xã SRó, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23842-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23842",
+  "unit_name": "Đăk Song",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Blà, xã Đăk Song",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Blà, xã Đăk Song, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23851-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23851",
+  "unit_name": "Chơ Long",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Trường Sơn Đông, xã Chơ Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Đường Trường Sơn Đông, xã Chơ Long, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23857-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23857",
+  "unit_name": "Đức Cơ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 178 đường Quang Trung, xã Đức Cơ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 178 đường Quang Trung, xã Đức Cơ, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23866-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23866",
+  "unit_name": "Ia Krêl",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thống Nhất, xã Ia Krêl",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Thống Nhất, xã Ia Krêl, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23869-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23869",
+  "unit_name": "Ia Dơk",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Sung le kắt, xã Ia Dơk",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Sung le kắt, xã Ia Dơk, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23872-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23872",
+  "unit_name": "Ia Dom",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Mook Đen 1, xã Ia Dom",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Mook Đen 1, xã Ia Dom, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23884-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23884",
+  "unit_name": "Ia Nan",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Nú, xã Ia Nan",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Nú, xã Ia Nan, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23887-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23887",
+  "unit_name": "Chư Prông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "16 Trần Phú, xã Chư Prông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "16 Trần Phú, xã Chư Prông, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23896-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23896",
+  "unit_name": "Bàu Cạn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc lộ 19, xã Bàu Cạn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Quốc lộ 19, xã Bàu Cạn, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23908-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23908",
+  "unit_name": "Ia Tôr",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Ó Kly, xã Ia Tôr",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Ó Kly, xã Ia Tôr, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23911-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23911",
+  "unit_name": "Ia Boòng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Sơ, xã Ia Boòng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Sơ, xã Ia Boòng, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23917-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23917",
+  "unit_name": "Ia Púch",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Goòng, xã Ia Púch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Goòng, xã Ia Púch, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23926-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23926",
+  "unit_name": "Ia Pia",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Hle, xã Ia Pia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Hle, xã Ia Pia, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23935-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23935",
+  "unit_name": "Ia Lâu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng Piơr 1, xã Ia Lâu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng Piơr 1, xã Ia Lâu, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "23941-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -114127,6 +116592,64 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Số 761 Đường Hùng Vương, xã Chư Sê, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23942-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23942",
+  "unit_name": "Chư Pưh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "05 Nguyễn Tất Thành, xã Chư Pưh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "05 Nguyễn Tất Thành, xã Chư Pưh, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23947-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23947",
+  "unit_name": "Bờ Ngoong",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đồng Tâm, xã Bờ Ngoong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Đồng Tâm, xã Bờ Ngoong, Tỉnh Gia Lai"
  },
  {
   "office_id": "23954-ubnd-1",
@@ -114171,6 +116694,122 @@
   },
   "province_name": "Gia Lai",
   "address_full": "Làng Ser Dơ Mó, Xã Al Bá, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23971-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23971",
+  "unit_name": "Ia Hrú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Cơ sở 1: Thôn Tao Chor, xã Ia Hrú Cơ sở 2: Thôn Tung Blai, xã Ia Hrú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Cơ sở 1: Thôn Tao Chor, xã Ia Hrú Cơ sở 2: Thôn Tung Blai, xã Ia Hrú, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23977-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23977",
+  "unit_name": "Ia Ko",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Làng O Bung, xã Ia Ko",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Làng O Bung, xã Ia Ko, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23986-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23986",
+  "unit_name": "Ia Le",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Phú An, xã Ia Le",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Phú An, xã Ia Le, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "23995-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "23995",
+  "unit_name": "Đak Pơ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 88 đường Nguyễn Tất Thành, xã Đak Pơ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 88 đường Nguyễn Tất Thành, xã Đak Pơ, Tỉnh Gia Lai"
  },
  {
   "office_id": "24-cong_an-1",
@@ -114813,6 +117452,180 @@
   "address_full": "Thôn An Quý, xã Ya Hội, Tỉnh Gia Lai"
  },
  {
+  "office_id": "24013-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24013",
+  "unit_name": "Pờ Tó",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 3, xã Pờ Tó",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn 3, xã Pờ Tó, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24022-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24022",
+  "unit_name": "Ia Pa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "04 Quang Trung, xã Ia Pa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "04 Quang Trung, xã Ia Pa, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24028-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24028",
+  "unit_name": "Ia Tul",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bôn Biah B, xã Ia Tul",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Bôn Biah B, xã Ia Tul, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24043-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24043",
+  "unit_name": "Phú Thiện",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "05 Quang Trung, xã Phú Thiện",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "05 Quang Trung, xã Phú Thiện, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24044-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24044",
+  "unit_name": "Ayun Pa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 63 đường Nguyễn Huệ, phường Ayun Pa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Số 63 đường Nguyễn Huệ, phường Ayun Pa, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24049-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24049",
+  "unit_name": "Chư A Thai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Glung B, xã Chư A Thai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Glung B, xã Chư A Thai, Tỉnh Gia Lai"
+ },
+ {
   "office_id": "24061-ubnd-1",
   "level": "xa",
   "province_code": "52",
@@ -114850,6 +117663,122 @@
   },
   "province_name": "Gia Lai",
   "address_full": "thôn Sô Ma Lơng, xã Ia Hiao, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24073-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24073",
+  "unit_name": "Ia Sao",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bôn H' Liếp, xã Ia Sao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Bôn H' Liếp, xã Ia Sao, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24076-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24076",
+  "unit_name": "Phú Túc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "45 Trần Hưng Đạo, xã Phú Túc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "45 Trần Hưng Đạo, xã Phú Túc, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24109-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24109",
+  "unit_name": "Uar",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Thanh Bình, xã Uar",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "thôn Thanh Bình, xã Uar, Tỉnh Gia Lai"
+ },
+ {
+  "office_id": "24112-ubnd-1",
+  "level": "xa",
+  "province_code": "52",
+  "unit_code": "24112",
+  "unit_name": "Ia Rsai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Mới, xã Ia Rsai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "ct-gialai-135-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "Thôn Mới, xã Ia Rsai, Tỉnh Gia Lai"
  },
  {
   "office_id": "24121-cong_an-1",
