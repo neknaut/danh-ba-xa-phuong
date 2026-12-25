@@ -49966,6 +49966,40 @@
   "address_full": "Thôn Tràng Kỹ, xã Mao Điền, Thành phố Hải Phòng"
  },
  {
+  "office_id": "10930-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "10930",
+  "unit_name": "Mao Điền",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tràng Kỹ, xã Mao Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://maodien.haiphong.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang chủ ghi \"Địa chỉ Trụ sở Đảng ủy - HĐND - UBND - UBMTTQVN xã Mao Điền: Thôn Tràng Kỹ, Xã Mao Điền, thành phố Hải Phòng\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-31-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-31-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Thôn Tràng Kỹ, xã Mao Điền, Thành phố Hải Phòng"
+ },
+ {
   "office_id": "10945-cong_an-1",
   "level": "xa",
   "province_code": "31",
