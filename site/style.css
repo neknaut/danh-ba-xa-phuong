@@ -158,17 +158,17 @@ a.oname:hover { color: var(--accent); }
 .tools a { color:var(--muted) }
 .tools a[aria-current],.tools a:hover { color:var(--accent); box-shadow:0 2px var(--accent) }
 .explorer .filter { background:var(--card); border:1px solid var(--line); border-radius:9px; padding:11px; font:inherit; color:var(--ink); max-width:100% }
-.explorer select { appearance:none; -webkit-appearance:none; width:min(480px,100%); max-width:100%; height:44px; padding:0 42px 0 14px; font:inherit; color:var(--ink); background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a919e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center / 18px; border:1px solid var(--line); border-radius:10px; cursor:pointer }
+.explorer select { appearance:none; -webkit-appearance:none; width:100%; max-width:100%; height:44px; padding:0 42px 0 14px; font:inherit; color:var(--ink); background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a919e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center / 18px; border:1px solid var(--line); border-radius:10px; cursor:pointer }
 .explorer select:hover { border-color:color-mix(in srgb, var(--accent) 55%, var(--line)) }
 .explorer select:focus-visible { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft) }
 .explorer select option { background:var(--card); color:var(--ink) }
 @supports (appearance: base-select) {
   .explorer select, .explorer select::picker(select) { appearance:base-select }
-  .explorer select { display:inline-flex; align-items:center; gap:10px; background-image:none }
+  .explorer select { display:flex; align-items:center; gap:10px; padding-inline-end:14px; background-image:none }
   .explorer select::picker-icon { content:""; width:18px; height:18px; margin-inline-start:auto; background:var(--muted); mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat; transition:rotate .15s }
   .explorer select:open { border-color:var(--accent) }
   .explorer select:open::picker-icon { rotate:180deg; background:var(--accent) }
-  .explorer select::picker(select) { margin-block:6px; padding:6px; max-height:min(60vh,420px); overflow-y:auto; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:var(--radius); box-shadow:0 16px 40px rgba(0,0,0,.18); scrollbar-width:thin; scrollbar-color:color-mix(in srgb, var(--muted) 45%, transparent) transparent; scrollbar-gutter:stable }
+  .explorer select::picker(select) { margin-block:6px; padding:6px; max-height:min(60vh,420px); overflow-y:auto; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:var(--radius); box-shadow:0 16px 40px rgba(0,0,0,.18); scrollbar-width:thin; scrollbar-color:color-mix(in srgb, var(--muted) 45%, transparent) transparent; }
   .explorer select option { padding:8px 12px; border-radius:8px; font-size:15px; cursor:pointer; overflow-wrap:anywhere }
   .explorer select option::checkmark { display:none }
   .explorer select option:is(:hover,:focus-visible) { background:var(--soft); outline:none }
