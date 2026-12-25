@@ -1,7 +1,7 @@
 ## Thay đổi
 
 - Tỉnh/thành phố:
-- Loại: cơ quan (ubnd / hcc / diem_tiep_nhan / cong_an / thue / tram_y_te / khac) · nguồn mới · thay đổi địa giới
+- Loại: cơ quan (ubnd / hcc / diem_tiep_nhan / cong_an / thue / khac) · nguồn mới · thay đổi địa giới
 - Nguồn (số hiệu văn bản + đường dẫn, hoặc cách xác nhận trực tiếp):
 - Ngày bạn đối chiếu nguồn:
 

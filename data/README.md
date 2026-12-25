@@ -10,11 +10,6 @@ Các bộ dữ liệu dùng chung [nguồn](sources.csv). Giữ đường dẫn 
 - [Đối chiếu địa chỉ](address_mapping/) — provinces-2025-07-01.csv nối 63 tên tỉnh, thành trước sắp xếp (bỏ tiền tố loại) với 34 mã tỉnh khi chính quyền mới vận hành
 - [Bưu chính](postal/) — Dữ liệu gốc tại ../units/postal-codes.csv
 - [Địa lý](geography/) — Ranh giới ở ../../boundaries/ theo ODbL
-- [Y tế](healthcare/) — Dự kiến, chưa phát hành bộ dữ liệu riêng. 
-- [Giáo dục](education/) — Dự kiến, chưa phát hành bộ dữ liệu riêng. 
-- [Tư pháp](judicial/) — Dự kiến, chưa phát hành bộ dữ liệu riêng. 
-- [Dịch vụ công](public_services/) — Dự kiến, chưa phát hành bộ dữ liệu riêng. 
-- [Giao thông](transportation/) — Dự kiến, chưa phát hành bộ dữ liệu riêng. 
 
 ## Xuất từng nhóm
 

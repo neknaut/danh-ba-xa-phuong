@@ -16,7 +16,7 @@ Tra cứu địa danh, tạo danh sách chọn tỉnh và xã cho ứng dụng h
 
 ## Dùng thử trong 30 giây
 
-Dán đoạn sau vào console của trình duyệt để tra mã bưu chính `11120`. Kết quả có Phường Ba Đình, Hà Nội, mã xã `00004`. Giữ mã ở dạng chuỗi để bảo toàn số 0 đầu.
+Dán vào console của trình duyệt để tra mã bưu chính `11120`. Kết quả có Phường Ba Đình, Hà Nội, mã xã `00004`. Giữ mã ở dạng chuỗi để bảo toàn số 0 đầu.
 
 ```js
 const base = "https://neknaut.github.io/vietnam-administrative-database/api/v1/";
@@ -24,16 +24,6 @@ const response = await fetch(base + "postal/11120.json");
 if (!response.ok) throw new Error(response.status);
 console.table((await response.json()).communes);
 ```
-
-[Xem kết quả JSON](https://neknaut.github.io/vietnam-administrative-database/api/v1/postal/11120.json) · [OpenAPI 3.1](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json) · [Hướng dẫn nhập dữ liệu](docs/downloads.md)
-
-## Tải dữ liệu toàn quốc
-
-Bảy gói hành chính dùng chung chín bảng. Gói PostGIS chứa riêng ranh giới theo ODbL. Các liên kết sau lấy bản dựng từ `main`. Tám định dạng mới sẽ có trong Releases từ lần phát hành tiếp theo.
-
-[Excel](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-excel.zip) | [SQLite](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlite.zip) | [PostgreSQL](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgresql.zip) | [MySQL / MariaDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mysql.zip) | [SQL Server](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlserver.zip) | [MongoDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mongodb.zip) | [Parquet](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-parquet.zip) | [PostGIS](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgis.zip)
-
-[![Trang tải dữ liệu](docs/downloads.png)](https://neknaut.github.io/vietnam-administrative-database/#downloads)
 
 <details><summary>Xem nhanh các tính năng của website</summary>
 
@@ -43,92 +33,53 @@ Bảy gói hành chính dùng chung chín bảng. Gói PostGIS chứa riêng ran
 
 > Dự án cộng đồng. Tên thôn có nguồn `compiled_list` còn chờ xác minh. Số liệu dân số lịch sử áp dụng tại thời điểm sáp nhập. Hãy đối chiếu nguồn trước khi đến làm thủ tục.
 
-Dùng Python 3.12 chạy `python scripts/serve.py`, rồi mở [localhost](http://127.0.0.1:8080/). Xem [hướng dẫn API và tự triển khai](docs/open-api.md).
+## API
 
-## Dữ liệu theo thời điểm
+API JSON tĩnh trên GitHub Pages: chỉ `GET`, không cần khóa, có CORS, cập nhật mỗi khi `main` thay đổi.
+Gốc: `https://neknaut.github.io/vietnam-administrative-database/api/v1`. Xem đủ endpoint, tham số, cấu trúc trả về và thử ngay ở
+[trang tài liệu API](https://neknaut.github.io/vietnam-administrative-database/#api), hoặc dùng [`openapi.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json) (OpenAPI 3.1).
 
-- [63 tên tỉnh cũ → 34 mã tỉnh](data/address_mapping/) và [dân số, diện tích của 23 đơn vị hình thành sau sắp xếp](data/demographics/) theo [Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf). Mốc 01/07/2025, chưa chuyển đổi địa chỉ cấp xã.
-- [Đối chiếu thôn, tổ dân phố theo tỉnh](data/villages/audit.csv). Cột compiled_list cho biết số tên còn chờ xác minh. Xem [cách đọc](data/villages/).
+Dropdown tỉnh → xã → cơ quan:
 
-## Lấy dữ liệu
+```js
+const API = "https://neknaut.github.io/vietnam-administrative-database/api/v1";
+const provinces = await (await fetch(`${API}/provinces.json`)).json();
+const communes = await (await fetch(`${API}/provinces/42/communes.json`)).json();
+const offices = await (await fetch(`${API}/communes/${communes[0].code}/offices.json`)).json();
+```
 
-- **Bản cố định:** tải `.zip` ở [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
-  (kèm `SHA256SUMS.txt`).
-- **Bản mới nhất:** đọc thẳng từ `main`, ví dụ
-  `https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/data/units/communes.csv`.
+Tệp tĩnh không nhận tham số truy vấn (`q`, `page`...): tải danh sách hoặc `search-index.json` rồi lọc phía client. Mỗi bản ghi có `links` trỏ tới tài nguyên liên quan. Giới hạn và cách tự triển khai: [docs/open-api.md](docs/open-api.md).
+
+## Tải dữ liệu
+
+Bảy gói hành chính dùng chung chín bảng; gói PostGIS chứa ranh giới theo ODbL. Các liên kết dưới đây là bản dựng từ `main` ([hướng dẫn nhập](docs/downloads.md)).
+
+[Excel](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-excel.zip) | [SQLite](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlite.zip) | [PostgreSQL](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgresql.zip) | [MySQL / MariaDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mysql.zip) | [SQL Server](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlserver.zip) | [MongoDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mongodb.zip) | [Parquet](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-parquet.zip) | [PostGIS](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgis.zip)
+
+[![Trang tải dữ liệu](docs/downloads.png)](https://neknaut.github.io/vietnam-administrative-database/#downloads)
+
+- **Bản cố định:** [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest), kèm `SHA256SUMS.txt`. Tám gói trên được đính kèm từ bản phát hành sau `v2026.12.23`.
+- **Bản mới nhất:** đọc thẳng từ `main`, ví dụ `https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/data/units/communes.csv`.
 
 | Tệp | Nội dung |
 |---|---|
 | [`data/units/provinces.csv`](data/units/provinces.csv) | 34 tỉnh, thành phố |
 | [`data/units/communes.csv`](data/units/communes.csv) | 3.321 xã, phường, đặc khu, kèm mã bưu chính |
 | [`dist/offices.csv`](dist/offices.csv), [`dist/offices.json`](dist/offices.json) | Cơ quan nhà nước, có nguồn cho từng cột |
-| [Tên thôn, tổ dân phố](data/units/villages.csv) | 47.983 tên, trong đó 29.780 tên còn chờ đối chiếu |
-| [Mã bưu chính](data/units/postal-codes.csv) | Ghép với danh mục xã bằng `unit_code` |
+| [`data/units/villages.csv`](data/units/villages.csv) | Tên thôn, tổ dân phố; [đối chiếu theo tỉnh](data/villages/audit.csv) |
+| [`data/units/postal-codes.csv`](data/units/postal-codes.csv) | Mã bưu chính, ghép với danh mục xã bằng `unit_code` |
+| [`data/address_mapping/`](data/address_mapping/), [`data/demographics/`](data/demographics/) | 63 tên tỉnh cũ → 34 mã tỉnh; dân số, diện tích của 23 đơn vị hình thành theo [Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) |
 | [`boundaries/`](boundaries/README.md) | Ranh giới GeoJSON (OpenStreetMap, ODbL) |
 | [`datapackage.json`](datapackage.json) | Đường dẫn và schema theo nhóm ([Frictionless Data](https://datapackage.org/)) |
 
-## Xuất từng nhóm dữ liệu
+Mã `province_code` (2 chữ số) và `unit_code` (5 chữ số) là mã nhà nước, dùng để ghép mọi tệp, kể cả GeoJSON.
 
-Dùng Python 3.12 tại thư mục gốc của repo. Lệnh xuất không kèm tham số sẽ liệt kê các nhóm hiện có.
+Xuất riêng một nhóm (`units`, `offices`, `postal`, `villages`, `historical`, `address_mapping`, `demographics`, `geography`), mỗi gói có `datapackage.json` và giấy phép riêng ([cấu trúc dữ liệu](data/README.md)):
 
 ```bash
 python scripts/build.py
-python scripts/export_domain.py
-python scripts/export_domain.py villages
-python scripts/export_domain.py postal --out ./exports
+python scripts/export_domain.py villages --out ./exports
 ```
-
-Ví dụ trên tạo `exports/villages.zip` và `exports/postal.zip`. Mỗi gói có `datapackage.json` và giấy phép riêng. Khi nhập CSV, giữ mã ở dạng chuỗi để tránh mất số 0 đầu.
-
-| Nhóm | Nội dung |
-|---|---|
-| `units`, `offices`, `postal`, `villages` | Đơn vị hành chính, cơ quan, mã bưu chính, thôn và tổ dân phố |
-| `historical`, `address_mapping`, `demographics` | Biến động sau sáp nhập, đối chiếu tên tỉnh, số liệu theo thời điểm |
-| `geography` | Ranh giới OpenStreetMap theo ODbL |
-| `shared` | Danh mục nguồn |
-
-[Cấu trúc dữ liệu](data/README.md) · [Mã xử lý theo nhóm](scripts/domains/) · [Tệp sinh tự động](dist/) · [Trang tra cứu](site/)
-
-Các nhóm y tế, giáo dục, tư pháp, dịch vụ công và giao thông đang ở bước thiết kế, chưa có gói riêng.
-
-## API cho dropdown tỉnh → xã → cơ quan
-
-API JSON tĩnh, đăng cùng trang xem trên GitHub Pages. Gọi `GET` thẳng từ trình duyệt hay máy chủ,
-không cần khoá, có CORS. Dữ liệu cập nhật mỗi khi `main` thay đổi. Gốc:
-`https://neknaut.github.io/vietnam-administrative-database/api/v1`. Mô tả đầy đủ trong
-[`openapi.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json)
-(cũng có `openapi.yaml`).
-
-| Đường dẫn (sau gốc v1) | Trả về |
-|---|---|
-| `/meta.json` | Phiên bản, ngày cập nhật, số bản ghi |
-| `/provinces.json` | 34 tỉnh, thành phố |
-| `/provinces/{mã tỉnh}.json` | Một tỉnh |
-| `/provinces/{mã tỉnh}/communes.json` | Xã, phường, đặc khu của tỉnh (cho dropdown) |
-| `/provinces/{mã tỉnh}/offices.json` | Cơ quan cấp tỉnh |
-| `/communes.json`, `/communes/{mã xã}.json` | Mọi xã; một xã kèm tỉnh |
-| `/communes/{mã xã}/offices.json` | Cơ quan cấp xã, kèm nguồn |
-| `/communes/{mã xã}/villages.json`, `/provinces/{mã tỉnh}/villages.json`, `/villages.json` | Thôn, tổ dân phố: loại (thôn, tổ dân phố, ấp, khóm, bản...), tên, các thôn cũ hợp thành, nguồn. Trong `/communes/{mã xã}.json`, `villages.items` cũng có danh sách này |
-| `/village-types.json` | Các loại thôn, tổ dân phố |
-| `/offices.json`, `/offices/{mã cơ quan}.json` | Mọi cơ quan; một cơ quan |
-| `/office-types.json`, `/office-types/{loại}/offices.json` | Các loại cơ quan; mọi cơ quan một loại |
-| `/historical/provinces-2025-07-01.json` | Đối chiếu tên tỉnh và số liệu tại thời điểm sắp xếp |
-| `/sources.json`, `/changes.json` | Nguồn dữ liệu; thay đổi địa giới sau 1/7/2025 |
-| `/search-index.json` | Tên tỉnh, xã, thôn, cơ quan có dấu và không dấu, để lọc phía client |
-| `/export/units.json`, `.csv`, `/export/units-tree.json`, `/export/offices.json`, `.csv` | Tải toàn bộ |
-| `/geo/provinces.geojson`, `/geo/provinces/{mã tỉnh}.geojson`, `/geo/provinces/{mã tỉnh}/communes.geojson` | Ranh giới (OpenStreetMap, ODbL) |
-
-Mỗi bản ghi có `links` trỏ tới tài nguyên liên quan. Đây là tệp tĩnh nên không có tham số truy
-vấn (`q`, `page`, `limit`...): tải danh sách hay `search-index.json` rồi lọc phía client.
-
-```js
-const API = "https://neknaut.github.io/vietnam-administrative-database/api/v1";
-const provinces = await (await fetch(`${API}/provinces.json`)).json();                // dropdown tỉnh
-const communes = await (await fetch(`${API}/provinces/42/communes.json`)).json();     // dropdown xã của tỉnh 42
-const offices = await (await fetch(`${API}/communes/${communes[0].code}/offices.json`)).json(); // cơ quan của xã
-```
-
-Dựng trên máy: `python scripts/build.py && python scripts/build_api.py` (ra `dist/api/v1`).
 
 ## Hiện có gì
 
@@ -149,23 +100,6 @@ có nguồn**; dự án không điền giá trị đoán.
 Chỉ nạp địa chỉ ghi theo địa giới sau 1/7/2025. Nguồn còn ghi quận, huyện, thị trấn thì dòng đó
 để trống, chờ nguồn mới.
 
-## Dùng thử
-
-```bash
-python scripts/lookup.py "Ba Đình"         # cơ quan của một xã, phường
-python scripts/lookup.py "Hà Nội" --tinh   # cơ quan cấp tỉnh
-```
-
-```python
-import pandas as pd
-communes = pd.read_csv("data/units/communes.csv", dtype=str)
-offices = pd.read_csv("dist/offices.csv", dtype=str)
-offices[offices.unit_code == "00004"][["office_type", "address", "phone"]]
-```
-
-Mã `province_code` (2 chữ số) và `unit_code` (5 chữ số) là mã nhà nước, dùng để ghép các tệp
-với nhau, kể cả GeoJSON. Trang xem dữ liệu nằm trong `site/` (đăng qua GitHub Pages).
-
 ## Dữ liệu cơ quan
 
 Mỗi tỉnh một tệp `data/offices/<mã>-<tên>.csv`. Cột chính:
@@ -174,7 +108,7 @@ Mỗi tỉnh một tệp `data/offices/<mã>-<tên>.csv`. Cột chính:
 |---|---|
 | `office_id` | `<mã xã hoặc tỉnh>-<loại>-<số>`, ví dụ `00004-ubnd-1` |
 | `level` | `tinh` hoặc `xa` |
-| `office_type` | `ubnd`, `hcc` (trung tâm phục vụ hành chính công), `diem_tiep_nhan`, `cong_an`, `thue`, `tram_y_te`, `khac` |
+| `office_type` | `ubnd`, `hcc` (trung tâm phục vụ hành chính công), `diem_tiep_nhan`, `cong_an`, `thue` (chỉ cấp tỉnh), `khac` |
 | `address` | `<số nhà, đường, thôn/tổ>, <xã/phường/đặc khu>`; tên tỉnh thêm ở `address_full` trong `dist/` |
 | `phone`, `email`, `website`, `working_hours` | Liên hệ |
 | `source_id`, `checked_date`, `verification` | Nguồn (khai trong [`data/sources.csv`](data/sources.csv)), ngày đối chiếu, mức xác minh |
@@ -193,17 +127,27 @@ khác: [`data/sources.csv`](data/sources.csv).
 Địa giới thay đổi: danh mục gốc 1/7/2025 giữ ở `data/units/base/`, mỗi nghị quyết sau đó ghi vào
 `data/units/changes.csv` ([cách làm](data/units/README.md)).
 
-## Lộ trình và cộng đồng
+## Chạy trên máy
 
-Ưu tiên đối chiếu tên thôn, bổ sung lịch sử xã và xác minh địa chỉ cơ quan. [Xem người đóng góp](https://github.com/neknaut/vietnam-administrative-database/graphs/contributors) hoặc [báo dữ liệu còn thiếu](https://github.com/neknaut/vietnam-administrative-database/issues/new/choose).
+Dùng Python 3.12 (Node.js 22 cho kiểm thử trang).
+
+```bash
+python scripts/serve.py                     # trang tra cứu tại http://127.0.0.1:8080/
+python scripts/lookup.py "Ba Đình"          # cơ quan của một xã, phường
+python scripts/lookup.py "Hà Nội" --tinh    # cơ quan cấp tỉnh
+python -m unittest discover -s tests        # kiểm thử
+```
 
 ## Đóng góp
+
+Ưu tiên hiện tại: đối chiếu tên thôn, bổ sung lịch sử xã và xác minh địa chỉ cơ quan.
 
 [Báo sai](../../issues/new?template=bao-sai.yml) ·
 [Thêm cơ quan](../../issues/new?template=them-co-quan.yml) ·
 [Báo nguồn mới](../../issues/new?template=them-nguon.yml) ·
-[Hướng dẫn sửa và gửi pull request](CONTRIBUTING.md) ·
-[Nguồn đã biết, chưa chép](docs/nguon-da-biet.md)
+[Hướng dẫn gửi pull request](CONTRIBUTING.md) ·
+[Nguồn đã biết, chưa chép](docs/nguon-da-biet.md) ·
+[Người đóng góp](https://github.com/neknaut/vietnam-administrative-database/graphs/contributors)
 
 Tham gia theo [Quy tắc ứng xử](CODE_OF_CONDUCT.md); lỗi bảo mật báo riêng theo [SECURITY.md](SECURITY.md).
 

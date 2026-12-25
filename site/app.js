@@ -1,7 +1,7 @@
 import { explore } from "./explore.js";
 import { fold, searchUnits, groupOffices } from "./search.js";
 
-const TYPE_ORDER = ["ubnd", "hcc", "diem_tiep_nhan", "cong_an", "thue", "tram_y_te", "khac"];
+const TYPE_ORDER = ["ubnd", "hcc", "diem_tiep_nhan", "cong_an", "thue", "khac"];
 // Tên ngắn cho thẻ cơ quan và nhãn trong danh sách xã
 const SHORT = {
   ubnd: ["Uỷ ban nhân dân", "UBND"],
@@ -9,7 +9,6 @@ const SHORT = {
   diem_tiep_nhan: ["Điểm tiếp nhận hồ sơ", "Điểm TN"],
   cong_an: ["Công an", "CA"],
   thue: ["Cơ quan thuế", "Thuế"],
-  tram_y_te: ["Trạm y tế", "Y tế"],
   khac: ["Cơ quan khác", "Khác"],
 };
 const TAG_TYPES = ["ubnd", "hcc", "cong_an"];
@@ -156,7 +155,6 @@ const SECTIONS = [
   { key: "hcc", label: "Hành chính công", title: "Trung tâm phục vụ hành chính công", types: ["hcc", "diem_tiep_nhan"] },
   { key: "cong_an", label: "Công an", title: "Công an", types: ["cong_an"] },
   { key: "thue", label: "Thuế", title: "Cơ quan thuế", types: ["thue"] },
-  { key: "tram_y_te", label: "Y tế", title: "Trạm y tế", types: ["tram_y_te"] },
   { key: "khac", label: "Khác", title: "Cơ quan khác", types: ["khac"] },
 ];
 // Mục luôn hiện ở trang xã, kể cả khi chưa có dữ liệu

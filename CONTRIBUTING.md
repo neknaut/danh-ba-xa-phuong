@@ -79,12 +79,26 @@ tạo tệp mẫu cho một tỉnh.
 
 - `office_id` = `<mã xã hoặc tỉnh>-<loại>-<số>`; nhiều điểm cùng loại trong một xã thì tăng số.
 - `thue` chỉ ở cấp tỉnh: Thuế tỉnh là `<mã>-thue-1`, Thuế cơ sở N là `<mã>-thue-<100N + thứ tự địa điểm>`.
-  `tram_y_te` chỉ ở cấp xã; `khac` phải có `name`.
+  `khac` phải có `name`.
 - Cơ quan cấp xã để trống `name` (tên suy ra từ loại và xã); cấp tỉnh ghi tên đầy đủ.
 - Nguồn thứ hai cho cơ quan đã có: thêm dòng cùng `office_id`, chỉ điền cột mới; `build.py` gộp
   và giữ nguồn của từng cột.
 - Thông tin đổi: có nguồn mới thì thêm dòng mới và đổi dòng cũ sang `verification=stale_suspected`;
   đối chiếu lại thấy đúng thì đổi sang `checked` và cập nhật `checked_date`.
+
+## Cấu trúc mã
+
+| Đường dẫn | Vai trò |
+|---|---|
+| `scripts/validate.py`, `build.py`, `apply_changes.py`, `build_api.py` | Kiểm tra dữ liệu; dựng `dist/` và `COVERAGE.md`; sinh danh mục hiện hành; dựng API tĩnh |
+| `scripts/common.py`, `offices.py`, `vn_text.py` | Hằng số, đọc và gộp dữ liệu cơ quan, chuẩn hóa tiếng Việt |
+| `scripts/import_*.py`, `scripts/importers/` | Nạp bảng đã chép vào `data/`; in ra các dòng bị bỏ |
+| `scripts/lookup.py`, `serve.py`, `new_province.py` | Tra cứu, xem trang trên máy, tạo tệp mẫu một tỉnh |
+| `scripts/api/`, `domains/`, `exporters/`, `reports/`, `validators/`, `audits/` | Tài nguyên API bổ sung, xử lý theo nhóm, đóng gói, báo cáo, kiểm tra thôn, kiểm tra đường dẫn nguồn |
+| `site/` | Trang tra cứu tĩnh (không cần bước dựng) |
+| `tests/` | `test_*.py` chạy bằng `unittest`; `tests/js/` chạy bằng `node --test`; `check_*.py` chạy tay trên bản dựng |
+
+Giữ tên và vị trí các lệnh ở gốc `scripts/` vì tài liệu và CI gọi trực tiếp. Mã mới đặt trong thư mục con phù hợp.
 
 ## Kiểm tra tự động
 
