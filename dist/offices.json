@@ -147024,6 +147024,74 @@
   "address_full": "Số 45 đường Hải Thượng Lãn Ông, phường Phố Hiến, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "33-diem_tiep_nhan-1",
+  "level": "tinh",
+  "province_code": "33",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "diem_tiep_nhan",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Hưng Yên - Cơ sở 2",
+  "address": "Số 136, đường Lê Lợi, phường Trần Hưng Đạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "hy-tthc-snv-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hy-tthc-snv-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Số 136, đường Lê Lợi, phường Trần Hưng Đạo, Tỉnh Hưng Yên"
+ },
+ {
+  "office_id": "33-hcc-1",
+  "level": "tinh",
+  "province_code": "33",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Hưng Yên",
+  "address": "Số 2, đường Chùa Chuông, phường Phố Hiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trụ sở chính. Cơ sở 2: Số 136, đường Lê Lợi, phường Trần Hưng Đạo. Phụ lục TTHC của Sở Giáo dục và Đào tạo (2026, vanban.hungyen.gov.vn) ghi cùng trụ sở chính.",
+  "provenance": {
+   "name": {
+    "source_id": "hy-tthc-snv-2026",
+    "checked_date": "2026-12-25",
+    "verification": "checked"
+   },
+   "address": {
+    "source_id": "hy-tthc-snv-2026",
+    "checked_date": "2026-12-25",
+    "verification": "checked"
+   }
+  },
+  "province_name": "Hưng Yên",
+  "address_full": "Số 2, đường Chùa Chuông, phường Phố Hiến, Tỉnh Hưng Yên"
+ },
+ {
   "office_id": "33-thue-1",
   "level": "tinh",
   "province_code": "33",

@@ -127,3 +127,14 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 - Gia Lai: 119 trang. Chỉ 8 trang ghi địa chỉ đủ chi tiết (đã nạp). Nhiều trang còn giá trị mẫu "(0256).3822XXX – 08056XX", "banbientap@.gov.vn".
 - Huế: 23 trang chỉ ghi "P./X.<tên>, TP.Huế".
 - Tuyên Quang: chân trang để trống "Trụ sở:", "Điện thoại:".
+
+## Trung tâm Phục vụ hành chính công cấp tỉnh chưa nạp (rà 25/12/2026)
+
+| Tỉnh | Đã thấy | Vì sao chưa nạp |
+|---|---|---|
+| Huế | Phụ lục Quyết định 1097/QĐ-UBND ngày 19/4/2025 ghi "Số 01 Lê Lai, P. Vĩnh Ninh, TP. Huế" | Văn bản trước 1/7/2025, ghi phường cũ; bản ghi "phường Thuận Hoá" chỉ thấy trên luatvietnam.vn |
+| An Giang | "Số 05 đường Mậu Thân, phường Rạch Giá"; cơ sở 2 "số 05 đường Lê Triệu Kiết, phường Long Xuyên" | Chỉ thấy trên thuvienphapluat.vn; chưa thấy văn bản của tỉnh |
+| Cà Mau | Thông báo 75/TB-UBND năm 2025 | Chưa tìm được bản gốc |
+| Đồng Tháp | Công văn 44/UBND-HCC ngày 27/6/2025; Công văn 1888/UBND-KSTT ngày 24/11/2025 | Chưa tìm được bản gốc |
+| Đắk Lắk | Công văn 9501/UBND-PVHCC, 05110/UBND-PVHCC | Không ghi địa chỉ Trung tâm |
+| Ninh Bình | hanhchinhcong.ninhbinh.gov.vn | Trang trả lỗi 503 |
