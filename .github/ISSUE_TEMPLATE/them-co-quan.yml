@@ -18,7 +18,6 @@ body:
         - Điểm tiếp nhận hồ sơ (diem_tiep_nhan)
         - Công an (cong_an)
         - Thuế tỉnh, thành phố (thue)
-        - Trạm y tế xã (tram_y_te)
         - Cơ quan hành chính khác (khac)
     validations:
       required: true

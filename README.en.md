@@ -16,7 +16,7 @@ Look up a Vietnamese address, populate a province and commune dropdown, or find 
 
 ## Quick start
 
-Look up postal code `11120` in a browser console. The response includes Phường Ba Đình, Hà Nội, commune code `00004`. Keep codes as strings.
+Look up postal code `11120` in a browser console. The response includes Phường Ba Đình, Hà Nội, commune code `00004`. Keep codes as strings to preserve leading zeros.
 
 ```js
 const base = "https://neknaut.github.io/vietnam-administrative-database/api/v1/";
@@ -24,16 +24,6 @@ const response = await fetch(base + "postal/11120.json");
 if (!response.ok) throw new Error(response.status);
 console.table((await response.json()).communes);
 ```
-
-[View response](https://neknaut.github.io/vietnam-administrative-database/api/v1/postal/11120.json) · [OpenAPI 3.1](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json) · [Import guide](docs/downloads.md)
-
-## Nationwide downloads
-
-Seven extracts cover the same nine tables. PostGIS is a separate ODbL download. For a fixed version, use a tagged release. New formats will be attached starting with the next release.
-
-[Excel](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-excel.zip) | [SQLite](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlite.zip) | [PostgreSQL](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgresql.zip) | [MySQL / MariaDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mysql.zip) | [SQL Server](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlserver.zip) | [MongoDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mongodb.zip) | [Parquet](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-parquet.zip) | [PostGIS](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgis.zip)
-
-[![Download center](docs/downloads.png)](https://neknaut.github.io/vietnam-administrative-database/#downloads)
 
 <details><summary>Watch the website tour</summary>
 
@@ -43,72 +33,53 @@ Seven extracts cover the same nine tables. PostGIS is a separate ODbL download. 
 
 > Community data. Village names marked `compiled_list` await verification. Historical statistics refer to July 2025. Check the source before visiting an office.
 
-Run `python scripts/serve.py` with Python 3.12 and open [localhost](http://127.0.0.1:8080/). See [API and self-hosting](docs/open-api.md).
+## API
 
-## Get the data
+A static JSON API on GitHub Pages: plain `GET`, no key, CORS enabled, rebuilt whenever `main` changes.
+Base: `https://neknaut.github.io/vietnam-administrative-database/api/v1`. Browse every endpoint, its parameters and response fields, and try it live in the
+[API reference](https://neknaut.github.io/vietnam-administrative-database/#api), or use [`openapi.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json) (OpenAPI 3.1).
 
-- **Fixed version:** download the `.zip` from [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest)
-  (with `SHA256SUMS.txt`).
-- **Latest:** read files from `main`, e.g.
-  `https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/data/units/communes.csv`.
+Province → commune → office dropdowns:
+
+```js
+const API = "https://neknaut.github.io/vietnam-administrative-database/api/v1";
+const provinces = await (await fetch(`${API}/provinces.json`)).json();
+const communes = await (await fetch(`${API}/provinces/42/communes.json`)).json();
+const offices = await (await fetch(`${API}/communes/${communes[0].code}/offices.json`)).json();
+```
+
+Static files take no query parameters (`q`, `page`...): load a list or `search-index.json` and filter on the client. Every record has `links` to related resources. Limits and self-hosting (Vietnamese): [docs/open-api.md](docs/open-api.md).
+
+## Downloads
+
+Seven extracts share the same nine tables; PostGIS is a separate ODbL download. These links are built from `main` ([import guide](docs/downloads.md)).
+
+[Excel](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-excel.zip) | [SQLite](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlite.zip) | [PostgreSQL](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgresql.zip) | [MySQL / MariaDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mysql.zip) | [SQL Server](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-sqlserver.zip) | [MongoDB](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-mongodb.zip) | [Parquet](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-parquet.zip) | [PostGIS](https://neknaut.github.io/vietnam-administrative-database/downloads/vietadmindata-postgis.zip)
+
+[![Download center](docs/downloads.png)](https://neknaut.github.io/vietnam-administrative-database/#downloads)
+
+- **Fixed version:** [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest), with `SHA256SUMS.txt`. The eight extracts above are attached from the release after `v2026.12.23`.
+- **Latest:** read files from `main`, e.g. `https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/data/units/communes.csv`.
 
 | File | Contents |
 |---|---|
 | [`data/units/provinces.csv`](data/units/provinces.csv) | 34 provinces and cities |
 | [`data/units/communes.csv`](data/units/communes.csv) | 3,321 communes, wards and special zones, with postal codes |
 | [`dist/offices.csv`](dist/offices.csv), [`dist/offices.json`](dist/offices.json) | Government offices, sourced per column |
-| [Villages](data/units/villages.csv) · [Audit by province](data/villages/audit.csv) | 47,983 names, including 29,780 provisional records from compiled lists across 31 provinces and cities. [Review notes in Vietnamese](docs/doi-chieu-thon-2026-12-24.md) |
-| [Province mapping](data/address_mapping/provinces-2025-07-01.csv) | 63 former names to 34 codes. Province level only |
-| [Population and area](data/demographics/provinces-2025-07-01.csv) | 23 merged units on 1 July 2025 under [Resolution 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) |
+| [`data/units/villages.csv`](data/units/villages.csv) | Villages and residential groups; [audit by province](data/villages/audit.csv) |
+| [`data/units/postal-codes.csv`](data/units/postal-codes.csv) | Postal codes, joined on `unit_code` |
+| [`data/address_mapping/`](data/address_mapping/), [`data/demographics/`](data/demographics/) | 63 former province names to 34 codes; population and area of 23 merged units under [Resolution 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) |
 | [`boundaries/`](boundaries/README.md) | GeoJSON boundaries (OpenStreetMap, ODbL) |
 | [`datapackage.json`](datapackage.json) | Resource paths and schemas ([Frictionless Data](https://datapackage.org/)) |
 
-## Export one dataset
+`province_code` (2 digits) and `unit_code` (5 digits) are the official codes and join every file, including the GeoJSON. Office columns: [`schema/office.schema.json`](schema/office.schema.json).
 
-From the repository root, use Python 3.12. Run the export command without arguments to list the available groups.
+Export one group (`units`, `offices`, `postal`, `villages`, `historical`, `address_mapping`, `demographics`, `geography`); each archive has its own `datapackage.json` and license ([data layout](data/README.md)):
 
 ```bash
 python scripts/build.py
-python scripts/export_domain.py
-python scripts/export_domain.py villages
-python scripts/export_domain.py postal --out ./exports
+python scripts/export_domain.py villages --out ./exports
 ```
-
-The first export writes `exports/villages.zip`. Each archive contains its own `datapackage.json` and license. Keep codes as strings to preserve leading zeros.
-
-| Group | What it contains |
-|---|---|
-| `units`, `offices`, `postal`, `villages` | Administrative units, offices, postal codes and village lists |
-| `historical`, `address_mapping`, `demographics` | Changes after the merger, province mapping and dated statistics |
-| `geography` | OpenStreetMap boundaries under ODbL |
-| `shared` | Source register |
-
-[Data layout](data/README.md) · [Domain code](scripts/domains/) · [Generated files](dist/) · [Viewer](site/)
-
-Health, education, judicial, public service and transport datasets are planned. They have no standalone exports yet.
-
-## API for province → commune → office dropdowns
-
-A static JSON API published with the viewer on GitHub Pages: plain `GET`, no key, CORS enabled.
-Base: `https://neknaut.github.io/vietnam-administrative-database/api/v1`. Full description in
-[`openapi.json`](https://neknaut.github.io/vietnam-administrative-database/api/v1/openapi.json) (also `openapi.yaml`).
-
-| Path (after base) | Returns |
-|---|---|
-| `/meta.json` | Version, update date, record counts |
-| `/provinces.json`, `/provinces/{code}.json` | 34 provinces; one province |
-| `/provinces/{code}/communes.json`, `/provinces/{code}/offices.json` | Communes of a province; provincial offices |
-| `/communes.json`, `/communes/{code}.json`, `/communes/{code}/offices.json` | All communes; one commune; its offices |
-| `/communes/{code}/villages.json`, `/provinces/{code}/villages.json`, `/villages.json`, `/village-types.json` | Villages and residential groups (thôn, tổ dân phố, ấp, khóm, bản...): type, name, the old units they were formed from, source. Also embedded as `villages.items` in `/communes/{code}.json` |
-| `/offices.json`, `/offices/{id}.json` | All offices; one office |
-| `/office-types.json`, `/office-types/{type}/offices.json` | Office types; all offices of one type |
-| `/historical/provinces-2025-07-01.json` | Province mapping and statistics at the merger date |
-| `/sources.json`, `/changes.json`, `/search-index.json` | Sources; boundary changes since 2025-07-01; client-side search index |
-| `/export/...`, `/geo/...` | Bulk downloads (JSON, CSV); boundaries (OpenStreetMap, ODbL) |
-
-Static files take no query parameters; filter on the client.
-
-Build locally: `python scripts/build.py && python scripts/build_api.py` (writes `dist/api/v1`).
 
 ## Coverage
 
@@ -127,30 +98,29 @@ source yet**; nothing is guessed.
 
 Only addresses written in the post-1 July 2025 divisions are loaded.
 
-## Try it
-
-```bash
-python scripts/lookup.py "Ba Đình"         # offices of a commune or ward
-python scripts/lookup.py "Hà Nội" --tinh   # province-level offices
-```
-
-`province_code` (2 digits) and `unit_code` (5 digits) are the official codes and join every file,
-including the GeoJSON. Columns are described in [`datapackage.json`](datapackage.json) and
-[`schema/office.schema.json`](schema/office.schema.json).
-
 ## Sources
 
 Sources include public documents, government pages, official social accounts, press reprints and direct confirmations. Village records marked `compiled_list` await independent verification. Commune list:
 Annex I to Official Letter 1027/CTK-CSCL (General Statistics Office); province codes: Decision
 19/2025/QĐ-TTg. All others: [`data/sources.csv`](data/sources.csv).
 
-## Roadmap and contributors
+## Run locally
 
-Priorities include verifying provisional village names, tracing commune changes and improving office coverage. [See contributors](https://github.com/neknaut/vietnam-administrative-database/graphs/contributors) or [report missing data](https://github.com/neknaut/vietnam-administrative-database/issues/new/choose).
+Python 3.12 (Node.js 22 for the viewer tests).
+
+```bash
+python scripts/serve.py                     # viewer at http://127.0.0.1:8080/
+python scripts/lookup.py "Ba Đình"          # offices of a commune or ward
+python scripts/lookup.py "Hà Nội" --tinh    # province-level offices
+python -m unittest discover -s tests        # tests
+```
 
 ## Contributing
 
-Open an issue or a pull request; see [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
+Current priorities: verifying provisional village names, tracing commune changes and improving office coverage.
+Open an issue or a pull request; see [CONTRIBUTING.en.md](CONTRIBUTING.en.md),
+[Code of Conduct](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md).
+[Contributors](https://github.com/neknaut/vietnam-administrative-database/graphs/contributors).
 
 ## License and citation
 

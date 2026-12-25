@@ -1,7 +1,7 @@
 """Tạo file mẫu để nhập dữ liệu một tỉnh.
 
     python scripts/new_province.py 40                    # mọi loại cơ quan cấp xã + cấp tỉnh
-    python scripts/new_province.py 40 hcc tram_y_te      # chỉ một số loại
+    python scripts/new_province.py 40 hcc cong_an        # chỉ một số loại
 
 Ghi ra templates/<mã>-<tên>.csv: mỗi xã một dòng cho từng loại cơ quan cấp xã, và một
 dòng cho từng loại cơ quan cấp tỉnh. Điền theo nguồn, xoá dòng không có dữ liệu, rồi

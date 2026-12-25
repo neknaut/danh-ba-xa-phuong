@@ -189,9 +189,8 @@ class Pipeline(unittest.TestCase):
             self.office(phone="0247654321", checked_date="2026-02-01")], self.c.OFFICE_FIELDS)
         self.assertEqual(self.run_script("validate.py").returncode, 0)
 
-    def test_rejects_health_station_at_province_level(self):
-        self.expect_error([self.office(office_id="99-tram_y_te-1", level="tinh", unit_code="", unit_name="",
-                                       office_type="tram_y_te")], "không dùng cho cấp")
+    def test_rejects_tax_office_at_commune_level(self):
+        self.expect_error([self.office(office_id="99001-thue-1", office_type="thue")], "không dùng cho cấp")
 
     def test_partial_village_counts(self):
         self.import_units()
