@@ -80,6 +80,8 @@ TABLES = [
      {"old_mid": True, "keep_other": True}),
     ("38", "38-thanh-hoa.csv", "38-thanh-hoa/ttpvhcc-thanh-hoa-1179-2025.csv", "th-ttpvhcc-1179-2025", {},
      {"keep_other": True}),
+    ("46", "46-hue.csv", "46-hue/ttpvhcc-hue-232-2025.csv", "hue-ttpvhcc-232-2025", {}, {"keep_other": True}),
+    ("46", "46-hue.csv", "46-hue/tru-so-hue-237-2025.csv", "hue-tru-so-237-2025", {}, {"keep_other": True}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}

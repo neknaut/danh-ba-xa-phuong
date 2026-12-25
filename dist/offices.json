@@ -104559,6 +104559,40 @@
   "address_full": "Số 138 Nguyễn Chí Thanh, phường Phú Xuân, Thành phố Huế"
  },
  {
+  "office_id": "19753-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19753",
+  "unit_name": "Phú Xuân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 394 Đinh Tiên Hoàng, Phường Phú Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3567.979",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 394 Đinh Tiên Hoàng, Phường Phú Xuân, Thành phố Huế"
+ },
+ {
   "office_id": "19753-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -104632,6 +104666,40 @@
   "address_full": "Số 08 Long Hồ, phường Kim Long, Thành phố Huế"
  },
  {
+  "office_id": "19774-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19774",
+  "unit_name": "Kim Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 87 Phạm Thị Liên, phường Kim Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3887.676",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 87 Phạm Thị Liên, phường Kim Long, Thành phố Huế"
+ },
+ {
   "office_id": "19774-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -104649,7 +104717,7 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Văn bản ghi thêm 1 địa chỉ trụ sở chính quyền khác",
   "provenance": {
    "address": {
     "source_id": "hue-tru-so-40-2025",
@@ -104688,6 +104756,40 @@
   },
   "province_name": "Huế",
   "address_full": "Số 18 Lâm Hoằng, phường Vỹ Dạ, Thành phố Huế"
+ },
+ {
+  "office_id": "19777-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19777",
+  "unit_name": "Vỹ Dạ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 20 Lâm Hoằng, phường Vỹ Dạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3823.754",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 20 Lâm Hoằng, phường Vỹ Dạ, Thành phố Huế"
  },
  {
   "office_id": "19777-ubnd-1",
@@ -104758,6 +104860,40 @@
   "address_full": "Số 138 Trần Phú, phường Thuận Hóa, Thành phố Huế"
  },
  {
+  "office_id": "19789-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19789",
+  "unit_name": "Thuận Hóa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01 Lê Viết Lượng, Phường Thuận Hoá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3838.068",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 01 Lê Viết Lượng, Phường Thuận Hoá, Thành phố Huế"
+ },
+ {
   "office_id": "19789-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -104826,6 +104962,40 @@
   "address_full": "Số 07 Nguyễn Văn Linh, phường Hương An, Thành phố Huế"
  },
  {
+  "office_id": "19804-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19804",
+  "unit_name": "Hương An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 143 Nguyễn Văn Linh, phường Hương An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3588.088",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 143 Nguyễn Văn Linh, phường Hương An, Thành phố Huế"
+ },
+ {
   "office_id": "19804-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -104882,6 +105052,40 @@
   },
   "province_name": "Huế",
   "address_full": "Số 38 Lê Ngô Cát, phường Thủy Xuân, Thành phố Huế"
+ },
+ {
+  "office_id": "19813-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19813",
+  "unit_name": "Thủy Xuân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 38 Lê Ngô Cát, Phường Thuỷ Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0905511401",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 38 Lê Ngô Cát, Phường Thuỷ Xuân, Thành phố Huế"
  },
  {
   "office_id": "19813-ubnd-1",
@@ -104942,6 +105146,40 @@
   "address_full": "Số 18 Hoàng Quốc Việt, phường An Cựu, Thành phố Huế"
  },
  {
+  "office_id": "19815-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19815",
+  "unit_name": "An Cựu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 67A Hoàng Quốc Việt, Phường An Cựu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0945909285",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 67A Hoàng Quốc Việt, Phường An Cựu, Thành phố Huế"
+ },
+ {
   "office_id": "19815-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -104998,6 +105236,40 @@
   },
   "province_name": "Huế",
   "address_full": "Số 24 Nguyễn Văn Chương, phường Phong Điền, Thành phố Huế"
+ },
+ {
+  "office_id": "19819-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19819",
+  "unit_name": "Phong Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 31, đường Phò Trạch, phường Phong Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3552.374",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 31, đường Phò Trạch, phường Phong Điền, Thành phố Huế"
  },
  {
   "office_id": "19819-ubnd-1",
@@ -105073,6 +105345,40 @@
   "address_full": "Thôn Thanh Hương Tây, xã Phong Phú, Thành phố Huế"
  },
  {
+  "office_id": "19828-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19828",
+  "unit_name": "Phong Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Nhất Tây, Phường Phong Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3553.725",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "TDP Nhất Tây, Phường Phong Phú, Thành phố Huế"
+ },
+ {
   "office_id": "19828-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -105129,6 +105435,40 @@
   },
   "province_name": "Huế",
   "address_full": "TDP Trung Thạnh, xã Phong Dinh, Thành phố Huế"
+ },
+ {
+  "office_id": "19831-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19831",
+  "unit_name": "Phong Dinh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 168 đường Phò Trạch Đệm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0915050159",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 168 đường Phò Trạch Đệm, Thành phố Huế"
  },
  {
   "office_id": "19831-ubnd-1",
@@ -105199,6 +105539,40 @@
   "address_full": "TDP An Lỗ, phường Phong Thái, Thành phố Huế"
  },
  {
+  "office_id": "19858-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19858",
+  "unit_name": "Phong Thái",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Bồ Điền, Phường Phong Thái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977936796",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "TDP Bồ Điền, Phường Phong Thái, Thành phố Huế"
+ },
+ {
   "office_id": "19858-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -105267,6 +105641,69 @@
   "address_full": "Số 172 Nguyễn Vịnh, xã Quảng Điền, Thành phố Huế"
  },
  {
+  "office_id": "19867-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19867",
+  "unit_name": "Quảng Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01, đường Trần Quang Nợ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3564274",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại thị trấn Sịa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 01, đường Trần Quang Nợ, Thành phố Huế"
+ },
+ {
+  "office_id": "19867-ubnd-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19867",
+  "unit_name": "Quảng Điền",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 51 đường Nguyễn Kim Thành, xã Quảng Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-tru-so-237-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 51 đường Nguyễn Kim Thành, xã Quảng Điền, Thành phố Huế"
+ },
+ {
   "office_id": "19873-cong_an-1",
   "level": "xa",
   "province_code": "46",
@@ -105294,6 +105731,40 @@
   },
   "province_name": "Huế",
   "address_full": "TDP Hải Phú, phường Phong Quảng, Thành phố Huế"
+ },
+ {
+  "office_id": "19873-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19873",
+  "unit_name": "Phong Quảng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 2, phường Phong Quảng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3756.368",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn 2, phường Phong Quảng, Thành phố Huế"
  },
  {
   "office_id": "19873-ubnd-1",
@@ -105354,6 +105825,40 @@
   "address_full": "Thôn Hạ Lang, xã Đan Điền, Thành phố Huế"
  },
  {
+  "office_id": "19885-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19885",
+  "unit_name": "Đan Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lai Trung, xã Đan Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3552277",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Lai Trung, xã Đan Điền, Thành phố Huế"
+ },
+ {
   "office_id": "19885-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -105412,6 +105917,40 @@
   "address_full": "Số 135 Kinh Dương Vương, phường Thuận An, Thành phố Huế"
  },
  {
+  "office_id": "19900-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19900",
+  "unit_name": "Thuận An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 164 Kinh Dương Vương, phường Thuận An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0374085540",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 164 Kinh Dương Vương, phường Thuận An, Thành phố Huế"
+ },
+ {
   "office_id": "19900-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -105441,6 +105980,35 @@
   "address_full": "Số 164 Kinh Dương Vương, phường Thuận An, Thành phố Huế"
  },
  {
+  "office_id": "19909-ubnd-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19909",
+  "unit_name": "Dương Nỗ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "TDP Mậu Tài, Phường Dương Nỗ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-tru-so-237-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "TDP Mậu Tài, Phường Dương Nỗ, Thành phố Huế"
+ },
+ {
   "office_id": "19918-cong_an-1",
   "level": "xa",
   "province_code": "46",
@@ -105468,6 +106036,40 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn Văn Giang, xã Phú Hồ, Thành phố Huế"
+ },
+ {
+  "office_id": "19918-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19918",
+  "unit_name": "Phú Hồ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quảng Xuyên, xã Phú Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0702456591",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Quảng Xuyên, xã Phú Hồ, Thành phố Huế"
  },
  {
   "office_id": "19918-ubnd-1",
@@ -105543,6 +106145,40 @@
   "address_full": "Thôn Truyền Nam, phường Mỹ Thượng, Thành phố Huế"
  },
  {
+  "office_id": "19930-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19930",
+  "unit_name": "Mỹ Thượng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 449 Phạm Văn Đồng, Phường Mỹ Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3850.156",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 449 Phạm Văn Đồng, Phường Mỹ Thượng, Thành phố Huế"
+ },
+ {
   "office_id": "19930-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -105616,6 +106252,40 @@
   "address_full": "Đường Võ Phi Trắng, TDP Hòa Tây, xã Phú Vang, Thành phố Huế"
  },
  {
+  "office_id": "19942-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19942",
+  "unit_name": "Phú Vang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 26 Đỗ Tram, thôn Hòa Tây, xã Phú Vang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3868452",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 26 Đỗ Tram, thôn Hòa Tây, xã Phú Vang, Thành phố Huế"
+ },
+ {
   "office_id": "19942-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -105672,6 +106342,40 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn Hà Úc 2, xã Phú Vinh, Thành phố Huế"
+ },
+ {
+  "office_id": "19945-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19945",
+  "unit_name": "Phú Vinh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 3, Xã Phú Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02343868056",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn 3, Xã Phú Vinh, Thành phố Huế"
  },
  {
   "office_id": "19945-ubnd-1",
@@ -105747,6 +106451,40 @@
   "address_full": "Số 78 Sóng Hồng, phường Phú Bài, Thành phố Huế"
  },
  {
+  "office_id": "19960-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19960",
+  "unit_name": "Phú Bài",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 1297 Nguyễn Tất Thành, Phường Phú Bài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3861.222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 1297 Nguyễn Tất Thành, Phường Phú Bài, Thành phố Huế"
+ },
+ {
   "office_id": "19960-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -105803,6 +106541,40 @@
   },
   "province_name": "Huế",
   "address_full": "Số 46-48 Nguyễn Tất Thành, phường Thanh Thủy, Thành phố Huế"
+ },
+ {
+  "office_id": "19969-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19969",
+  "unit_name": "Thanh Thủy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 555 Nguyễn Tất Thành, Phường Thanh Thuỷ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.386.1233",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 555 Nguyễn Tất Thành, Phường Thanh Thuỷ, Thành phố Huế"
  },
  {
   "office_id": "19969-ubnd-1",
@@ -105863,6 +106635,40 @@
   "address_full": "Số 56 Võ Trác, phường Hương Thủy, Thành phố Huế"
  },
  {
+  "office_id": "19975-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19975",
+  "unit_name": "Hương Thủy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 749 Nguyễn Tất Thành, Phường Hương Thuỷ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02343862503",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 749 Nguyễn Tất Thành, Phường Hương Thuỷ, Thành phố Huế"
+ },
+ {
   "office_id": "19975-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -105919,6 +106725,40 @@
   },
   "province_name": "Huế",
   "address_full": "Số 05 đường Thống Nhất, phường Hương Trà, Thành phố Huế"
+ },
+ {
+  "office_id": "19996-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19996",
+  "unit_name": "Hương Trà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 107, đường Cách mạng Tháng 8, phường Hương Trà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3999.222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 107, đường Cách mạng Tháng 8, phường Hương Trà, Thành phố Huế"
  },
  {
   "office_id": "19996-ubnd-1",
@@ -106121,6 +106961,40 @@
   "address_full": "TDP Vân Quật Thượng, phường Hóa Châu, Thành phố Huế"
  },
  {
+  "office_id": "20014-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20014",
+  "unit_name": "Hóa Châu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Thanh Hà, phường Hoá Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3559.215",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Đường Thanh Hà, phường Hoá Châu, Thành phố Huế"
+ },
+ {
   "office_id": "20014-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -106192,6 +107066,40 @@
   },
   "province_name": "Huế",
   "address_full": "TDP La Chữ Thượng, phường Kim Trà, Thành phố Huế"
+ },
+ {
+  "office_id": "20017-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20017",
+  "unit_name": "Kim Trà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 232 Lý Nhân Tông, Phường Kim Trà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3888.899",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 232 Lý Nhân Tông, Phường Kim Trà, Thành phố Huế"
  },
  {
   "office_id": "20017-ubnd-1",
@@ -106267,6 +107175,40 @@
   "address_full": "Thôn Thuận Lợi, xã Bình Điền, Thành phố Huế"
  },
  {
+  "office_id": "20035-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20035",
+  "unit_name": "Bình Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 01, đường Phú Lợi, xã Bình Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02343550222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 01, đường Phú Lợi, xã Bình Điền, Thành phố Huế"
+ },
+ {
   "office_id": "20035-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -106340,6 +107282,40 @@
   "address_full": "Số 167 Hồ Chí Minh, TDP 4, xã A Lưới 2, Thành phố Huế"
  },
  {
+  "office_id": "20044-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20044",
+  "unit_name": "A Lưới 2",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 195, đường Hồ Chí minh, xã A Lưới 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3977.814",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 195, đường Hồ Chí minh, xã A Lưới 2, Thành phố Huế"
+ },
+ {
   "office_id": "20044-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -106390,6 +107366,40 @@
   "provenance": {
    "address": {
     "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Pa Hy, xã A Lưới 5, Thành phố Huế"
+ },
+ {
+  "office_id": "20050-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20050",
+  "unit_name": "A Lưới 5",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Pa Hy, xã A Lưới 5",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0935930071",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    }
@@ -106471,6 +107481,40 @@
   "address_full": "Thôn A Đeeng Par Lieeng 1, Thành phố Huế"
  },
  {
+  "office_id": "20056-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20056",
+  "unit_name": "A Lưới 1",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn A Niêng - Lê Triêng 1, xã A Lưới 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0969148559",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn A Niêng - Lê Triêng 1, xã A Lưới 1, Thành phố Huế"
+ },
+ {
   "office_id": "20056-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -106529,6 +107573,40 @@
   "address_full": "Thôn Hợp Thượng, xã A Lưới 3, Thành phố Huế"
  },
  {
+  "office_id": "20071-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20071",
+  "unit_name": "A Lưới 3",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quảng Phú, xã A Lưới 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3878.310",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Quảng Phú, xã A Lưới 3, Thành phố Huế"
+ },
+ {
   "office_id": "20071-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -106585,6 +107663,40 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn Ba Lạch, xã A Lưới 4, Thành phố Huế"
+ },
+ {
+  "office_id": "20101-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20101",
+  "unit_name": "A Lưới 4",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Chi Lanh-A Rom, Xã A Lưới 4",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0914046850",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Chi Lanh-A Rom, Xã A Lưới 4, Thành phố Huế"
  },
  {
   "office_id": "20101-ubnd-1",
@@ -106653,6 +107765,40 @@
   },
   "province_name": "Huế",
   "address_full": "156 Lý Thánh Tông, xã Phú Lộc, Thành phố Huế"
+ },
+ {
+  "office_id": "20107-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20107",
+  "unit_name": "Phú Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 134 Lý Thánh Tông, xã Phú Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3684662",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 134 Lý Thánh Tông, xã Phú Lộc, Thành phố Huế"
  },
  {
   "office_id": "20107-ubnd-1",
@@ -106728,6 +107874,40 @@
   "address_full": "Thôn Hiền Hòa 1, xã Vinh Lộc, Thành phố Huế"
  },
  {
+  "office_id": "20122-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20122",
+  "unit_name": "Vinh Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Giang Chế xã Vinh Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3874317",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Giang Chế xã Vinh Lộc, Thành phố Huế"
+ },
+ {
   "office_id": "20122-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -106786,6 +107966,35 @@
   "address_full": "Thôn Hưng Lộc, xã Hưng Lộc, Thành phố Huế"
  },
  {
+  "office_id": "20131-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20131",
+  "unit_name": "Hưng Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn La Sơn, xã Hưng Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi; Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn La Sơn, xã Hưng Lộc, Thành phố Huế"
+ },
+ {
   "office_id": "20131-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -106842,6 +108051,40 @@
   },
   "province_name": "Huế",
   "address_full": "Số 478 Lạc Long Quân, xã Chân Mây - Lăng Cô, Thành phố Huế"
+ },
+ {
+  "office_id": "20137-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20137",
+  "unit_name": "Chân Mây - Lăng Cô",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bình An, xã Chân Mây-Lăng Cô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3516789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Bình An, xã Chân Mây-Lăng Cô, Thành phố Huế"
  },
  {
   "office_id": "20137-ubnd-1",
@@ -106917,6 +108160,40 @@
   "address_full": "Thôn Nam Khe Dài, xã Lộc An, Thành phố Huế"
  },
  {
+  "office_id": "20140-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20140",
+  "unit_name": "Lộc An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn An Lại, xã Lộc An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02343894669",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn An Lại, xã Lộc An, Thành phố Huế"
+ },
+ {
   "office_id": "20140-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -106973,6 +108250,40 @@
   },
   "province_name": "Huế",
   "address_full": "Số 178 Khe Tre, xã Khe Tre, Thành phố Huế"
+ },
+ {
+  "office_id": "20161-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20161",
+  "unit_name": "Khe Tre",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 189 đường Khe Tre, xã Khe Tre",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0234.3894601",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 189 đường Khe Tre, xã Khe Tre, Thành phố Huế"
  },
  {
   "office_id": "20161-ubnd-1",
@@ -107033,6 +108344,40 @@
   "address_full": "Thôn 9, xã Nam Đông, Thành phố Huế"
  },
  {
+  "office_id": "20179-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20179",
+  "unit_name": "Nam Đông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phú Thuận, xã Nam Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02343875381",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Phú Thuận, xã Nam Đông, Thành phố Huế"
+ },
+ {
   "office_id": "20179-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -107089,6 +108434,40 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn 1, xã Long Quảng, Thành phố Huế"
+ },
+ {
+  "office_id": "20182-hcc-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20182",
+  "unit_name": "Long Quảng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn A Chiếu, xã Long Quảng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02343894600",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn A Chiếu, xã Long Quảng, Thành phố Huế"
  },
  {
   "office_id": "20182-ubnd-1",
@@ -201335,6 +202714,45 @@
   },
   "province_name": "Huế",
   "address_full": "Đường Võ Chí Công, phường Vỹ Dạ, Thành phố Huế"
+ },
+ {
+  "office_id": "46-hcc-1",
+  "level": "tinh",
+  "province_code": "46",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công thành phố Huế",
+  "address": "Số 01 Lê Lai, phường Thuận Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02343.856868",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Ghi ở mục 2 phần thân Thông báo, không có trong bảng phụ lục",
+  "provenance": {
+   "name": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "hue-ttpvhcc-232-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 01 Lê Lai, phường Thuận Hóa, Thành phố Huế"
  },
  {
   "office_id": "46-thue-1",
