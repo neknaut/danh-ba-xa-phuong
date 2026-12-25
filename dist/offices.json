@@ -98303,6 +98303,79 @@
   "address_full": "238/1, Đường Bắc Kạn, Phường Phan Đình Phùng Tỉnh Thái Nguyên"
  },
  {
+  "office_id": "19-hcc-1",
+  "level": "tinh",
+  "province_code": "19",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Thái Nguyên - Địa điểm tiếp nhận 1",
+  "address": "Số 17, đường Đội Cấn, phường Phan Đình Phùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi số di động của Giám đốc Trung tâm; không chép. Số tiếp nhận phản ánh kiến nghị về quy định hành chính: 02083.854.636",
+  "provenance": {
+   "name": {
+    "source_id": "tn-ttpvhcc-tinh-106-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tn-ttpvhcc-tinh-106-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Số 17, đường Đội Cấn, phường Phan Đình Phùng, Tỉnh Thái Nguyên"
+ },
+ {
+  "office_id": "19-hcc-2",
+  "level": "tinh",
+  "province_code": "19",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Thái Nguyên - Địa điểm tiếp nhận 2",
+  "address": "Tổ 7, phường Đức Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0209.3880.888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "tn-ttpvhcc-tinh-106-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tn-ttpvhcc-tinh-106-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "tn-ttpvhcc-tinh-106-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thái Nguyên",
+  "address_full": "Tổ 7, phường Đức Xuân, Tỉnh Thái Nguyên"
+ },
+ {
   "office_id": "19-thue-1",
   "level": "tinh",
   "province_code": "19",
@@ -99689,6 +99762,35 @@
   "address_full": "Km0+500, đặc khu Cồn Cỏ, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19753-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19753",
+  "unit_name": "Phú Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 138 Nguyễn Chí Thanh, phường Phú Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Gia Hội cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 138 Nguyễn Chí Thanh, phường Phú Xuân, Thành phố Huế"
+ },
+ {
   "office_id": "19753-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -99733,6 +99835,35 @@
   "address_full": "Số 394 đường Đinh Tiên Hoàng, phường Phú Xuân, Thành phố Huế"
  },
  {
+  "office_id": "19774-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19774",
+  "unit_name": "Kim Long",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 08 Long Hồ, phường Kim Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Long Hồ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 08 Long Hồ, phường Kim Long, Thành phố Huế"
+ },
+ {
   "office_id": "19774-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -99760,6 +99891,35 @@
   },
   "province_name": "Huế",
   "address_full": "Số 87 Phạm Thị Liên, phường Kim Long, Thành phố Huế"
+ },
+ {
+  "office_id": "19777-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19777",
+  "unit_name": "Vỹ Dạ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 18 Lâm Hoằng, phường Vỹ Dạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: số 18 Lâm Hoằng (đăng ký phương tiện, cư trú) và TDP Dạ Lê (các lĩnh vực còn lại); Văn bản ghi đặt tại trụ sở Công an phường Vỹ Dạ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 18 Lâm Hoằng, phường Vỹ Dạ, Thành phố Huế"
  },
  {
   "office_id": "19777-ubnd-1",
@@ -99801,6 +99961,35 @@
   "address_full": "20 Lâm Hoằng, phường Vỹ Dạ, Thành phố Huế"
  },
  {
+  "office_id": "19789-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19789",
+  "unit_name": "Thuận Hóa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 138 Trần Phú, phường Thuận Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm nơi cấp Căn cước: số 01 Lê Viết Lượng; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Phước Vĩnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 138 Trần Phú, phường Thuận Hóa, Thành phố Huế"
+ },
+ {
   "office_id": "19789-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -99840,6 +100029,35 @@
   "address_full": "Số 02 Lê Hồng Phong, phường Thuận Hoá, Thành phố Huế"
  },
  {
+  "office_id": "19804-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19804",
+  "unit_name": "Hương An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 07 Nguyễn Văn Linh, phường Hương An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường An Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 07 Nguyễn Văn Linh, phường Hương An, Thành phố Huế"
+ },
+ {
   "office_id": "19804-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -99867,6 +100085,35 @@
   },
   "province_name": "Huế",
   "address_full": "Số 143 Nguyễn Văn Linh, phường Hương An, Thành phố Huế"
+ },
+ {
+  "office_id": "19813-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19813",
+  "unit_name": "Thủy Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 38 Lê Ngô Cát, phường Thủy Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an phường Thủy Xuân cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 38 Lê Ngô Cát, phường Thủy Xuân, Thành phố Huế"
  },
  {
   "office_id": "19813-ubnd-1",
@@ -99898,6 +100145,35 @@
   "address_full": "Số 38 Lê Ngô Cát, phường Thủy Xuân, Thành phố Huế"
  },
  {
+  "office_id": "19815-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19815",
+  "unit_name": "An Cựu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 18 Hoàng Quốc Việt, phường An Cựu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm nơi đăng ký phương tiện giao thông: số 191A Hùng Vương, phường An Cựu; Văn bản ghi đặt tại trụ sở Công an phường An Đông cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 18 Hoàng Quốc Việt, phường An Cựu, Thành phố Huế"
+ },
+ {
   "office_id": "19815-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -99925,6 +100201,35 @@
   },
   "province_name": "Huế",
   "address_full": "Số 67A Hoàng Quốc Việt, phường An Cựu, Thành phố Huế"
+ },
+ {
+  "office_id": "19819-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19819",
+  "unit_name": "Phong Điền",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 24 Nguyễn Văn Chương, phường Phong Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an thị xã Phong Điền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 24 Nguyễn Văn Chương, phường Phong Điền, Thành phố Huế"
  },
  {
   "office_id": "19819-ubnd-1",
@@ -99971,6 +100276,35 @@
   "address_full": "Số 31 Phò Trạch, phường Phong Điền, Thành phố Huế"
  },
  {
+  "office_id": "19828-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19828",
+  "unit_name": "Phong Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thanh Hương Tây, xã Phong Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Điền Hương cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Thanh Hương Tây, xã Phong Phú, Thành phố Huế"
+ },
+ {
   "office_id": "19828-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -99998,6 +100332,35 @@
   },
   "province_name": "Huế",
   "address_full": "TDP Nhất Tây, phường Phong Phú, Thành phố Huế"
+ },
+ {
+  "office_id": "19831-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19831",
+  "unit_name": "Phong Dinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "TDP Trung Thạnh, xã Phong Dinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phong Chương cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "TDP Trung Thạnh, xã Phong Dinh, Thành phố Huế"
  },
  {
   "office_id": "19831-ubnd-1",
@@ -100039,6 +100402,35 @@
   "address_full": "168 đường Phò Trạch Đệm, phường Phong Dinh, Thành phố Huế"
  },
  {
+  "office_id": "19858-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19858",
+  "unit_name": "Phong Thái",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "TDP An Lỗ, phường Phong Thái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phong Hiền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "TDP An Lỗ, phường Phong Thái, Thành phố Huế"
+ },
+ {
   "office_id": "19858-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100078,6 +100470,64 @@
   "address_full": "TDP Bồ Điền, phường Phong Thái, Thành phố Huế"
  },
  {
+  "office_id": "19867-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19867",
+  "unit_name": "Quảng Điền",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 172 Nguyễn Vịnh, xã Quảng Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an huyện Quảng Điền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 172 Nguyễn Vịnh, xã Quảng Điền, Thành phố Huế"
+ },
+ {
+  "office_id": "19873-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19873",
+  "unit_name": "Phong Quảng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "TDP Hải Phú, phường Phong Quảng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phong Hải cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "TDP Hải Phú, phường Phong Quảng, Thành phố Huế"
+ },
+ {
   "office_id": "19873-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100105,6 +100555,35 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn 2, phường Phong Quảng, Thành phố Huế"
+ },
+ {
+  "office_id": "19885-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19885",
+  "unit_name": "Đan Điền",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hạ Lang, xã Đan Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Quảng Phú",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Hạ Lang, xã Đan Điền, Thành phố Huế"
  },
  {
   "office_id": "19885-ubnd-1",
@@ -100136,6 +100615,35 @@
   "address_full": "Thôn Lai Trung, xã Đan Điền, Thành phố Huế"
  },
  {
+  "office_id": "19900-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19900",
+  "unit_name": "Thuận An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 135 Kinh Dương Vương, phường Thuận An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an phường Thuận An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 135 Kinh Dương Vương, phường Thuận An, Thành phố Huế"
+ },
+ {
   "office_id": "19900-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100163,6 +100671,35 @@
   },
   "province_name": "Huế",
   "address_full": "Số 164 Kinh Dương Vương, phường Thuận An, Thành phố Huế"
+ },
+ {
+  "office_id": "19918-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19918",
+  "unit_name": "Phú Hồ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Văn Giang, xã Phú Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phú Lương cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Văn Giang, xã Phú Hồ, Thành phố Huế"
  },
  {
   "office_id": "19918-ubnd-1",
@@ -100209,6 +100746,35 @@
   "address_full": "Thôn Quảng Xuyên, xã Phú Hồ, Thành phố Huế"
  },
  {
+  "office_id": "19930-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19930",
+  "unit_name": "Mỹ Thượng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Truyền Nam, phường Mỹ Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Phú An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Truyền Nam, phường Mỹ Thượng, Thành phố Huế"
+ },
+ {
   "office_id": "19930-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100253,6 +100819,35 @@
   "address_full": "449 Phạm Văn Đồng, TDP Nam Thượng, Phường Mỹ Thượng, Thành phố Huế"
  },
  {
+  "office_id": "19942-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19942",
+  "unit_name": "Phú Vang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Võ Phi Trắng, TDP Hòa Tây, xã Phú Vang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an huyện Phú Vang cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Đường Võ Phi Trắng, TDP Hòa Tây, xã Phú Vang, Thành phố Huế"
+ },
+ {
   "office_id": "19942-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100280,6 +100875,35 @@
   },
   "province_name": "Huế",
   "address_full": "Số 26 Đỗ Tram, thôn Hòa Tây, xã Phú Vang, Thành phố Huế"
+ },
+ {
+  "office_id": "19945-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19945",
+  "unit_name": "Phú Vinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hà Úc 2, xã Phú Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Vinh An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Hà Úc 2, xã Phú Vinh, Thành phố Huế"
  },
  {
   "office_id": "19945-ubnd-1",
@@ -100326,6 +100950,35 @@
   "address_full": "Thôn 3, xã Phú Vinh, Thành phố Huế"
  },
  {
+  "office_id": "19960-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19960",
+  "unit_name": "Phú Bài",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 78 Sóng Hồng, phường Phú Bài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm nơi quản lý cư trú: 04 Đặng Tràm, phường Phú Bài; Văn bản ghi đặt tại trụ sở Công an thị xã Hương Thủy cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 78 Sóng Hồng, phường Phú Bài, Thành phố Huế"
+ },
+ {
   "office_id": "19960-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100353,6 +101006,35 @@
   },
   "province_name": "Huế",
   "address_full": "Số 1297 Nguyễn Tất Thành, phường Phú Bài, Thành phố Huế"
+ },
+ {
+  "office_id": "19969-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19969",
+  "unit_name": "Thanh Thủy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 46-48 Nguyễn Tất Thành, phường Thanh Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Thủy Dương cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 46-48 Nguyễn Tất Thành, phường Thanh Thủy, Thành phố Huế"
  },
  {
   "office_id": "19969-ubnd-1",
@@ -100384,6 +101066,35 @@
   "address_full": "Số 555 Nguyễn Tất Thành, phường Thanh Thủy, Thành phố Huế"
  },
  {
+  "office_id": "19975-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19975",
+  "unit_name": "Hương Thủy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 56 Võ Trác, phường Hương Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: 829a Nguyễn Tất Thành; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Thủy Châu",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 56 Võ Trác, phường Hương Thủy, Thành phố Huế"
+ },
+ {
   "office_id": "19975-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100411,6 +101122,35 @@
   },
   "province_name": "Huế",
   "address_full": "Số 749 Nguyễn Tất Thành, phường Hương Thủy, Thành phố Huế"
+ },
+ {
+  "office_id": "19996-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "19996",
+  "unit_name": "Hương Trà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 05 đường Thống Nhất, phường Hương Trà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an thị xã Hương Trà cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 05 đường Thống Nhất, phường Hương Trà, Thành phố Huế"
  },
  {
   "office_id": "19996-ubnd-1",
@@ -100584,6 +101324,35 @@
   "address_full": "Số 02 đường Hùng Vương, phường Lương Văn Tri, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "20014-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20014",
+  "unit_name": "Hóa Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "TDP Vân Quật Thượng, phường Hóa Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Hương Phong cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "TDP Vân Quật Thượng, phường Hóa Châu, Thành phố Huế"
+ },
+ {
   "office_id": "20014-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100626,6 +101395,35 @@
   },
   "province_name": "Huế",
   "address_full": "Đường Thanh Hà, TDP Địa Linh, P.Hóa Châu, Thành phố Huế"
+ },
+ {
+  "office_id": "20017-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20017",
+  "unit_name": "Kim Trà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "TDP La Chữ Thượng, phường Kim Trà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân phường Hương Chữ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "TDP La Chữ Thượng, phường Kim Trà, Thành phố Huế"
  },
  {
   "office_id": "20017-ubnd-1",
@@ -100672,6 +101470,35 @@
   "address_full": "232 Lý Nhân Tông, Phường Kim Trà, Thành phố Huế"
  },
  {
+  "office_id": "20035-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20035",
+  "unit_name": "Bình Điền",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Thuận Lợi, xã Bình Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: thôn Hải Tân, xã Bình Điền; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Hương Bình cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Thuận Lợi, xã Bình Điền, Thành phố Huế"
+ },
+ {
   "office_id": "20035-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100716,6 +101543,35 @@
   "address_full": "Số 1, đường Phú Lợi, xã Bình Điền, Thành phố Huế"
  },
  {
+  "office_id": "20044-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20044",
+  "unit_name": "A Lưới 2",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 167 Hồ Chí Minh, TDP 4, xã A Lưới 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an huyện A Lưới cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 167 Hồ Chí Minh, TDP 4, xã A Lưới 2, Thành phố Huế"
+ },
+ {
   "office_id": "20044-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100743,6 +101599,35 @@
   },
   "province_name": "Huế",
   "address_full": "Số 195, đường Hồ Chí Minh, xã A Lưới 2, Thành phố Huế"
+ },
+ {
+  "office_id": "20050-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20050",
+  "unit_name": "A Lưới 5",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Pa Hy, xã A Lưới 5",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an xã Hồng Hạ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Pa Hy, xã A Lưới 5, Thành phố Huế"
  },
  {
   "office_id": "20050-ubnd-1",
@@ -100789,6 +101674,35 @@
   "address_full": "Thôn Hồng Hạ 1, xã A Lưới 5, Thành phố Huế"
  },
  {
+  "office_id": "20056-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20056",
+  "unit_name": "A Lưới 1",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn A Đeeng Par Lieeng 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Trung Sơn cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn A Đeeng Par Lieeng 1, Thành phố Huế"
+ },
+ {
   "office_id": "20056-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100818,6 +101732,35 @@
   "address_full": "Thôn A Niêng - Lê Triêng 1, xã A Lưới 1, Thành phố Huế"
  },
  {
+  "office_id": "20071-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20071",
+  "unit_name": "A Lưới 3",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hợp Thượng, xã A Lưới 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Hồng Thượng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Hợp Thượng, xã A Lưới 3, Thành phố Huế"
+ },
+ {
   "office_id": "20071-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100845,6 +101788,35 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn Quảng Phú, xã A Lưới 3, Thành phố Huế"
+ },
+ {
+  "office_id": "20101-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20101",
+  "unit_name": "A Lưới 4",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Ba Lạch, xã A Lưới 4",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an xã Lâm Đớt cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Ba Lạch, xã A Lưới 4, Thành phố Huế"
  },
  {
   "office_id": "20101-ubnd-1",
@@ -100884,6 +101856,35 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn A Đớt, xã A Lưới 4, Thành phố Huế"
+ },
+ {
+  "office_id": "20107-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20107",
+  "unit_name": "Phú Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "156 Lý Thánh Tông, xã Phú Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an huyện Phú Lộc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "156 Lý Thánh Tông, xã Phú Lộc, Thành phố Huế"
  },
  {
   "office_id": "20107-ubnd-1",
@@ -100930,6 +101931,35 @@
   "address_full": "116 Lý Thánh Tông, thôn Hòa Bình, xã Phú Lộc, Thành phố Huế"
  },
  {
+  "office_id": "20122-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20122",
+  "unit_name": "Vinh Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hiền Hòa 1, xã Vinh Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Vinh Hiền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Hiền Hòa 1, xã Vinh Lộc, Thành phố Huế"
+ },
+ {
   "office_id": "20122-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100959,6 +101989,35 @@
   "address_full": "Thôn Giang Chế, xã Vinh Lộc, Thành phố Huế"
  },
  {
+  "office_id": "20131-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20131",
+  "unit_name": "Hưng Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hưng Lộc, xã Hưng Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: thôn An Sơn, xã Hưng Lộc; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Xuân Lộc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Hưng Lộc, xã Hưng Lộc, Thành phố Huế"
+ },
+ {
   "office_id": "20131-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -100986,6 +102045,35 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn La Sơn, xã Hưng Lộc, Thành phố Huế"
+ },
+ {
+  "office_id": "20137-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20137",
+  "unit_name": "Chân Mây - Lăng Cô",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 478 Lạc Long Quân, xã Chân Mây - Lăng Cô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân thị trấn Lăng Cô cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 478 Lạc Long Quân, xã Chân Mây - Lăng Cô, Thành phố Huế"
  },
  {
   "office_id": "20137-ubnd-1",
@@ -101032,6 +102120,35 @@
   "address_full": "Thôn Bình An, xã Chân Mây - Lăng Cô, Thành phố Huế"
  },
  {
+  "office_id": "20140-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20140",
+  "unit_name": "Lộc An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nam Khe Dài, xã Lộc An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: thôn Trung Chánh, xã Lộc An; Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Lộc Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn Nam Khe Dài, xã Lộc An, Thành phố Huế"
+ },
+ {
   "office_id": "20140-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -101059,6 +102176,35 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn An Lại, xã Lộc An, Thành phố Huế"
+ },
+ {
+  "office_id": "20161-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20161",
+  "unit_name": "Khe Tre",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 178 Khe Tre, xã Khe Tre",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Công an huyện Nam Đông cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Số 178 Khe Tre, xã Khe Tre, Thành phố Huế"
  },
  {
   "office_id": "20161-ubnd-1",
@@ -101090,6 +102236,35 @@
   "address_full": "189 đường Khe Tre, xã Khe Tre, Thành phố Huế"
  },
  {
+  "office_id": "20179-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20179",
+  "unit_name": "Nam Đông",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 9, xã Nam Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa chỉ ở mục \"Trụ sở làm việc\"; văn bản ghi thêm địa điểm tiếp nhận thủ tục hành chính: thôn Hợp Hòa, xã Nam Đông; Văn bản ghi đặt tại Ủy ban nhân dân xã Hương Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn 9, xã Nam Đông, Thành phố Huế"
+ },
+ {
   "office_id": "20179-ubnd-1",
   "level": "xa",
   "province_code": "46",
@@ -101117,6 +102292,35 @@
   },
   "province_name": "Huế",
   "address_full": "Thôn Phú Thuận, xã Nam Đông, Thành phố Huế"
+ },
+ {
+  "office_id": "20182-cong_an-1",
+  "level": "xa",
+  "province_code": "46",
+  "unit_code": "20182",
+  "unit_name": "Long Quảng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 1, xã Long Quảng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở Ủy ban nhân dân xã Thượng Quảng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "hue-ca-40-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Huế",
+  "address_full": "Thôn 1, xã Long Quảng, Thành phố Huế"
  },
  {
   "office_id": "20182-ubnd-1",
@@ -196761,6 +197965,45 @@
   },
   "province_name": "Quảng Ngãi",
   "address_full": "Số 52 Hùng Vương, phường Cẩm Thành, Tỉnh Quảng Ngãi"
+ },
+ {
+  "office_id": "52-cong_an-1",
+  "level": "tinh",
+  "province_code": "52",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "cong_an",
+  "name": "Công an tỉnh Gia Lai",
+  "address": "01A Trần Phú, Phường Quy Nhơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://congan.gialai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chép ở chân trang (25/12/2026); hộp thư ở chân trang là gmail, không chép",
+  "provenance": {
+   "name": {
+    "source_id": "congan-gialai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "congan-gialai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "congan-gialai-2026",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Gia Lai",
+  "address_full": "01A Trần Phú, Phường Quy Nhơn, Tỉnh Gia Lai"
  },
  {
   "office_id": "52-thue-1",
