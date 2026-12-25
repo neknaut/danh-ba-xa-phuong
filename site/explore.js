@@ -114,6 +114,8 @@ export function explore(view, path, data, el) {
         svg.append(shape);
       }
       svg.setAttribute("viewBox",[left-1,top-1,right-left+2,bottom-top+2].join(" "));
+      svg.setAttribute("role","group");
+      svg.setAttribute("aria-label", pc ? "Bản đồ xã, phường của " + (data.pByCode.get(pc)?.full || pc) : "Bản đồ 34 tỉnh, thành phố");
       body.append(svg, note("Ranh giới tham khảo · © OpenStreetMap contributors · ODbL 1.0. Có thể thiếu hình học."),
         link("https://www.openstreetmap.org/copyright","Giấy phép bản đồ"));
       return;
