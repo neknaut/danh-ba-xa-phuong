@@ -1,35 +1,56 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+11953-cong_an-1,xa,33,11953,Phố Hiến,cong_an,,"Số 01 đường Trương Định, phường Phố Hiến",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 11953-ubnd-1,xa,33,11953,Phố Hiến,ubnd,,"số 568, đường Triệu Quang Phục, phường Phố Hiến",,,,,https://phohien.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+11977-cong_an-1,xa,33,11977,Tân Hưng,cong_an,,"Thôn Ba Hàng, xã Tân Hưng",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(UBND xã Thủ Sỹ cũ)""."
 11977-ubnd-1,xa,33,11977,Tân Hưng,ubnd,,"Thôn Phương Thượng, Xã Tân Hưng",,,,,https://tanhung.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+11980-cong_an-1,xa,33,11980,Hồng Châu,cong_an,,"74 Phương Độ, phường Hồng Châu",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 11980-ubnd-1,xa,33,11980,Hồng Châu,ubnd,,"Số 01 Dương Hữu Miên, phường Hồng Châu",,,,,https://hongchau.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+11983-cong_an-1,xa,33,11983,Sơn Nam,cong_an,,"Thôn Cao, phường Sơn Nam",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 11983-ubnd-1,xa,33,11983,Sơn Nam,ubnd,,"Tổ dân phố Bảo Khê, phường Sơn Nam",,,,,https://sonnam.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 11992-ubnd-1,xa,33,11992,Lạc Đạo,ubnd,,"Thôn Nghĩa Lộ, xã Lạc Đạo",,,,,https://lacdao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 11995-ubnd-1,xa,33,11995,Đại Đồng,ubnd,,"Thôn Đại Từ, xã Đại Đồng",,,,tvthanh.daidong@hungyen.gov.vn,https://daidong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12004-cong_an-1,xa,33,12004,Như Quỳnh,cong_an,,"Thôn Đình Dù, xã Như Quỳnh",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12004-ubnd-1,xa,33,12004,Như Quỳnh,ubnd,,"Thôn Đình Dù, Xã Như Quỳnh",,,02213 985 074,,https://nhuquynh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12019-cong_an-1,xa,33,12019,Văn Giang,cong_an,,"Thôn Đan Nhiễm, xã Văn Giang",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(Trụ sở Công an huyện Văn Giang cũ)""."
 12019-ubnd-1,xa,33,12019,Văn Giang,ubnd,,"Thôn Công Luận, xã Văn Giang",,,,dtbngoc.vangiang@hungyen.gov.vn,https://vangiang.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12025-cong_an-1,xa,33,12025,Phụng Công,cong_an,,"Thôn 5, xã Phụng Công",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(trụ sở UBND xã Xuân Quan cũ)""."
 12025-ubnd-1,xa,33,12025,Phụng Công,ubnd,,"Thôn Vàng Hạ, xã Phụng Công",,,02213930999,dtkngan@hungyen.gov.vn,https://phungcong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12031-cong_an-1,xa,33,12031,Nghĩa Trụ,cong_an,,"Thôn Phúc Thọ, xã Nghĩa Trụ",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
+12049-cong_an-1,xa,33,12049,Mễ Sở,cong_an,,"Thôn Thiết Trụ, xã Mễ Sở",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
+12064-cong_an-1,xa,33,12064,Nguyễn Văn Linh,cong_an,,"Thôn Ngọc Tỉnh, xã Nguyễn Văn Linh",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12064-ubnd-1,xa,33,12064,Nguyễn Văn Linh,ubnd,,"Thôn Ngọc Tỉnh, xã Nguyễn Văn Linh",,,,,https://nguyenvanlinh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12070-ubnd-1,xa,33,12070,Hoàn Long,ubnd,,"thôn Đại Hạnh, xã Hoàn Long",,,,,https://hoanlong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12073-cong_an-1,xa,33,12073,Yên Mỹ,cong_an,,"Thôn Trung Hòa, xã Yên Mỹ",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12073-ubnd-1,xa,33,12073,Yên Mỹ,ubnd,,"thôn Thư Thị, xã Yên Mỹ",,,02213.962.179,ubxyenmy@hungyen.gov.vn,https://yenmy.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12103-ubnd-1,xa,33,12103,Mỹ Hào,ubnd,,"số 23, đường Nguyễn Thiện Thuật, phường Mỹ Hào",,,,,https://myhao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12127-cong_an-1,xa,33,12127,Thượng Hồng,cong_an,,"Thôn Mão Chinh, phường Thượng Hồng",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12127-ubnd-1,xa,33,12127,Thượng Hồng,ubnd,,"Số 1288, Đường Nguyễn Văn Linh, phường Thượng Hồng",,,0221.3945.082,ubpthuonghong@hungyen.gov.vn,https://thuonghong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12133-cong_an-1,xa,33,12133,Đường Hào,cong_an,,"Thôn Xuân Đào, phường Đường Hào",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12133-ubnd-1,xa,33,12133,Đường Hào,ubnd,,"Số 126, đường Trần Thị Khang, phường Đường Hào",,,,,https://duonghao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12142-ubnd-1,xa,33,12142,Ân Thi,ubnd,,"Đường 3/2, thôn Thổ Hoàng, xã Ân Thi",,,,ntnlinh.anthi@hungyen.gov.vn,https://anthi.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12148-cong_an-1,xa,33,12148,Phạm Ngũ Lão,cong_an,,"Thôn Phần Hà, xã Phạm Ngũ Lão",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12148-ubnd-1,xa,33,12148,Phạm Ngũ Lão,ubnd,,"thôn Phần Hà, xã Phạm Ngũ Lão",,,,ubxphamngulao@hungyen.gov.vn,https://phamngulao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12166-ubnd-1,xa,33,12166,Xuân Trúc,ubnd,,"Thôn Cù Tu, Xã Xuân Trúc",,,,dsquang.xuantruc@hungyen.gov.vn,https://xuantruc.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12184-ubnd-1,xa,33,12184,Nguyễn Trãi,ubnd,,NHÂN VŨ XÃ NGUYỄN TRÃI TỈNH HƯNG YÊN,,,,,https://nguyentrai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12196-cong_an-1,xa,33,12196,Hồng Quang,cong_an,,"Thôn Gạo Nam, Hồng Quang",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(UBND xã Hồ Tùng Mậu cũ)""."
+12205-cong_an-1,xa,33,12205,Khoái Châu,cong_an,,"Thôn Thông Quan Thượng, xã Khoái Châu",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(UBND thị trấn Khoái Châu cũ)""."
 12205-ubnd-1,xa,33,12205,Khoái Châu,ubnd,,"Số 66, đường Nguyễn Khoái, xã Khoái Châu",,,,,https://khoaichau.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12223-ubnd-1,xa,33,12223,Triệu Việt Vương,ubnd,,"thôn Dương Trạch, xã Triệu Việt Vương",,,,,https://trieuvietvuong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12238-ubnd-1,xa,33,12238,Việt Tiến,ubnd,,"thôn Thổ Khối, xã Việt Tiến",,,,,https://viettien.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12247-ubnd-1,xa,33,12247,Châu Ninh,ubnd,,"Thôn Hồng Quang, xã Châu Ninh",,,,ubxchauninh@hungyen.gov.vn,https://chauninh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12271-ubnd-1,xa,33,12271,Chí Minh,ubnd,,"thôn Sài Thị Thượng, xã Chí Minh",,,,,https://chiminh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12286-cong_an-1,xa,33,12286,Nghĩa Dân,cong_an,,"Thôn Trương Xá, xã Nghĩa Dân",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12286-ubnd-1,xa,33,12286,Nghĩa Dân,ubnd,,"Thôn Đồng An, xã Nghĩa Dân",,,,,https://nghiadan.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12313-ubnd-1,xa,33,12313,Đức Hợp,ubnd,,"Thôn Nho Lâm, xã Đức Hợp",,,,ubxduchop@hungyen.gov.vn,https://duchop.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12322-ubnd-1,xa,33,12322,Hiệp Cường,ubnd,,"Thôn Thanh Cù, xã Hiệp Cường",,,,,https://hiepcuong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12337-cong_an-1,xa,33,12337,Hoàng Hoa Thám,cong_an,,"Phố Phạm Ngũ Lão, xã Hoàng Hoa Thám",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(Trụ sở Công an huyện Tiên Lữ cũ)""."
 12337-ubnd-1,xa,33,12337,Hoàng Hoa Thám,ubnd,,"thôn Hòa Binh, xã Hoàng Hoa Thám; tỉnh Hưng Yên",,,,ubxhoanghoatham@hungyen.gov.vn,https://hoanghoatham.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12361-cong_an-1,xa,33,12361,Tiên Hoa,cong_an,,"Thôn Canh Hoạch, xã Tiên Hoa",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12364-ubnd-1,xa,33,12364,Tiên Lữ,ubnd,,"Thôn An Lạc, xã Tiên Lữ",,,,,https://tienlu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12391-cong_an-1,xa,33,12391,Quang Hưng,cong_an,,"Thôn Cao Xá, xã Quang Hưng",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(UBND thị trấn Trần Cao cũ)""."
 12406-ubnd-1,xa,33,12406,Đoàn Đào,ubnd,,"THÔN TRÀ BỒ, XÃ ĐOÀN ĐÀO TỈNH HƯNG YÊN",,,,doandao@hungyen.gov.vn,https://doandao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12424-ubnd-1,xa,33,12424,Tiên Tiến,ubnd,,"Thôn Quang Trung, xã Tiên Tiến",,,,qvlieu.tientien@hungyen.gov.vn,https://tientien.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12427-cong_an-1,xa,33,12427,Tống Trân,cong_an,,"Thôn Ngũ Phúc, xã Tống Trân",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12427-ubnd-1,xa,33,12427,Tống Trân,ubnd,,"Thôn Nguyên Hòa, xã Tống Trân",,,,,https://tongtran.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12452-ubnd-1,xa,33,12452,Trần Hưng Đạo,ubnd,,"số 71, phố Trần Phú, phường Trần Hưng Đạo",,,0227 3831283,ubndtranhuhgdao@hungyen.gov.vn,https://tranhungdao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12454-ubnd-1,xa,33,12454,Trần Lãm,ubnd,,"SỐ 418, ĐƯỜNG LÝ THƯỜNG KỆT, PHƯỜNG TRẦN LÃM",,,,tvhai.tranlam@hungyen.gov.vn,https://tranlam.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,"Chân trang ghi phone 02213 863.542, cùng số với trang của xã Đông Tiền Hải và Hưng Phú; nghi là giá trị mẫu, chưa nạp."
@@ -37,16 +58,23 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 12472-ubnd-1,xa,33,12472,Quỳnh Phụ,ubnd,,"Số 215, đường Trần Hưng Đạo, xã Quỳnh Phụ",,,,ubxquynhphu@hungyen.gov.vn,https://quynhphu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12499-ubnd-1,xa,33,12499,A Sào,ubnd,,"Thôn An Thái 2, xã A Sào",,,,,https://asao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12511-ubnd-1,xa,33,12511,Minh Thọ,ubnd,,"Thôn An Ký Tây, xã Minh Thọ",,,,ubxminhtho@hungyen.gov.vn,https://minhtho.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12517-cong_an-1,xa,33,12517,Ngọc Lâm,cong_an,,"Thôn Ngọc Tiến, xã Ngọc Lâm",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12517-ubnd-1,xa,33,12517,Ngọc Lâm,ubnd,,"thôn Quỳnh Ngọc, xã Ngọc Lâm",,,,,https://ngoclam.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12523-cong_an-1,xa,33,12523,Phụ Dực,cong_an,,"Thôn Tô Đê, xã Phụ Dực",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(Trụ sở HĐND, UBND xã An Mỹ cũ)""."
 12523-ubnd-1,xa,33,12523,Phụ Dực,ubnd,,"Số 121, đường Trần Hưng Đạo, xã Phụ Dực",,,,,https://phuduc.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12526-cong_an-1,xa,33,12526,Đồng Bằng,cong_an,,"Thôn Lai Ổn, xã Đồng Bằng",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12526-ubnd-1,xa,33,12526,Đồng Bằng,ubnd,,"thôn Xuân Lai, xã Đồng Bằng",,,,,https://dongbang.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12532-ubnd-1,xa,33,12532,Nguyễn Du,ubnd,,"Thôn Quỳnh Sơn, xã Nguyễn Du",,,,nvhung.nguyendu@hungyen.gov.vn,https://nguyendu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12577-cong_an-1,xa,33,12577,Quỳnh An,cong_an,,"Thôn Đồng Cừ, xã Quỳnh An",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12577-ubnd-1,xa,33,12577,Quỳnh An,ubnd,,"Thôn Khang Ninh, xã Quỳnh An",,,,ubxquynhan@hungyen.gov.vn,https://quynhan.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12583-ubnd-1,xa,33,12583,Tân Tiến,ubnd,,"Thôn Đông Hoè, xã Tân Tiến",,,,,https://tantien.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12586-ubnd-1,xa,33,12586,Hưng Hà,ubnd,,"Số 112, Đường Long Hưng, xã Hưng Hà",,,,,https://hungha.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12595-cong_an-1,xa,33,12595,Ngự Thiên,cong_an,,"Thôn Vải, xã Ngự Thiên",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(Trụ sở HĐND, UBND xã Hoà Tiến cũ)""."
 12595-ubnd-1,xa,33,12595,Ngự Thiên,ubnd,,"thôn Đồng Thái, xã Ngự Thiên",,,,ubxnguthien@hungyen.gov.vn,https://nguthien.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12613-ubnd-1,xa,33,12613,Long Hưng,ubnd,,"Số 112, đường Lê Thái Tổ, thôn Hưng Nhân, xã Long Hưng",,,,ubxlonghung@hungyen.gov.vn,https://longhung.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
+12619-cong_an-1,xa,33,12619,Diên Hà,cong_an,,"Thôn Việt Yên 1, xã Diên Hà",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12619-ubnd-1,xa,33,12619,Diên Hà,ubnd,,"thôn Khả , xã Diên Hà",,,,ubndxadienha@hungyen.gov.vn,https://dienha.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12634-cong_an-1,xa,33,12634,Tiên La,cong_an,,"Thôn Trác Dương, xã Tiên La",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(Trụ sở HĐND, UBND xã Thái Phương cũ)""."
 12634-ubnd-1,xa,33,12634,Tiên La,ubnd,,"thôn Khánh Mỹ, xã Tiên La",,,,ubndtienla@hungyen.gov.vn,https://tienla.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12676-ubnd-1,xa,33,12676,Lê Quý Đôn,ubnd,,"Khu Vạn Ninh, xã Lê Quý Đôn",,,,ubxalequydon@hungyen.gov.vn,https://lequydon.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 12685-ubnd-1,xa,33,12685,Hồng Minh,ubnd,,"Đường Lý Nam Đế, xã Hồng Minh",,,,,https://hongminh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
@@ -55,38 +83,60 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 12736-ubnd-1,xa,33,12736,Đông Tiên Hưng,ubnd,,thôn Thổ Khối xã Đông Tiên Hưng,,,,,https://dongtienhung.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12754-ubnd-1,xa,33,12754,Tiên Hưng,ubnd,,"Thôn Thăng Long 1, xã Tiên Hưng",,,,ldtuan.tienhung@hungyen.gov.vn,https://tienhung.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12763-ubnd-1,xa,33,12763,Nam Tiên Hưng,ubnd,,thôn Kim Bôi xã Nam Tiên Hưng tỉnh Hưng Yên,,,,,https://namtienhung.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12775-cong_an-1,xa,33,12775,Nam Đông Hưng,cong_an,,"Thôn Thái Hòa 1, xã Nam Đông Hưng",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12775-ubnd-1,xa,33,12775,Nam Đông Hưng,ubnd,,Thôn Trung Thành xã Nam Đông Hưng,,,,,https://namdonghung.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12793-cong_an-1,xa,33,12793,Đông Quan,cong_an,,"Thôn Trưng Trắc A, xã Đông Quan",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12793-ubnd-1,xa,33,12793,Đông Quan,ubnd,,"Thôn Cổ Hội Tây, xã Đông Quan",,,,,https://dongquan.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12817-ubnd-1,xa,33,12817,Trà Lý,ubnd,,"Thôn An Lễ, Phường Trà Lý",,,,,https://traly.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12826-ubnd-1,xa,33,12826,Thái Thụy,ubnd,,"Tổ dân phố số 6, xã Thái Thụy",,,,vhxh.thaithuy@hungyen.gov.vn,https://thaithuy.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,transcribed,"Chân trang ghi ""xã Thái Thuỵ"". Số điện thoại là di động nên không ghi."
+12850-cong_an-1,xa,33,12850,Tây Thụy Anh,cong_an,,"Thôn Chính, xã Tây Thụy Anh",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12850-ubnd-1,xa,33,12850,Tây Thụy Anh,ubnd,,"Thôn Đông Mai, Xã Tây Thụy Anh",,,,nvdam.taythuyanh@hungyen.gov.vn,https://taythuyanh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12859-ubnd-1,xa,33,12859,Bắc Thụy Anh,ubnd,,"Thôn An Định, xã Bắc Thụy Anh",,,,ubxbacthuyanh@hungyen.gov.vn,https://bacthuyanh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12862-ubnd-1,xa,33,12862,Đông Thụy Anh,ubnd,,"Thôn Vạn Xuân Đông, xã Đông Thụy Anh",,,,,https://dongthuyanh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12865-cong_an-1,xa,33,12865,Thụy Anh,cong_an,,"Thôn Thuyền Đỗ, xã Thụy Anh",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12865-ubnd-1,xa,33,12865,Thụy Anh,ubnd,,"THÔN LAI TRIỀU, XÃ THỤY ANH TỈNH HƯNG YÊN",,,,,https://thuyanh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12904-cong_an-1,xa,33,12904,Nam Thụy Anh,cong_an,,"Thôn Diên Nghĩa, xã Nam Thụy Anh",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(trụ sở UBND xã Thụy Duyên cũ)""."
 12904-ubnd-1,xa,33,12904,Nam Thụy Anh,ubnd,,"Thôn 1 Phong Lẫm, Xã Nam Thụy Anh",,,,pntrieu.namthuyanh@hungyen.gov.vn,https://namthuyanh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12916-ubnd-1,xa,33,12916,Bắc Thái Ninh,ubnd,,"Thôn Vị Thủy, xã Bắc Thái Ninh",,,02273800171,,https://bacthaininh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12919-ubnd-1,xa,33,12919,Tây Thái Ninh,ubnd,,"Thôn Phất Lộc Tây, xã Tây Thái Ninh",,,,,https://taythaininh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 12922-ubnd-1,xa,33,12922,Thái Ninh,ubnd,,"thôn Tử Các, xã Thái Ninh",,,,,https://thaininh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12961-cong_an-1,xa,33,12961,Nam Thái Ninh,cong_an,,"Thôn Độc Lập, xã Nam Thái Ninh",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(UBND xã Thái Thọ cũ)""."
+12970-cong_an-1,xa,33,12970,Tiền Hải,cong_an,,Tổ dân phố số 3 xã Tiền Hải,,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12970-ubnd-1,xa,33,12970,Tiền Hải,ubnd,,"Đường Hoàng Văn Thái, xã Tiền Hải",,,,,https://tienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+12988-cong_an-1,xa,33,12988,Đông Tiền Hải,cong_an,,"Thôn Định Công Đông, xã Đông Tiền Hải",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 12988-ubnd-1,xa,33,12988,Đông Tiền Hải,ubnd,,"Thôn Kênh Xuyên, xã Đông Tiền Hải",,,,,https://dongtienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,"Chân trang ghi phone 02213 863.542, cùng số với trang của phường Trần Lãm và xã Hưng Phú; nghi là giá trị mẫu, chưa nạp."
+13003-cong_an-1,xa,33,13003,Đồng Châu,cong_an,,"Thôn Trinh Cát, Xã Đồng Châu",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 13003-ubnd-1,xa,33,13003,Đồng Châu,ubnd,,"Thôn Minh Châu, Xã Đồng Châu",,,,,https://dongchau.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13021-cong_an-1,xa,33,13021,Ái Quốc,cong_an,,"Thôn Đông, xã Ái Quốc",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 13021-ubnd-1,xa,33,13021,Ái Quốc,ubnd,,"Thôn Bắc, Xã Ái Quốc",,,,tthong.aiquoc@hungyen.gov.vn,https://aiquoc.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13039-cong_an-1,xa,33,13039,Tây Tiền Hải,cong_an,,"Thôn An Phú, xã Tây Tiền Hải",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(ắc Hải cũ)""."
 13039-ubnd-1,xa,33,13039,Tây Tiền Hải,ubnd,,"Thôn Quân Bác, xã Tây Tiền Hải",,,,,https://taytienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13057-cong_an-1,xa,33,13057,Nam Cường,cong_an,,"Thôn Nam Đồng Bắc, xã Nam Cường",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 13057-ubnd-1,xa,33,13057,Nam Cường,ubnd,,"Thôn Ái Quốc, xã Nam Cường",,,,ptxuan.namcuong@hungyen.gov.vn,https://namcuong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13063-cong_an-1,xa,33,13063,Nam Tiền Hải,cong_an,,"Thôn Trung Lang, xã Nam Tiền Hải",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(Trụ sở HĐND, UBND xã Nam Hải cũ)""."
 13063-ubnd-1,xa,33,13063,Nam Tiền Hải,ubnd,,"Thông Tam Bảo, xã Nam Tiền Hải",,,,,https://namtienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 13066-ubnd-1,xa,33,13066,Hưng Phú,ubnd,,Thôn Tân Trào xã Hưng Phú,,,,,https://hungphu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,"Chân trang ghi phone 02213 863.542, cùng số với trang của phường Trần Lãm và xã Đông Tiền Hải; nghi là giá trị mẫu, chưa nạp."
 13075-ubnd-1,xa,33,13075,Kiến Xương,ubnd,,"Số 10, đường 05, Khu Đô thị Tân Tiến, xã Kiến Xương",,,,UBND.kienxuong@hungyen.gov.vn,https://kienxuong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 13093-ubnd-1,xa,33,13093,Trà Giang,ubnd,,"Thôn Hồng Thái, xã Trà Giang",,,,,https://tragiang.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 13096-ubnd-1,xa,33,13096,Bình Nguyên,ubnd,,"Thôn Quân Hành, xã Bình Nguyên",,,,ubxbinhnguyen@hungyen.gov.vn,https://binhnguyen.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13120-cong_an-1,xa,33,13120,Lê Lợi,cong_an,,"Thôn Trung Kinh, xã Lê Lợi",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(Trụ sở HĐND, UBND xã Lê Lợi cũ)""."
 13120-ubnd-1,xa,33,13120,Lê Lợi,ubnd,,Thôn Nam Cao xã Lê Lợi Tỉnh Hưng Yên,,,,,https://leloi.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 13132-ubnd-1,xa,33,13132,Quang Lịch,ubnd,,"Thôn Luật Nội Tây, xã Quang Lịch",,,,,https://quanglich.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13141-cong_an-1,xa,33,13141,Vũ Quý,cong_an,,"Thôn 5b, xã Vũ Quý",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 13141-ubnd-1,xa,33,13141,Vũ Quý,ubnd,,THÔN 2 XÃ VŨ QUÝ,,,,,https://vuquy.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13159-cong_an-1,xa,33,13159,Hồng Vũ,cong_an,,"Thôn Trà Vy Bắc, xã Hồng Vũ",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 13159-ubnd-1,xa,33,13159,Hồng Vũ,ubnd,,"thôn 3, xã Hồng Vũ",,,,,https://hongvu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13183-cong_an-1,xa,33,13183,Bình Thanh,cong_an,,"Thôn Hữu Tiệm, xã Bình Thanh",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 13183-ubnd-1,xa,33,13183,Bình Thanh,ubnd,,"thôn Khả Phú, xã Bình Thanh",,,,,https://binhthanh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13186-cong_an-1,xa,33,13186,Bình Định,cong_an,,"Thôn Đông Tiến, xã Bình Định",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
+13192-cong_an-1,xa,33,13192,Vũ Thư,cong_an,,"Tổ Minh Hưng, xã Vũ Thư",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 13192-ubnd-1,xa,33,13192,Vũ Thư,ubnd,,"Thôn Bình An, xã Vũ Thư",,,,,https://vuthu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 13219-ubnd-1,xa,33,13219,Vạn Xuân,ubnd,,"Thôn Mỹ Lộc 1, xã Vạn Xuân",,,,,https://vanxuan.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13222-cong_an-1,xa,33,13222,Thư Trì,cong_an,,"Thôn An Để, xã Thư Trì",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(Trụ sở HĐND, UBND xã Hiệp Hoà cũ)""."
 13222-ubnd-1,xa,33,13222,Thư Trì,ubnd,,"Minh Lãng,xã Thư Trì",,,,ubxthutri@hungyen.gov.vn,https://thutri.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13225-cong_an-1,xa,33,13225,Thái Bình,cong_an,,"Thôn Ô Mễ 2, phường Thái Bình",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính."
 13225-ubnd-1,xa,33,13225,Thái Bình,ubnd,,"SỐ 76A, ĐƯỜNG LÝ THƯỜNG KIỆT, PHƯỜNG THÁI BÌNH",,,,,https://thaibinh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
+13264-cong_an-1,xa,33,13264,Thư Vũ,cong_an,,"Thôn Trung Lập, xã Thư Vũ",,,,,,,,,,hy-ca-tthc-2025,2026-12-25,transcribed,"Địa chỉ tiếp nhận, giải quyết thủ tục hành chính. Nguồn ghi thêm ""(trụ sở UBND xã Vũ Hội cũ)""."
 13264-ubnd-1,xa,33,13264,Thư Vũ,ubnd,,"Thôn Hợp Long, xã Thư Vũ",,,,lvthu.thuvu@hungyen.gov.vn,https://thuvu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 13279-ubnd-1,xa,33,13279,Vũ Tiên,ubnd,,"Thôn Đức Long, xã Vũ Tiên",,,,vnhoc.vutien@hungyen.gov.vn,https://vutien.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-25,checked,
 33-cong_an-1,tinh,33,,,cong_an,Công an tỉnh Hưng Yên,"Số 45 đường Hải Thượng Lãn Ông, phường Phố Hiến",,,02213.863.465,,https://congan.hungyen.gov.vn,,,,,congan-hungyen-2026,2026-12-23,transcribed,Số điện thoại là trực ban Công an tỉnh
