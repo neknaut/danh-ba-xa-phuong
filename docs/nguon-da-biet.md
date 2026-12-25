@@ -191,6 +191,7 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Quảng Ninh | Thông báo 166/TB-UBND ngày 10/7/2025 về trụ sở 54 xã, phường, đặc khu (phụ lục có cả trụ sở công an xã) | 0 | Chỉ thấy trên trang tổng hợp; cổng quangninh.gov.vn không truy cập được, công báo tỉnh không đăng thông báo |
 | An Giang | Danh bạ công an cấp xã `congan.angiang.gov.vn/cong-an-cap-xa` | 0 | Trả 403 (cả curl và công cụ đọc web) |
 | Quảng Trị | Danh sách trụ sở công an cấp xã | 0 | Chỉ thấy trên thuviennhadat.vn; chưa tìm được bản gốc trên trang nhà nước |
+| Thuế cơ sở: Hà Nội, Cần Thơ, Khánh Hòa | Tạp chí Kinh tế - Tài chính (Hà Nội 8/7/2025 theo QĐ 1378/QĐ-CT; Cần Thơ 29/8/2025; Khánh Hòa 20/8/2025) | 22 + 13 + 8 Thuế cơ sở | Hà Nội bỏ Thuế cơ sở 1 (ghi "P.Hoàn Kiêm"), 16 (còn ghi thị xã Sơn Tây), 20 (không ghi xã). QĐ 1378/QĐ-CT chỉ ghi nơi đặt trụ sở đến cấp xã, không đủ chi tiết. Còn thiếu Thuế cơ sở: TP.HCM, Hải Phòng, Nghệ An, Lâm Đồng, Hưng Yên (chỉ ghi phường), Thái Nguyên, Tuyên Quang, Điện Biên, Sơn La, Hà Tĩnh, Lạng Sơn, Lai Châu |
 | An Giang | Báo Đại biểu Nhân dân "Chi tiết địa chỉ 102 xã, phường và 3 đặc khu" (2/7/2025) | 0 | Gần như mọi dòng ghi "trụ sở UBND xã X (cũ/hiện nay)"; vài phường có số nhà nhưng tả theo trụ sở cũ |
 | Khánh Hòa | Phụ lục Thông báo 253/TB-UBND ngày 27/6/2025 (ảnh trong bài Tuổi Trẻ 28/6/2025) | 0 | Mọi ô ghi "Trụ sở UBND phường/xã X cũ (địa chỉ theo địa giới cũ)" |
 | An Giang, Hà Tĩnh | Bài Tuổi Trẻ 25–30/6/2025 | 0 | Chỉ ghi "trụ sở đặt tại xã X hiện nay" |
