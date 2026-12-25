@@ -8,5 +8,12 @@
   "attribution": "© OpenStreetMap contributors",
   "license": "ODbL-1.0",
   "provinces_matched": 33,
-  "communes_matched": 3318
+  "communes_matched": 3318,
+  "province_geometry": "ghép hình các xã",
+  "province_area_method": "pyproj Geod WGS84 trên hình ghép các xã đã làm gọn",
+  "extra_sources": [
+    "OpenStreetMap qua Overpass API (natural=coastline, place=island/islet; bỏ natural=reef), dữ liệu OSM 2026-12-25T04:50:35Z"
+  ],
+  "communes_with_geometry": 3320,
+  "rebuilt_from_communes_at": "2026-12-25T04:54:02Z"
 }
