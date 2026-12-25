@@ -1,33 +1,55 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 02647-ubnd-1,xa,15,02647,Lào Cai,ubnd,,"Số 591, đường Hoàng Liên, phường Lào Cai",,,02143.820.074,,https://phuonglaocai.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+02671-ubnd-1,xa,15,02671,Cam Đường,ubnd,,"Đường Nguyễn Hữu An, phường Cam Đường",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở Phường Bình Minh, thành phố Lào Cai cũ)""."
 02680-ubnd-1,xa,15,02680,Hợp Thành,ubnd,,"Thôn Hợp Thành, xã Hợp Thành",,,,,https://hopthanh.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+02683-hcc-1,xa,15,02683,Bát Xát,hcc,,"Số 025, đường Hoàng Hoa Thám, xã Bát Xát",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
 02683-ubnd-1,xa,15,02683,Bát Xát,ubnd,,"479, đường Hùng Vương, xã Bát Xát",,,,,https://batxat.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02686-ubnd-1,xa,15,02686,A Mú Sung,ubnd,,"thôn Y Giang, xã A Mú Sung",,,,ubndamusung@laocai.gov.vn,https://amusung.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02701-ubnd-1,xa,15,02701,Y Tý,ubnd,,"Thôn Choản Thèn, xã Y Tý",,,,,https://yty.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02725-ubnd-1,xa,15,02725,Bản Xèo,ubnd,,"Thôn Thành Sơn, xã Bản Xèo",,,,,https://banxeo.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02728-ubnd-1,xa,15,02728,Mường Hum,ubnd,,"Thôn Mường Hum, xã Mường Hum",,,,,https://muonghum.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02746-ubnd-1,xa,15,02746,Cốc San,ubnd,,"Thôn Tòng Chú 3, Xã Cốc San",,,,,https://cocsan.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+02752-ubnd-1,xa,15,02752,Pha Long,ubnd,,"Thôn Pha Long 1, xã Pha Long mới",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở Đảng ủy- HĐND - UBND xã Pha Long, Thôn Pha Long 1, xã Pha Long, tỉnh Lào Cai hiện tại)""."
+02761-ubnd-1,xa,15,02761,Mường Khương,ubnd,,"Tổ dân phố Sảng Chải, xã Mường Khương mới",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND huyện Mường Khương, Tổ dân phố Sảng Chải, thị trấn Mường Khương, huyện Mường Khương, tỉnh Lào Cai hiện tại)""."
+02782-ubnd-1,xa,15,02782,Cao Sơn,ubnd,,"Thôn Lồ Suối Tủng, xã Cao Sơn mới",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở Đảng ủy - HĐND - UBND xã Cao Sơn, Thôn Lồ Suối Tủng, xã Cao Sơn, huyện Mường Khương, tỉnh Lào Cai hiện tại)""."
 02788-ubnd-1,xa,15,02788,Bản Lầu,ubnd,,"Thôn Bản Sen, xã Bản Lầu",,,,,https://banlau.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+02809-hcc-1,xa,15,02809,Si Ma Cai,hcc,,"Thôn Hang Rồng, xã Si Ma Cai",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở khối dân cũ)""."
+02809-ubnd-1,xa,15,02809,Si Ma Cai,ubnd,,"Thôn Hoàng Thu Phố, xã Si Ma Cai",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở HĐND-UBND huyện cũ)""."
 02824-ubnd-1,xa,15,02824,Sín Chéng,ubnd,,"Thôn Mào Sao Chải, xã Sín Chéng",,,,,https://sincheng.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02839-ubnd-1,xa,15,02839,Bắc Hà,ubnd,,"thôn Na Quang, xã Bắc Hà",,,,,https://bacha.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 02869-ubnd-1,xa,15,02869,Bản Liền,ubnd,,"Thôn Đội 2, xã Bản Liền",,,,,https://banlien.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+02890-hcc-1,xa,15,02890,Bảo Nhai,hcc,,"Thôn Bảo Tân 1, xã Bảo Nhai",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
+02890-ubnd-1,xa,15,02890,Bảo Nhai,ubnd,,"Thôn Bảo Tân 1, xã Bảo Nhai",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
+02896-ubnd-1,xa,15,02896,Cốc Lầu,ubnd,,"Thôn Nậm Kha 2, xã Cốc Lầu",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
 02902-ubnd-1,xa,15,02902,Phong Hải,ubnd,,"Thôn 4, xã Phong Hải",,,,xphonghai@laocai.gov.vn,https://phonghai.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+02905-ubnd-1,xa,15,02905,Bảo Thắng,ubnd,,"Số 85, đường 19/5, Tổ dân phố Phú Thành 3, xã Bảo Thắng",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
 02908-ubnd-1,xa,15,02908,Tằng Loỏng,ubnd,,"Thôn Trung Tâm, Xã Tằng Loỏng",,,02143.863.142,,https://tangloong.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02923-ubnd-1,xa,15,02923,Gia Phú,ubnd,,"Thôn Phú Xuân, xã Gia Phú",,,,,https://giaphu.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02947-ubnd-1,xa,15,02947,Bảo Yên,ubnd,,"Khu hành chính mới, xã Bảo Yên",,,,,https://baoyen.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02962-ubnd-1,xa,15,02962,Xuân Hòa,ubnd,,"thôn Mai Thượng, xã Xuân Hòa",,,,,https://xuanhoa.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02968-ubnd-1,xa,15,02968,Thượng Hà,ubnd,,"Thôn 3 Vài Siêu, Xã Thượng Hà",,,,,https://thuongha.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 02989-ubnd-1,xa,15,02989,Bảo Hà,ubnd,,"Thôn Bảo Vinh, xã Bảo Hà",,,,vuthingat@laocai.gov.vn,https://baoha.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+03006-hcc-1,xa,15,03006,Sa Pa,hcc,,Số 093 Đường Xuân Viên,,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
 03006-ubnd-1,xa,15,03006,Sa Pa,ubnd,,"Số nhà 091, đường Xuân Viên, phường Sa Pa",,,,,https://sapa.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 03013-ubnd-1,xa,15,03013,Tả Phìn,ubnd,,"Thôn Sả Xéng, xã Tả Phìn",,,,,https://taphin.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+03037-hcc-1,xa,15,03037,Tả Van,hcc,,"Thôn Tả Van Dáy 2, xã Tả Van",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
+03046-ubnd-1,xa,15,03046,Bản Hồ,ubnd,,"Thôn Bản Sái, Xã Bản Hồ",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
 03061-ubnd-1,xa,15,03061,Võ Lao,ubnd,,"Thôn Là , Xã Võ Lao",,,02143863503,,https://volao.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+03076-ubnd-1,xa,15,03076,Nậm Chày,ubnd,,"Thôn Hỏm Dưới, xã Nậm Chày",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,
 03085-ubnd-1,xa,15,03085,Nậm Xé,ubnd,,"Thôn Tu Hạ, xã Nậm Xé",,,,,https://namxe.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 03091-ubnd-1,xa,15,03091,Chiềng Ken,ubnd,,"Thôn Bẻ 3, Xã Chiềng Ken",,,,,https://chiengken.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+03103-ubnd-1,xa,15,03103,Khánh Yên,ubnd,,"Thôn Đ ộc L ập, Xã Khánh Yên H ạ",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(cũ)""."
 03106-ubnd-1,xa,15,03106,Dương Quỳ,ubnd,,"Thôn Trung Tâm, Xã Dương Quỳ",,,,,https://duongquy.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 03121-ubnd-1,xa,15,03121,Minh Lương,ubnd,,"thôn Nậm Xây, xã Minh Lương",,,,,https://minhluong.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 04252-ubnd-1,xa,15,04252,Yên Bái,ubnd,,"Số 1, Hoàng Hoa Thám, TDP Yên Ninh 2, Phường Yên Bái",,,,,https://yenbai.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 04279-ubnd-1,xa,15,04279,Văn Phú,ubnd,,"Tổ dân phố Thanh Hùng, Phường Văn Phú",,,,ubndvanphu@laocai.gov.vn,https://vanphu.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+04303-hcc-1,xa,15,04303,Lục Yên,hcc,,"Tổ dân phố 4, xã Lục Yên",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Nhà hành chính công UBND huyện Lục Yên cũ)""."
+04303-ubnd-1,xa,15,04303,Lục Yên,ubnd,,"Tổ dân phố 4, xã Lục Yên",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND huyện Lục Yên cũ)""."
+04309-ubnd-1,xa,15,04309,Lâm Thượng,ubnd,,"Thôn Hin Lạn, xã Lâm Thượng",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở xã Lâm Thượng cũ)""."
 04336-ubnd-1,xa,15,04336,Tân Lĩnh,ubnd,,"Thôn Trung Tâm, Xã Tân Lĩnh",,,,ubndtanlinh@laocai.gov.vn,https://tanlinh.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
+04342-ubnd-1,xa,15,04342,Khánh Hòa,ubnd,,"Thôn Khe Pắn, xã Khánh Hòa",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở xã Khánh Hoà cũ)""."
+04345-ubnd-1,xa,15,04345,Mường Lai,ubnd,,"Thôn Yên Thịnh, xã Mường Lai",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở xã Vĩnh Lạc cũ)""."
+04363-ubnd-1,xa,15,04363,Phúc Lợi,ubnd,,"Thôn 3 Túc, xã Phúc Lợi, xã Phúc Lợi",,,,,,,,,,lc-tru-so-99-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở xã Phúc Lợi cũ)""."
 04381-ubnd-1,xa,15,04381,Lâm Giang,ubnd,,"Thôn Bãi Khay, xã Lâm Giang",,,,ubndlamgiang@laocai.gov.vn,https://lamgiang.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 04399-ubnd-1,xa,15,04399,Đông Cuông,ubnd,,"Thôn Trung Tâm, xã Đông Cuông",,,,ubndxadongcuong@laocai.gov.vn,https://dongcuong.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
 04423-ubnd-1,xa,15,04423,Phong Dụ Thượng,ubnd,,thôn Làng Chạng Xã Phong Dụ Thượng,,,,ubndxaphongduthuong@laocai.gov.vn,https://phongduthuong.laocai.gov.vn,,,,,trang-xa-15-2026,2026-12-23,transcribed,
