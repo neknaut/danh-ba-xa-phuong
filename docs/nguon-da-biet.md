@@ -158,7 +158,7 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 
 | Tỉnh | Bài | Đã nạp | Không nạp |
 |---|---|---|---|
-| Huế | Tên gọi và trụ sở UBND 40 xã, phường (27/6/2025) | 22 UBND xã chưa có | Quảng Điền ghi "(thị trấn Sịa cũ)"; Dương Nỗ báo viết "Dương Nổ". Lệch với trang xã (giữ trang xã): Thuận Hóa "Số 1 Lê Viết Lượng", Phú Lộc "Số 134 Lý Thánh Tông", A Lưới 4 "Thôn Chi Lanh-A Rom", A Lưới 5 "Thôn Pa Hy" |
+| Huế | Tên gọi và trụ sở UBND 40 xã, phường (27/6/2025) | 21 UBND xã chưa có | Quảng Điền ghi "(thị trấn Sịa cũ)"; Dương Nỗ báo viết "Dương Nổ". Lệch với trang xã (giữ trang xã): Thuận Hóa "Số 1 Lê Viết Lượng", Phú Lộc "Số 134 Lý Thánh Tông", A Lưới 4 "Thôn Chi Lanh-A Rom", A Lưới 5 "Thôn Pa Hy" |
 | Thái Nguyên | Địa chỉ TTPVHCC và đường dây nóng (29/6/2025) | 75 TTPVHCC xã | 5 dòng ghi thị trấn; 6 dòng ghi xã, phường cũ (Hà Hiệu, Cái Đan, Bản Ngoại, Cù Vân, Ba Hàng) hoặc viết sai tên ("Gian Sàng"); Văn Lăng ghi "xã Văn Lang"; Vạn Xuân ghi "Trung tâm hành chính mới phường Nam Tiến"; La Hiên, Điềm Thụy viết khác mẫu |
 | Lào Cai | Địa chỉ, trụ sở làm việc các xã, phường (1/7/2025) | 16 UBND, 6 TTPVHCC | Bảng có ô gộp; dòng ghi nhiều điểm, còn ghi huyện Bảo Yên, thị trấn |
 | Phú Thọ | Tên gọi, địa chỉ trụ sở 148 xã, phường (26/6/2025) | 19 UBND | Phần lớn chỉ ghi "Trụ sở xã X (cũ)" |
