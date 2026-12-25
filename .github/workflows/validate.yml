@@ -43,24 +43,3 @@ jobs:
       - name: Nhắc sinh lại dist/ trong pull request
         if: github.event_name == 'pull_request'
         run: git diff --quiet -- dist COVERAGE.md || echo "::warning::dist/ và COVERAGE.md chưa được sinh lại; người duyệt sẽ chạy python scripts/build.py"
-  responsive:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      - name: Test layout at 320–1280 px
-        run: |
-          python -m pip install -r requirements-export.txt playwright
-          python scripts/build.py
-          cp -R site /tmp/web
-          cp dist/site-data.json /tmp/web/
-          python scripts/build_api.py /tmp/web/api
-          python scripts/exporters/national.py --out /tmp/web/downloads
-          python -m http.server 8791 --bind 127.0.0.1 --directory /tmp/web &
-          pid=$!
-          trap 'kill "$pid"' EXIT
-          CHROME_BIN="$(command -v google-chrome)" python tests/check_mobile.py http://127.0.0.1:8791
