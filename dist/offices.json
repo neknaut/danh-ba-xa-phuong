@@ -39580,6 +39580,35 @@
   "address_full": "thôn Thống nhất, xã Châu Sơn, Tỉnh Lạng Sơn"
  },
  {
+  "office_id": "06652-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06652",
+  "unit_name": "Hà Tu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 13 khu phố Hà Phong 3, phường Hà Tu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 13 khu phố Hà Phong 3, phường Hà Tu, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06652-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -39687,6 +39716,35 @@
   "address_full": "Phố Vạn Hạnh, tổ 52, khu 4B, phường Cao Xanh, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06661-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06661",
+  "unit_name": "Việt Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 19, khu Hà Khẩu 2, phường Việt Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 19, khu Hà Khẩu 2, phường Việt Hưng, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06661-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -39789,6 +39847,35 @@
   "address_full": "Tổ 2A, khu 9A, phường Bãi Cháy, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06676-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06676",
+  "unit_name": "Hà Lầm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 14 khu 4 phường Hà Lầm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 14 khu 4 phường Hà Lầm, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06676-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -39855,6 +39942,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Tổ 56 khu Cao Thắng 6, phường Hà Lầm, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06685-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06685",
+  "unit_name": "Hồng Gai",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 20 Lê Thánh Tông, Khu Hồng Gai 4 Phường Hồng Gai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 20 Lê Thánh Tông, Khu Hồng Gai 4 Phường Hồng Gai, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06685-hcc-1",
@@ -39925,6 +40041,35 @@
   "address_full": "Tổ 10, khu 4 Trần Hưng Đạo, Phường Hồng Gai, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06688-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06688",
+  "unit_name": "Hạ Long",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 439, đường Nguyễn Văn Cừ, phường Hạ Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng ủy-Hội đồng nhân dân và Ủy ban nhân dân",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 439, đường Nguyễn Văn Cừ, phường Hạ Long, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06688-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -39991,6 +40136,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Tổ 6, khu Hồng Hải 6, phường Hạ Long, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06706-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06706",
+  "unit_name": "Tuần Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 16 khu 3 phường Tuần Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"UBND - Trung tâm phục vụ hành chính công phường Tuần Châu\"",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 16 khu 3 phường Tuần Châu, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06706-hcc-1",
@@ -40061,6 +40235,35 @@
   "address_full": "Tổ 2 - Khu Đại Đán, Phường Tuần Châu, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06709-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06709",
+  "unit_name": "Móng Cái 2",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Hạ Long, phường Móng Cái 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Hạ Long, phường Móng Cái 2, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06709-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -40093,6 +40296,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 211A, đường Hùng Vương, khu 1 Ka Long, phường Móng Cái 2, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06709-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06709",
+  "unit_name": "Móng Cái 2",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 211A, đường Hùng Vương, phường Móng Cái 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 211A, đường Hùng Vương, phường Móng Cái 2, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06712-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06712",
+  "unit_name": "Móng Cái 1",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 10, phố Dân Sinh, phường Móng Cái 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 10, phố Dân Sinh, phường Móng Cái 1, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06712-hcc-1",
@@ -40129,6 +40390,64 @@
   "address_full": "Khu 8, phường Móng Cái 1, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06712-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06712",
+  "unit_name": "Móng Cái 1",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 38, đường Hữu Nghị, phường Móng Cái 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 38, đường Hữu Nghị, phường Móng Cái 1, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06724-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06724",
+  "unit_name": "Hải Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Pò Hèn, xã Hải Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Pò Hèn, xã Hải Sơn, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06724-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -40161,6 +40480,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Pò Hèn, xã Hải Sơn, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06724-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06724",
+  "unit_name": "Hải Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Pò Hèn, xã Hải Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở xã Hải Sơn cũ",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Pò Hèn, xã Hải Sơn, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06733-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06733",
+  "unit_name": "Hải Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hải Tiến 8, xã Hải Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Hải Tiến 8, xã Hải Ninh, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06733-hcc-1",
@@ -40234,6 +40611,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "thôn Hải Tiến 6 xã Hải Ninh, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06736-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06736",
+  "unit_name": "Móng Cái 3",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 18A đường Đoan Tĩnh, phường Móng Cái 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 18A đường Đoan Tĩnh, phường Móng Cái 3, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06736-hcc-1",
@@ -40312,6 +40718,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Khu Hải Yên 4, phường Móng Cái 3, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06757-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06757",
+  "unit_name": "Vĩnh Thực",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Vĩnh Thực 2, xã Vĩnh Thực",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Vĩnh Thực 2, xã Vĩnh Thực, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06757-hcc-1",
@@ -40416,6 +40851,35 @@
   "address_full": "Số 556 đường 3/2, tổ 2 khu 6, phường Mông Dương, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06778-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06778",
+  "unit_name": "Quang Hanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 564, đường Trần Phú, phường Quang Hanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 564, đường Trần Phú, phường Quang Hanh, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06778-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -40450,6 +40914,64 @@
   "address_full": "Số 696, đường Nguyễn Đức Cảnh, phường Quang Hanh, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06778-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06778",
+  "unit_name": "Quang Hanh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 696, đường Nguyễn Đức Cảnh, phường Quang Hanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 696, đường Nguyễn Đức Cảnh, phường Quang Hanh, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06781-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06781",
+  "unit_name": "Cửa Ông",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 92, phố Bình Phú, Khu 3, phường Cửa Ông, tỉnh Quảng Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở phường Cẩm Phú cũ",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 92, phố Bình Phú, Khu 3, phường Cửa Ông, tỉnh Quảng Ninh, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06781-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -40482,6 +41004,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 558 đường Hoàng Quốc Việt, phường Cửa Ông, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06781-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06781",
+  "unit_name": "Cửa Ông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 289, đường Trần Quốc Tảng, Khu 2, phường Cửa Ông, tỉnh Quảng Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại trụ sở phường Cẩm Thịnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 289, đường Trần Quốc Tảng, Khu 2, phường Cửa Ông, tỉnh Quảng Ninh, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06793-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06793",
+  "unit_name": "Cẩm Phả",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "372B, đường Trần Phú, phường Cẩm Phả",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "372B, đường Trần Phú, phường Cẩm Phả, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06793-hcc-1",
@@ -40562,6 +41142,35 @@
   "address_full": "số 376, đường Trần Phú, phường Cẩm Phả, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06799-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06799",
+  "unit_name": "Hải Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Xóm 2, Thôn 3, xã Hải Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng uỷ - HĐND - UBND - Ủy ban Mặt trận Tổ quốc xã Hải Hòa\"; Văn bản ghi đặt tại Trụ sở Đồn Công an Khu công nghiệp Mông Dương cũ",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Xóm 2, Thôn 3, xã Hải Hòa, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06799-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -40635,6 +41244,35 @@
   "address_full": "Số 68, Thôn Hà thành, xã Hải Hòa, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06811-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06811",
+  "unit_name": "Uông Bí",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 16B, khu Bí Giàng, phường Uông Bí",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 16B, khu Bí Giàng, phường Uông Bí, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06811-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -40706,6 +41344,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 3, Trần Hưng Đạo, khu Thanh Sơn 2, phường Uông Bí, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06820-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06820",
+  "unit_name": "Vàng Danh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 5, khu Nam Sơn, phường Vàng Danh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 5, khu Nam Sơn, phường Vàng Danh, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06820-hcc-1",
@@ -40786,6 +41453,35 @@
   "address_full": "Khu Trưng Vương 2, phường Vàng Danh, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06832-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06832",
+  "unit_name": "Yên Tử",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Hiệp An 2, phường Yên Tử",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Hiệp An 2, phường Yên Tử, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06832-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -40859,6 +41555,35 @@
   "address_full": "Khu Dốc Đỏ, phường Yên Tử, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06838-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06838",
+  "unit_name": "Bình Liêu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Bình Quyền, xã Bình Liêu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở công an huyện Bình Liêu cũ",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Bình Quyền, xã Bình Liêu, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06838-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -40886,6 +41611,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Khu Co Nhan, xã Bình Liêu, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06838-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06838",
+  "unit_name": "Bình Liêu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bình Quyền, xã Bình Liêu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở MTTQ và các tổ chức chính trị cũ",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Bình Quyền, xã Bình Liêu, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06841-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06841",
+  "unit_name": "Hoành Mô",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đồng Mô, xã Hoành Mô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Đồng Mô, xã Hoành Mô, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06841-hcc-1",
@@ -40920,6 +41703,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Đồng Mô, xã Hoành Mô, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06841-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06841",
+  "unit_name": "Hoành Mô",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đồng Mô, xã Hoành Mô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Đồng Mô, xã Hoành Mô, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06856-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06856",
+  "unit_name": "Lục Hồn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nà Khau, xã Lục Hồn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Nà Khau, xã Lục Hồn, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06856-hcc-1",
@@ -40971,7 +41812,7 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-22-2026",
+    "source_id": "qni-tru-so-166-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -40988,6 +41829,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Nà Khau, xã Lục Hồn, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06862-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06862",
+  "unit_name": "Tiên Yên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Lý Thường Kiệt, xã Tiên Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Phố Lý Thường Kiệt, xã Tiên Yên, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06862-hcc-1",
@@ -41044,7 +41914,7 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-22-2026",
+    "source_id": "qni-tru-so-166-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -41056,6 +41926,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Phố Đông Tiến 1, xã Tiên Yên, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06874-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06874",
+  "unit_name": "Điền Xá",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đồng Tâm, xã Điền Xá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Đồng Tâm, xã Điền Xá, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06874-hcc-1",
@@ -41090,6 +41989,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Pắc Phai, xã Điền Xá, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06874-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06874",
+  "unit_name": "Điền Xá",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Pắc Phai, xã Điền Xá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Pắc Phai, xã Điền Xá, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06877-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06877",
+  "unit_name": "Đông Ngũ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Đông Ngũ, xã Đông Ngũ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Đông Ngũ, xã Đông Ngũ, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06877-hcc-1",
@@ -41146,7 +42103,7 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-22-2026",
+    "source_id": "qni-tru-so-166-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -41163,6 +42120,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Đông Ngũ, xã Đông Ngũ, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06886-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06886",
+  "unit_name": "Hải Lạng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Trung, xã Hải Lạng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Trung, xã Hải Lạng, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06886-hcc-1",
@@ -41233,6 +42219,35 @@
   "address_full": "Thôn Thống Nhất, Xã Hải Lạng, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06895-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06895",
+  "unit_name": "Đầm Hà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu phố Lê Lương, xã Đầm Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng ủy xã",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu phố Lê Lương, xã Đầm Hà, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06895-ubnd-1",
   "level": "xa",
   "province_code": "22",
@@ -41265,6 +42280,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Đường Lê Lương, xã Đầm Hà, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06913-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06913",
+  "unit_name": "Quảng Tân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Liên, xã Quảng Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Tân Liên, xã Quảng Tân, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06913-hcc-1",
@@ -41321,7 +42365,7 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-22-2026",
+    "source_id": "qni-tru-so-166-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -41333,6 +42377,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Tân Liên, xã Quảng Tân, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06922-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06922",
+  "unit_name": "Quảng Hà",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Trần Bình Trọng, xã Quảng Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Trần Bình Trọng, xã Quảng Hà, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06922-hcc-1",
@@ -41408,6 +42481,35 @@
   "address_full": "Khu phố Hà Cối, xã Quảng Hà, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06931-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06931",
+  "unit_name": "Quảng Đức",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hải Thành xã Quảng Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Hải Thành xã Quảng Đức, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06931-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -41442,6 +42544,64 @@
   "address_full": "Thôn Hải Thành, xã Quảng Đức, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06931-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06931",
+  "unit_name": "Quảng Đức",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hải Thành xã Quảng Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Hải Thành xã Quảng Đức, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06946-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06946",
+  "unit_name": "Đường Hoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Quảng Long 4, xã Đường Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng uỷ - HĐND - UBND xã Đường Hoa\"",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Quảng Long 4, xã Đường Hoa, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06946-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -41474,6 +42634,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn 4, xã Đường Hoa, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06946-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06946",
+  "unit_name": "Đường Hoa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Quảng Long 4, xã Đường Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng uỷ - HĐND - UBND xã Đường Hoa\"",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Quảng Long 4, xã Đường Hoa, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06967-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06967",
+  "unit_name": "Cái Chiên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cái Chiên - xã Cái Chiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Cái Chiên - xã Cái Chiên, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06967-hcc-1",
@@ -41549,6 +42767,35 @@
   "address_full": "Thôn Cái Chiên, xã Cái Chiên, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06970-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06970",
+  "unit_name": "Ba Chẽ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu 1, xã Ba Chẽ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu 1, xã Ba Chẽ, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06970-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -41622,6 +42869,35 @@
   "address_full": "Số 399, đường Hải Chi, xã Ba Chẽ, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06979-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06979",
+  "unit_name": "Kỳ Thượng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Khe Nháng, xã Kỳ Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Khe Nháng, xã Kỳ Thượng, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "06979-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -41688,6 +42964,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Hồng Tiến, xã Kỳ Thượng, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "06985-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06985",
+  "unit_name": "Lương Minh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tân Óc 1, Lương Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng ủy - HĐND - UBND - UB MTTQ và các Tổ chức chính trị xã hội\"",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tân Óc 1, Lương Minh, Thành phố Quảng Ninh"
  },
  {
   "office_id": "06985-hcc-1",
@@ -41792,6 +43097,64 @@
   "address_full": "Khu 5, Cái Rồng, đặc khu Vân Đồn, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "06994-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "06994",
+  "unit_name": "Vân Đồn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu 5, Đặc khu Vân Đồn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Văn phòng Hội đồng nhân dân và Ủy ban nhân dân đặc khu Vân Đồn\"; mục Vân Đồn không có dòng công an",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu 5, Đặc khu Vân Đồn, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07030-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07030",
+  "unit_name": "Hoành Bồ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 4, khu Trới 3, phường Hoành Bồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 4, khu Trới 3, phường Hoành Bồ, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07030-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -41826,6 +43189,35 @@
   "address_full": "Khu Trới 4, phường Hoành Bồ, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07030-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07030",
+  "unit_name": "Hoành Bồ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ 1, khu Trới 4, phường Hoành Bồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Tổ 1, khu Trới 4, phường Hoành Bồ, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07054-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -41858,6 +43250,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn 5, xã Quảng La, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07054-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07054",
+  "unit_name": "Quảng La",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Quảng La 5, xã Quảng La",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng công an trong mục xã Quảng La ghi \"Công an xã Dân Chủ\" (Thôn Dân Chủ 1 xã Quảng La); không chép vì tên không khớp",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Quảng La 5, xã Quảng La, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07060-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07060",
+  "unit_name": "Thống Nhất",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Chợ, xã Thống Nhất",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn Chợ, xã Thống Nhất, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07060-hcc-1",
@@ -41914,7 +43364,7 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-22-2026",
+    "source_id": "qni-tru-so-166-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
    },
@@ -41931,6 +43381,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Thôn Chợ, xã Thống Nhất, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07069-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07069",
+  "unit_name": "Mạo Khê",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Hoàng Hoa Thám, phường Mạo Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Hoàng Hoa Thám, phường Mạo Khê, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07069-hcc-1",
@@ -41967,6 +43446,64 @@
   "address_full": "Khu Vĩnh Thông, phường Mạo Khê, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07069-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07069",
+  "unit_name": "Mạo Khê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu Vĩnh Thông, phường Mạo Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Vĩnh Thông, phường Mạo Khê, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07081-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07081",
+  "unit_name": "Bình Khê",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Trại Mới A, Phường Bình Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng ủy - HĐND - UBND phường Bình Khê\"",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Trại Mới A, Phường Bình Khê, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07081-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -41999,6 +43536,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 231, đường 186, khu Trại Mới A, phường Bình Khê, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07081-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07081",
+  "unit_name": "Bình Khê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu Trại Mới A, Phường Bình Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng ủy - HĐND - UBND phường Bình Khê\"",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Trại Mới A, Phường Bình Khê, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07090-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07090",
+  "unit_name": "An Sinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Khê Thượng, An Sinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Đảng uỷ - HĐND-UBND phường An sinh\"",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Khê Thượng, An Sinh, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07090-hcc-1",
@@ -42074,6 +43669,35 @@
   "address_full": "Khu Bình Sơn Tây, Phường An Sinh, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07093-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07093",
+  "unit_name": "Đông Triều",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu phố 3, phường Đông Triều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu phố 3, phường Đông Triều, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07093-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -42106,6 +43730,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 192, đường Nguyễn Bình, phường Đông Triều, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07093-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07093",
+  "unit_name": "Đông Triều",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu phố 3, phường Đông Triều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu phố 3, phường Đông Triều, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07114-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07114",
+  "unit_name": "Hoàng Quế",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Thượng Khu, phường Hoàng Quế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"UBND; Văn bản ghi đặt tại Trụ sở Công an xã và UBND xã Hồng Thái Đông cũ",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Thượng Khu, phường Hoàng Quế, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07114-hcc-1",
@@ -42181,6 +43863,35 @@
   "address_full": "Khu Hoành Mô, Phường Hoàng Quế, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07132-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07132",
+  "unit_name": "Quảng Yên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 20, Trần Hưng Đạo, phường Quảng Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 20, Trần Hưng Đạo, phường Quảng Yên, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07132-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -42213,6 +43924,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 179, phố Ngô Quyền, phường Quảng Yên, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07132-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07132",
+  "unit_name": "Quảng Yên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 18, Trần Hưng Đạo, phường Quảng Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 18, Trần Hưng Đạo, phường Quảng Yên, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07135-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07135",
+  "unit_name": "Đông Mai",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 25, đường An Lập, khu Lâm sinh 2, phường Đông Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 25, đường An Lập, khu Lâm sinh 2, phường Đông Mai, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07135-hcc-1",
@@ -42281,6 +44050,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 15, Phố Nghi Tân, Khu Biểu Nghi, Phường Đông Mai, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07147-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07147",
+  "unit_name": "Hiệp Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu phố Kim Lăng, phường Hiệp Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu phố Kim Lăng, phường Hiệp Hòa, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07147-hcc-1",
@@ -42361,6 +44159,35 @@
   "address_full": "Khu phố Đông Thắng, phường Hiệp Hòa, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07168-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07168",
+  "unit_name": "Hà An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 2 Hoàng Tân, phường Hà An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Thôn 2 Hoàng Tân, phường Hà An, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07168-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -42432,6 +44259,35 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Số 89, Khu phố Thống Nhất, phường Hà An, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07180-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07180",
+  "unit_name": "Liên Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Tiền Phong 3,phường Liên Hoà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Dòng UBND là \"Hội đồng nhân dân - UBND - Trung tâm phục vụ HCC phường Liên Hòa\"",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu Tiền Phong 3,phường Liên Hoà, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07180-hcc-1",
@@ -42507,6 +44363,35 @@
   "address_full": "Khu Liên Hoà 4, phường Liên Hoà, Thành phố Quảng Ninh"
  },
  {
+  "office_id": "07183-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07183",
+  "unit_name": "Phong Cốc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 274, Thôn Cẩm Lũy, phường Phong Cốc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 274, Thôn Cẩm Lũy, phường Phong Cốc, Thành phố Quảng Ninh"
+ },
+ {
   "office_id": "07183-hcc-1",
   "level": "xa",
   "province_code": "22",
@@ -42539,6 +44424,64 @@
   },
   "province_name": "Quảng Ninh",
   "address_full": "Phố An Đông, phường Phong Cốc, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07183-ubnd-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07183",
+  "unit_name": "Phong Cốc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 04, Phố An Đông, phường Phong Cốc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Số 04, Phố An Đông, phường Phong Cốc, Thành phố Quảng Ninh"
+ },
+ {
+  "office_id": "07192-cong_an-1",
+  "level": "xa",
+  "province_code": "22",
+  "unit_code": "07192",
+  "unit_name": "Cô Tô",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu 4, Đặc khu Cô Tô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "qni-tru-so-166-2025",
+    "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Ninh",
+  "address_full": "Khu 4, Đặc khu Cô Tô, Thành phố Quảng Ninh"
  },
  {
   "office_id": "07192-hcc-1",
