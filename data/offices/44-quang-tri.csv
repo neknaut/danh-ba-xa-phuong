@@ -1,4 +1,5 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+18859-ubnd-1,xa,44,18859,Đồng Thuận,ubnd,,"73A Hoàng Sâm, phường Đồng Thuận",,,0232 3824298,,https://dongthuan.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-25,transcribed,
 18871-ubnd-1,xa,44,18871,Đồng Sơn,ubnd,,"Số 343 đường Lý Thái Tổ, phường Đồng Sơn",,,,,https://dongson.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 18880-ubnd-1,xa,44,18880,Đồng Hới,ubnd,,"Số 88 đường Phạm Văn Đồng, phường Đồng Hới",,,,donghoi@quangtri.gov.vn,https://donghoi.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 18991-ubnd-1,xa,44,18991,Tuyên Bình,ubnd,,"Thôn Minh Cầm Trang, xã Tuyên Bình",,,,,https://tuyenbinh.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
@@ -15,15 +16,20 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 19366-ubnd-1,xa,44,19366,Bến Quan,ubnd,,"Trụ sở UBND xã Bến Quan, thôn Bến Tiên, xã Bến Quan",,,,,https://benquan.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19405-ubnd-1,xa,44,19405,Vĩnh Thủy,ubnd,,"Thôn Vĩnh Lâm, xã Vĩnh Thủy",,,,,https://vinhthuy.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19414-ubnd-1,xa,44,19414,Cửa Tùng,ubnd,,"Thôn Thạch Hoà, xã Cửa Tùng",,,,,https://cuatung.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
+19429-ubnd-1,xa,44,19429,Khe Sanh,ubnd,,"130 Lê Duẩn, xã Khe Sanh",,,02333880575,ubndkhesanh@quangtri.gov.vn,https://khesanh.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-25,transcribed,
+19432-ubnd-1,xa,44,19432,Lao Bảo,ubnd,,"75 Nguyễn Huệ, xã Lao Bảo",,,,ubndlaobao@quangtri.gov.vn,https://laobao.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-25,transcribed,"Chân trang ghi điện thoại 0233 3777 145, trùng trang xã Tân Lập; chưa ghi"
+19441-ubnd-1,xa,44,19441,Hướng Phùng,ubnd,,"Thôn Xa Ry, xã Hướng Phùng",,,,,https://huongphung.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-25,transcribed,
 19496-ubnd-1,xa,44,19496,Cửa Việt,ubnd,,"Khu phố 3, xã Cửa Việt",,,,cuaviet@quangtri.gov.vn,https://cuaviet.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19555-ubnd-1,xa,44,19555,Hướng Hiệp,ubnd,,"Khóm 2, Xã Hướng Hiệp, tỉnh Quảng Trị; SĐT",,,02333 886 488,vtdakrong@quangtri.gov.vn,https://huonghiep.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19594-ubnd-1,xa,44,19594,La Lay,ubnd,,"Thôn A Rông Dưới, xã La Lay",,,0233 3757345,lalay@quangtri.gov.vn,https://lalay.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19597-ubnd-1,xa,44,19597,Cam Lộ,ubnd,,"RX5V+3C8, 2 tháng 4, Xã Cam Lộ, Cam Lộ, Quảng Trị, Việt Nam",,,,ubndcamlo@quangtri.gov.vn,https://camlo.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19603-ubnd-1,xa,44,19603,Hiếu Giang,ubnd,,"Thôn Lâm Lang, xã Hiếu Giang",,,0233.6333.678,ubndhieugiang@quangtri.gov.vn,https://hieugiang.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19624-ubnd-1,xa,44,19624,Triệu Phong,ubnd,,"246 Lê Duẩn, xã Triệu Phong",,,,,https://trieuphong.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
+19645-ubnd-1,xa,44,19645,Triệu Bình,ubnd,,"Thôn Hòa Bình, xã Triệu Bình",,,02333 868 757,ubndtrieubinh@quangtri.gov.vn,https://trieubinh.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-25,transcribed,
 19669-ubnd-1,xa,44,19669,Ái Tử,ubnd,,"Thôn Triệu Ái, xã Ái Tử",,,0233.3828.307,ubndaitu@quangtri.gov.vn,https://aitu.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19681-ubnd-1,xa,44,19681,Diên Sanh,ubnd,,"Số 33, đường Bùi Dục Tài, thôn 5, xã Diên Sanh",,,,,https://diensanh.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
 19702-ubnd-1,xa,44,19702,Hải Lăng,ubnd,,"Thôn Phú Hưng, xã Hải Lăng",,,,,https://hailang.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-23,transcribed,
+19742-ubnd-1,xa,44,19742,Cồn Cỏ,ubnd,,"Km0+500, đặc khu Cồn Cỏ",,,0233 3689 225,,https://conco.quangtri.gov.vn,,,,,trang-xa-44-2026,2026-12-25,transcribed,"Văn phòng đại diện: Đường Trần Bình Trọng, Khu phố 7, phường Đông Hà"
 44-hcc-1,tinh,44,,,hcc,Trung tâm phục vụ hành chính công tỉnh Quảng Trị,"Số 96 Phạm Văn Đồng, phường Đồng Hới",,,02323.812.812,ttpvhcc.vpubnd@quangtri.gov.vn,https://hcc.quangtri.gov.vn,,,,,hcc-quangtri-2026,2026-12-23,transcribed,Chép ở chân trang trang thông tin điện tử Trung tâm
 44-thue-1,tinh,44,,,thue,Thuế tỉnh Quảng Trị,"Số 147 đường Phạm Văn Đồng, phường Đồng Hới",,,0232.3845275,,https://quangtri.gdt.gov.vn,,,,,gdt-dc-quangtri-2026,2026-12-23,transcribed,
 44-thue-101,tinh,44,,,thue,Thuế cơ sở 1 tỉnh Quảng Trị,"Đường 23/8, phường Đồng Hới",,,0232.3821575,,https://quangtri.gdt.gov.vn,,,,,gdt-dc-quangtri-2026,2026-12-23,transcribed,

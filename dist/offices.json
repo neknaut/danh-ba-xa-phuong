@@ -69032,6 +69032,45 @@
   "address_full": "Thôn Mỹ Lợi, xã Kỳ Thượng, Tỉnh Hà Tĩnh"
  },
  {
+  "office_id": "18859-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "18859",
+  "unit_name": "Đồng Thuận",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "73A Hoàng Sâm, phường Đồng Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0232 3824298",
+  "email": "",
+  "website": "https://dongthuan.quangtri.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "73A Hoàng Sâm, phường Đồng Thuận, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "18871-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -69738,6 +69777,123 @@
   "address_full": "Thôn Thạch Hoà, xã Cửa Tùng, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19429-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19429",
+  "unit_name": "Khe Sanh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "130 Lê Duẩn, xã Khe Sanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02333880575",
+  "email": "ubndkhesanh@quangtri.gov.vn",
+  "website": "https://khesanh.quangtri.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "130 Lê Duẩn, xã Khe Sanh, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19432-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19432",
+  "unit_name": "Lao Bảo",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "75 Nguyễn Huệ, xã Lao Bảo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "ubndlaobao@quangtri.gov.vn",
+  "website": "https://laobao.quangtri.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi điện thoại 0233 3777 145, trùng trang xã Tân Lập; chưa ghi",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "75 Nguyễn Huệ, xã Lao Bảo, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19441-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19441",
+  "unit_name": "Hướng Phùng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Xa Ry, xã Hướng Phùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://huongphung.quangtri.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Thôn Xa Ry, xã Hướng Phùng, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19496-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -69982,6 +70138,50 @@
   "address_full": "246 Lê Duẩn, xã Triệu Phong, Tỉnh Quảng Trị"
  },
  {
+  "office_id": "19645-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19645",
+  "unit_name": "Triệu Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hòa Bình, xã Triệu Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02333 868 757",
+  "email": "ubndtrieubinh@quangtri.gov.vn",
+  "website": "https://trieubinh.quangtri.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Thôn Hòa Bình, xã Triệu Bình, Tỉnh Quảng Trị"
+ },
+ {
   "office_id": "19669-ubnd-1",
   "level": "xa",
   "province_code": "44",
@@ -70092,6 +70292,45 @@
   },
   "province_name": "Quảng Trị",
   "address_full": "Thôn Phú Hưng, xã Hải Lăng, Tỉnh Quảng Trị"
+ },
+ {
+  "office_id": "19742-ubnd-1",
+  "level": "xa",
+  "province_code": "44",
+  "unit_code": "19742",
+  "unit_name": "Cồn Cỏ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Km0+500, đặc khu Cồn Cỏ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0233 3689 225",
+  "email": "",
+  "website": "https://conco.quangtri.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn phòng đại diện: Đường Trần Bình Trọng, Khu phố 7, phường Đông Hà",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-44-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Quảng Trị",
+  "address_full": "Km0+500, đặc khu Cồn Cỏ, Tỉnh Quảng Trị"
  },
  {
   "office_id": "19753-ubnd-1",
