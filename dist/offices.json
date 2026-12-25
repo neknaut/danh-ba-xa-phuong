@@ -21663,7 +21663,7 @@
   "address": "Tổ 6, phường Tân Hòa",
   "latitude": "",
   "longitude": "",
-  "phone": "0965177563",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -21673,11 +21673,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -21726,7 +21721,7 @@
   "address": "Tổ 6, phường Thống Nhất",
   "latitude": "",
   "longitude": "",
-  "phone": "0986756079",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -21736,11 +21731,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -21760,7 +21750,7 @@
   "address": "Tiểu khu Liên Phương, xã Đà Bắc",
   "latitude": "",
   "longitude": "",
-  "phone": "0981823399",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -21770,11 +21760,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -21828,7 +21813,7 @@
   "address": "Xóm Sơn Phú, xã Cao Sơn",
   "latitude": "",
   "longitude": "",
-  "phone": "0978579176",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -21838,11 +21823,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -21862,7 +21842,7 @@
   "address": "Xóm Dụ Đồi, phường Kỳ Sơn",
   "latitude": "",
   "longitude": "",
-  "phone": "0915671918",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -21872,11 +21852,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -21896,7 +21871,7 @@
   "address": "Xóm Xạ Múc, xã Thịnh Minh",
   "latitude": "",
   "longitude": "",
-  "phone": "0336715762",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -21906,11 +21881,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -21930,7 +21900,7 @@
   "address": "Tiểu khu 8, xã Lương Sơn",
   "latitude": "",
   "longitude": "",
-  "phone": "0967355566",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -21940,11 +21910,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22080,35 +22045,6 @@
   "address_full": "Thôn 3 - Yên Bình, xã Yên Xuân, Thành phố Hà Nội"
  },
  {
-  "office_id": "04960-hcc-1",
-  "level": "xa",
-  "province_code": "25",
-  "unit_code": "04960",
-  "unit_name": "Liên Sơn",
-  "office_type": "hcc",
-  "name": "",
-  "address": "",
-  "latitude": "",
-  "longitude": "",
-  "phone": "0913123556",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Văn bản ghi thêm 1 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Xóm Rậm, xã Cư Yên); chưa nạp.",
-  "provenance": {
-   "phone": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Phú Thọ",
-  "address_full": ""
- },
- {
   "office_id": "04960-ubnd-1",
   "level": "xa",
   "province_code": "25",
@@ -22153,7 +22089,7 @@
   "address": "Xóm Ve, xã Mường Động",
   "latitude": "",
   "longitude": "",
-  "phone": "0986368346",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22163,11 +22099,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22187,7 +22118,7 @@
   "address": "Thôn Chợ Bến, xã Cao Dương",
   "latitude": "",
   "longitude": "",
-  "phone": "0988940389",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22197,11 +22128,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22255,7 +22181,7 @@
   "address": "Thôn Nam Thượng, xã Hợp Kim",
   "latitude": "",
   "longitude": "",
-  "phone": "0976546321",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22265,11 +22191,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22352,7 +22273,7 @@
   "address": "Xóm Lòn, xã Thung Nai",
   "latitude": "",
   "longitude": "",
-  "phone": "0975658407",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22362,11 +22283,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22386,7 +22302,7 @@
   "address": "Xóm Bằng, xã Mường Thàng",
   "latitude": "",
   "longitude": "",
-  "phone": "0945042639",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22396,11 +22312,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22459,7 +22370,7 @@
   "address": "Xóm Sạn Sộp, xã Tân Mai",
   "latitude": "",
   "longitude": "",
-  "phone": "0915694868",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22469,11 +22380,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22493,7 +22399,7 @@
   "address": "Xóm Hang Kia, xã Pà Cò",
   "latitude": "",
   "longitude": "",
-  "phone": "0948974884",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22503,11 +22409,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22561,7 +22462,7 @@
   "address": "Xóm Xuân Tiến, xã Bao La",
   "latitude": "",
   "longitude": "",
-  "phone": "0978065867",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22571,11 +22472,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22629,7 +22525,7 @@
   "address": "Xóm Nghẹ, xã Mai Hạ",
   "latitude": "",
   "longitude": "",
-  "phone": "0981239696",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22639,11 +22535,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22663,7 +22554,7 @@
   "address": "Phố Hữu Nghị, xã Lạc Sơn",
   "latitude": "",
   "longitude": "",
-  "phone": "0989811125",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22673,11 +22564,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22736,7 +22622,7 @@
   "address": "Xóm Đổn, xã Nhân Nghĩa",
   "latitude": "",
   "longitude": "",
-  "phone": "0354517065",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22746,11 +22632,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22804,7 +22685,7 @@
   "address": "Xóm Lội Mương, xã Thượng Cốc",
   "latitude": "",
   "longitude": "",
-  "phone": "0986043314",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22814,11 +22695,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22838,7 +22714,7 @@
   "address": "Xóm Húng, xã Yên Phú",
   "latitude": "",
   "longitude": "",
-  "phone": "0988895189",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22848,11 +22724,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22872,7 +22743,7 @@
   "address": "Xóm Kho, xã Quyết Thắng",
   "latitude": "",
   "longitude": "",
-  "phone": "0378217620",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22882,11 +22753,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22906,7 +22772,7 @@
   "address": "Xóm Hầu, xã Ngọc Sơn",
   "latitude": "",
   "longitude": "",
-  "phone": "0988483791",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22916,11 +22782,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -22974,7 +22835,7 @@
   "address": "Số 26, đường Hùng Vương, Khu phố Tân Bình, xã Yên Thủy",
   "latitude": "",
   "longitude": "",
-  "phone": "0974369228",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -22984,11 +22845,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -23037,7 +22893,7 @@
   "address": "Xóm Hợp Thành, xã Lạc Lương",
   "latitude": "",
   "longitude": "",
-  "phone": "0974369375",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -23047,11 +22903,6 @@
   "notes": "Văn bản ghi thêm 3 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -23071,7 +22922,7 @@
   "address": "Xóm Đồng Mai, xã Yên Trị",
   "latitude": "",
   "longitude": "",
-  "phone": "0979144197",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -23081,11 +22932,6 @@
   "notes": "Văn bản ghi thêm 2 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -23105,7 +22951,7 @@
   "address": "Khu 3, Xã Lạc Thủy",
   "latitude": "",
   "longitude": "",
-  "phone": "0986723378",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -23115,11 +22961,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -23139,7 +22980,7 @@
   "address": "Thôn Phú Bình, xã An Nghĩa",
   "latitude": "",
   "longitude": "",
-  "phone": "0392323678",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -23149,11 +22990,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -23173,7 +23009,7 @@
   "address": "Thôn Liên Phú 3, xã An Bình",
   "latitude": "",
   "longitude": "",
-  "phone": "0917677878",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -23183,11 +23019,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37030,7 +36861,7 @@
   "address": "Số 26A, phố Đốc Ngữ, phường Nông Trang",
   "latitude": "",
   "longitude": "",
-  "phone": "0912367372",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37040,11 +36871,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37093,7 +36919,7 @@
   "address": "Số 1508 đường Hùng Vương - phường Việt Trì",
   "latitude": "",
   "longitude": "",
-  "phone": "0944686999",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37103,11 +36929,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37161,7 +36982,7 @@
   "address": "Đường Nguyễn Tất Thành, phường Thanh Miếu",
   "latitude": "",
   "longitude": "",
-  "phone": "0967416767",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37171,11 +36992,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37224,7 +37040,7 @@
   "address": "Khu 3, phường Vân Phú",
   "latitude": "",
   "longitude": "",
-  "phone": "0983835584",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37234,11 +37050,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37287,7 +37098,7 @@
   "address": "Số 210, tổ 23, KDC Tân Thành, phường Phú Thọ",
   "latitude": "",
   "longitude": "",
-  "phone": "0973111119",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37297,11 +37108,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37350,7 +37156,7 @@
   "address": "Số 64 Bạch Đằng, phường Âu Cơ",
   "latitude": "",
   "longitude": "",
-  "phone": "0978255981",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37360,11 +37166,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37413,7 +37214,7 @@
   "address": "KDC Phú Hà, phường Phong Châu",
   "latitude": "",
   "longitude": "",
-  "phone": "0916123693",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37423,11 +37224,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37505,7 +37301,7 @@
   "address": "Khu 6, xã Bằng Luân",
   "latitude": "",
   "longitude": "",
-  "phone": "0912267608",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37515,11 +37311,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37710,7 +37501,7 @@
   "address": "Khu Hợp Lai, xã Tây Cốc",
   "latitude": "",
   "longitude": "",
-  "phone": "0919489222",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37720,11 +37511,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở Công an xã Tây Cốc cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37744,7 +37530,7 @@
   "address": "Khu 6, xã Chân Mộng",
   "latitude": "",
   "longitude": "",
-  "phone": "0986468195",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37754,11 +37540,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại UBND xã Tiêu Sơn cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37778,7 +37559,7 @@
   "address": "Khu 10, xã Hạ Hòa",
   "latitude": "",
   "longitude": "",
-  "phone": "0983912968",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37788,11 +37569,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37841,7 +37617,7 @@
   "address": "Khu 8, (xã Tứ Hiệp cũ), xã Đan Thượng",
   "latitude": "",
   "longitude": "",
-  "phone": "0984418278",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37851,11 +37627,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37904,7 +37675,7 @@
   "address": "Khu 10 (xã Xuân Áng cũ), xã Hiền Lương",
   "latitude": "",
   "longitude": "",
-  "phone": "0982838272",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37914,11 +37685,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -37967,7 +37733,7 @@
   "address": "Khu 5, xã Yên Kỳ",
   "latitude": "",
   "longitude": "",
-  "phone": "0984201124",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -37977,11 +37743,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38001,7 +37762,7 @@
   "address": "Khu 4, xã Văn Lang",
   "latitude": "",
   "longitude": "",
-  "phone": "0866727388",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38011,11 +37772,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38035,7 +37791,7 @@
   "address": "Số 54, đường Hàn Thuyên, xã Thanh Ba",
   "latitude": "",
   "longitude": "",
-  "phone": "0973315575",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38045,11 +37801,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38108,7 +37859,7 @@
   "address": "Khu 8; xã Hoàng Cương",
   "latitude": "",
   "longitude": "",
-  "phone": "0987491091",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38121,44 +37872,10 @@
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
-   },
-   "phone": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
    }
   },
   "province_name": "Phú Thọ",
   "address_full": "Khu 8; xã Hoàng Cương, Tỉnh Phú Thọ"
- },
- {
-  "office_id": "08218-hcc-1",
-  "level": "xa",
-  "province_code": "25",
-  "unit_code": "08218",
-  "unit_name": "Chí Tiên",
-  "office_type": "hcc",
-  "name": "",
-  "address": "",
-  "latitude": "",
-  "longitude": "",
-  "phone": "0915152189",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở UBND xã Thanh Hà cũ Nguồn ghi địa chỉ theo tên đơn vị cũ (Khu 5 xã Thanh Hà); chưa nạp.",
-  "provenance": {
-   "phone": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Phú Thọ",
-  "address_full": ""
  },
  {
   "office_id": "08227-hcc-1",
@@ -38171,7 +37888,7 @@
   "address": "Khu 5 Đỗ Xuyên (cũ); xã Liên Minh",
   "latitude": "",
   "longitude": "",
-  "phone": "0944553456",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38181,11 +37898,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38244,7 +37956,7 @@
   "address": "Khu Đình, xã Bình Phú",
   "latitude": "",
   "longitude": "",
-  "phone": "0963645666",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38254,11 +37966,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38278,7 +37985,7 @@
   "address": "Khu Tân An 2, xã Yên Lập",
   "latitude": "",
   "longitude": "",
-  "phone": "0968822555",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38288,11 +37995,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38312,7 +38014,7 @@
   "address": "Khu 3, xã Xuân Viên",
   "latitude": "",
   "longitude": "",
-  "phone": "0981657495",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38322,11 +38024,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38346,7 +38043,7 @@
   "address": "Khu Quang Trung, Thượng Long",
   "latitude": "",
   "longitude": "",
-  "phone": "0982521587",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38356,11 +38053,6 @@
   "notes": "Văn bản ghi thêm 2 điểm tiếp nhận tại UBND xã Thượng Long cũ và UBND xã Nga Hoàng; Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38380,7 +38072,7 @@
   "address": "Khu Minh Đức, xã Minh Hòa",
   "latitude": "",
   "longitude": "",
-  "phone": "0985519878",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38390,11 +38082,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38414,7 +38101,7 @@
   "address": "Số 298A, đường Hoa Khê, xã Cẩm Khê",
   "latitude": "",
   "longitude": "",
-  "phone": "0984741981",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38424,11 +38111,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38448,7 +38130,7 @@
   "address": "Khu Xóm Giữa, xã Tiên Lương",
   "latitude": "",
   "longitude": "",
-  "phone": "0985139051",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38458,11 +38140,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38482,7 +38159,7 @@
   "address": "Khu Tranh Ngô, xã Vân Bán",
   "latitude": "",
   "longitude": "",
-  "phone": "0338048999",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38492,11 +38169,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38516,7 +38188,7 @@
   "address": "Khu Trung Thuận 2, xã Phú Khê",
   "latitude": "",
   "longitude": "",
-  "phone": "0911810888",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38526,11 +38198,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38550,7 +38217,7 @@
   "address": "Khu Thạch Đê, xã Hùng Việt",
   "latitude": "",
   "longitude": "",
-  "phone": "0985878195",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38560,11 +38227,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38584,7 +38246,7 @@
   "address": "Khu Sậu, xã Đồng Lương",
   "latitude": "",
   "longitude": "",
-  "phone": "0985431354",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38594,11 +38256,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38676,7 +38333,7 @@
   "address": "Khu 3, xã Thọ Văn",
   "latitude": "",
   "longitude": "",
-  "phone": "0379575688",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38686,11 +38343,6 @@
   "notes": "Văn bản ghi đặt tại trụ sở xã Thọ Văn cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38749,7 +38401,7 @@
   "address": "Khu Lâm Thao, xã Lâm Thao",
   "latitude": "",
   "longitude": "",
-  "phone": "0985141252",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38759,11 +38411,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38783,7 +38430,7 @@
   "address": "Khu 8, xã Xuân Lũng",
   "latitude": "",
   "longitude": "",
-  "phone": "0967113666",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38793,11 +38440,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở xã Xuân Lũng cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38817,7 +38459,7 @@
   "address": "Khu 6, xã Hy Cương",
   "latitude": "",
   "longitude": "",
-  "phone": "0913282078",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38827,11 +38469,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại Trạm y tế xã Thanh Đình cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38880,7 +38517,7 @@
   "address": "Khu 2 (ngã 5), xã Phùng Nguyên",
   "latitude": "",
   "longitude": "",
-  "phone": "0984825785",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38890,11 +38527,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38914,7 +38546,7 @@
   "address": "Khu 3 (xã Cao Xá cũ), xã Bản Nguyên",
   "latitude": "",
   "longitude": "",
-  "phone": "0914234363",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38924,11 +38556,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -38977,7 +38604,7 @@
   "address": "Khu Vường 1, xã Lai Đồng",
   "latitude": "",
   "longitude": "",
-  "phone": "0988814568",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -38987,11 +38614,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở bộ phận tiếp nhận và trả kết quả xã Lai Đồng cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39011,7 +38633,7 @@
   "address": "Khu 8, xã Tân Sơn",
   "latitude": "",
   "longitude": "",
-  "phone": "0961871999",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39021,11 +38643,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39045,7 +38662,7 @@
   "address": "Khu Mạ, xã Võ Miếu",
   "latitude": "",
   "longitude": "",
-  "phone": "0966439488",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39055,11 +38672,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39118,7 +38730,7 @@
   "address": "Khu Mu, xã Xuân Đài",
   "latitude": "",
   "longitude": "",
-  "phone": "0977500056",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39128,11 +38740,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39181,7 +38788,7 @@
   "address": "Khu Dẹ 1, xã Văn Miếu",
   "latitude": "",
   "longitude": "",
-  "phone": "0984491548",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39191,11 +38798,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39215,7 +38817,7 @@
   "address": "Khu Đồn, xã Cự Đồng",
   "latitude": "",
   "longitude": "",
-  "phone": "0918433829",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39225,11 +38827,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39283,7 +38880,7 @@
   "address": "Khu Dát Vảo, xã Long Cốc",
   "latitude": "",
   "longitude": "",
-  "phone": "0379172484",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39293,11 +38890,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39317,7 +38909,7 @@
   "address": "Khu Nội Sén, xã Hương Cần",
   "latitude": "",
   "longitude": "",
-  "phone": "0948136561",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39327,11 +38919,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39385,7 +38972,7 @@
   "address": "Khu Tầm, xã Khả Cửu",
   "latitude": "",
   "longitude": "",
-  "phone": "0382669334",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39395,11 +38982,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39419,7 +39001,7 @@
   "address": "Khu Láng Mái, xã Yên Sơn",
   "latitude": "",
   "longitude": "",
-  "phone": "0987287400",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39429,11 +39011,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39453,7 +39030,7 @@
   "address": "Khu 5, xã Đào Xá",
   "latitude": "",
   "longitude": "",
-  "phone": "0868324555",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39463,11 +39040,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở xã Đào Xá cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39487,7 +39059,7 @@
   "address": "Khu 10 (xã Đồng Trung cũ), xã Tu Vũ",
   "latitude": "",
   "longitude": "",
-  "phone": "0363669779",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39497,11 +39069,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39521,7 +39088,7 @@
   "address": "Số 5, Lê Lợi, phường Vĩnh Yên",
   "latitude": "",
   "longitude": "",
-  "phone": "0968512668",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39531,11 +39098,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39642,7 +39204,7 @@
   "address": "Số 21-23 phố Trưng Trắc, phường Phúc Yên",
   "latitude": "",
   "longitude": "",
-  "phone": "0911221718",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39652,11 +39214,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39705,7 +39262,7 @@
   "address": "Đường Phùng Chí Kiên, phường Xuân Hòa",
   "latitude": "",
   "longitude": "",
-  "phone": "0912235829",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39715,11 +39272,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39768,7 +39320,7 @@
   "address": "Tổ dân phố Vĩnh Thịnh, xã Lập Thạch",
   "latitude": "",
   "longitude": "",
-  "phone": "0982395885",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39778,11 +39330,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39802,7 +39349,7 @@
   "address": "Thôn Sơn Kịch, xã Hợp Lý",
   "latitude": "",
   "longitude": "",
-  "phone": "0912790209",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39812,11 +39359,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39865,7 +39407,7 @@
   "address": "Thôn Hòa Bình, xã Hải Lựu",
   "latitude": "",
   "longitude": "",
-  "phone": "0978736584",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39875,11 +39417,6 @@
   "notes": "Văn bản ghi đặt tại trụ sở UBND xã Đôn Nhân cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39899,7 +39436,7 @@
   "address": "Thôn Đình Tre, xã Thái Hòa",
   "latitude": "",
   "longitude": "",
-  "phone": "0985641972",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39909,11 +39446,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39933,7 +39465,7 @@
   "address": "Thôn Phú Khánh, xã Liên Hòa",
   "latitude": "",
   "longitude": "",
-  "phone": "0974507106",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39943,11 +39475,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -39967,7 +39494,7 @@
   "address": "Thôn mới, xã Tiên Lữ",
   "latitude": "",
   "longitude": "",
-  "phone": "0983147798",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -39977,11 +39504,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40001,7 +39523,7 @@
   "address": "Thôn Lạc Kiều, xã Tam Sơn",
   "latitude": "",
   "longitude": "",
-  "phone": "0986261145",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40011,11 +39533,6 @@
   "notes": "Văn bản ghi đặt tại trụ sở UBND xã Đồng Thịnh cũ",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40035,7 +39552,7 @@
   "address": "Thôn Hạnh Phúc, xã Sơn Đông",
   "latitude": "",
   "longitude": "",
-  "phone": "0985912108",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40045,11 +39562,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40069,7 +39581,7 @@
   "address": "Hoàng Hoa, xã Tam Dương Bắc",
   "latitude": "",
   "longitude": "",
-  "phone": "0989968498",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40079,11 +39591,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40103,7 +39610,7 @@
   "address": "Thôn Hóc, xã Hoàng An",
   "latitude": "",
   "longitude": "",
-  "phone": "0987465299",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40113,11 +39620,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40195,7 +39697,7 @@
   "address": "Thôn Tân Lập, xã Bình Tuyền",
   "latitude": "",
   "longitude": "",
-  "phone": "0972736789",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40205,11 +39707,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40539,7 +40036,7 @@
   "address": "Đường Phạm Công Bình, xã Yên Lạc",
   "latitude": "",
   "longitude": "",
-  "phone": "0343552406",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40549,11 +40046,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40573,7 +40065,7 @@
   "address": "Thôn Giã Bàng, xã Tề Lỗ",
   "latitude": "",
   "longitude": "",
-  "phone": "0987989558",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40583,11 +40075,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40607,7 +40094,7 @@
   "address": "Thôn Tảo Phú, xã Tam Hồng",
   "latitude": "",
   "longitude": "",
-  "phone": "0987436676",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40617,11 +40104,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40641,7 +40123,7 @@
   "address": "Thôn Phố Lồ, xã Nguyệt Đức",
   "latitude": "",
   "longitude": "",
-  "phone": "0988615175",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40651,11 +40133,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40675,7 +40152,7 @@
   "address": "Thôn Nhật Chiêu 4, xã Liên Châu",
   "latitude": "",
   "longitude": "",
-  "phone": "0915170701",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40685,11 +40162,6 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -40709,7 +40181,7 @@
   "address": "Phố Đội Cấn, xã Vĩnh Tường",
   "latitude": "",
   "longitude": "",
-  "phone": "02113839118",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -40719,11 +40191,6 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -105392,7 +104859,7 @@
   "address": "Số 398, đường Trần Phú, phường Việt Trì",
   "latitude": "",
   "longitude": "",
-  "phone": "0210 2222 555",
+  "phone": "",
   "email": "",
   "website": "",
   "facebook": "",
@@ -105407,11 +104874,6 @@
     "verification": "transcribed"
    },
    "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
