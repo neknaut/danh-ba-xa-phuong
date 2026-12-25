@@ -51,7 +51,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 25309-ubnd-1,xa,75,25309,Hưng Phước,ubnd,,"Ấp Bù Tam, xã Hưng Phước",,,,ubnd-hp@dongnai.gov.vn,https://hungphuoc.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 25318-cong_an-1,xa,75,25318,Tân Tiến,cong_an,,"Ấp Tân Nhân, xã Tân Tiến",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25318-hcc-1,xa,75,25318,Tân Tiến,hcc,,"đường ĐT759B, ấp Tân Định, xã Tân Tiến",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-25318-ubnd-1,xa,75,25318,Tân Tiến,ubnd,,"Đường ĐT 759B, ấp Tân Hiệp, xã Tân Tiến",,,,ubnd-tt@dongnai.gov.vn,https://tantien.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
+25318-ubnd-1,xa,75,25318,Tân Tiến,ubnd,,"Đường ĐT 759B, ấp Tân Hiệp, xã Tân Tiến",,,,,https://tantien.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang ghi email ubnd-tt@dongnai.gov.vn, cùng địa chỉ thư với trang của phường Tân Triều; nghi là giá trị mẫu, chưa nạp."
 25326-cong_an-1,xa,75,25326,Bình Long,cong_an,,"1 Phạm Ngọc Thạch, tổ 2, khu phố Phú Trung, phường Bình Long",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 25326-hcc-1,xa,75,25326,Bình Long,hcc,,"đường Lê Quý Đôn, phường Bình Long",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 25333-cong_an-1,xa,75,25333,An Lộc,cong_an,,"Tổ 3 Thanh Hòa, phường An Lộc",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
@@ -152,7 +152,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26179-cong_an-1,xa,75,26179,Tân An,cong_an,,"Ấp 1, xã Tân An",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26179-hcc-1,xa,75,26179,Tân An,hcc,,"ấp 2, xã Tân An",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26188-cong_an-1,xa,75,26188,Tân Triều,cong_an,,"Đường ĐT768, ấp Bình Phước, phường Tân Triều",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
-26188-ubnd-1,xa,75,26188,Tân Triều,ubnd,,"Số 657, Đường tỉnh 768, Khu phố Bình Thạnh, phường Tân Triều",,,0251.3616.555,ubnd-tt@dongnai.gov.vn,https://tantrieu.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
+26188-ubnd-1,xa,75,26188,Tân Triều,ubnd,,"Số 657, Đường tỉnh 768, Khu phố Bình Thạnh, phường Tân Triều",,,0251.3616.555,,https://tantrieu.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang ghi email ubnd-tt@dongnai.gov.vn, cùng địa chỉ thư với trang của xã Tân Tiến; nghi là giá trị mẫu, chưa nạp."
 26206-cong_an-1,xa,75,26206,Định Quán,cong_an,,"Khu phố Hiệp Lợi, xã Định Quán",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26206-ubnd-1,xa,75,26206,Định Quán,ubnd,,"đường Nguyễn Ái Quốc, ấp Hiệp Tâm 1, xã Định Quán",,,,ubnd-dinhquan@dongnai.gov.vn,https://dinhquan.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26209-cong_an-1,xa,75,26209,Thanh Sơn,cong_an,,"Tổ 11, ấp 2, xã Thanh Sơn",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
@@ -194,7 +194,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26347-cong_an-1,xa,75,26347,Xuân Đường,cong_an,,"Tổ 7, ấp Cẩm Đường, xã Xuân Đường",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26359-cong_an-1,xa,75,26359,Xuân Đông,cong_an,,"Đường Xuân Phú, ấp 1, xã Xuân Đông",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26359-hcc-1,xa,75,26359,Xuân Đông,hcc,,"ấp Bể Bạc , Xã Xuân Đông",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26359-ubnd-1,xa,75,26359,Xuân Đông,ubnd,,"Đường Xuân Tâm - Xuân Đông, Xã Xuân Đông",,,,ubnd-xd@dongnai.gov.vn,https://xuandong.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
+26359-ubnd-1,xa,75,26359,Xuân Đông,ubnd,,"Đường Xuân Tâm - Xuân Đông, Xã Xuân Đông",,,,,https://xuandong.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang ghi email ubnd-xd@dongnai.gov.vn, cùng địa chỉ thư với trang của xã Xuân Định; nghi là giá trị mẫu, chưa nạp."
 26362-cong_an-1,xa,75,26362,Sông Ray,cong_an,,"Ấp 1, xã Sông Ray",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26362-hcc-1,xa,75,26362,Sông Ray,hcc,,"ấp 1, xã Sông Ray",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26362-ubnd-1,xa,75,26362,Sông Ray,ubnd,,"Ấp 1, Xã Sông Ray",,,,ubnd-songray@dongnai.gov.vn,https://songray.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
@@ -232,7 +232,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26458-hcc-1,xa,75,26458,Xuân Phú,hcc,,"Quốc lộ 1A, ấp Bình Tân, xã Xuân Phú",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
 26461-cong_an-1,xa,75,26461,Xuân Định,cong_an,,"Ấp Tân Mỹ, xã Xuân Định",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26461-hcc-1,xa,75,26461,Xuân Định,hcc,,"Quốc lộ 1A, ấp Bảo Định, xã Xuân Định",,,,,,,,,,dni-hcc-95-2025,2026-12-23,transcribed,
-26461-ubnd-1,xa,75,26461,Xuân Định,ubnd,,"Ấp Bảo Định, Xã Xuân Định",,,02513714010,ubnd-xd@dongnai.gov.vn,https://xuandinh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
+26461-ubnd-1,xa,75,26461,Xuân Định,ubnd,,"Ấp Bảo Định, Xã Xuân Định",,,02513714010,,https://xuandinh.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,"Chân trang ghi email ubnd-xd@dongnai.gov.vn, cùng địa chỉ thư với trang của xã Xuân Đông; nghi là giá trị mẫu, chưa nạp."
 26485-cong_an-1,xa,75,26485,Nhơn Trạch,cong_an,,"Đường Ngô Gia Tự, xã Nhơn Trạch",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,
 26485-ubnd-1,xa,75,26485,Nhơn Trạch,ubnd,,"Số 01, đường Phạm Văn Thuận, Khu phố Nhơn Phú, Phường Nhơn Trạch",,,,ubnd-nhontrach@dongnai.gov.vn,https://nhontrach.dongnai.gov.vn,,,,,trang-xa-75-2026,2026-12-23,transcribed,
 26491-cong_an-1,xa,75,26491,Đại Phước,cong_an,,"Ấp Cát Lái, xã Đại Phước",,,,,,,,,,dni-ca-95-2025,2026-12-23,transcribed,

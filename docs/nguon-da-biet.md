@@ -106,3 +106,16 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 | 32041-hcc-1 | Hòa Thành | Ấp Bùng Binh 1, xã Hòa Tân | `cm-ttpvhcc-2025` |
 | 32069-hcc-1 | Biển Bạch | Ấp Kinh 6, xã Tân Bằng | `cm-ttpvhcc-2025` |
 | 96-hcc-1 | cấp tỉnh | Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5 | `cm-ttpvhcc-2025` |
+
+## Giá trị mẫu ở chân trang xã, đã bỏ (25/12/2026)
+
+Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở chân trang của các xã không liên quan, nhiều khả năng là giá trị mẫu của giao diện. Không xác định được thuộc xã nào nên bỏ ở mọi xã có trùng, ghi lại ở cột `notes`.
+
+| Tỉnh | Xã, phường | Trường |
+|---|---|---|
+| Hưng Yên | Trần Lãm, Đông Tiền Hải, Hưng Phú | điện thoại 02213 863.542 |
+| Quảng Ngãi | Thanh Bồng, Trà Câu, Nguyễn Nghiêm | điện thoại 02553856504 |
+| Lâm Đồng | Quảng Hòa, Quảng Trực | điện thoại 02633.816.888 |
+| Lâm Đồng | Đạ Tẻh 2 | thư ubnddateh@lamdong.gov.vn (của xã Đạ Tẻh) |
+| Đồng Nai | Tân Tiến, Tân Triều | thư ubnd-tt@dongnai.gov.vn |
+| Đồng Nai | Xuân Đông, Xuân Định | thư ubnd-xd@dongnai.gov.vn |

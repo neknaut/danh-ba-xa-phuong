@@ -32,7 +32,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 12424-ubnd-1,xa,33,12424,Tiên Tiến,ubnd,,"Thôn Quang Trung, xã Tiên Tiến",,,,qvlieu.tientien@hungyen.gov.vn,https://tientien.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 12427-ubnd-1,xa,33,12427,Tống Trân,ubnd,,"Thôn Nguyên Hòa, xã Tống Trân",,,,,https://tongtran.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 12452-ubnd-1,xa,33,12452,Trần Hưng Đạo,ubnd,,"số 71, phố Trần Phú, phường Trần Hưng Đạo",,,0227 3831283,ubndtranhuhgdao@hungyen.gov.vn,https://tranhungdao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
-12454-ubnd-1,xa,33,12454,Trần Lãm,ubnd,,"SỐ 418, ĐƯỜNG LÝ THƯỜNG KỆT, PHƯỜNG TRẦN LÃM",,,02213 863.542,tvhai.tranlam@hungyen.gov.vn,https://tranlam.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
+12454-ubnd-1,xa,33,12454,Trần Lãm,ubnd,,"SỐ 418, ĐƯỜNG LÝ THƯỜNG KỆT, PHƯỜNG TRẦN LÃM",,,,tvhai.tranlam@hungyen.gov.vn,https://tranlam.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,"Chân trang ghi phone 02213 863.542, cùng số với trang của xã Đông Tiền Hải và Hưng Phú; nghi là giá trị mẫu, chưa nạp."
 12466-ubnd-1,xa,33,12466,Vũ Phúc,ubnd,,"Tổ dân phố số 01, đường Trần Lãm kéo dài, phường Vũ Phúc",,,02273.856.856,,https://vuphuc.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 12472-ubnd-1,xa,33,12472,Quỳnh Phụ,ubnd,,"Số 215, đường Trần Hưng Đạo, xã Quỳnh Phụ",,,,ubxquynhphu@hungyen.gov.vn,https://quynhphu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 12499-ubnd-1,xa,33,12499,A Sào,ubnd,,"Thôn An Thái 2, xã A Sào",,,,,https://asao.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
@@ -67,13 +67,13 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 12919-ubnd-1,xa,33,12919,Tây Thái Ninh,ubnd,,"Thôn Phất Lộc Tây, xã Tây Thái Ninh",,,,,https://taythaininh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 12922-ubnd-1,xa,33,12922,Thái Ninh,ubnd,,"thôn Tử Các, xã Thái Ninh",,,,,https://thaininh.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 12970-ubnd-1,xa,33,12970,Tiền Hải,ubnd,,"Đường Hoàng Văn Thái, xã Tiền Hải",,,,,https://tienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
-12988-ubnd-1,xa,33,12988,Đông Tiền Hải,ubnd,,"Thôn Kênh Xuyên, xã Đông Tiền Hải",,,02213 863.542,,https://dongtienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
+12988-ubnd-1,xa,33,12988,Đông Tiền Hải,ubnd,,"Thôn Kênh Xuyên, xã Đông Tiền Hải",,,,,https://dongtienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,"Chân trang ghi phone 02213 863.542, cùng số với trang của phường Trần Lãm và xã Hưng Phú; nghi là giá trị mẫu, chưa nạp."
 13003-ubnd-1,xa,33,13003,Đồng Châu,ubnd,,"Thôn Minh Châu, Xã Đồng Châu",,,,,https://dongchau.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 13021-ubnd-1,xa,33,13021,Ái Quốc,ubnd,,"Thôn Bắc, Xã Ái Quốc",,,,tthong.aiquoc@hungyen.gov.vn,https://aiquoc.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 13039-ubnd-1,xa,33,13039,Tây Tiền Hải,ubnd,,"Thôn Quân Bác, xã Tây Tiền Hải",,,,,https://taytienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 13057-ubnd-1,xa,33,13057,Nam Cường,ubnd,,"Thôn Ái Quốc, xã Nam Cường",,,,ptxuan.namcuong@hungyen.gov.vn,https://namcuong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 13063-ubnd-1,xa,33,13063,Nam Tiền Hải,ubnd,,"Thông Tam Bảo, xã Nam Tiền Hải",,,,,https://namtienhai.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
-13066-ubnd-1,xa,33,13066,Hưng Phú,ubnd,,Thôn Tân Trào xã Hưng Phú,,,02213 863.542,,https://hungphu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
+13066-ubnd-1,xa,33,13066,Hưng Phú,ubnd,,Thôn Tân Trào xã Hưng Phú,,,,,https://hungphu.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,"Chân trang ghi phone 02213 863.542, cùng số với trang của phường Trần Lãm và xã Đông Tiền Hải; nghi là giá trị mẫu, chưa nạp."
 13075-ubnd-1,xa,33,13075,Kiến Xương,ubnd,,"Số 10, đường 05, Khu Đô thị Tân Tiến, xã Kiến Xương",,,,UBND.kienxuong@hungyen.gov.vn,https://kienxuong.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 13093-ubnd-1,xa,33,13093,Trà Giang,ubnd,,"Thôn Hồng Thái, xã Trà Giang",,,,,https://tragiang.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,
 13096-ubnd-1,xa,33,13096,Bình Nguyên,ubnd,,"Thôn Quân Hành, xã Bình Nguyên",,,,ubxbinhnguyen@hungyen.gov.vn,https://binhnguyen.hungyen.gov.vn,,,,,trang-xa-33-2026,2026-12-23,transcribed,

@@ -11,7 +11,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 21109-hcc-1,xa,51,21109,Đông Sơn,hcc,,"Thôn Phú Nhiêu 2, xã Đông Sơn",,,0385 938051,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21115-hcc-1,xa,51,21115,Trà Bồng,hcc,,"Số 413 đường Trà Bồng Khởi Nghĩa, xã Trà Bồng",,,0393 642466,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21124-hcc-1,xa,51,21124,Thanh Bồng,hcc,,"Tổ 1, thôn Nguyên, xã Thanh Bồng",,,0986 806532,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
-21124-ubnd-1,xa,51,21124,Thanh Bồng,ubnd,,"Tổ 3 - thôn Trà Hiệp, Xã Thanh Bồng",,,02553856504,thanhbong@quangngai.gov.vn,https://thanhbong.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,
+21124-ubnd-1,xa,51,21124,Thanh Bồng,ubnd,,"Tổ 3 - thôn Trà Hiệp, Xã Thanh Bồng",,,,thanhbong@quangngai.gov.vn,https://thanhbong.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,"Chân trang ghi phone 02553856504, cùng số với trang của phường Trà Câu và xã Nguyễn Nghiêm; nghi là giá trị mẫu, chưa nạp."
 21127-hcc-1,xa,51,21127,Đông Trà Bồng,hcc,,"Thôn Bình Tân, xã Đông Trà Bồng",,,0916 860704,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21127-ubnd-1,xa,51,21127,Đông Trà Bồng,ubnd,,"Thôn Bình Tân, Xã Đông Trà Bồng",,,,dongtrabong@quangngai.gov.vn,https://dongtrabong.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,
 21136-hcc-1,xa,51,21136,Cà Đam,hcc,,,,,0867 468699,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Trà Tân, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Thôn Trường Giang, xã Trà Tân); chưa nạp."
@@ -58,9 +58,9 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 21433-ubnd-1,xa,51,21433,Lân Phong,ubnd,,"Thôn Văn Hà, Xã Lân Phong",,,,,https://lanphong.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,
 21439-hcc-1,xa,51,21439,Đức Phổ,hcc,,"Số 114 Trương Quang Giao, phường Đức Phổ",,,0255 3979567,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21451-hcc-1,xa,51,21451,Trà Câu,hcc,,"Tổ dân phố Đông Quang, phường Trà Câu",,,0255 3972122,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
-21451-ubnd-1,xa,51,21451,Trà Câu,ubnd,,"Quốc lộ 1A, tổ dân phố Đông Quang, phường Trà Câu",,,02553856504,tracau@quangngai.gov.vn,https://tracau.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,
+21451-ubnd-1,xa,51,21451,Trà Câu,ubnd,,"Quốc lộ 1A, tổ dân phố Đông Quang, phường Trà Câu",,,,tracau@quangngai.gov.vn,https://tracau.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,"Chân trang ghi phone 02553856504, cùng số với trang của xã Thanh Bồng và Nguyễn Nghiêm; nghi là giá trị mẫu, chưa nạp."
 21457-hcc-1,xa,51,21457,Nguyễn Nghiêm,hcc,,"Thôn Phước Lợi, xã Nguyễn Nghiêm",,,0255 3859169,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
-21457-ubnd-1,xa,51,21457,Nguyễn Nghiêm,ubnd,,"Thôn Phước Lợi, Xã Nguyễn Nghiêm",,,02553856504,nguyennghiem@quangngai.gov.vn,https://nguyennghiem.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,
+21457-ubnd-1,xa,51,21457,Nguyễn Nghiêm,ubnd,,"Thôn Phước Lợi, Xã Nguyễn Nghiêm",,,,nguyennghiem@quangngai.gov.vn,https://nguyennghiem.quangngai.gov.vn,,,,,trang-xa-51-2026,2026-12-23,transcribed,"Chân trang ghi phone 02553856504, cùng số với trang của xã Thanh Bồng và phường Trà Câu; nghi là giá trị mẫu, chưa nạp."
 21472-hcc-1,xa,51,21472,Khánh Cường,hcc,,"Thôn Nga Mân, xã Khánh Cường",,,0977 623265,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21478-hcc-1,xa,51,21478,Sa Huỳnh,hcc,,"Tổ dân phố Tân Diêm, phường Sa Huỳnh",,,0917 843879,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
 21484-hcc-1,xa,51,21484,Ba Tơ,hcc,,"Đường 32 tháng 2, xã Ba Tơ",,,0255 3863257,,,,,,,qng-ttpvhcc-391-2025,2026-12-23,transcribed,
