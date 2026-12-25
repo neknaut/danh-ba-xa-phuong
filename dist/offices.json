@@ -98137,6 +98137,35 @@
   "address_full": "204 Nguyễn Thái Bình, phường Tân Lập, Tỉnh Đắk Lắk"
  },
  {
+  "office_id": "24121-hcc-1",
+  "level": "xa",
+  "province_code": "66",
+  "unit_code": "24121",
+  "unit_name": "Tân Lập",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 166 Phạm Văn Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi \"tại trụ sở UBND phường Tân Hòa hiện nay (số 166 Phạm Văn Đồng)\", cùng trụ sở HĐND, UBND phường.",
+  "provenance": {
+   "address": {
+    "source_id": "dl-bmt-tru-so-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đắk Lắk",
+  "address_full": "Số 166 Phạm Văn Đồng, Tỉnh Đắk Lắk"
+ },
+ {
   "office_id": "24121-ubnd-1",
   "level": "xa",
   "province_code": "66",
@@ -98154,7 +98183,7 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Khớp với thông báo của UBND TP Buôn Ma Thuột ngày 27/6/2025 (nguồn dl-bmt-tru-so-2025).",
   "provenance": {
    "address": {
     "source_id": "trang-xa-66-2026",
@@ -98210,6 +98239,35 @@
   "address_full": "127 Hai Bà Trưng, 50 Trần Phú, Buôn Ma Thuột, Tỉnh Đắk Lắk"
  },
  {
+  "office_id": "24133-hcc-1",
+  "level": "xa",
+  "province_code": "66",
+  "unit_code": "24133",
+  "unit_name": "Buôn Ma Thuột",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 27 Trường Chinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dl-bmt-tru-so-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đắk Lắk",
+  "address_full": "Số 27 Trường Chinh, Tỉnh Đắk Lắk"
+ },
+ {
   "office_id": "24133-ubnd-1",
   "level": "xa",
   "province_code": "66",
@@ -98227,7 +98285,7 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Khớp với thông báo của UBND TP Buôn Ma Thuột ngày 27/6/2025 (nguồn dl-bmt-tru-so-2025).",
   "provenance": {
    "address": {
     "source_id": "trang-xa-66-2026",
@@ -98278,6 +98336,35 @@
   "address_full": "08 Nguyễn Thị Định, phường Thành Nhất, Tỉnh Đắk Lắk"
  },
  {
+  "office_id": "24154-hcc-1",
+  "level": "xa",
+  "province_code": "66",
+  "unit_code": "24154",
+  "unit_name": "Thành Nhất",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 178 Phan Huy Chú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi \"tại trụ sở UBND phường Khánh Xuân hiện nay (số 178 Phan Huy Chú)\", cùng trụ sở HĐND, UBND phường.",
+  "provenance": {
+   "address": {
+    "source_id": "dl-bmt-tru-so-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đắk Lắk",
+  "address_full": "Số 178 Phan Huy Chú, Tỉnh Đắk Lắk"
+ },
+ {
   "office_id": "24154-ubnd-1",
   "level": "xa",
   "province_code": "66",
@@ -98295,7 +98382,7 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Khớp với thông báo của UBND TP Buôn Ma Thuột ngày 27/6/2025 (nguồn dl-bmt-tru-so-2025).",
   "provenance": {
    "address": {
     "source_id": "trang-xa-66-2026",
