@@ -3,6 +3,7 @@ import re
 from collections import defaultdict
 from datetime import date
 
+from vn_text import nfc, norm_name
 from common import (OFFICES_DIR, OFFICE_FIELDS, VALUE_FIELDS, GROUPED, LEVELS, OFFICE_TYPES,
                     VERIFICATION, SOURCE_FIELDS, SOURCE_KINDS, SOURCES_CSV, read_csv, read_header)
 
@@ -12,6 +13,38 @@ EMAIL_RE = re.compile(r"^[^@\s;]+@[^@\s;]+\.[a-z]{2,}$", re.I)
 FILE_RE = re.compile(r"^(\d{2})-[a-z0-9-]+\.csv$")
 ID_RE = re.compile(r"^(\d{2}|\d{5})-([a-z_]+)-(\d+)$")
 OLD_LEVEL_RE = re.compile(r"\b(quận|huyện|thị xã|thị trấn)\b", re.I)
+# Tên đơn vị cấp xã nêu trong địa chỉ: đầu một đoạn (sau dấu phẩy, chấm phẩy, ngoặc) hoặc chữ "xã/phường" viết thường
+UNIT_MENTION_RE = re.compile(
+    r"(?:^|(?<=[,;(])\s*)(?i:xã|phường|đặc khu)\s+(.+?)(?=\s*(?:[,;()]|$))"
+    r"|(?<=\s)(?:xã|phường)\s+(.+?)(?=\s*(?:[,;()]|$))")
+# Trước tên xã là các từ này thì đó là tên đường hoặc tòa nhà, không phải địa giới
+NOT_UNIT_BEFORE = re.compile(r"(?:ubnd|trụ sở|ủy ban nhân dân|liên|đường)\s*$", re.I)
+_COMMUNE_NAMES = {}
+
+
+def old_unit_names(address, province_code, units):
+    """Tên xã, phường, đặc khu trong địa chỉ không có trong danh mục hiện hành của tỉnh.
+
+    Bỏ qua tên ghi kèm "cũ" để chỉ đường, ví dụ "Khu 8 (xã Tứ Hiệp cũ), xã Đan Thượng"."""
+    if province_code not in _COMMUNE_NAMES:
+        _COMMUNE_NAMES[province_code] = sorted(
+            {norm_name(u["unit_name"]) for u in units.values() if u["province_code"] == province_code},
+            key=len, reverse=True)
+    names = _COMMUNE_NAMES[province_code]
+    bad = []
+    address = nfc(address)
+    for m in UNIT_MENTION_RE.finditer(address):
+        text = m.group(1) or m.group(2)
+        if re.search(r"\bcũ\b", text, re.I) or re.match(r"\s*\(cũ\)", address[m.end():], re.I):
+            continue
+        if NOT_UNIT_BEFORE.search(address[:m.start()]):
+            continue
+        key = norm_name(text)
+        if not any(key == n or key.startswith(n + " ") for n in names):
+            bad.append(text)
+    return bad
+
+
 URL_RULES = {
     "website": re.compile(r"^https://[^\s/]+\.[a-z]{2,}(/\S*)?$", re.I),
     "facebook": re.compile(r"^https://(www\.|m\.)?facebook\.com/\S+$", re.I),
@@ -105,6 +138,9 @@ def check_row(fname, line, r, prov, units, srcs, errors):
         e("dòng không có thông tin nào")
     if r["address"] and OLD_LEVEL_RE.search(r["address"]):
         e("địa chỉ còn cấp quận/huyện/thị xã/thị trấn; ghi theo địa chính 2 cấp (xã/phường, tỉnh)")
+    if r["address"] and units and r["province_code"] in prov:
+        for name in old_unit_names(r["address"], r["province_code"], units):
+            e(f"địa chỉ ghi '{name}' không có trong danh mục xã, phường của tỉnh; không nạp tên đơn vị cũ")
     if bool(r["latitude"]) != bool(r["longitude"]):
         e("cần cả latitude và longitude")
     for f, lo, hi in (("latitude", 8.0, 23.5), ("longitude", 102.0, 117.9)):

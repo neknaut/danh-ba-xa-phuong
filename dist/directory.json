@@ -8282,10 +8282,7 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": [
-     "04136-hcc-1",
-     "04136-ubnd-1"
-    ]
+    "offices": []
    },
    {
     "unit_code": "04144",
@@ -12285,7 +12282,6 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "06196-cong_an-1",
      "06196-hcc-1",
      "06196-ubnd-1"
     ]
@@ -45053,7 +45049,6 @@
     "updated_by": "",
     "offices": [
      "25292-cong_an-1",
-     "25292-hcc-1",
      "25292-ubnd-1"
     ]
    },
@@ -45915,7 +45910,6 @@
     "updated_by": "",
     "offices": [
      "26188-cong_an-1",
-     "26188-hcc-1",
      "26188-ubnd-1"
     ]
    },
@@ -46227,8 +46221,7 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "26347-cong_an-1",
-     "26347-hcc-1"
+     "26347-cong_an-1"
     ]
    },
    {
@@ -46560,7 +46553,6 @@
     "updated_by": "2026-04-30-dong-nai",
     "offices": [
      "26485-cong_an-1",
-     "26485-hcc-1",
      "26485-ubnd-1"
     ]
    },
@@ -50242,7 +50234,6 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "25672-cong_an-1",
      "25672-hcc-1",
      "25672-ubnd-1"
     ]

@@ -65,3 +65,44 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 | 20965 Núi Thành | khối 3, xã Núi Thành (`dn-ubnd-94-2025`) | Số 184 Lê Thánh Tông, Thôn Thành Long, Xã Núi Thành (https://nuithanh.danang.gov.vn) |
 | 20977 Đức Phú | thôn Thuận Yên Đông, xã Đức Phú (`dn-ubnd-94-2025`) | Thôn Thuận Đông, Xã Đức Phú, TP Đà Nẵng (https://ducphu.danang.gov.vn) |
 | 20984 Tam Anh | thôn Nam Định, xã Tam Anh (`dn-ubnd-94-2025`) | Thôn Mỹ Sơn, Xã Tam Anh, Thành phố Đà Nẵng (https://tamanh.danang.gov.vn) |
+
+## Địa chỉ ghi tên xã, phường cũ, đã bỏ (25/12/2026)
+
+`validate.py` nay báo lỗi khi địa chỉ nêu tên xã, phường, đặc khu không có trong danh mục hiện hành của tỉnh (tên cũ chỉ được ghi kèm chữ "cũ" để chỉ đường). Rà lại toàn bộ dữ liệu: sửa 11 dòng chỉ viết khác danh mục (ví dụ Kì Lừa → Kỳ Lừa, Đắk Ơ → Đăk Ơ, Tân Quán → Tân Quan) và bỏ địa chỉ của các dòng dưới đây. Dòng không còn thông tin nào thì bỏ hẳn. Cần nguồn mới ghi theo địa giới sau 1/7/2025.
+
+| Mã cơ quan | Xã, phường | Địa chỉ trong nguồn | Nguồn |
+|---|---|---|---|
+| 00340-hcc-1 | Yên Sở | Số 8 Ngõ 6 Bùi Huy Bích, Phường Thịnh Liệt | `hn-ttpvhcc-2025` |
+| 00565-hcc-1 | Gia Lâm | Số 3 đường Phan Xích, xã Tân Hội | `hn-ttpvhcc-2025` |
+| 04136-hcc-1 | Tà Hộc | Tiểu khu 8, xã Nà Bó | `sl-tru-so-75-2025` |
+| 04136-ubnd-1 | Tà Hộc | Tiểu khu 8, xã Nà Bó | `sl-tru-so-75-2025` |
+| 04960-hcc-1 | Liên Sơn | Xóm Rậm, xã Cư Yên | `pt-ttpvhcc-148-2025` |
+| 06196-cong_an-1 | Ba Sơn | Thôn Bản Vàng, Xã Cao Lâu | `ls-ca-65-2025` |
+| 06856-hcc-1 | Lục Hồn | Thôn Nà Khau, xã Đồng Tâm | `qni-ttpvhcc-152-2025` |
+| 08218-hcc-1 | Chí Tiên | Khu 5 xã Thanh Hà | `pt-ttpvhcc-148-2025` |
+| 10126-hcc-1 | Bình Minh | Số 01, Đường Bờ Sông, Thôn Mùi, xã Bích Hòa | `hn-ttpvhcc-2025` |
+| 11506-hcc-1 | Lê Ích Mộc | Tổ dân phố 2, phường Quảng Thanh | `hp-ttpvhcc-2025` |
+| 16774-hcc-1 | Mường Quàng | Bản Mòng 1, xã Cắm Muộn | `na-ttpvhcc-513-2025` |
+| 16939-hcc-1 | Thái Hòa | Số 70, đường Chu Huy Mân, phường Hoa Hiếu | `na-ttpvhcc-513-2025` |
+| 17287-hcc-1 | Tiên Đồng | Xóm Tiến Đồng, xã Đồng Văn | `na-ttpvhcc-513-2025` |
+| 21136-hcc-1 | Cà Đam | Thôn Trường Giang, xã Trà Tân | `qng-ttpvhcc-391-2025` |
+| 21343-hcc-1 | Sơn Tây Hạ | Thôn Xà Ruông, xã Sơn Tinh | `qng-ttpvhcc-391-2025` |
+| 23128-hcc-1 | Hàm Kiệm | Thôn Phú Lộc, xã Hàm Cường | `ld-ttpvhcc-2025` |
+| 24760-hcc-1 | Quảng Tín | Thôn 4, xã Đắk Sin | `ld-ttpvhcc-2025` |
+| 25292-hcc-1 | Lộc Quang | ấp Vẻ Vang, xã Lộc Phú | `dni-hcc-95-2025` |
+| 25645-hcc-1 | Hòa Thành | Số 430 khu phố Long Chí, phường Long Thành Trung | `tn-ttpvhcc-2025` |
+| 25663-hcc-1 | Phước Thạnh | Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh | `tn-ttpvhcc-2025` |
+| 25666-hcc-1 | Truông Mít | Ấp 7, xã Bàu Đồn | `tn-ttpvhcc-2025` |
+| 25672-cong_an-1 | Gia Lộc | đường Hương lộ 1, ấp Suối Cao A, xã Phước Đông | `tn-ca-96-2025` |
+| 25672-hcc-1 | Gia Lộc | Khu phố Suối Cao A, xã Phước Đông | `tn-ttpvhcc-2025` |
+| 25729-hcc-1 | Phước Chỉ | Ấp Bình Hòa, xã Phước Bình | `tn-ttpvhcc-2025` |
+| 26188-hcc-1 | Tân Triều | đường 768, ấp 2, xã Thạnh Phú | `dni-hcc-95-2025` |
+| 26347-hcc-1 | Xuân Đường | ấp 3, xã Thừa Đức | `dni-hcc-95-2025` |
+| 26485-hcc-1 | Nhơn Trạch | đường Phạm Văn Thuận, ấp Xóm Hố, xã Phú Hội | `dni-hcc-95-2025` |
+| 27775-hcc-1 | Tuyên Bình | Ấp 1, xã Vĩnh Bình | `tn-ttpvhcc-2025` |
+| 31753-hcc-1 | Mỹ Quới | Ấp Vĩnh Thuận, phường Vĩnh Quới | `ct-ttpvhcc-2025` |
+| 32002-hcc-1 | An Xuyên | Số 07, Đường số 2, Khu Dân cư Phường 2 | `cm-ttpvhcc-2025` |
+| 32014-hcc-1 | Lý Văn Lâm | Số 01, đường Nguyễn Tất Thành, Phường 8 | `cm-ttpvhcc-2025` |
+| 32041-hcc-1 | Hòa Thành | Ấp Bùng Binh 1, xã Hòa Tân | `cm-ttpvhcc-2025` |
+| 32069-hcc-1 | Biển Bạch | Ấp Kinh 6, xã Tân Bằng | `cm-ttpvhcc-2025` |
+| 96-hcc-1 | cấp tỉnh | Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5 | `cm-ttpvhcc-2025` |

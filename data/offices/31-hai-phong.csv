@@ -101,7 +101,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11488-hcc-1,xa,31,11488,Lưu Kiếm,hcc,,"Tổ dân phố Trung, phường Lưu Kiếm",,,0904.025.442,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11503-hcc-1,xa,31,11503,Việt Khê,hcc,,"Thôn 2, Phù Lưu, xã Việt Khê",,,0902.297.929,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11503-ubnd-1,xa,31,11503,Việt Khê,ubnd,,"thôn Phù Lưu, Xã Việt Khê",,,,ubndxavietkhe@haiphong.gov.vn,https://vietkhe.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-23,transcribed,
-11506-hcc-1,xa,31,11506,Lê Ích Mộc,hcc,,"Tổ dân phố 2, phường Quảng Thanh",,,0979.666.893,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Quảng Thanh, không có trong danh mục xã hiện hành"
+11506-hcc-1,xa,31,11506,Lê Ích Mộc,hcc,,,,,0979.666.893,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở phường Quảng Thanh, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Tổ dân phố 2, phường Quảng Thanh); chưa nạp."
 11533-hcc-1,xa,31,11533,Hòa Bình,hcc,,"Tổ dân phố Hòa Tiến, phường Hòa Bình",,,0943.391.555,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11542-hcc-1,xa,31,11542,Nam Triệu,hcc,,"Tổ dân phố Trung, phường Nam Triệu",,,0912.122.168,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11557-hcc-1,xa,31,11557,Thiên Hương,hcc,,"Tổ dân phố 5, phường Thiên Hương",,,0932.354.886,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,

@@ -70,15 +70,15 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31993-hcc-1,xa,96,31993,Định Thành,hcc,,"Ấp Lung Chim, xã Định Thành",,,0912177113,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 31993-ubnd-1,xa,96,31993,Định Thành,ubnd,,"Ấp Lung Chim, xã Định Thành",,,,,https://dinhthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32002-cong_an-1,xa,96,32002,An Xuyên,cong_an,,"Số 09, đường số 02, Phường An Xuyên",,,0290.3831107,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Phường 2 cũ
-32002-hcc-1,xa,96,32002,An Xuyên,hcc,,"Số 07, Đường số 2, Khu Dân cư Phường 2",,,0290.3832281,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ theo tên phường cũ (đánh số)
+32002-hcc-1,xa,96,32002,An Xuyên,hcc,,,,,0290.3832281,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 07, Đường số 2, Khu Dân cư Phường 2); chưa nạp."
 32014-cong_an-1,xa,96,32014,Lý Văn Lâm,cong_an,,"Đường Nguyễn Tất Thành, Phường Lý Văn Lâm",,,0290.3831050,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Phường 8 cũ
-32014-hcc-1,xa,96,32014,Lý Văn Lâm,hcc,,"Số 01, đường Nguyễn Tất Thành, Phường 8",,,02903818123,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ theo tên phường cũ (đánh số)
+32014-hcc-1,xa,96,32014,Lý Văn Lâm,hcc,,,,,02903818123,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 01, đường Nguyễn Tất Thành, Phường 8); chưa nạp."
 32014-ubnd-1,xa,96,32014,Lý Văn Lâm,ubnd,,"Số 01, đường Nguyễn Tất Thành, Khóm 1, phường Lý Văn Lâm",,,,,https://lyvanlam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32025-cong_an-1,xa,96,32025,Tân Thành,cong_an,,"Số 17 Khu đô thị Happy Home, Khóm 2, Phường Tân Thành",,,02903.696.588,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32025-hcc-1,xa,96,32025,Tân Thành,hcc,,"Đường số 17, Khu Đô thị Happy Home, Khóm 2, phường Tân Thành",,,0290.3696587,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32025-ubnd-1,xa,96,32025,Tân Thành,ubnd,,"Khóm 2, phường Tân Thành",,,,,https://tanthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32041-cong_an-1,xa,96,32041,Hòa Thành,cong_an,,"Ấp Cái Nai, Phường Hoà Thành",,,0290.3675113,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Hoà Tân cũ
-32041-hcc-1,xa,96,32041,Hòa Thành,hcc,,"Ấp Bùng Binh 1, xã Hòa Tân",,,0290.3675009,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Hòa Tân, không có trong danh mục xã hiện hành"
+32041-hcc-1,xa,96,32041,Hòa Thành,hcc,,,,,0290.3675009,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Hòa Tân, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Bùng Binh 1, xã Hòa Tân); chưa nạp."
 32041-ubnd-1,xa,96,32041,Hòa Thành,ubnd,,"Khóm Cái Nai, phường Hòa Thành",,,,,https://hoathanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32044-cong_an-1,xa,96,32044,Nguyễn Phích,cong_an,,"Khóm 3, xã Nguyễn Phích",,,0290.3863064,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện U Minh cũ
 32044-hcc-1,xa,96,32044,Nguyễn Phích,hcc,,"Khóm 3, xã Nguyễn Phích",,,0947490790,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
@@ -94,7 +94,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 32062-ubnd-1,xa,96,32062,Khánh Lâm,ubnd,,"Ấp 3, xã Khánh Lâm",,,,,https://khanhlam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32065-cong_an-1,xa,96,32065,Thới Bình,cong_an,,"Khóm 2, xã Thới Bình",,,0290.3610312,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Thới Bình cũ
 32069-cong_an-1,xa,96,32069,Biển Bạch,cong_an,,"Kinh 6, xã Biển Bạch",,,0290.3869213,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi cùng số điện thoại với Công an xã Hồ Thị Kỷ; Văn bản ghi đặt tại Trụ sở Công an xã Tân Bằng cũ
-32069-hcc-1,xa,96,32069,Biển Bạch,hcc,,"Ấp Kinh 6, xã Tân Bằng",,,0919624077,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành"
+32069-hcc-1,xa,96,32069,Biển Bạch,hcc,,,,,0919624077,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Kinh 6, xã Tân Bằng); chưa nạp."
 32069-ubnd-1,xa,96,32069,Biển Bạch,ubnd,,"Đường Hành lang ven biển phía Nam, Ấp Kinh 6, xã Biển Bạch",,,,,https://bienbach.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32071-cong_an-1,xa,96,32071,Trí Phải,cong_an,,"Ấp 2, xã Trí Phải",,,0290.3862081,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an xã Trí Phải cũ
 32071-hcc-1,xa,96,32071,Trí Phải,hcc,,Ấp 2 xã Trí Phải,,,0918812388,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
@@ -178,7 +178,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 32248-ubnd-1,xa,96,32248,Đất Mũi,ubnd,,"Ấp Kinh Đào, xã Đất Mũi",,,,,https://datmui.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 96-cong_an-1,tinh,96,,,cong_an,Công an tỉnh Cà Mau,"Số 47, Bùi Thị Trường, phường Tân Thành",,,0693.809.393,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 96-diem_tiep_nhan-1,tinh,96,,,diem_tiep_nhan,Trung tâm Phục vụ hành chính công tỉnh Cà Mau - Điểm tiếp nhận 2,"Đường Nguyễn Văn Linh, khóm 10, phường Bạc Liêu",,,0290.2220066,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi chung số điện thoại với trụ sở chính
-96-hcc-1,tinh,96,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Cà Mau,"Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5",,,0290.2220066,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi đây là điểm tiếp nhận 1 (trụ sở chính); Văn bản ghi thêm 2 số điện thoại khác
+96-hcc-1,tinh,96,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Cà Mau,,,,0290.2220066,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi đây là điểm tiếp nhận 1 (trụ sở chính); Văn bản ghi thêm 2 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5); chưa nạp."
 96-thue-1,tinh,96,,,thue,Thuế tỉnh Cà Mau,"292 Trần Hưng Đạo, Phường Tân Thành",,,,,https://camau.gdt.gov.vn,,,,,gdt-camau-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 96-thue-101,tinh,96,,,thue,Thuế cơ sở 1 tỉnh Cà Mau,"Số 01, An Dương Vương, Phường Tân Thành",,,0290 3833220,,https://camau.gdt.gov.vn,,,,,gdt-dc-camau-2026,2026-12-23,transcribed,
 96-thue-201,tinh,96,,,thue,Thuế cơ sở 2 tỉnh Cà Mau,"Số 09, Võ Văn Kiệt, Phường Bạc Liêu",,,0291 3959679,,https://camau.gdt.gov.vn,,,,,gdt-dc-camau-2026,2026-12-23,transcribed,

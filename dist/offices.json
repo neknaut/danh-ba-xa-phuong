@@ -2699,7 +2699,7 @@
   "unit_name": "Yên Sở",
   "office_type": "hcc",
   "name": "",
-  "address": "Số 8 Ngõ 6 Bùi Huy Bích, Phường Thịnh Liệt",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0983.122.659",
@@ -2709,13 +2709,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 8 Ngõ 6 Bùi Huy Bích, Phường Thịnh Liệt); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "hn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "hn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -2723,7 +2718,7 @@
    }
   },
   "province_name": "Hà Nội",
-  "address_full": "Số 8 Ngõ 6 Bùi Huy Bích, Phường Thịnh Liệt, Thành phố Hà Nội"
+  "address_full": ""
  },
  {
   "office_id": "00340-ubnd-1",
@@ -4168,7 +4163,7 @@
   "unit_name": "Gia Lâm",
   "office_type": "hcc",
   "name": "",
-  "address": "Số 3 đường Phan Xích, xã Tân Hội",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0768.221.221",
@@ -4178,13 +4173,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 3 đường Phan Xích, xã Tân Hội); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "hn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "hn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -4192,7 +4182,7 @@
    }
   },
   "province_name": "Hà Nội",
-  "address_full": "Số 3 đường Phan Xích, xã Tân Hội, Thành phố Hà Nội"
+  "address_full": ""
  },
  {
   "office_id": "00565-ubnd-1",
@@ -16917,64 +16907,6 @@
   "address_full": "Bản Ban, xã Chiềng Mai, Tỉnh Sơn La"
  },
  {
-  "office_id": "04136-hcc-1",
-  "level": "xa",
-  "province_code": "14",
-  "unit_code": "04136",
-  "unit_name": "Tà Hộc",
-  "office_type": "hcc",
-  "name": "",
-  "address": "Tiểu khu 8, xã Nà Bó",
-  "latitude": "",
-  "longitude": "",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ theo tên xã cũ (Nà Bó)",
-  "provenance": {
-   "address": {
-    "source_id": "sl-tru-so-75-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Sơn La",
-  "address_full": "Tiểu khu 8, xã Nà Bó, Tỉnh Sơn La"
- },
- {
-  "office_id": "04136-ubnd-1",
-  "level": "xa",
-  "province_code": "14",
-  "unit_code": "04136",
-  "unit_name": "Tà Hộc",
-  "office_type": "ubnd",
-  "name": "",
-  "address": "Tiểu khu 8, xã Nà Bó",
-  "latitude": "",
-  "longitude": "",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ theo tên xã cũ (Nà Bó)",
-  "provenance": {
-   "address": {
-    "source_id": "sl-tru-so-75-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Sơn La",
-  "address_full": "Tiểu khu 8, xã Nà Bó, Tỉnh Sơn La"
- },
- {
   "office_id": "04144-hcc-1",
   "level": "xa",
   "province_code": "14",
@@ -18820,7 +18752,7 @@
   "unit_name": "Liên Sơn",
   "office_type": "hcc",
   "name": "",
-  "address": "Xóm Rậm, xã Cư Yên",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0913123556",
@@ -18830,13 +18762,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi thêm 1 số điện thoại khác",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Xóm Rậm, xã Cư Yên); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
@@ -18844,7 +18771,7 @@
    }
   },
   "province_name": "Phú Thọ",
-  "address_full": "Xóm Rậm, xã Cư Yên, Tỉnh Phú Thọ"
+  "address_full": ""
  },
  {
   "office_id": "04960-ubnd-1",
@@ -19092,7 +19019,7 @@
   "unit_name": "Mường Thàng",
   "office_type": "hcc",
   "name": "",
-  "address": "Xóm Bằng, xã Mường Thang",
+  "address": "Xóm Bằng, xã Mường Thàng",
   "latitude": "",
   "longitude": "",
   "phone": "0945042639",
@@ -19116,7 +19043,7 @@
    }
   },
   "province_name": "Phú Thọ",
-  "address_full": "Xóm Bằng, xã Mường Thang, Tỉnh Phú Thọ"
+  "address_full": "Xóm Bằng, xã Mường Thàng, Tỉnh Phú Thọ"
  },
  {
   "office_id": "05200-ubnd-1",
@@ -22126,7 +22053,7 @@
   "unit_name": "Kỳ Lừa",
   "office_type": "cong_an",
   "name": "",
-  "address": "Số 135, Đường 03/2, Phường Kì Lừa",
+  "address": "Số 135, Đường 03/2, phường Kỳ Lừa",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -22145,7 +22072,7 @@
    }
   },
   "province_name": "Lạng Sơn",
-  "address_full": "Số 135, Đường 03/2, Phường Kì Lừa, Tỉnh Lạng Sơn"
+  "address_full": "Số 135, Đường 03/2, phường Kỳ Lừa, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06187-hcc-1",
@@ -22209,35 +22136,6 @@
   },
   "province_name": "Lạng Sơn",
   "address_full": "số 133 đường 3-2, tổ 3, khối 6, phường Kỳ Lừa, Tỉnh Lạng Sơn"
- },
- {
-  "office_id": "06196-cong_an-1",
-  "level": "xa",
-  "province_code": "20",
-  "unit_code": "06196",
-  "unit_name": "Ba Sơn",
-  "office_type": "cong_an",
-  "name": "",
-  "address": "Thôn Bản Vàng, Xã Cao Lâu",
-  "latitude": "",
-  "longitude": "",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ theo tên xã cũ (Cao Lâu)",
-  "provenance": {
-   "address": {
-    "source_id": "ls-ca-65-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Lạng Sơn",
-  "address_full": "Thôn Bản Vàng, Xã Cao Lâu, Tỉnh Lạng Sơn"
  },
  {
   "office_id": "06196-hcc-1",
@@ -27143,7 +27041,7 @@
   "unit_name": "Lục Hồn",
   "office_type": "hcc",
   "name": "",
-  "address": "Thôn Nà Khau, xã Đồng Tâm",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0836824588",
@@ -27153,13 +27051,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Đồng Tâm, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Đồng Tâm, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Thôn Nà Khau, xã Đồng Tâm); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "qni-ttpvhcc-152-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "qni-ttpvhcc-152-2025",
     "checked_date": "2026-12-23",
@@ -27167,7 +27060,7 @@
    }
   },
   "province_name": "Quảng Ninh",
-  "address_full": "Thôn Nà Khau, xã Đồng Tâm, Thành phố Quảng Ninh"
+  "address_full": ""
  },
  {
   "office_id": "06856-ubnd-1",
@@ -32936,7 +32829,7 @@
   "unit_name": "Chí Tiên",
   "office_type": "hcc",
   "name": "",
-  "address": "Khu 5 xã Thanh Hà",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0915152189",
@@ -32946,13 +32839,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở UBND xã Thanh Hà cũ",
+  "notes": "Văn bản ghi thêm 1 số điện thoại khác; Văn bản ghi đặt tại trụ sở UBND xã Thanh Hà cũ Nguồn ghi địa chỉ theo tên đơn vị cũ (Khu 5 xã Thanh Hà); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "pt-ttpvhcc-148-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "pt-ttpvhcc-148-2025",
     "checked_date": "2026-12-23",
@@ -32960,7 +32848,7 @@
    }
   },
   "province_name": "Phú Thọ",
-  "address_full": "Khu 5 xã Thanh Hà, Tỉnh Phú Thọ"
+  "address_full": ""
  },
  {
   "office_id": "08227-hcc-1",
@@ -38234,7 +38122,7 @@
   "unit_name": "Vật Lại",
   "office_type": "ubnd",
   "name": "",
-  "address": "Thôn Vật Lai 3, xã Vật Lai",
+  "address": "Thôn Vật Lai 3, xã Vật Lại",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -38253,7 +38141,7 @@
    }
   },
   "province_name": "Hà Nội",
-  "address_full": "Thôn Vật Lai 3, xã Vật Lai, Thành phố Hà Nội"
+  "address_full": "Thôn Vật Lai 3, xã Vật Lại, Thành phố Hà Nội"
  },
  {
   "office_id": "09676-cong_an-1",
@@ -40817,7 +40705,7 @@
   "unit_name": "Bình Minh",
   "office_type": "hcc",
   "name": "",
-  "address": "Số 01, Đường Bờ Sông, Thôn Mùi, xã Bích Hòa",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0966.596.956",
@@ -40827,13 +40715,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 01, Đường Bờ Sông, Thôn Mùi, xã Bích Hòa); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "hn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "hn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -40841,7 +40724,7 @@
    }
   },
   "province_name": "Hà Nội",
-  "address_full": "Số 01, Đường Bờ Sông, Thôn Mùi, xã Bích Hòa, Thành phố Hà Nội"
+  "address_full": ""
  },
  {
   "office_id": "10126-ubnd-1",
@@ -45915,7 +45798,7 @@
   "unit_name": "Lê Ích Mộc",
   "office_type": "hcc",
   "name": "",
-  "address": "Tổ dân phố 2, phường Quảng Thanh",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0979.666.893",
@@ -45925,13 +45808,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở phường Quảng Thanh, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở phường Quảng Thanh, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Tổ dân phố 2, phường Quảng Thanh); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "hp-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "hp-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -45939,7 +45817,7 @@
    }
   },
   "province_name": "Hải Phòng",
-  "address_full": "Tổ dân phố 2, phường Quảng Thanh, Thành phố Hải Phòng"
+  "address_full": ""
  },
  {
   "office_id": "11533-hcc-1",
@@ -52597,7 +52475,7 @@
   "unit_name": "Định Hóa",
   "office_type": "ubnd",
   "name": "",
-  "address": "Xóm 5, Xã Định Hóa,Xã tỉnh Ninh Bình",
+  "address": "Xóm 5, xã Định Hóa",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -52621,7 +52499,7 @@
    }
   },
   "province_name": "Ninh Bình",
-  "address_full": "Xóm 5, Xã Định Hóa,Xã tỉnh Ninh Bình"
+  "address_full": "Xóm 5, xã Định Hóa, Tỉnh Ninh Bình"
  },
  {
   "office_id": "14701-ubnd-1",
@@ -62308,7 +62186,7 @@
   "unit_name": "Mường Quàng",
   "office_type": "hcc",
   "name": "",
-  "address": "Bản Mòng 1, xã Cắm Muộn",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0968166636",
@@ -62318,13 +62196,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Cắm Muộn, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Cắm Muộn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Bản Mòng 1, xã Cắm Muộn); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "na-ttpvhcc-513-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "na-ttpvhcc-513-2025",
     "checked_date": "2026-12-23",
@@ -62332,7 +62205,7 @@
    }
   },
   "province_name": "Nghệ An",
-  "address_full": "Bản Mòng 1, xã Cắm Muộn, Tỉnh Nghệ An"
+  "address_full": ""
  },
  {
   "office_id": "16777-hcc-1",
@@ -63290,7 +63163,7 @@
   "unit_name": "Thái Hòa",
   "office_type": "hcc",
   "name": "",
-  "address": "Số 70, đường Chu Huy Mân, phường Hoa Hiếu",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0982440506",
@@ -63300,13 +63173,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở phường Hoa Hiếu, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở phường Hoa Hiếu, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 70, đường Chu Huy Mân, phường Hoa Hiếu); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "na-ttpvhcc-513-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "na-ttpvhcc-513-2025",
     "checked_date": "2026-12-23",
@@ -63314,7 +63182,7 @@
    }
   },
   "province_name": "Nghệ An",
-  "address_full": "Số 70, đường Chu Huy Mân, phường Hoa Hiếu, Tỉnh Nghệ An"
+  "address_full": ""
  },
  {
   "office_id": "16941-hcc-1",
@@ -64704,7 +64572,7 @@
   "unit_name": "Tiên Đồng",
   "office_type": "hcc",
   "name": "",
-  "address": "Xóm Tiến Đồng, xã Đồng Văn",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0941189777",
@@ -64714,13 +64582,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Đồng Văn, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Đồng Văn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Xóm Tiến Đồng, xã Đồng Văn); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "na-ttpvhcc-513-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "na-ttpvhcc-513-2025",
     "checked_date": "2026-12-23",
@@ -64728,7 +64591,7 @@
    }
   },
   "province_name": "Nghệ An",
-  "address_full": "Xóm Tiến Đồng, xã Đồng Văn, Tỉnh Nghệ An"
+  "address_full": ""
  },
  {
   "office_id": "17305-hcc-1",
@@ -77304,7 +77167,7 @@
   "unit_name": "Cà Đam",
   "office_type": "hcc",
   "name": "",
-  "address": "Thôn Trường Giang, xã Trà Tân",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0867 468699",
@@ -77314,13 +77177,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Trà Tân, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Trà Tân, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Thôn Trường Giang, xã Trà Tân); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "qng-ttpvhcc-391-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "qng-ttpvhcc-391-2025",
     "checked_date": "2026-12-23",
@@ -77328,7 +77186,7 @@
    }
   },
   "province_name": "Quảng Ngãi",
-  "address_full": "Thôn Trường Giang, xã Trà Tân, Tỉnh Quảng Ngãi"
+  "address_full": ""
  },
  {
   "office_id": "21154-hcc-1",
@@ -78242,7 +78100,7 @@
   "unit_name": "Sơn Tây Hạ",
   "office_type": "hcc",
   "name": "",
-  "address": "Thôn Xà Ruông, xã Sơn Tinh",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0333 150019",
@@ -78252,13 +78110,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Sơn Tinh, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Sơn Tinh, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Thôn Xà Ruông, xã Sơn Tinh); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "qng-ttpvhcc-391-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "qng-ttpvhcc-391-2025",
     "checked_date": "2026-12-23",
@@ -78266,7 +78119,7 @@
    }
   },
   "province_name": "Quảng Ngãi",
-  "address_full": "Thôn Xà Ruông, xã Sơn Tinh, Tỉnh Quảng Ngãi"
+  "address_full": ""
  },
  {
   "office_id": "21343-ubnd-1",
@@ -87122,7 +86975,7 @@
   "unit_name": "Hàm Kiệm",
   "office_type": "hcc",
   "name": "",
-  "address": "Thôn Phú Lộc, xã Hàm Cường",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0917353270",
@@ -87132,13 +86985,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Hàm Cường, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Hàm Cường, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Thôn Phú Lộc, xã Hàm Cường); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "ld-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "ld-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -87146,7 +86994,7 @@
    }
   },
   "province_name": "Lâm Đồng",
-  "address_full": "Thôn Phú Lộc, xã Hàm Cường, Tỉnh Lâm Đồng"
+  "address_full": ""
  },
  {
   "office_id": "23134-hcc-1",
@@ -88527,7 +88375,7 @@
   "unit_name": "Đăk Pék",
   "office_type": "hcc",
   "name": "",
-  "address": "Thôn 16/5, xã Đăk Pek",
+  "address": "Thôn 16/5, xã Đăk Pék",
   "latitude": "",
   "longitude": "",
   "phone": "0376 485208",
@@ -88551,7 +88399,7 @@
    }
   },
   "province_name": "Quảng Ngãi",
-  "address_full": "Thôn 16/5, xã Đăk Pek, Tỉnh Quảng Ngãi"
+  "address_full": "Thôn 16/5, xã Đăk Pék, Tỉnh Quảng Ngãi"
  },
  {
   "office_id": "23344-hcc-1",
@@ -88731,7 +88579,7 @@
   "unit_name": "Đăk Môn",
   "office_type": "hcc",
   "name": "",
-  "address": "Thôn Broong Mỹ, xã Đắk Môn",
+  "address": "Thôn Broong Mỹ, xã Đăk Môn",
   "latitude": "",
   "longitude": "",
   "phone": "0982 890245",
@@ -88755,7 +88603,7 @@
    }
   },
   "province_name": "Quảng Ngãi",
-  "address_full": "Thôn Broong Mỹ, xã Đắk Môn, Tỉnh Quảng Ngãi"
+  "address_full": "Thôn Broong Mỹ, xã Đăk Môn, Tỉnh Quảng Ngãi"
  },
  {
   "office_id": "23377-hcc-1",
@@ -93227,7 +93075,7 @@
   "unit_name": "M’Drắk",
   "office_type": "cong_an",
   "name": "",
-  "address": "78 Nguyễn Tất Thành, xã M'Đrắk",
+  "address": "78 Nguyễn Tất Thành, xã M’Drắk",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -93246,7 +93094,7 @@
    }
   },
   "province_name": "Đắk Lắk",
-  "address_full": "78 Nguyễn Tất Thành, xã M'Đrắk, Tỉnh Đắk Lắk"
+  "address_full": "78 Nguyễn Tất Thành, xã M’Drắk, Tỉnh Đắk Lắk"
  },
  {
   "office_id": "24412-ubnd-1",
@@ -96279,7 +96127,7 @@
   "unit_name": "Quảng Tín",
   "office_type": "hcc",
   "name": "",
-  "address": "Thôn 4, xã Đắk Sin",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0935820382",
@@ -96289,13 +96137,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Đắk Sin, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Đắk Sin, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Thôn 4, xã Đắk Sin); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "ld-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "ld-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -96303,7 +96146,7 @@
    }
   },
   "province_name": "Lâm Đồng",
-  "address_full": "Thôn 4, xã Đắk Sin, Tỉnh Lâm Đồng"
+  "address_full": ""
  },
  {
   "office_id": "24760-ubnd-1",
@@ -100402,7 +100245,7 @@
   "unit_name": "Đăk Ơ",
   "office_type": "cong_an",
   "name": "",
-  "address": "Tổ 3, thôn Đắk Lim, xã Đắk Ơ",
+  "address": "Tổ 3, thôn Đắk Lim, xã Đăk Ơ",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -100421,7 +100264,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "Tổ 3, thôn Đắk Lim, xã Đắk Ơ, Thành phố Đồng Nai"
+  "address_full": "Tổ 3, thôn Đắk Lim, xã Đăk Ơ, Thành phố Đồng Nai"
  },
  {
   "office_id": "25225-hcc-1",
@@ -101238,35 +101081,6 @@
   "address_full": "Ấp Bồn Xăng, xã Lộc Quang, Thành phố Đồng Nai"
  },
  {
-  "office_id": "25292-hcc-1",
-  "level": "xa",
-  "province_code": "75",
-  "unit_code": "25292",
-  "unit_name": "Lộc Quang",
-  "office_type": "hcc",
-  "name": "",
-  "address": "ấp Vẻ Vang, xã Lộc Phú",
-  "latitude": "",
-  "longitude": "",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "",
-  "provenance": {
-   "address": {
-    "source_id": "dni-hcc-95-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Đồng Nai",
-  "address_full": "ấp Vẻ Vang, xã Lộc Phú, Thành phố Đồng Nai"
- },
- {
   "office_id": "25292-ubnd-1",
   "level": "xa",
   "province_code": "75",
@@ -101991,7 +101805,7 @@
   "unit_name": "Tân Quan",
   "office_type": "hcc",
   "name": "",
-  "address": "ấp Văn Hiên 2, xã Tân Quán",
+  "address": "ấp Văn Hiên 2, xã Tân Quan",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -102010,7 +101824,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "ấp Văn Hiên 2, xã Tân Quán, Thành phố Đồng Nai"
+  "address_full": "ấp Văn Hiên 2, xã Tân Quan, Thành phố Đồng Nai"
  },
  {
   "office_id": "25357-cong_an-1",
@@ -102558,7 +102372,7 @@
   "unit_name": "Đak Nhau",
   "office_type": "hcc",
   "name": "",
-  "address": "thôn Thống Nhất, xã Đăk Nhau",
+  "address": "thôn Thống Nhất, xã Đak Nhau",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -102577,7 +102391,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "thôn Thống Nhất, xã Đăk Nhau, Thành phố Đồng Nai"
+  "address_full": "thôn Thống Nhất, xã Đak Nhau, Thành phố Đồng Nai"
  },
  {
   "office_id": "25399-ubnd-1",
@@ -105491,7 +105305,7 @@
   "unit_name": "Hòa Thành",
   "office_type": "hcc",
   "name": "",
-  "address": "Số 430 khu phố Long Chí, phường Long Thành Trung",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0276.3843774",
@@ -105501,13 +105315,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở phường Long Thành Trung, không có trong danh mục xã hiện hành; Văn bản ghi thêm 1 số điện thoại khác",
+  "notes": "Văn bản ghi địa chỉ ở phường Long Thành Trung, không có trong danh mục xã hiện hành; Văn bản ghi thêm 1 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 430 khu phố Long Chí, phường Long Thành Trung); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "tn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "tn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -105515,7 +105324,7 @@
    }
   },
   "province_name": "Tây Ninh",
-  "address_full": "Số 430 khu phố Long Chí, phường Long Thành Trung, Tỉnh Tây Ninh"
+  "address_full": ""
  },
  {
   "office_id": "25645-ubnd-1",
@@ -105729,7 +105538,7 @@
   "unit_name": "Phước Thạnh",
   "office_type": "hcc",
   "name": "",
-  "address": "Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0914.014082",
@@ -105739,13 +105548,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Hiệp Thạnh, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Hiệp Thạnh, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "tn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "tn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -105753,7 +105557,7 @@
    }
   },
   "province_name": "Tây Ninh",
-  "address_full": "Quốc lộ 22B, ấp Giữa, xã Hiệp Thạnh, Tỉnh Tây Ninh"
+  "address_full": ""
  },
  {
   "office_id": "25663-ubnd-1",
@@ -105836,7 +105640,7 @@
   "unit_name": "Truông Mít",
   "office_type": "hcc",
   "name": "",
-  "address": "Ấp 7, xã Bàu Đồn",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0974.333440",
@@ -105846,13 +105650,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Bàu Đồn, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Bàu Đồn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp 7, xã Bàu Đồn); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "tn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "tn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -105860,36 +105659,7 @@
    }
   },
   "province_name": "Tây Ninh",
-  "address_full": "Ấp 7, xã Bàu Đồn, Tỉnh Tây Ninh"
- },
- {
-  "office_id": "25672-cong_an-1",
-  "level": "xa",
-  "province_code": "80",
-  "unit_code": "25672",
-  "unit_name": "Gia Lộc",
-  "office_type": "cong_an",
-  "name": "",
-  "address": "đường Hương lộ 1, ấp Suối Cao A, xã Phước Đông",
-  "latitude": "",
-  "longitude": "",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ theo tên xã cũ (Phước Đông)",
-  "provenance": {
-   "address": {
-    "source_id": "tn-ca-96-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Tây Ninh",
-  "address_full": "đường Hương lộ 1, ấp Suối Cao A, xã Phước Đông, Tỉnh Tây Ninh"
+  "address_full": ""
  },
  {
   "office_id": "25672-hcc-1",
@@ -105899,7 +105669,7 @@
   "unit_name": "Gia Lộc",
   "office_type": "hcc",
   "name": "",
-  "address": "Khu phố Suối Cao A, xã Phước Đông",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0943416534",
@@ -105909,13 +105679,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Phước Đông, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Phước Đông, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Khu phố Suối Cao A, xã Phước Đông); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "tn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "tn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -105923,7 +105688,7 @@
    }
   },
   "province_name": "Tây Ninh",
-  "address_full": "Khu phố Suối Cao A, xã Phước Đông, Tỉnh Tây Ninh"
+  "address_full": ""
  },
  {
   "office_id": "25672-ubnd-1",
@@ -106487,7 +106252,7 @@
   "unit_name": "Phước Chỉ",
   "office_type": "hcc",
   "name": "",
-  "address": "Ấp Bình Hòa, xã Phước Bình",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0976535363",
@@ -106497,13 +106262,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Phước Bình, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Phước Bình, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Bình Hòa, xã Phước Bình); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "tn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "tn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -106511,7 +106271,7 @@
    }
   },
   "province_name": "Tây Ninh",
-  "address_full": "Ấp Bình Hòa, xã Phước Bình, Tỉnh Tây Ninh"
+  "address_full": ""
  },
  {
   "office_id": "25729-ubnd-1",
@@ -108890,7 +108650,7 @@
   "unit_name": "Đak Lua",
   "office_type": "hcc",
   "name": "",
-  "address": "tổ 5, ấp 5, xã Đak Lúa",
+  "address": "tổ 5, ấp 5, xã Đak Lua",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -108909,7 +108669,7 @@
    }
   },
   "province_name": "Đồng Nai",
-  "address_full": "tổ 5, ấp 5, xã Đak Lúa, Thành phố Đồng Nai"
+  "address_full": "tổ 5, ấp 5, xã Đak Lua, Thành phố Đồng Nai"
  },
  {
   "office_id": "26122-cong_an-1",
@@ -109341,35 +109101,6 @@
   },
   "province_name": "Đồng Nai",
   "address_full": "Đường ĐT768, ấp Bình Phước, phường Tân Triều, Thành phố Đồng Nai"
- },
- {
-  "office_id": "26188-hcc-1",
-  "level": "xa",
-  "province_code": "75",
-  "unit_code": "26188",
-  "unit_name": "Tân Triều",
-  "office_type": "hcc",
-  "name": "",
-  "address": "đường 768, ấp 2, xã Thạnh Phú",
-  "latitude": "",
-  "longitude": "",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "",
-  "provenance": {
-   "address": {
-    "source_id": "dni-hcc-95-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Đồng Nai",
-  "address_full": "đường 768, ấp 2, xã Thạnh Phú, Thành phố Đồng Nai"
  },
  {
   "office_id": "26188-ubnd-1",
@@ -110670,35 +110401,6 @@
   },
   "province_name": "Đồng Nai",
   "address_full": "Tổ 7, ấp Cẩm Đường, xã Xuân Đường, Thành phố Đồng Nai"
- },
- {
-  "office_id": "26347-hcc-1",
-  "level": "xa",
-  "province_code": "75",
-  "unit_code": "26347",
-  "unit_name": "Xuân Đường",
-  "office_type": "hcc",
-  "name": "",
-  "address": "ấp 3, xã Thừa Đức",
-  "latitude": "",
-  "longitude": "",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "",
-  "provenance": {
-   "address": {
-    "source_id": "dni-hcc-95-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Đồng Nai",
-  "address_full": "ấp 3, xã Thừa Đức, Thành phố Đồng Nai"
  },
  {
   "office_id": "26359-cong_an-1",
@@ -112022,35 +111724,6 @@
   },
   "province_name": "Đồng Nai",
   "address_full": "Đường Ngô Gia Tự, xã Nhơn Trạch, Thành phố Đồng Nai"
- },
- {
-  "office_id": "26485-hcc-1",
-  "level": "xa",
-  "province_code": "75",
-  "unit_code": "26485",
-  "unit_name": "Nhơn Trạch",
-  "office_type": "hcc",
-  "name": "",
-  "address": "đường Phạm Văn Thuận, ấp Xóm Hố, xã Phú Hội",
-  "latitude": "",
-  "longitude": "",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "zalo": "",
-  "working_hours": "",
-  "reception_schedule": "",
-  "notes": "",
-  "provenance": {
-   "address": {
-    "source_id": "dni-hcc-95-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   }
-  },
-  "province_name": "Đồng Nai",
-  "address_full": "đường Phạm Văn Thuận, ấp Xóm Hố, xã Phú Hội, Thành phố Đồng Nai"
  },
  {
   "office_id": "26485-ubnd-1",
@@ -117088,7 +116761,7 @@
   "unit_name": "Tuyên Bình",
   "office_type": "hcc",
   "name": "",
-  "address": "Ấp 1, xã Vĩnh Bình",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "02726.292.888",
@@ -117098,13 +116771,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Vĩnh Bình, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Vĩnh Bình, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp 1, xã Vĩnh Bình); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "tn-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "tn-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -117112,7 +116780,7 @@
    }
   },
   "province_name": "Tây Ninh",
-  "address_full": "Ấp 1, xã Vĩnh Bình, Tỉnh Tây Ninh"
+  "address_full": ""
  },
  {
   "office_id": "27787-cong_an-1",
@@ -136159,7 +135827,7 @@
   "unit_name": "Mỹ Quới",
   "office_type": "hcc",
   "name": "",
-  "address": "Ấp Vĩnh Thuận, phường Vĩnh Quới",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0299.3869175",
@@ -136169,13 +135837,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở phường Vĩnh Quới",
+  "notes": "Văn bản ghi địa chỉ ở phường Vĩnh Quới Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Vĩnh Thuận, phường Vĩnh Quới); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "ct-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "ct-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -136188,7 +135851,7 @@
    }
   },
   "province_name": "Cần Thơ",
-  "address_full": "Ấp Vĩnh Thuận, phường Vĩnh Quới, Thành phố Cần Thơ"
+  "address_full": ""
  },
  {
   "office_id": "31753-ubnd-1",
@@ -139295,7 +138958,7 @@
   "unit_name": "An Xuyên",
   "office_type": "hcc",
   "name": "",
-  "address": "Số 07, Đường số 2, Khu Dân cư Phường 2",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0290.3832281",
@@ -139305,13 +138968,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ theo tên phường cũ (đánh số)",
+  "notes": "Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 07, Đường số 2, Khu Dân cư Phường 2); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "cm-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -139319,7 +138977,7 @@
    }
   },
   "province_name": "Cà Mau",
-  "address_full": "Số 07, Đường số 2, Khu Dân cư Phường 2, Tỉnh Cà Mau"
+  "address_full": ""
  },
  {
   "office_id": "32014-cong_an-1",
@@ -139363,7 +139021,7 @@
   "unit_name": "Lý Văn Lâm",
   "office_type": "hcc",
   "name": "",
-  "address": "Số 01, đường Nguyễn Tất Thành, Phường 8",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "02903818123",
@@ -139373,13 +139031,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ theo tên phường cũ (đánh số)",
+  "notes": "Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 01, đường Nguyễn Tất Thành, Phường 8); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "cm-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -139387,7 +139040,7 @@
    }
   },
   "province_name": "Cà Mau",
-  "address_full": "Số 01, đường Nguyễn Tất Thành, Phường 8, Tỉnh Cà Mau"
+  "address_full": ""
  },
  {
   "office_id": "32014-ubnd-1",
@@ -139567,7 +139220,7 @@
   "unit_name": "Hòa Thành",
   "office_type": "hcc",
   "name": "",
-  "address": "Ấp Bùng Binh 1, xã Hòa Tân",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0290.3675009",
@@ -139577,13 +139230,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Hòa Tân, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Hòa Tân, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Bùng Binh 1, xã Hòa Tân); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "cm-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -139591,7 +139239,7 @@
    }
   },
   "province_name": "Cà Mau",
-  "address_full": "Ấp Bùng Binh 1, xã Hòa Tân, Tỉnh Cà Mau"
+  "address_full": ""
  },
  {
   "office_id": "32041-ubnd-1",
@@ -140111,7 +139759,7 @@
   "unit_name": "Biển Bạch",
   "office_type": "hcc",
   "name": "",
-  "address": "Ấp Kinh 6, xã Tân Bằng",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0919624077",
@@ -140121,13 +139769,8 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành",
+  "notes": "Văn bản ghi địa chỉ ở xã Tân Bằng, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Ấp Kinh 6, xã Tân Bằng); chưa nạp.",
   "provenance": {
-   "address": {
-    "source_id": "cm-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
    "phone": {
     "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
@@ -140135,7 +139778,7 @@
    }
   },
   "province_name": "Cà Mau",
-  "address_full": "Ấp Kinh 6, xã Tân Bằng, Tỉnh Cà Mau"
+  "address_full": ""
  },
  {
   "office_id": "32069-ubnd-1",
@@ -150580,7 +150223,7 @@
   "unit_name": "",
   "office_type": "hcc",
   "name": "Trung tâm Phục vụ hành chính công tỉnh Cà Mau",
-  "address": "Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5",
+  "address": "",
   "latitude": "",
   "longitude": "",
   "phone": "0290.2220066",
@@ -150590,14 +150233,9 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Văn bản ghi đây là điểm tiếp nhận 1 (trụ sở chính); Văn bản ghi thêm 2 số điện thoại khác",
+  "notes": "Văn bản ghi đây là điểm tiếp nhận 1 (trụ sở chính); Văn bản ghi thêm 2 số điện thoại khác Nguồn ghi địa chỉ theo tên đơn vị cũ (Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5); chưa nạp.",
   "provenance": {
    "name": {
-    "source_id": "cm-ttpvhcc-2025",
-    "checked_date": "2026-12-23",
-    "verification": "transcribed"
-   },
-   "address": {
     "source_id": "cm-ttpvhcc-2025",
     "checked_date": "2026-12-23",
     "verification": "transcribed"
@@ -150609,7 +150247,7 @@
    }
   },
   "province_name": "Cà Mau",
-  "address_full": "Tầng 1, tầng 2, Tòa nhà Viettel, số 298, đường Trần Hưng Đạo, Phường 5, Tỉnh Cà Mau"
+  "address_full": ""
  },
  {
   "office_id": "96-thue-1",

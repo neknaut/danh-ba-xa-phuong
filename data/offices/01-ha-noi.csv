@@ -87,7 +87,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 00337-hcc-1,xa,01,00337,Hoàng Liệt,hcc,,"Số 5, đường Linh Đường, phường Hoàng Liệt",,,0913.348.168,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 00337-ubnd-1,xa,01,00337,Hoàng Liệt,ubnd,,"Số 5, đường Linh Đường, phường Hoàng Liệt",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
 00340-cong_an-1,xa,01,00340,Yên Sở,cong_an,,"số 8 ngõ 6 Bùi Huy Bích, phường Hoàng Mai",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
-00340-hcc-1,xa,01,00340,Yên Sở,hcc,,"Số 8 Ngõ 6 Bùi Huy Bích, Phường Thịnh Liệt",,,0983.122.659,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
+00340-hcc-1,xa,01,00340,Yên Sở,hcc,,,,,0983.122.659,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,"Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 8 Ngõ 6 Bùi Huy Bích, Phường Thịnh Liệt); chưa nạp."
 00340-ubnd-1,xa,01,00340,Yên Sở,ubnd,,Số 8 ngõ 6 phố Bùi Huy Bích,,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
 00352-cong_an-1,xa,01,00352,Phương Liệt,cong_an,,"số 12D18 KĐT Định Công, phường Phương Liệt",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
 00352-hcc-1,xa,01,00352,Phương Liệt,hcc,,"Số 136 Nguyễn Ngọc Nại, hường Phương Liệt",,,0768.221.221,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
@@ -133,7 +133,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 00562-hcc-1,xa,01,00562,Thuận An,hcc,,"Số 168 đường Dương Đức Hiền, xã Thuận An",,,096 3606668,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 00562-ubnd-1,xa,01,00562,Thuận An,ubnd,,"Đường Dương Đức Hiền, thôn Cừ Keo, xã Thuận An",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
 00565-cong_an-1,xa,01,00565,Gia Lâm,cong_an,,"Số 6, ngõ 387 Nguyễn Đức Thuận, xã Gia Lâm",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
-00565-hcc-1,xa,01,00565,Gia Lâm,hcc,,"Số 3 đường Phan Xích, xã Tân Hội",,,0768.221.221,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
+00565-hcc-1,xa,01,00565,Gia Lâm,hcc,,,,,0768.221.221,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,"Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 3 đường Phan Xích, xã Tân Hội); chưa nạp."
 00565-ubnd-1,xa,01,00565,Gia Lâm,ubnd,,"Số 01 phố Thuận An, xã Gia Lâm",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
 00577-cong_an-1,xa,01,00577,Bát Tràng,cong_an,,"thôn 2, Gian Cao, xã Bát Tràng",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
 00577-hcc-1,xa,01,00577,Bát Tràng,hcc,,"Đường Đa Tốn, xã Bát Tràng",,,0768.221.221,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
@@ -217,7 +217,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 09661-cong_an-1,xa,01,09661,Minh Châu,cong_an,,"thôn Chu Chàng, xã Minh Châu",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
 09661-ubnd-1,xa,01,09661,Minh Châu,ubnd,,"Thôn Chu Chàng, xã Minh Châu",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
 09664-hcc-1,xa,01,09664,Vật Lại,hcc,,"Thôn Vật Lại 3, xã Vật Lại",,,0988.146.692,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
-09664-ubnd-1,xa,01,09664,Vật Lại,ubnd,,"Thôn Vật Lai 3, xã Vật Lai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
+09664-ubnd-1,xa,01,09664,Vật Lại,ubnd,,"Thôn Vật Lai 3, xã Vật Lại",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
 09676-cong_an-1,xa,01,09676,Bất Bạt,cong_an,,"thôn Đông Thuận, xã Bất Bạt",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
 09676-hcc-1,xa,01,09676,Bất Bạt,hcc,,"Thôn Đan Thê, xã Bất Bạt",,,0768.221.221,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 09676-ubnd-1,xa,01,09676,Bất Bạt,ubnd,,"Thôn Đan Thê, xã Bất Bạt",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
@@ -299,7 +299,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 10114-hcc-1,xa,01,10114,Thanh Oai,hcc,,"Số 135, tổ dân phố Kim Bài, xã Thanh Oai",,,0967.150.868,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 10114-ubnd-1,xa,01,10114,Thanh Oai,ubnd,,"Số 135 phố Kim Bài, xã Thanh Oai",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,Trụ sở chung Đảng ủy - UBND
 10126-cong_an-1,xa,01,10126,Bình Minh,cong_an,,"thôn Thượng, xã Bình Minh",,,,,,,,,,hn-ca-126-2025,2026-12-23,transcribed,
-10126-hcc-1,xa,01,10126,Bình Minh,hcc,,"Số 01, Đường Bờ Sông, Thôn Mùi, xã Bích Hòa",,,0966.596.956,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
+10126-hcc-1,xa,01,10126,Bình Minh,hcc,,,,,0966.596.956,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,"Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 01, Đường Bờ Sông, Thôn Mùi, xã Bích Hòa); chưa nạp."
 10126-ubnd-1,xa,01,10126,Bình Minh,ubnd,,"Số 01 đường Bích Hòa - Cao Viên, thôn Mùi, xã Bình Minh",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
 10144-hcc-1,xa,01,10144,Tam Hưng,hcc,,"Số 65, Đường tỉnh lộ 427, Thôn Gia Vĩnh, xã Tam Hưng",,,0969.198.833,,,,,,,hn-ttpvhcc-2025,2026-12-23,transcribed,
 10144-ubnd-1,xa,01,10144,Tam Hưng,ubnd,,"Số 65 thôn Gia Vĩnh, xã Tam Hưng",,,,,,,,,,hn-729-2025,2026-12-23,transcribed,
