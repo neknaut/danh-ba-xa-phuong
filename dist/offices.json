@@ -18829,6 +18829,40 @@
   "address_full": "Đường Tân An, Phường Tân Giang, Tỉnh Cao Bằng"
  },
  {
+  "office_id": "04-hcc-1",
+  "level": "tinh",
+  "province_code": "04",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Cao Bằng",
+  "address": "Tầng 1, tòa nhà Bưu điện, đường Hoàng Đình Giong, phường Thục Phán",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "name": {
+    "source_id": "cb-ttpvhcc-2770-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "cb-ttpvhcc-2770-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cao Bằng",
+  "address_full": "Tầng 1, tòa nhà Bưu điện, đường Hoàng Đình Giong, phường Thục Phán, Tỉnh Cao Bằng"
+ },
+ {
   "office_id": "04-thue-1",
   "level": "tinh",
   "province_code": "04",
@@ -131270,6 +131304,40 @@
   "address_full": "Đường 827C, ấp Long Thành, xã An Lục Long, Tỉnh Tây Ninh"
  },
  {
+  "office_id": "28249-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28249",
+  "unit_name": "Đạo Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "555A Lý Thường Kiệt, phường Đạo Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 387 2791",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "555A Lý Thường Kiệt, phường Đạo Thạnh, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28249-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -131312,6 +131380,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "555A đường Lý Thường Kiệt, phường Đạo Thạnh, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28261-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28261",
+  "unit_name": "Mỹ Tho",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 23 đường Hùng Vương, phường Mỹ Tho",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 387 1062",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 23 đường Hùng Vương, phường Mỹ Tho, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28261-ubnd-1",
@@ -131358,6 +131460,69 @@
   "address_full": "Số 36, Đường Hùng Vương, Phường Mỹ Tho, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28270-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28270",
+  "unit_name": "Thới Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 329/2, Nguyễn Thị Thập, phường Thới Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 3873192",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 329/2, Nguyễn Thị Thập, phường Thới Sơn, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28273-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28273",
+  "unit_name": "Mỹ Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 12 đường Âu Dương Lân, phường Mỹ Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 12 đường Âu Dương Lân, phường Mỹ Phong, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28273-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -131400,6 +131565,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "số 12, Âu Dương Lân, phường Mỹ Phong tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28285-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28285",
+  "unit_name": "Trung An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 196, đường Phạm Hùng, phường Trung An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 386 9420",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 196, đường Phạm Hùng, phường Trung An, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28285-ubnd-1",
@@ -131446,6 +131645,40 @@
   "address_full": "196 đường Phạm Hùng, Phường Trung An, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28297-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28297",
+  "unit_name": "Long Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "12 Trần Hưng Đạo, phường Long Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 384 1635",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "12 Trần Hưng Đạo, phường Long Thuận, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28297-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -131488,6 +131721,35 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "12 đường Trần Hưng Đạo, Khu phố 1, phường Long Thuận, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28306-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28306",
+  "unit_name": "Gò Công",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Võ Duy Linh, Khu phố 10, phường Gò Công",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Võ Duy Linh, Khu phố 10, phường Gò Công, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28306-ubnd-1",
@@ -131578,6 +131840,40 @@
   "address_full": "KP Long Bình, phường Bình Xuân, tinh Đồng Tháp, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28321-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28321",
+  "unit_name": "Tân Phước 1",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 2, xã Tân Phước 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 384 8212",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Khu phố 2, xã Tân Phước 1, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28321-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -131617,6 +131913,103 @@
   "address_full": "Ấp Mỹ Thành, xã Tân Phước 1, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28327-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28327",
+  "unit_name": "Tân Phước 2",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 4, xã Tân Phước 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 4, xã Tân Phước 2, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28336-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28336",
+  "unit_name": "Hưng Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Hữu, xã Hưng Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 384 9000",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Phú Hữu, xã Hưng Thạnh, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28345-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28345",
+  "unit_name": "Tân Phước 3",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 4, xã Tân Phước 3",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 364 2019",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 4, xã Tân Phước 3, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28345-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -131654,6 +132047,69 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp Tân Lập, xã Tân Phước 3, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28360-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28360",
+  "unit_name": "Cái Bè",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Nguyễn Chí Công, Khu 4, xã Cái Bè",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 392 3977",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Nguyễn Chí Công, Khu 4, xã Cái Bè, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28366-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28366",
+  "unit_name": "Hậu Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hậu Phú 1, xã Hậu Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Hậu Phú 1, xã Hậu Mỹ, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28366-ubnd-1",
@@ -131734,6 +132190,40 @@
   "address_full": "Đội 7, ấp Hậu Hoa, xã Hội Cư, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28405-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28405",
+  "unit_name": "Mỹ Đức Tây",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 9, Ấp Mỹ Hưng A, xã Mỹ Đức Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 374 6361",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Tổ 9, Ấp Mỹ Hưng A, xã Mỹ Đức Tây, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28405-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -131771,6 +132261,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Tổ 9, ấp Mỹ Hưng A, xã Mỹ Đức Tây, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28414-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28414",
+  "unit_name": "Mỹ Lợi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp An Lạc, xã Mỹ Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 374 7300",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp An Lạc, xã Mỹ Lợi, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28414-ubnd-1",
@@ -131812,6 +132336,35 @@
   "address_full": "tổ 10, ấp An Lạc, xã Mỹ Lợi, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28426-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28426",
+  "unit_name": "Thanh Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 1A, ấp 1 xã Thanh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 1A, ấp 1 xã Thanh Hưng, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28426-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -131849,6 +132402,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "ấp 1, xã Thanh Hưng, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28429-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28429",
+  "unit_name": "An Hữu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 1, xã An Hữu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 391 0273",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 1, xã An Hữu, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28429-ubnd-1",
@@ -131973,6 +132560,40 @@
   "address_full": "55/5 Nguyễn Văn Hiếu, phường Thanh Hòa, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28439-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28439",
+  "unit_name": "Cai Lậy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 345, Đường Mỹ Trang, phường Cai Lậy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 391 7513",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 345, Đường Mỹ Trang, phường Cai Lậy, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28439-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132017,6 +132638,40 @@
   "address_full": "Số 345, đường Mỹ Trang, phường Cai Lậy, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28444-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28444",
+  "unit_name": "Thạnh Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 5B, xã Thạnh Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 3827301",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 5B, xã Thạnh Phú, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28444-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132054,6 +132709,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp 12, xã Thạnh Phú, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28456-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28456",
+  "unit_name": "Mỹ Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 7, xã Mỹ Thành Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 377 5253",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 7, xã Mỹ Thành Nam, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28456-ubnd-1",
@@ -132095,6 +132784,74 @@
   "address_full": "Ấp 7, xã Mỹ Thành, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28468-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28468",
+  "unit_name": "Tân Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Phong, xã Tân Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 391 7513",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Tân Phong, xã Tân Phú, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28471-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28471",
+  "unit_name": "Bình Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Quới, xã Bình Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 382 9418",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Bình Quới, xã Bình Phú, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28471-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132132,6 +132889,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "ấp Bình Quới, xã Bình Phú, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28477-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28477",
+  "unit_name": "Nhị Quý",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Quý Thành, xã Nhị Quý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 381 4750",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Quý Thành, xã Nhị Quý, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28477-ubnd-1",
@@ -132178,6 +132969,40 @@
   "address_full": "KP. Quý Thành, phường Nhị Quý, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28501-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28501",
+  "unit_name": "Hiệp Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hiệp Nhơn, xã Hiệp Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 391 1720",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Hiệp Nhơn, xã Hiệp Đức, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28501-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132217,6 +133042,40 @@
   "address_full": "Ấp Hiệp Nhơn, xã Hiệp Đức, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28504-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28504",
+  "unit_name": "Long Tiên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 1, xã Long Tiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 381 1600",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 1, xã Long Tiên, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28504-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132254,6 +133113,74 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp 1, xã Long Tiên, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28516-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28516",
+  "unit_name": "Ngũ Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hòa Hảo, xã Ngũ Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 381 2900",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Hòa Hảo, xã Ngũ Hiệp, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28519-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28519",
+  "unit_name": "Châu Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 1A, khu phố Cá, xã Châu Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 393 6962",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 1A, khu phố Cá, xã Châu Thành, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28519-ubnd-1",
@@ -132300,6 +133227,74 @@
   "address_full": "ấp Cá, xã Châu Thành, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28525-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28525",
+  "unit_name": "Tân Hương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Hòa, Tân Hương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 383 1287",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Tân Hòa, Tân Hương, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28537-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28537",
+  "unit_name": "Long Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 1, xã Long Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 3893 034",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 1, xã Long Hưng, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28537-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132337,6 +133332,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp Tam Hiệp, xã Long Hưng, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28543-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28543",
+  "unit_name": "Long Định",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Trung A, xã Long Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 393 6962",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Trung A, xã Long Định, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28543-ubnd-1",
@@ -132378,6 +133407,35 @@
   "address_full": "Ấp Trung A, xã Long Định, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28564-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28564",
+  "unit_name": "Bình Trưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Trung, xã Bình Trưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Bình Trung, xã Bình Trưng, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28564-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132415,6 +133473,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "ấp Bình Trung, xã Bình Trưng, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28576-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28576",
+  "unit_name": "Vĩnh Kim",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vĩnh Thạnh, xã Vĩnh Kim",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 383 4006",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Vĩnh Thạnh, xã Vĩnh Kim, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28576-ubnd-1",
@@ -132461,6 +133553,40 @@
   "address_full": "ấp Vĩnh Thạnh, xã Vĩnh Kim, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28582-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28582",
+  "unit_name": "Kim Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tây Hòa, xã Kim Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 383 4050",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Tây Hòa, xã Kim Sơn, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28582-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132498,6 +133624,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "TL.864, Ấp Tây Hòa, xã Kim Sơn, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28594-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28594",
+  "unit_name": "Chợ Gạo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ô 1, Khu 2 xã Chợ Gạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 383 5203",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ô 1, Khu 2 xã Chợ Gạo, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28594-ubnd-1",
@@ -132539,6 +133699,40 @@
   "address_full": "Đường 3/2, Ấp Tân Long, xã Chợ Gạo, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28603-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28603",
+  "unit_name": "Mỹ Tịnh An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp An Thị, xã Mỹ Tịnh An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 383 6300",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp An Thị, xã Mỹ Tịnh An, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28603-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132578,6 +133772,40 @@
   "address_full": "ấp An Thị, xã Mỹ Tịnh An, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28615-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28615",
+  "unit_name": "Lương Hòa Lạc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Đăng Phong, xã Thanh Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 398 9001",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Đăng Phong, xã Thanh Bình, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28615-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132615,6 +133843,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "ấp Đăng Phong, xã Lương Hòa Lạc, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28627-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28627",
+  "unit_name": "Tân Thuận Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Bình 1, xã Tân Thuận Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 383 5203",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Tân Bình 1, xã Tân Thuận Bình, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28627-ubnd-1",
@@ -132700,6 +133962,40 @@
   "address_full": "ấp Bình Thọ Trung, xã An Thạnh Thủy, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28648-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28648",
+  "unit_name": "Bình Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Quới Hạ, xã Bình Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 399 0454",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Bình Quới Hạ, xã Bình Ninh, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28648-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132737,6 +134033,35 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "ấp Bình Ninh, xã Bình Ninh, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28651-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28651",
+  "unit_name": "Vĩnh Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 1, xã Vĩnh Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Khu phố 1, xã Vĩnh Bình, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28651-ubnd-1",
@@ -132900,6 +134225,40 @@
   "address_full": "ấp Thới An A, xã Vĩnh Hựu, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28687-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28687",
+  "unit_name": "Long Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hòa Phú, xã Long Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 3830 000",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Hòa Phú, xã Long Bình, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28687-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -132932,6 +134291,35 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp Hòa Phú, xã Long Bình, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28693-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28693",
+  "unit_name": "Tân Thới",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Thạnh, xã Tân Thới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Tân Thạnh, xã Tân Thới, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28693-ubnd-1",
@@ -132973,6 +134361,35 @@
   "address_full": "Ấp Tân Thạnh, xã Tân Thới, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28696-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28696",
+  "unit_name": "Tân Phú Đông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bà Lắm, xã Tân Phú Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Bà Lắm, xã Tân Phú Đông, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28696-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -133005,6 +134422,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp Bà Lắm, xã Tân Phú Đông, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28702-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28702",
+  "unit_name": "Tân Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hòa Thơm 2, xã Tân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 356 0769",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Hòa Thơm 2, xã Tân Hòa, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28702-ubnd-1",
@@ -133051,6 +134502,40 @@
   "address_full": "số 09 đường Nguyễn Văn Côn, xã Tân Hòa, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28720-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28720",
+  "unit_name": "Gia Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Đôi Ma 1, xã Gia Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 384 7249",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Đôi Ma 1, xã Gia Thuận, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28720-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -133090,6 +134575,35 @@
   "address_full": "ĐT 871, XÃ GIA THUẬN, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28723-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28723",
+  "unit_name": "Tân Đông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Tây 1, xã Tân Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Tân Tây 1, xã Tân Đông, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28723-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -133127,6 +134641,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp Tân Tây 1, xã Tân Đông, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28729-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28729",
+  "unit_name": "Sơn Qui",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 50 khu phố Ông Cai phường Sơn Qui",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 355 5003",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 50 khu phố Ông Cai phường Sơn Qui, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28729-ubnd-1",
@@ -133173,6 +134721,40 @@
   "address_full": "Quốc lộ 50, khu phố Ông Cai, phường Sơn Qui, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28738-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28738",
+  "unit_name": "Tân Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Trung, xã Tân Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 394 9306",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Trung, xã Tân Điền, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "28738-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -133210,6 +134792,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "ấp Trung, xã Tân Điền, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "28747-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "28747",
+  "unit_name": "Gò Công Đông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TL 862, ấp Cầu Muống, xã Gò Công Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0273 394 6197",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "TL 862, ấp Cầu Muống, xã Gò Công Đông, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "28747-ubnd-1",
@@ -138490,6 +140106,40 @@
   "address_full": "Ấp Tân An, xã Lục Sĩ Thành, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29869-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29869",
+  "unit_name": "Cao Lãnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 03, đường 30/4, phường Cao Lãnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 385 4347",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 03, đường 30/4, phường Cao Lãnh, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "29869-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -138527,6 +140177,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Số 03, đường 30/4, phường Cao Lãnh, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "29884-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29884",
+  "unit_name": "Mỹ Ngãi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 324, đường Mai Văn Khải, tổ 9, ấp 2, phường Mỹ Ngãi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 385 1558",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 324, đường Mai Văn Khải, tổ 9, ấp 2, phường Mỹ Ngãi, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "29884-ubnd-1",
@@ -138568,6 +140252,40 @@
   "address_full": "Số số 324, đường Mai Văn Khải, Khóm 10, phường Mỹ Ngãi, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "29888-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29888",
+  "unit_name": "Mỹ Trà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 04, đường Lê Duẩn, phường Mỹ Trà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 385 1556",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 04, đường Lê Duẩn, phường Mỹ Trà, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "29888-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -138605,6 +140323,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Số 397, đường Tôn Đức Thắng, khu phố Mỹ Trung, phường Mỹ Trà, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "29905-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29905",
+  "unit_name": "Sa Đéc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 530A, đường Nguyễn Sinh Sắc, phường Sa Đéc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 386 1709",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 530A, đường Nguyễn Sinh Sắc, phường Sa Đéc, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "29905-ubnd-1",
@@ -138651,6 +140403,108 @@
   "address_full": "Số 530A, đường Nguyễn Sinh Sắc, phường Sa Đéc, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "29926-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29926",
+  "unit_name": "Tân Hồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 323, Đường Nguyễn Huệ, ấp 3, xã Tân Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 383 0506",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 323, Đường Nguyễn Huệ, ấp 3, xã Tân Hồng, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "29929-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29929",
+  "unit_name": "Tân Hộ Cơ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Lộ 30 (Củ) ấp Gò Bói, xã Tân Hộ Cơ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 352 9306",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Lộ 30 (Củ) ấp Gò Bói, xã Tân Hộ Cơ, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "29938-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29938",
+  "unit_name": "Tân Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thi Sơn, xã Tân Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 352 0021",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Thi Sơn, xã Tân Thành, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "29938-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -138695,6 +140549,40 @@
   "address_full": "ấp Thi Sơn, xã Tân Thành, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "29954-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29954",
+  "unit_name": "An Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Trần Phú, phường An Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 398 5678",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường Trần Phú, phường An Bình, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "29954-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -138727,6 +140615,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Khóm An Thạnh A, phường An Bình, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "29955-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29955",
+  "unit_name": "Hồng Ngự",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Trương Định, phường Hồng Ngự",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 383 7244",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường Trương Định, phường Hồng Ngự, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "29955-ubnd-1",
@@ -138773,6 +140695,40 @@
   "address_full": "Số 100, đường Trương Định, khu phố 1, phường Hồng Ngự, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "29971-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29971",
+  "unit_name": "Thường Phước",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thượng 1, xã Thường Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 383 8628",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Thượng 1, xã Thường Phước, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "29971-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -138805,6 +140761,74 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp Thường Thới, xã Thường Phước, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "29983-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29983",
+  "unit_name": "Long Khánh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Long Thái, xã Long Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 359 0014",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Long Thái, xã Long Khánh, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "29992-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "29992",
+  "unit_name": "Long Phú Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Long Thạnh, xã Long Phú Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 358 1004",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Long Thạnh, xã Long Phú Thuận, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "29992-ubnd-1",
@@ -138846,6 +140870,108 @@
   "address_full": "ấp Long Hòa, xã Long Phú Thuận, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30001-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30001",
+  "unit_name": "Tràm Chim",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 607, đường Trần Hưng Đạo, xã Tràm Chim",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 382 7228",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 607, đường Trần Hưng Đạo, xã Tràm Chim, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30010-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30010",
+  "unit_name": "Tam Nông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường ĐT 843, ấp K11, xã Tam Nông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 399 5200",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường ĐT 843, ấp K11, xã Tam Nông, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30019-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30019",
+  "unit_name": "An Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 30, ấp 2, xã An Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 3985 678",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 30, ấp 2, xã An Hòa, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30019-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -138883,6 +141009,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "QL30, ấp 2, xã An Hòa, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30025-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30025",
+  "unit_name": "Phú Cường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Võ Văn Kiệt, ấp A, xã Phú Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 397 7412",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường Võ Văn Kiệt, ấp A, xã Phú Cường, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30025-ubnd-1",
@@ -138929,6 +141089,40 @@
   "address_full": "ấp A, xã Phú Cường, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30028-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30028",
+  "unit_name": "An Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 30, ấp 2, xã An Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 382 9010",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 30, ấp 2, xã An Long, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30028-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -138966,6 +141160,74 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Quốc lộ 30, ấp 2, xã An Long, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30034-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30034",
+  "unit_name": "Phú Thọ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường ĐT 844, ấp Long Thành, xã Phú Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 398 7636",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường ĐT 844, ấp Long Thành, xã Phú Thọ, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30037-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30037",
+  "unit_name": "Tháp Mười",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Lê Đức Thọ, xã Tháp Mười",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 382 3878",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường Lê Đức Thọ, xã Tháp Mười, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30037-ubnd-1",
@@ -139007,6 +141269,40 @@
   "address_full": "Đường Trần Hưng Đạo, ấp Mỹ An 3, xã Tháp Mười, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30043-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30043",
+  "unit_name": "Phương Thịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 3, xã Hưng Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 395 2081",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 3, xã Hưng Thạnh, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30043-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139046,6 +141342,40 @@
   "address_full": "Ấp 3, xã Phương Thịnh, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30046-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30046",
+  "unit_name": "Trường Xuân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 6B, xã Trường Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 395 5666",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 6B, xã Trường Xuân, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30046-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139078,6 +141408,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Ấp 6B, xã Trường Xuân, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30055-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30055",
+  "unit_name": "Mỹ Quí",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Mỹ Phước 1, xã Mỹ Quí",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 394 6222",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Mỹ Phước 1, xã Mỹ Quí, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30055-ubnd-1",
@@ -139124,6 +141488,74 @@
   "address_full": "ấp Mỹ Phước 1, xã Mỹ Quí, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30061-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30061",
+  "unit_name": "Đốc Binh Kiều",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 3, xã Đốc Binh Kiều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 396 3113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp 3, xã Đốc Binh Kiều, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30073-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30073",
+  "unit_name": "Thanh Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hưng Lợi, xã Thanh Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 396 7809",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Hưng Lợi, xã Thanh Mỹ, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30073-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139168,6 +141600,98 @@
   "address_full": "Ấp Hưng Lợi, xã Thanh Mỹ, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30085-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30085",
+  "unit_name": "Ba Sao",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường ĐT 846, ấp 3, xã Ba Sao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 392 7242",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường ĐT 846, ấp 3, xã Ba Sao, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30088-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30088",
+  "unit_name": "Phong Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 001, đường bờ Nam Nguyễn Văn Tiếp, ấp 4, xã Phong Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 001, đường bờ Nam Nguyễn Văn Tiếp, ấp 4, xã Phong Mỹ, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30112-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30112",
+  "unit_name": "Mỹ Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 30, ấp 1, xã Mỹ Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 30, ấp 1, xã Mỹ Hiệp, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30112-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139200,6 +141724,35 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "QL 30, Ấp 1, xã Mỹ Hiệp, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30118-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30118",
+  "unit_name": "Bình Hàng Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 30, ấp 4, xã Bình Hàng Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 30, ấp 4, xã Bình Hàng Trung, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30118-ubnd-1",
@@ -139239,6 +141792,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Tổ 3, Ấp 4, xã Bình Hàng Trung, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30130-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30130",
+  "unit_name": "Thanh Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Lê Văn Nhung, Khóm Tân Đông B, xã Thanh Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0939 539 677",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường Lê Văn Nhung, Khóm Tân Đông B, xã Thanh Bình, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30130-ubnd-1",
@@ -139285,6 +141872,74 @@
   "address_full": "Quốc lộ 30, xã Thanh Bình, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30157-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30157",
+  "unit_name": "Tân Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Trung, xã Tân Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0947 221 356",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Trung, xã Tân Thạnh, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30163-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30163",
+  "unit_name": "Bình Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Chánh, xã Bình Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0902 873 983",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Bình Chánh, xã Bình Thành, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30163-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139322,6 +141977,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "Quốc lộ 30, xã Bình Thành, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30169-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30169",
+  "unit_name": "Lấp Vò",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường 3/2, khóm Bình Thạnh 1, xã Lấp Vò",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0942 221 863",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm \"(UBND cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường 3/2, khóm Bình Thạnh 1, xã Lấp Vò, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30169-ubnd-1",
@@ -139368,6 +142057,40 @@
   "address_full": "Quốc lộ 80, ấp Bình Thạnh 1, xã Lấp Vò, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30178-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30178",
+  "unit_name": "Mỹ An Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường ĐT 848, ấp An Ninh, xã Mỹ An Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0983.846.630",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm \"(UBND cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường ĐT 848, ấp An Ninh, xã Mỹ An Hưng, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30178-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139407,6 +142130,40 @@
   "address_full": "Đường 848, ấp An Thuận, xã Mỹ An Hưng, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30184-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30184",
+  "unit_name": "Tân Khánh Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường ĐH 69, ấp Hưng Mỹ Tây, xã Tân Khánh Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918 452 595",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Đường ĐH 69, ấp Hưng Mỹ Tây, xã Tân Khánh Trung, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30184-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139439,6 +142196,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "ấp Hưng Mỹ Tây, xã Tân Khánh Trung, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30208-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30208",
+  "unit_name": "Hòa Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 80, ấp 1, xã Hòa Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0988 139 554",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 80, ấp 1, xã Hòa Long, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30208-ubnd-1",
@@ -139485,6 +142276,40 @@
   "address_full": "Quốc lộ 80, Ấp 1, Xã Hòa Long, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30214-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30214",
+  "unit_name": "Tân Dương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 80, ấp Tân Bình, xã Tân Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 365 2104",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 80, ấp Tân Bình, xã Tân Dương, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30214-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139529,6 +142354,74 @@
   "address_full": "Ấp Tân Bình, Xã Tân Dương, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30226-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30226",
+  "unit_name": "Lai Vung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 40/Đ4/KTĐC, ấp Tân Lộc, xã Lai Vung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 364 9343",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Số 40/Đ4/KTĐC, ấp Tân Lộc, xã Lai Vung, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30235-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30235",
+  "unit_name": "Phong Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Quốc lộ 54, ấp Hòa Tân, xã Phong Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 363 6005",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Quốc lộ 54, ấp Hòa Tân, xã Phong Hòa, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30235-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139561,6 +142454,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "QL54, ấp Hòa Tân, xã Phong Hòa, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30244-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30244",
+  "unit_name": "Phú Hựu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Mỹ, xã Phú Hựu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "037 775 2356",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Phú Mỹ, xã Phú Hựu, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30244-ubnd-1",
@@ -139607,6 +142534,40 @@
   "address_full": "Số 80, QL80, ấp Phú Mỹ, xã Phú Hựu, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30253-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30253",
+  "unit_name": "Tân Nhuận Đông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Lập, xã Tân Nhuận Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0796 972 927",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Tân Lập, xã Tân Nhuận Đông, Tỉnh Đồng Tháp"
+ },
+ {
   "office_id": "30253-ubnd-1",
   "level": "xa",
   "province_code": "82",
@@ -139649,6 +142610,40 @@
   },
   "province_name": "Đồng Tháp",
   "address_full": "ĐT854, xã Tân Nhuận Đông, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "30259-hcc-1",
+  "level": "xa",
+  "province_code": "82",
+  "unit_code": "30259",
+  "unit_name": "Tân Phú Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân An 1, xã Tân Phú Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0932 956 547",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "Ấp Tân An 1, xã Tân Phú Trung, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "30259-ubnd-1",
@@ -161578,6 +164573,84 @@
   },
   "province_name": "Tây Ninh",
   "address_full": "61 Nguyễn Huệ, phường Long An, Tỉnh Tây Ninh"
+ },
+ {
+  "office_id": "82-diem_tiep_nhan-1",
+  "level": "tinh",
+  "province_code": "82",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "diem_tiep_nhan",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Đồng Tháp - Cơ sở 2",
+  "address": "85 Nguyễn Huệ, phường Cao Lãnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 389 8989",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi \"Cở sở 2\".",
+  "provenance": {
+   "name": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "85 Nguyễn Huệ, phường Cao Lãnh, Tỉnh Đồng Tháp"
+ },
+ {
+  "office_id": "82-hcc-1",
+  "level": "tinh",
+  "province_code": "82",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Đồng Tháp",
+  "address": "337 Hùng Vương, phường Đạo Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0277 389 8989",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Cơ sở 1.",
+  "provenance": {
+   "name": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dt-ttpvhcc-103-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Tháp",
+  "address_full": "337 Hùng Vương, phường Đạo Thạnh, Tỉnh Đồng Tháp"
  },
  {
   "office_id": "82-thue-1",
