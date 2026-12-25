@@ -147428,6 +147428,50 @@
   "address_full": "270, Quốc lộ 13, xã Lộc Ninh, Thành phố Đồng Nai"
  },
  {
+  "office_id": "75-ubnd-1",
+  "level": "tinh",
+  "province_code": "75",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "ubnd",
+  "name": "Ủy ban nhân dân thành phố Đồng Nai",
+  "address": "Số 02, đường Nguyễn Văn Trị, phường Trấn Biên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0251 3822501",
+  "email": "",
+  "website": "https://dongnai.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Fax (0251) 3823854. Cổng TTĐT Chính phủ ghi cùng địa chỉ nhưng viết \"phường Trần Biên\"",
+  "provenance": {
+   "name": {
+    "source_id": "dni-ubnd-1262-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "dni-ubnd-1262-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "dni-ubnd-1262-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "dni-ubnd-1262-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Đồng Nai",
+  "address_full": "Số 02, đường Nguyễn Văn Trị, phường Trấn Biên, Thành phố Đồng Nai"
+ },
+ {
   "office_id": "79-thue-1",
   "level": "tinh",
   "province_code": "79",
