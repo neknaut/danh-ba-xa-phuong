@@ -9,7 +9,7 @@ async function get(path) {
 }
 
 const pages = {
-  thon: "Tìm thôn, tổ dân phố", lichsu: "Địa danh cũ", bando: "Bản đồ",
+  thon: "Tìm thôn, tổ dân phố", bando: "Bản đồ",
   chatluong: "Chất lượng dữ liệu", api: "API mở", downloads: "Tải dữ liệu toàn quốc"
 };
 
@@ -120,29 +120,14 @@ export function explore(view, path, data, el) {
         link("https://www.openstreetmap.org/copyright","Giấy phép bản đồ"));
       return;
     }
-    const historic = key === "lichsu";
-    const input = el("input", {type:"search", class:"filter", placeholder:historic ?
-      "Tên tỉnh cũ hoặc xã đã đổi loại…" : "Ví dụ: Đồng Bình", "aria-label":pages[key]});
+    const input = el("input", {type:"search", class:"filter", placeholder:"Ví dụ: Đồng Bình", "aria-label":pages[key]});
     const checked = el("input", {type:"checkbox"});
     const list = el("div");
     const entries = [];
-    if (historic) {
-      const [history, changes] = await Promise.all([get("historical/provinces-2025-07-01.json"),get("changes.json")]);
-      for (const r of history.province_mapping) {
-        const p = data.pByCode.get(r.province_code);
-        entries.push({pc:p.code, title:r.old_province_name, detail:p.full+" · 01/07/2025", href:"#"+p.code});
-      }
-      for (const r of changes.filter(r=>r.field.endsWith("full_name"))) {
-        const c = data.cByCode.get(r.code);
-        const pc = c?.p || r.code;
-        entries.push({pc,title:r.old_value,detail:r.new_value+" · "+r.effective_date,href:"#"+(c ? pc+"-"+c.code : pc)});
-      }
-    } else {
-      for (const r of await get("search/villages.json")) {
-        const c = data.cByCode.get(r.code);
-        entries.push({pc:c.p,title:r.name,detail:c.full+", "+data.pByCode.get(c.p).full+
-          (r.provisional ? " · Dùng tạm" : ""), provisional:r.provisional,href:"#"+c.p+"-"+r.code});
-      }
+    for (const r of await get("search/villages.json")) {
+      const c = data.cByCode.get(r.code);
+      entries.push({pc:c.p,title:r.name,detail:c.full+", "+data.pByCode.get(c.p).full+
+        (r.provisional ? " · Dùng tạm" : ""), provisional:r.provisional,href:"#"+c.p+"-"+r.code});
     }
     for (const e of entries) e.text = fold(e.title+" "+e.detail);
     function draw() {
@@ -153,9 +138,8 @@ export function explore(view, path, data, el) {
         ...matches.slice(0,100).map(e=>result(e.href,e.title,e.detail)));
     }
     select.onchange = checked.onchange = input.oninput = draw;
-    body.replaceChildren(note(historic ? "63 tên cấp tỉnh trước sáp nhập và thay đổi có văn bản từ 01/07/2025. Chưa quy đổi toàn bộ xã cũ." :
-      "Tìm theo tên có hoặc không dấu. Tên dùng tạm cần đối chiếu văn bản."),
-      el("div",{class:"controls"},input,select), historic ? "" : el("label",{},checked," Ẩn tên từ bảng tổng hợp"),list);
+    body.replaceChildren(note("Tìm theo tên có hoặc không dấu. Tên dùng tạm cần đối chiếu văn bản."),
+      el("div",{class:"controls"},input,select), el("label",{},checked," Ẩn tên từ bảng tổng hợp"),list);
     draw();
   }
   render().catch(() => body.replaceChildren(note("Không tải được dữ liệu. Kiểm tra kết nối và thử lại.")));
