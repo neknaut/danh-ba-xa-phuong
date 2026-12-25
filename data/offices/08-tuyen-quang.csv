@@ -1,44 +1,69 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+00691-cong_an-1,xa,08,00691,Hà Giang 2,cong_an,,"Số nhà 306, đường Trần Phú, tổ 4, phường Hà Giang 2",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
+00721-cong_an-1,xa,08,00721,Đồng Văn,cong_an,,"Tổ 6, xã Đồng Văn",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 00721-ubnd-1,xa,08,00721,Đồng Văn,ubnd,,"Thôn Đồng Văn, xã Đồng Văn",,,,ubnd.xadongvan@tuyenquang.gov.vn,https://dongvan.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 00733-ubnd-1,xa,08,00733,Sà Phìn,ubnd,,"Thôn Lũng Cẩm, xã Sà Phìn",,,,,https://saphin.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+00745-cong_an-1,xa,08,00745,Phố Bảng,cong_an,,"Thôn Chúng Pả A, xã Phố Bảng",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 00763-ubnd-1,xa,08,00763,Lũng Phìn,ubnd,,"Thôn Cán Pẩy Hở A, xã Lũng Phìn",,,,xlungphin@hagiang.gov.vn,https://lungphin.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+00769-cong_an-1,xa,08,00769,Mèo Vạc,cong_an,,"Tổ 4, xã Mèo Vạc",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 00769-ubnd-1,xa,08,00769,Mèo Vạc,ubnd,,"Đường 3/2, Thôn Chúng Pả, xã Mèo Vạc",,,,,https://meovac.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+00778-cong_an-1,xa,08,00778,Sơn Vĩ,cong_an,,"Thôn Lùng Vần Chải, xã Sơn Vĩ",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 00787-ubnd-1,xa,08,00787,Sủng Máng,ubnd,,"Thôn Sủng Trà, xã Sủng Máng",,,,,https://sungmang.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 00802-ubnd-1,xa,08,00802,Khâu Vai,ubnd,,Thôn Sảng Chải A xã Khâu Vai tỉnh Tuyên Quang,,,,,https://khauvai.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 00808-ubnd-1,xa,08,00808,Tát Ngà,ubnd,,"Thôn Tát Ngà, xã Tát Ngà",,,,,https://tatnga.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 00817-ubnd-1,xa,08,00817,Niêm Sơn,ubnd,,"Thôn Niêm Đồng, xã Niêm Sơn",,,,niemson@tuyenquang.gov.vn,https://niemson.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+00820-cong_an-1,xa,08,00820,Yên Minh,cong_an,,"Tổ 4, xã Yên Minh",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
+00865-cong_an-1,xa,08,00865,Đường Thượng,cong_an,,"Thôn Lũng Hồ 3, xã Đường Thượng",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
+00874-cong_an-1,xa,08,00874,Quản Bạ,cong_an,,"Tổ 2, xã Quản Bạ",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
+00901-cong_an-1,xa,08,00901,Lùng Tám,cong_an,,"Thôn Hợp Tiến, xã Lùng Tám",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
+00913-cong_an-1,xa,08,00913,Vị Xuyên,cong_an,,"Tổ 1, xã Vị Xuyên",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 00925-ubnd-1,xa,08,00925,Tùng Bá,ubnd,,"Thôn Hồng Tiến, xã Tùng Bá",,,,,https://tungba.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 00952-ubnd-1,xa,08,00952,Cao Bồ,ubnd,,"Thôn Thác Tăng, xã Cao Bồ",,,,,https://caobo.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 00958-ubnd-1,xa,08,00958,Thượng Sơn,ubnd,,"Thôn Vằng Luông, xã Thượng Sơn",,,,,https://thuongson.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 00967-ubnd-1,xa,08,00967,Việt Lâm,ubnd,,"Thôn Hát, xã Việt Lâm",,,,ubnd.xavietlam@tuyenquang.gov.vn,https://vietlam.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+00970-cong_an-1,xa,08,00970,Linh Hồ,cong_an,,"Thôn Khuổi Vài, xã Linh Hồ",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 00976-ubnd-1,xa,08,00976,Bạch Ngọc,ubnd,,Thôn Phai xã Bạch Ngọc,,,,vphong.xbachngoc@tuyenquang.gov.vn,https://bachngoc.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+00991-cong_an-1,xa,08,00991,Bắc Mê,cong_an,,"Tổ 1, xã Bắc Mê",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
+00994-cong_an-1,xa,08,00994,Minh Ngọc,cong_an,,"Thôn Nà Sài, xã Minh Ngọc",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 01006-ubnd-1,xa,08,01006,Yên Cường,ubnd,,"Văn phòng UBND xã Yên Cường, thôn Bản Chung, xã Yên Cường",,,,ubnd.xyencuong@tuyenquang.gov.vn,https://yencuong.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+01021-cong_an-1,xa,08,01021,Hoàng Su Phì,cong_an,,"Tổ 2, xã Hoàng Su Phì",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 01021-ubnd-1,xa,08,01021,Hoàng Su Phì,ubnd,,"Thôn Pố Lũng, xã Hoàng Su Phì",,,,,https://hoangsuphi.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 01051-ubnd-1,xa,08,01051,Tân Tiến,ubnd,,"Thôn Bản Qua, xã Tân Tiến",,,,,https://tantien.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 01057-ubnd-1,xa,08,01057,Pờ Ly Ngài,ubnd,,"Thôn Chàng Chảy, xã Pờ Ly Ngài",,,,,https://polyngai.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 01084-ubnd-1,xa,08,01084,Hồ Thầu,ubnd,,"Thôn 1 Lê Hồng Phong, xã Hồ Thầu",,,,,https://hothau.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 01090-ubnd-1,xa,08,01090,Thông Nguyên,ubnd,,"Thôn Bản Giàng, xã Thông Nguyên",,,,,https://thongnguyen.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+01096-cong_an-1,xa,08,01096,Pà Vầy Sủ,cong_an,,"Tổ 2, xã Pà Vầy Sủ",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
+01147-cong_an-1,xa,08,01147,Khuôn Lùng,cong_an,,"Thôn Phố, xã Khuôn Lùng",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
+01153-cong_an-1,xa,08,01153,Bắc Quang,cong_an,,"Tổ 4, xã Bắc Quang",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 01153-ubnd-1,xa,08,01153,Bắc Quang,ubnd,,"Trung tâm Dịch vụ công xã Bắc Quang, SN 966, Đường Trường Chinh, xã Bắc Quang",,,,,https://bacquang.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+01156-cong_an-1,xa,08,01156,Vĩnh Tuy,cong_an,,"Thôn Phố Mới, xã Vĩnh Tuy",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 01156-ubnd-1,xa,08,01156,Vĩnh Tuy,ubnd,,"Trung tâm Dịch vụ công xã Vĩnh Tuy, thôn Phố mới, xã Vĩnh Tuy",,,,,https://vinhtuy.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 01171-ubnd-1,xa,08,01171,Tân Quang,ubnd,,"Thôn Vinh Quang, xã Tân Quang",,,,,https://tanquang.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 01192-ubnd-1,xa,08,01192,Liên Hiệp,ubnd,,"thôn Trung tâm, xã Liên Hiệp",,,,,https://lienhiep.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
 01216-ubnd-1,xa,08,01216,Đồng Yên,ubnd,,"Thôn Kè Nhạn, xã Đồng Yên",,,,,https://dongyen.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 01225-ubnd-1,xa,08,01225,Tiên Nguyên,ubnd,,"Thôn Tân Tiến, xã Tiên Nguyên",,,,,https://tiennguyen.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
+01237-cong_an-1,xa,08,01237,Quang Bình,cong_an,,"Tổ 3, xã Quang Bình",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 01243-ubnd-1,xa,08,01243,Tân Trịnh,ubnd,,"Thôn Lủ Thượng, xã Tân Trịnh",,,,,https://tantrinh.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-23,transcribed,
+01255-cong_an-1,xa,08,01255,Xuân Giang,cong_an,,"Thôn Chang, xã Xuân Giang",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 01261-ubnd-1,xa,08,01261,Tiên Yên,ubnd,,"Thôn Yên Chung, xã Tiên Yên",,,,,https://tienyen.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 02212-hcc-1,xa,08,02212,Nông Tiến,hcc,,"Tổ 9, phường Nông Tiến",,,0915805626,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02215-hcc-1,xa,08,02215,Minh Xuân,hcc,,"Số 429, đường Trường Chinh, phường Minh Xuân",,,0982496467,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+02221-cong_an-1,xa,08,02221,Nà Hang,cong_an,,"Thôn 3, xã Nà Hang",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02221-hcc-1,xa,08,02221,Nà Hang,hcc,,"Thôn 3, xã Nà Hang",,,02073 864 668,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02239-hcc-1,xa,08,02239,Thượng Nông,hcc,,"Thôn Đống Đa 2, xã Thượng Nông",,,0967784524,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02245-hcc-1,xa,08,02245,Côn Lôn,hcc,,"Thôn Nà Thưa, xã Côn Lôn",,,02073 561333,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+02248-cong_an-1,xa,08,02248,Yên Hoa,cong_an,,"Thôn Tân Thành, xã Yên Hoa",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02248-hcc-1,xa,08,02248,Yên Hoa,hcc,,"Thôn Tân Thành, xã Yên Hoa",,,,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,"Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi"
 02260-hcc-1,xa,08,02260,Hồng Thái,hcc,,"Thôn Xá Thị, xã Hồng Thái",,,0888 775628,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02260-ubnd-1,xa,08,02260,Hồng Thái,ubnd,,"Thôn Xá Thị, xã Hồng Thái",,,,,https://hongthai.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+02266-cong_an-1,xa,08,02266,Lâm Bình,cong_an,,"Tổ dân phố Bản Khiển, xã Lâm Bình",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02266-hcc-1,xa,08,02266,Lâm Bình,hcc,,"Thôn Nà Khà, xã Lâm Bình",,,0985635950,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02269-hcc-1,xa,08,02269,Thượng Lâm,hcc,,"Thôn Nà Liềm, xã Thượng Lâm",,,02073 633788,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+02287-cong_an-1,xa,08,02287,Chiêm Hóa,cong_an,,"Tổ Vĩnh Tiến, xã Chiêm Hóa",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02287-hcc-1,xa,08,02287,Chiêm Hóa,hcc,,"Thôn Vĩnh Thịnh, xã Chiêm Hóa",,,0833004222,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02296-hcc-1,xa,08,02296,Bình An,hcc,,"Thôn Nà Cọn, xã Bình An",,,0912600561,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02296-ubnd-1,xa,08,02296,Bình An,ubnd,,"Thôn Nà Cọn, xã Bình An",,,,,https://binhan.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+02302-cong_an-1,xa,08,02302,Minh Quang,cong_an,,"Thôn Nà Mè, xã Minh Quang",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02302-hcc-1,xa,08,02302,Minh Quang,hcc,,"Thôn Nà Mè, xã Minh Quang",,,02073 865568,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 02302-ubnd-1,xa,08,02302,Minh Quang,ubnd,,"Thôn Bình Minh, xã Minh Quang",,,,,https://minhquang.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 02305-hcc-1,xa,08,02305,Trung Hà,hcc,,"Thôn Nà Lừa, xã Trung Hà",,,0377690688,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
@@ -54,11 +79,14 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 02350-hcc-1,xa,08,02350,Kim Bình,hcc,,"Thôn Kim Quang, xã Kim Bình",,,0972322997,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02353-hcc-1,xa,08,02353,Hòa An,hcc,,"Thôn Chắng Hạ, xã Hoà An",,,0368042374,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02353-ubnd-1,xa,08,02353,Hòa An,ubnd,,"Thôn Chắng Hạ, xã Hòa An",,,,,https://hoaan.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+02359-cong_an-1,xa,08,02359,Tri Phú,cong_an,,"Thôn Tiến Thành 1, xã Tri Phú",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02359-hcc-1,xa,08,02359,Tri Phú,hcc,,"Thôn Tiến Thành 1, xã Tri Phú",,,0385501805,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02365-hcc-1,xa,08,02365,Yên Nguyên,hcc,,"Thôn Nhân Thọ 2, xã Yên Nguyên",,,0389934006,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02365-ubnd-1,xa,08,02365,Yên Nguyên,ubnd,,"Thôn Nhân Thọ 2, xã Yên Nguyên",,,,,https://yennguyen.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+02374-cong_an-1,xa,08,02374,Hàm Yên,cong_an,,"Thôn Cống Đôi, xã Hàm Yên",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02374-hcc-1,xa,08,02374,Hàm Yên,hcc,,"Thôn Bắc Mục, xã Hàm Yên",,,02073 800666,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02374-ubnd-1,xa,08,02374,Hàm Yên,ubnd,,"Thôn Bắc Mục, Xã Hàm Yên",,,02073 841 425,,https://hamyen.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+02380-cong_an-1,xa,08,02380,Bạch Xa,cong_an,,"Thôn Phù Hương, xã Bạch Xa",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02380-hcc-1,xa,08,02380,Bạch Xa,hcc,,"Thôn Phù Hương, xã Bạch Xa",,,0962277487,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02392-hcc-1,xa,08,02392,Phù Lưu,hcc,,"Thôn Thọ, xã Phù Lưu",,,0985173366,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02392-ubnd-1,xa,08,02392,Phù Lưu,ubnd,,Thôn Thọ xã Phù Lưu,,,,,https://phuluu.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
@@ -73,15 +101,20 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 02437-hcc-1,xa,08,02437,Kiến Thiết,hcc,,"Thôn Pắc Nghiêng, xã Kiến Thiết",,,0972965538,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02449-hcc-1,xa,08,02449,Xuân Vân,hcc,,"Thôn Đô Thượng 2, xã Xuân Vân",,,0342861111,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 02455-hcc-1,xa,08,02455,Hùng Lợi,hcc,,"Thôn Cóoc, xã Hùng Lợi",,,0388669932,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+02458-cong_an-1,xa,08,02458,Trung Sơn,cong_an,,"Thôn 1, xã Trung Sơn",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02458-hcc-1,xa,08,02458,Trung Sơn,hcc,,"Thôn Lâm Sơn, xã Trung Sơn, tỉnh Tuyên Quang",,,0974584979,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02470-hcc-1,xa,08,02470,Tân Long,hcc,,"Thôn 5, xã Tân Long",,,0207 3926886,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+02473-cong_an-1,xa,08,02473,Yên Sơn,cong_an,,"Thôn Làng Chẩu, xã Yên Sơn",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02473-hcc-1,xa,08,02473,Yên Sơn,hcc,,"Thôn Trầm Ân, xã Yên Sơn",,,02073 922883,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02494-hcc-1,xa,08,02494,Thái Bình,hcc,,"Thôn 4, xã Thái Bình",,,02073 926 889,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+02509-cong_an-1,xa,08,02509,Mỹ Lâm,cong_an,,"Tổ 02, phường Mỹ Lâm",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02509-hcc-1,xa,08,02509,Mỹ Lâm,hcc,,"Tổ 4, phường Mỹ Lâm",,,02073929899,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02509-ubnd-1,xa,08,02509,Mỹ Lâm,ubnd,,"Tổ dân phố Lập Thành, phường Mỹ Lâm",,,,,https://mylam.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
+02512-cong_an-1,xa,08,02512,An Tường,cong_an,,"Tổ dân phố Cầu Đá, phường An Tường",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02512-hcc-1,xa,08,02512,An Tường,hcc,,"Tổ dân phố 13, phường An Tường",,,0934260868,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 02524-hcc-1,xa,08,02524,Bình Thuận,hcc,,"Tổ 12, phường Bình Thuận",,,02073 926868,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02530-hcc-1,xa,08,02530,Nhữ Khê,hcc,,"Thôn Đồng Giản, xã Nhữ Khê",,,0962110786,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
+02536-cong_an-1,xa,08,02536,Sơn Dương,cong_an,,"Thôn Tân Phúc, xã Sơn Dương",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02536-hcc-1,xa,08,02536,Sơn Dương,hcc,,"Thôn An Kỳ, xã Sơn Dương",,,0979777578,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02545-hcc-1,xa,08,02545,Tân Trào,hcc,,"Thôn Quan Hạ, xã Tân Trào",,,02073 500222,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02548-hcc-1,xa,08,02548,Bình Ca,hcc,,"Thôn Gò Hu, xã Bình Ca",,,02073500668,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
@@ -91,6 +124,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 02578-hcc-1,xa,08,02578,Tân Thanh,hcc,,"Thôn Núi Độc, xã Tân Thanh",,,02073 500868,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02578-ubnd-1,xa,08,02578,Tân Thanh,ubnd,,"thôn Núi Độc, xã Tân Thanh",,,,,https://tanthanh.tuyenquang.gov.vn,,,,,trang-xa-08-2026,2026-12-25,checked,
 02608-hcc-1,xa,08,02608,Hồng Sơn,hcc,,"Thôn Khổng, xã Hồng Sơn",,,02073 500555,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+02611-cong_an-1,xa,08,02611,Phú Lương,cong_an,,"Thôn Gia Cát, xã Phú Lương",,,,,,,,,,tq-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện."
 02611-hcc-1,xa,08,02611,Phú Lương,hcc,,"Thôn Gia Cát, xã Phú Lương",,,02073 500333,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02620-hcc-1,xa,08,02620,Sơn Thủy,hcc,,"Thôn Quyết Thắng, xã Sơn Thủy",,,02073 500666,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,
 02623-hcc-1,xa,08,02623,Trường Sinh,hcc,,"Thôn Thắng Lợi, xã Trường Sinh",,,02073 500678,,,,,,,tq-ttpvhcc-78-2025,2026-12-23,transcribed,

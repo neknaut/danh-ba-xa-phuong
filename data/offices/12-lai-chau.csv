@@ -1,75 +1,111 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+03388-cong_an-1,xa,12,03388,Đoàn Kết,cong_an,,"Tổ 03, phường Đoàn Kết",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03388-hcc-1,xa,12,03388,Đoàn Kết,hcc,,"Số 68, đường Võ Nguyên Giáp, phường Đoàn Kết",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03388-ubnd-1,xa,12,03388,Đoàn Kết,ubnd,,"68- Võ Nguyên Giáp -Tổ dân phố Quyết Tiến 7, phường Đoàn Kết - Lai Châu",,,02313.877.760,vp.doanket@laichau.gov.vn,https://doanket.laichau.gov.vn,,,,,trang-xa-12-2026,2026-12-25,checked,
+03390-cong_an-1,xa,12,03390,Bình Lư,cong_an,,"Bản Thác cạn, xã Bình Lư",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03390-hcc-1,xa,12,03390,Bình Lư,hcc,,"Số 170 đường Võ Nguyên Giáp, xã Bình Lư",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03390-ubnd-1,xa,12,03390,Bình Lư,ubnd,,"Số 2 đường Lê Hồng Phong, xã Bình Lư",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03394-cong_an-1,xa,12,03394,Sin Suối Hồ,cong_an,,"Bản Lở Thàng 2, xã Sin Suối Hồ",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03394-hcc-1,xa,12,03394,Sin Suối Hồ,hcc,,"Bản Đông Phong, xã Sin Suối Hồ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03405-cong_an-1,xa,12,03405,Tả Lèng,cong_an,,"Bản Giang Ma, xã Tả Lèng",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03405-hcc-1,xa,12,03405,Tả Lèng,hcc,,"Bản Giang Ma, xã Tả Lèng",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03405-ubnd-1,xa,12,03405,Tả Lèng,ubnd,,"Bản Giang Ma, xã Tả Lèng",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03408-hcc-1,xa,12,03408,Tân Phong,hcc,,"Phố Trần Đại Nghĩa, tổ 26, phường Tân Phong",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03408-ubnd-1,xa,12,03408,Tân Phong,ubnd,,"Phố Trần Đại Nghĩa, phường Tân Phong",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03424-cong_an-1,xa,12,03424,Bản Bo,cong_an,,"Bản Hưng Phong, xã Bản Bo",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03424-hcc-1,xa,12,03424,Bản Bo,hcc,,"Trụ sở UBND xã Bản Bo, bản Hưng Phong, xã Bản Bo",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03424-ubnd-1,xa,12,03424,Bản Bo,ubnd,,"Bản Hưng Phong, xã Bản Bo",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03430-cong_an-1,xa,12,03430,Khun Há,cong_an,,"Bản Nậm Đích, xã Khun Há",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03430-hcc-1,xa,12,03430,Khun Há,hcc,,"Trụ sở xã Khun Há, bản Nậm Đích, xã Khun Há",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03430-ubnd-1,xa,12,03430,Khun Há,ubnd,,"Bản Bản Hon, xã Khun Há",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03433-cong_an-1,xa,12,03433,Bum Tở,cong_an,,"Khu 8, xã Bum Tở",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03433-hcc-1,xa,12,03433,Bum Tở,hcc,,"Khu 8, xã Bum Tở",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03433-ubnd-1,xa,12,03433,Bum Tở,ubnd,,"Khu phố 8, xã Bum Tở",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03434-cong_an-1,xa,12,03434,Nậm Hàng,cong_an,,"Tổ dân phố Pá Kéo, xã Nậm Hàng",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03434-hcc-1,xa,12,03434,Nậm Hàng,hcc,,"Tổ dân phố Pá Kéo, xã Nậm Hàng",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03434-ubnd-1,xa,12,03434,Nậm Hàng,ubnd,,"Pá Kéo, xã Nậm Hàng",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03439-hcc-1,xa,12,03439,Thu Lũm,hcc,,"Bản Mé Gióng, xã Thu Lũm",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03439-ubnd-1,xa,12,03439,Thu Lũm,ubnd,,"Bản Mé Gióng, xã Thu Lũm",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03442-cong_an-1,xa,12,03442,Pa Ủ,cong_an,,"Bản Thăm Pa, xã Pa Ủ",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03442-hcc-1,xa,12,03442,Pa Ủ,hcc,,"Bản Tham Pa, xã Pa Ủ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03442-ubnd-1,xa,12,03442,Pa Ủ,ubnd,,"Bản Thăm Pa, xã Pa Ủ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03445-cong_an-1,xa,12,03445,Mường Tè,cong_an,,"Bản Pắc Ma, xã Mường Tè",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03445-hcc-1,xa,12,03445,Mường Tè,hcc,,"Bản Bó, xã Mường Tè",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03445-ubnd-1,xa,12,03445,Mường Tè,ubnd,,"Bản Bó, xã Mường Tè",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03451-cong_an-1,xa,12,03451,Mù Cả,cong_an,,"Bản Mù Cả, xã Mù Cả",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03451-hcc-1,xa,12,03451,Mù Cả,hcc,,"Bản Mù Cả, xã Mù Cả",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03451-ubnd-1,xa,12,03451,Mù Cả,ubnd,,"Bản Mù Cả, xã Mù Cả",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03460-cong_an-1,xa,12,03460,Hua Bum,cong_an,,"Bản Chang Chảo Pá, xã Hua Bum",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03460-hcc-1,xa,12,03460,Hua Bum,hcc,,"Bản Chang Chảo Pá, xã Hua Bum",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03460-ubnd-1,xa,12,03460,Hua Bum,ubnd,,"Bản Chang Chảo Pá, xã Hua Bum",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03463-cong_an-1,xa,12,03463,Tà Tổng,cong_an,,"Bản Cao Chải, xã Tà Tổng",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03463-hcc-1,xa,12,03463,Tà Tổng,hcc,,"Bản Tà Tổng, xã Tà Tổng",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03463-ubnd-1,xa,12,03463,Tà Tổng,ubnd,,"Bản Tà Tổng, xã Tà Tổng",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03466-cong_an-1,xa,12,03466,Bum Nưa,cong_an,,"Bản Nà Hẻ, xã Bum Nưa",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03466-hcc-1,xa,12,03466,Bum Nưa,hcc,,"Bản Nà Hẻ, xã Bum Nưa",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03466-ubnd-1,xa,12,03466,Bum Nưa,ubnd,,"Bản Nà Hẻ, xã Bum Nưa",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03472-cong_an-1,xa,12,03472,Mường Mô,cong_an,,"Bản Mường Mô, xã Mường Mô",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03472-hcc-1,xa,12,03472,Mường Mô,hcc,,"Bản Mường Mô, xã Mường Mô",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03478-cong_an-1,xa,12,03478,Sìn Hồ,cong_an,,"Khu phố 3, xã Sìn Hồ",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03478-hcc-1,xa,12,03478,Sìn Hồ,hcc,,"Khu 3, xã Sìn Hồ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03478-ubnd-1,xa,12,03478,Sìn Hồ,ubnd,,"Khu 3, xã Sìn Hồ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03487-cong_an-1,xa,12,03487,Lê Lợi,cong_an,,"Bản Chiềng Chăn 3, xã Lê Lợi",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03487-hcc-1,xa,12,03487,Lê Lợi,hcc,,"Bản Chiềng Chăn 3, xã Lê Lợi",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03487-ubnd-1,xa,12,03487,Lê Lợi,ubnd,,"Bản Chiềng Nưa 3, Xã Lê Lợi",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03503-cong_an-1,xa,12,03503,Pa Tần,cong_an,,"Bản Nậm Sảo 2, xã Pa Tần",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03503-hcc-1,xa,12,03503,Pa Tần,hcc,,"Bản Pa Tần 3, xã Pa Tần",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03503-ubnd-1,xa,12,03503,Pa Tần,ubnd,,"Bản Nậm Sảo 2, xã Pa Tần",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03508-cong_an-1,xa,12,03508,Hồng Thu,cong_an,,"Bản Nậm Mạ Thái, xã Hồng Thu",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03508-hcc-1,xa,12,03508,Hồng Thu,hcc,,"Bản Nậm Mạ Thái, xã Hồng Thu",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03508-ubnd-1,xa,12,03508,Hồng Thu,ubnd,,"Bản Nậm Mạ Thái, xã Hồng Thu",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03517-cong_an-1,xa,12,03517,Nậm Tăm,cong_an,,"Bản Nà Tăm 1, xã Nậm Tăm",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03517-hcc-1,xa,12,03517,Nậm Tăm,hcc,,"Bản Nà Tăm 1, xã Nậm Tăm",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03517-ubnd-1,xa,12,03517,Nậm Tăm,ubnd,,"Bản Phiêng Chá, xã Nậm Tăm",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03529-cong_an-1,xa,12,03529,Tủa Sín Chải,cong_an,,"Bản Nhiều Sáng, xã Tủa Sín Chải",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03529-hcc-1,xa,12,03529,Tủa Sín Chải,hcc,,"Bản Nhiều Sáng, xã Tủa Sín Chải",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03529-ubnd-1,xa,12,03529,Tủa Sín Chải,ubnd,,"Bản Nhiều Sáng, xã Tủa Sín Chải",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03532-cong_an-1,xa,12,03532,Pu Sam Cáp,cong_an,,"Bản Noong Hẻo 2, xã Pu Sam Cáp",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03532-hcc-1,xa,12,03532,Pu Sam Cáp,hcc,,"Bản Noong Hẻo 2, xã Pu Sam Cáp",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03532-ubnd-1,xa,12,03532,Pu Sam Cáp,ubnd,,"Bản Noong Hẻo 2, xã Pu Sam Cáp",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03538-cong_an-1,xa,12,03538,Nậm Mạ,cong_an,,"Bản Nậm Ngá, xã Nậm Mạ",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03538-hcc-1,xa,12,03538,Nậm Mạ,hcc,,"Bản Căn Co, xã Nậm Mạ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03544-cong_an-1,xa,12,03544,Nậm Cuổi,cong_an,,"Bản Tân Lập, xã Nậm Cuổi",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03544-hcc-1,xa,12,03544,Nậm Cuổi,hcc,,"Bản Tân Lập, xã Nậm Cuổi",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03549-cong_an-1,xa,12,03549,Phong Thổ,cong_an,,"Tổ dân phố Pa So, xã Phong Thổ",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03549-hcc-1,xa,12,03549,Phong Thổ,hcc,,"Đường Võ Nguyên Giáp, Tổ dân phố Hữu Nghị, xã Phong Thổ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03549-ubnd-1,xa,12,03549,Phong Thổ,ubnd,,"Tổ dân phố Hữu Nghị, xã Phong Thổ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03562-cong_an-1,xa,12,03562,Sì Lở Lầu,cong_an,,"Bản Sì Choang, xã Sì Lở Lầu",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03562-hcc-1,xa,12,03562,Sì Lở Lầu,hcc,,"Bản Mồ Sì San, xã Sì Lở Lầu",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03562-ubnd-1,xa,12,03562,Sì Lở Lầu,ubnd,,"Bản Mồ Sì San, xã Sì Lở Lầu",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03571-cong_an-1,xa,12,03571,Dào San,cong_an,,"Bản Hợp 2, xã Dào San",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03571-hcc-1,xa,12,03571,Dào San,hcc,,"Bản Hợp 2, xã Dào San",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03571-ubnd-1,xa,12,03571,Dào San,ubnd,,"Bản Hợp 2, xã Dào San",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03583-cong_an-1,xa,12,03583,Khổng Lào,cong_an,,"Bản Đớ, xã Khổng Lào",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03583-hcc-1,xa,12,03583,Khổng Lào,hcc,,"Bản Khổng Lào, xã Khổng Lào",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03595-cong_an-1,xa,12,03595,Than Uyên,cong_an,,"Khu 7, xã Than Uyên",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03595-hcc-1,xa,12,03595,Than Uyên,hcc,,"Khu 2, xã Than Uyên",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03595-ubnd-1,xa,12,03595,Than Uyên,ubnd,,"Khu 2, xã Than Uyên",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03598-cong_an-1,xa,12,03598,Tân Uyên,cong_an,,"Tổ 26, xã Tân Uyên",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03598-hcc-1,xa,12,03598,Tân Uyên,hcc,,"Tổ dân phố số 26, xã Tân Uyên",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03598-ubnd-1,xa,12,03598,Tân Uyên,ubnd,,"Tổ dân phố 26, xã Tân Uyên",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03601-cong_an-1,xa,12,03601,Mường Khoa,cong_an,,"Bản Mường Khoa, xã Mường Khoa",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03601-hcc-1,xa,12,03601,Mường Khoa,hcc,,"Bản Phiêng Tâm, xã Mường Khoa",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03601-ubnd-1,xa,12,03601,Mường Khoa,ubnd,,"Bản Phiêng Tâm, xã Mường Khoa",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03613-cong_an-1,xa,12,03613,Nậm Sỏ,cong_an,,"Bản Nà Ngò, xã Nậm Sỏ",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03613-hcc-1,xa,12,03613,Nậm Sỏ,hcc,,"Bản Nà Ngò, xã Nậm Sỏ",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03613-ubnd-1,xa,12,03613,Nậm Sỏ,ubnd,,"Tổ dân phố 2, xã Tân Uyên",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03616-cong_an-1,xa,12,03616,Pắc Ta,cong_an,,"Bản Pắc Ta, xã Pắc Ta",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03616-hcc-1,xa,12,03616,Pắc Ta,hcc,,"Trụ sở UBND xã - bản Pắc Ta, xã Pắc Ta",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03616-ubnd-1,xa,12,03616,Pắc Ta,ubnd,,"Tổ dân phố 26, xã Tân Uyên",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03618-cong_an-1,xa,12,03618,Mường Than,cong_an,,"Bản Nậm Ngùa, xã Mường Than",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03618-hcc-1,xa,12,03618,Mường Than,hcc,,"Bản Nậm Ngùa, xã Mường Than",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03618-ubnd-1,xa,12,03618,Mường Than,ubnd,,"Bản Nậm Ngùa, xã Mường Than",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03637-cong_an-1,xa,12,03637,Mường Kim,cong_an,,"Bản Nà Đình, xã Mường Kim",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03637-hcc-1,xa,12,03637,Mường Kim,hcc,,"Bản Nà Đình, xã Mường Kim",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03637-ubnd-1,xa,12,03637,Mường Kim,ubnd,,"Bản Nà Khương, xã Mường Kim",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
+03640-cong_an-1,xa,12,03640,Khoen On,cong_an,,"Bản Củng, xã Khoen On",,,,,,,,,,lc-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận hồ sơ căn cước, định danh điện tử."
 03640-hcc-1,xa,12,03640,Khoen On,hcc,,"Bản Củng, xã Khoen On",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 03640-ubnd-1,xa,12,03640,Khoen On,ubnd,,"Bản Củng, xã Khoen On",,,,,,,,,,lc-ubnd-hcc-38-2025,2026-12-23,transcribed,
 12-cong_an-1,tinh,12,,,cong_an,Công an tỉnh Lai Châu,"Đường Nguyễn Hữu Thọ, Tổ 16, phường Tân Phong",,,069.2469.502,,https://congan.laichau.gov.vn,,,,,congan-laichau-2026,2026-12-23,transcribed,Chân trang ghi địa chỉ không có nhãn
-12-ubnd-1,tinh,12,,,ubnd,Ủy ban nhân dân tỉnh Lai Châu,"Nhà B, Tầng 1, 2, 3, Trung tâm Hành chính, Đại lộ Lê Lợi, Phường Tân Phong",,,0213 3876337,laichau@chinhphu.vn,https://laichau.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"
 12-hcc-1,tinh,12,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Lai Châu,"Tầng 1, Tòa nhà số 2, Khu hợp khối các đơn vị sự nghiệp tỉnh Lai Châu, phường Tân Phong",,,0213 3796888,,,,,,,lc-tthc-sxd-2026,2026-12-25,checked,"Nguồn ghi điện thoại ""02133.796.888"". Phụ lục danh mục TTHC của Sở Khoa học và Công nghệ (tháng 11/2025, skhcn.laichau.gov.vn) ghi cùng địa chỉ và số điện thoại."
+12-ubnd-1,tinh,12,,,ubnd,Ủy ban nhân dân tỉnh Lai Châu,"Nhà B, Tầng 1, 2, 3, Trung tâm Hành chính, Đại lộ Lê Lợi, Phường Tân Phong",,,0213 3876337,laichau@chinhphu.vn,https://laichau.gov.vn,,,,,chinhphu-vn-2026,2026-12-23,transcribed,"Chép ở mục Thông tin chung (Địa chỉ, Điện thoại, Email) trang Thông tin tỉnh thành của Cổng TTĐT Chính phủ"
