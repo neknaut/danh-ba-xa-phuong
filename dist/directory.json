@@ -18181,7 +18181,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "08377-hcc-1"
+     "08377-cong_an-1",
+     "08377-hcc-1",
+     "08377-ubnd-1"
     ]
    },
    {
@@ -18288,7 +18290,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "08467-ubnd-1"
+    ]
    },
    {
     "unit_code": "08479",
@@ -19012,7 +19016,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "08905-ubnd-1"
+    ]
    },
    {
     "unit_code": "08911",

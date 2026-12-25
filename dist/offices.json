@@ -49638,6 +49638,45 @@
   "address_full": "Khu Xóm Giữa, xã Tiên Lương, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08377-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08377",
+  "unit_name": "Vân Bán",
+  "office_type": "cong_an",
+  "name": "Công an xã Vân Bán",
+  "address": "thôn Tùng Khê, xã Vân Bán",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://vanban.phutho.gov.vn/index.php/gioi-thieu-chung/thong-tin-chung-xa-van-ban",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi trụ sở Công an xã đặt tại trụ sở UBND xã cũ, thôn Tùng Khê",
+  "provenance": {
+   "name": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "thôn Tùng Khê, xã Vân Bán, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08377-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -49670,6 +49709,45 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Khu Tranh Ngô, xã Vân Bán, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08377-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08377",
+  "unit_name": "Vân Bán",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Tranh Ngô, xã Vân Bán",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "vanban@phutho.gov.vn",
+  "website": "https://vanban.phutho.gov.vn/index.php/gioi-thieu-chung/thong-tin-chung-xa-van-ban",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi trụ sở UBND xã và Trung tâm Phục vụ hành chính công đặt tại trụ sở UBND xã cũ, thôn Tranh Ngô",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "thôn Tranh Ngô, xã Vân Bán, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08398-hcc-1",
@@ -49835,6 +49913,40 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Khu 16 (xã Bắc Sơn cũ), xã Hiền Quan, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08467-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08467",
+  "unit_name": "Vạn Xuân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu 13, xã Vạn Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://vanxuan.phutho.gov.vn/index.php/gia-i-thia-u-chung/gi-i-thi-u-chung",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi \"Khu 13 (Lam Sơn cũ)\"; phần trong ngoặc tả khu vực xã cũ, không đưa vào địa chỉ",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu 13, xã Vạn Xuân, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08479-hcc-1",
@@ -51442,6 +51554,40 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Thôn Hóc, xã Hoàng An, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08905-ubnd-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08905",
+  "unit_name": "Hội Thịnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thượng, xã Hội Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://hoithinh.phutho.gov.vn/index.php/gioi-thieu-chung/gioi-thieu-ubnd-phuong-vinh-yen",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-25-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Thôn Thượng, xã Hội Thịnh, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08911-hcc-1",
