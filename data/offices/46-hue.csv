@@ -37,6 +37,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 20161-ubnd-1,xa,46,20161,Khe Tre,ubnd,,"189 đường Khe Tre, xã Khe Tre",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
 20179-ubnd-1,xa,46,20179,Nam Đông,ubnd,,"Thôn Phú Thuận, xã Nam Đông",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
 20182-ubnd-1,xa,46,20182,Long Quảng,ubnd,,"Thôn A Chiếu, xã Long Quảng",,,,,,,,,,hue-tru-so-40-2025,2026-12-25,transcribed,
+46-cong_an-1,tinh,46,,,cong_an,Công an thành phố Huế,"Đường Võ Chí Công, phường Vỹ Dạ",,,,,https://congan.hue.gov.vn,,,,,hue-ca-truso-2026,2026-12-25,transcribed,"Trụ sở chính từ 6/2/2026 (địa điểm cũ: 27 Trần Cao Vân, P. Thuận Hoá, ngưng hoạt động). Trung tâm tiếp công dân Công an thành phố: Số 56 Hùng Vương, P. Thuận Hoá (từ 9/2/2026). Cơ quan An ninh điều tra và Văn phòng Cơ quan CSĐT: Số 2 Nguyễn Thái Học, P. Thuận Hoá."
 46-thue-1,tinh,46,,,thue,Thuế thành phố Huế,"64 Đường Tố Hữu, Phường Vỹ Dạ",,,0234.3829000,,https://thuathienhue.gdt.gov.vn,,,,,gdt-dc-thuathienhue-2026,2026-12-23,transcribed,
 46-thue-101,tinh,46,,,thue,Thuế cơ sở 1 thành phố Huế,"số 02 Lê Đức Anh, phường Vỹ Dạ",,,0234.3823854,,https://thuathienhue.gdt.gov.vn,,,,,gdt-dc-thuathienhue-2026,2026-12-23,transcribed,
 46-thue-301,tinh,46,,,thue,Thuế cơ sở 3 thành phố Huế,"599 Nguyễn Tất Thành, phường Thanh Thuỷ",,,,,https://thuathienhue.gdt.gov.vn,,,,,gdt-dc-thuathienhue-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

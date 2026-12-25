@@ -152,6 +152,7 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 |---|---|---|
 | TP Hồ Chí Minh | "268 Trần Hưng Đạo, phường Nguyễn Cư Trinh, Quận 1"; một số đơn vị ở "258 Trần Hưng Đạo, phường Cầu Ông Lãnh" | Chỉ thấy trên trang công ty luật, tổng hợp; địa chỉ cũ hoặc là của đơn vị trực thuộc |
 | Đà Nẵng | "Số 80 Lê Lợi, quận Hải Châu" | Chỉ thấy trên luatduonggia.vn, ghi quận cũ |
+| Huế (đã nạp 25/12/2026) | Thông báo thay đổi trụ sở của Công an thành phố Huế (ảnh trên congan.hue.gov.vn, 2/2026): trụ sở chính đường Võ Chí Công, phường Vỹ Dạ | Danh sách trụ sở 40 công an xã, phường nằm trong chuyên mục dựng bằng JavaScript, chưa đọc được |
 | Nghệ An | "148 Lê Hồng Phong, phường Trường Thi, TP. Vinh" | Ghi phường, thành phố cũ; các quyết định trên congan.nghean.gov.vn không ghi trụ sở |
 
 ## Bài Tuổi Trẻ đăng lại danh sách trụ sở xã (rà 25/12/2026)
