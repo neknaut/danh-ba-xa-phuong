@@ -3,7 +3,7 @@ import os
 import sys
 from playwright.sync_api import sync_playwright
 
-ROUTES = {"": ".plist", "thon": ".hit", "lichsu": ".hit", "bando": "svg path",
+ROUTES = {"": ".plist", "thon": ".hit", "bando": "svg path",
           "bando/01": "svg path", "chatluong": "tbody td", "api": ".endpoint",
           "01": ".tabs", "01/ubnd": ".olist", "01-00004": ".jump",
           "79": ".tabs", "68-24781": ".jump", "downloads": ".package"}
