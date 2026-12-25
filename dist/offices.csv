@@ -4143,6 +4143,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 31993-ubnd-1,xa,96,Cà Mau,31993,Định Thành,ubnd,,"Ấp Lung Chim, xã Định Thành",,,,,https://dinhthanh.camau.gov.vn,,,,,"Ấp Lung Chim, xã Định Thành, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-23,
 32002-cong_an-1,xa,96,Cà Mau,32002,An Xuyên,cong_an,,"Số 09, đường số 02, Phường An Xuyên",,,0290.3831107,,,,,,,"Số 09, đường số 02, Phường An Xuyên, Tỉnh Cà Mau",cm-ca-64-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở Công an Phường 2 cũ
 32002-hcc-1,xa,96,Cà Mau,32002,An Xuyên,hcc,,,,,0290.3832281,,,,,,,,cm-ttpvhcc-2025,2026-12-23,"Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 07, Đường số 2, Khu Dân cư Phường 2); chưa nạp."
+32002-ubnd-1,xa,96,Cà Mau,32002,An Xuyên,ubnd,,"Số 07, Khu dân cư phường An Xuyên",,,,,https://anxuyen.camau.gov.vn,,,,,"Số 07, Khu dân cư phường An Xuyên, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-25,
 32014-cong_an-1,xa,96,Cà Mau,32014,Lý Văn Lâm,cong_an,,"Đường Nguyễn Tất Thành, Phường Lý Văn Lâm",,,0290.3831050,,,,,,,"Đường Nguyễn Tất Thành, Phường Lý Văn Lâm, Tỉnh Cà Mau",cm-ca-64-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở Công an Phường 8 cũ
 32014-hcc-1,xa,96,Cà Mau,32014,Lý Văn Lâm,hcc,,,,,02903818123,,,,,,,,cm-ttpvhcc-2025,2026-12-23,"Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 01, đường Nguyễn Tất Thành, Phường 8); chưa nạp."
 32014-ubnd-1,xa,96,Cà Mau,32014,Lý Văn Lâm,ubnd,,"Số 01, đường Nguyễn Tất Thành, Khóm 1, phường Lý Văn Lâm",,,,,https://lyvanlam.camau.gov.vn,,,,,"Số 01, đường Nguyễn Tất Thành, Khóm 1, phường Lý Văn Lâm, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-23,
@@ -4205,6 +4206,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 32140-ubnd-1,xa,96,Cà Mau,32140,Hưng Mỹ,ubnd,,"Ấp Lý Ấn, xã Hưng Mỹ",,,,,https://hungmy.camau.gov.vn,,,,,"Ấp Lý Ấn, xã Hưng Mỹ, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-23,
 32152-cong_an-1,xa,96,Cà Mau,32152,Đầm Dơi,cong_an,,"Khóm 1, xã Đầm Dơi",,,0290.3856722,,,,,,,"Khóm 1, xã Đầm Dơi, Tỉnh Cà Mau",cm-ca-64-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở Công an huyện Đầm Dơi cũ
 32152-hcc-1,xa,96,Cà Mau,32152,Đầm Dơi,hcc,,Đường Trần Văn Hy khóm 1 xã Đầm Dơi,,,0917702429,,,,,,,"Đường Trần Văn Hy khóm 1 xã Đầm Dơi, Tỉnh Cà Mau",cm-ttpvhcc-2025,2026-12-23,
+32152-ubnd-1,xa,96,Cà Mau,32152,Đầm Dơi,ubnd,,"Ấp 1, xã Đầm Dơi",,,,,https://damdoi.camau.gov.vn,,,,,"Ấp 1, xã Đầm Dơi, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-25,"Chân trang ghi thêm ""(trụ sở UBND huyện Đầm Dơi cũ)"""
 32155-cong_an-1,xa,96,Cà Mau,32155,Tạ An Khương,cong_an,,"Ấp Mương Điều B, xã Tạ An Khương",,,0290.3858504,,,,,,,"Ấp Mương Điều B, xã Tạ An Khương, Tỉnh Cà Mau",cm-ca-64-2025,2026-12-23,
 32155-hcc-1,xa,96,Cà Mau,32155,Tạ An Khương,hcc,,"Ấp Tân Điền B, xã Tạ An Khương",,,0290.3859749,,,,,,,"Ấp Tân Điền B, xã Tạ An Khương, Tỉnh Cà Mau",cm-ttpvhcc-2025,2026-12-23,
 32155-ubnd-1,xa,96,Cà Mau,32155,Tạ An Khương,ubnd,,"Ấp Tân Điền B, xã Tạ An Khương",,,,,https://taankhuong.camau.gov.vn,,,,,"Ấp Tân Điền B, xã Tạ An Khương, Tỉnh Cà Mau",trang-xa-96-2026,2026-12-23,

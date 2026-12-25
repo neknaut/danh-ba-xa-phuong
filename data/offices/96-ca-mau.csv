@@ -71,6 +71,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 31993-ubnd-1,xa,96,31993,Định Thành,ubnd,,"Ấp Lung Chim, xã Định Thành",,,,,https://dinhthanh.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32002-cong_an-1,xa,96,32002,An Xuyên,cong_an,,"Số 09, đường số 02, Phường An Xuyên",,,0290.3831107,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Phường 2 cũ
 32002-hcc-1,xa,96,32002,An Xuyên,hcc,,,,,0290.3832281,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 07, Đường số 2, Khu Dân cư Phường 2); chưa nạp."
+32002-ubnd-1,xa,96,32002,An Xuyên,ubnd,,"Số 07, Khu dân cư phường An Xuyên",,,,,https://anxuyen.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,transcribed,
 32014-cong_an-1,xa,96,32014,Lý Văn Lâm,cong_an,,"Đường Nguyễn Tất Thành, Phường Lý Văn Lâm",,,0290.3831050,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an Phường 8 cũ
 32014-hcc-1,xa,96,32014,Lý Văn Lâm,hcc,,,,,02903818123,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ theo tên phường cũ (đánh số) Nguồn ghi địa chỉ theo tên đơn vị cũ (Số 01, đường Nguyễn Tất Thành, Phường 8); chưa nạp."
 32014-ubnd-1,xa,96,32014,Lý Văn Lâm,ubnd,,"Số 01, đường Nguyễn Tất Thành, Khóm 1, phường Lý Văn Lâm",,,,,https://lyvanlam.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
@@ -133,6 +134,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 32140-ubnd-1,xa,96,32140,Hưng Mỹ,ubnd,,"Ấp Lý Ấn, xã Hưng Mỹ",,,,,https://hungmy.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,
 32152-cong_an-1,xa,96,32152,Đầm Dơi,cong_an,,"Khóm 1, xã Đầm Dơi",,,0290.3856722,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở Công an huyện Đầm Dơi cũ
 32152-hcc-1,xa,96,32152,Đầm Dơi,hcc,,Đường Trần Văn Hy khóm 1 xã Đầm Dơi,,,0917702429,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
+32152-ubnd-1,xa,96,32152,Đầm Dơi,ubnd,,"Ấp 1, xã Đầm Dơi",,,,,https://damdoi.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-25,transcribed,"Chân trang ghi thêm ""(trụ sở UBND huyện Đầm Dơi cũ)"""
 32155-cong_an-1,xa,96,32155,Tạ An Khương,cong_an,,"Ấp Mương Điều B, xã Tạ An Khương",,,0290.3858504,,,,,,,cm-ca-64-2025,2026-12-23,transcribed,
 32155-hcc-1,xa,96,32155,Tạ An Khương,hcc,,"Ấp Tân Điền B, xã Tạ An Khương",,,0290.3859749,,,,,,,cm-ttpvhcc-2025,2026-12-23,transcribed,
 32155-ubnd-1,xa,96,32155,Tạ An Khương,ubnd,,"Ấp Tân Điền B, xã Tạ An Khương",,,,,https://taankhuong.camau.gov.vn,,,,,trang-xa-96-2026,2026-12-23,transcribed,

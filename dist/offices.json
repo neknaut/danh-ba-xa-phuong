@@ -142996,6 +142996,40 @@
   "address_full": ""
  },
  {
+  "office_id": "32002-ubnd-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32002",
+  "unit_name": "An Xuyên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 07, Khu dân cư phường An Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://anxuyen.camau.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-96-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-96-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Số 07, Khu dân cư phường An Xuyên, Tỉnh Cà Mau"
+ },
+ {
   "office_id": "32014-cong_an-1",
   "level": "xa",
   "province_code": "96",
@@ -145087,6 +145121,40 @@
   },
   "province_name": "Cà Mau",
   "address_full": "Đường Trần Văn Hy khóm 1 xã Đầm Dơi, Tỉnh Cà Mau"
+ },
+ {
+  "office_id": "32152-ubnd-1",
+  "level": "xa",
+  "province_code": "96",
+  "unit_code": "32152",
+  "unit_name": "Đầm Dơi",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp 1, xã Đầm Dơi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://damdoi.camau.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Chân trang ghi thêm \"(trụ sở UBND huyện Đầm Dơi cũ)\"",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-96-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-96-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cà Mau",
+  "address_full": "Ấp 1, xã Đầm Dơi, Tỉnh Cà Mau"
  },
  {
   "office_id": "32155-cong_an-1",
