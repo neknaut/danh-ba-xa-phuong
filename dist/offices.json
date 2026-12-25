@@ -120559,6 +120559,35 @@
   "address_full": "62 Bà Lê Chân, phường Tân Định, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26737-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26737",
+  "unit_name": "Tân Định",
+  "office_type": "hcc",
+  "name": "",
+  "address": "58B Nguyễn Đình Chiểu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/ten-phuong-xa-moi-sap-nhap-o-tphcm-phuong-tan-dinh-noi-tieng-cho-nha-giau-185250722113756506.htm (22/7/2025); cùng trụ sở UBND phường",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "58B Nguyễn Đình Chiểu, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26737-ubnd-1",
   "level": "xa",
   "province_code": "79",
@@ -120576,7 +120605,7 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Danh sách trụ sở trên tphcm.chinhphu.vn (26/6/2025, theo địa giới cũ) ghi \"số 30 Phùng Khắc Khoan, phường Đa Kao, Quận 1\"; giữ địa chỉ trên trang của xã (mới hơn).",
+  "notes": "Danh sách trụ sở trên tphcm.chinhphu.vn (26/6/2025, theo địa giới cũ) ghi \"số 30 Phùng Khắc Khoan, phường Đa Kao, Quận 1\"; giữ địa chỉ trên trang của xã (mới hơn). Khớp với báo Thanh Niên 22/7/2025.",
   "provenance": {
    "address": {
     "source_id": "trang-xa-79-2026",
@@ -120756,6 +120785,64 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "288 Võ Văn Kiệt, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26758-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26758",
+  "unit_name": "Cầu Ông Lãnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "105 Trần Đình Xu, phường Cầu Ông Lãnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/tphcm-ten-phuong-cau-ong-lanh-goi-nho-bac-danh-tuong-lay-lung-thoi-nguyen-185250807210147335.htm (9/8/2025); cùng trụ sở UBND phường",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "105 Trần Đình Xu, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26758-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26758",
+  "unit_name": "Cầu Ông Lãnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "105 Trần Đình Xu, phường Cầu Ông Lãnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/tphcm-ten-phuong-cau-ong-lanh-goi-nho-bac-danh-tuong-lay-lung-thoi-nguyen-185250807210147335.htm (9/8/2025)",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "105 Trần Đình Xu, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26767-cong_an-1",
@@ -120983,7 +121070,7 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Danh sách trụ sở trên tphcm.chinhphu.vn (26/6/2025, theo địa giới cũ) ghi \"số 81 Hoàng Cầm (quốc lộ 1K cũ), phường Linh Xuân, TP. Thủ Đức\"; giữ địa chỉ trên trang của xã (mới hơn).",
+  "notes": "Danh sách trụ sở trên tphcm.chinhphu.vn (26/6/2025, theo địa giới cũ) ghi \"số 81 Hoàng Cầm (quốc lộ 1K cũ), phường Linh Xuân, TP. Thủ Đức\"; giữ địa chỉ trên trang của xã (mới hơn). Báo Thanh Niên 6/7/2025 ghi trụ sở ở \"81 Hoàng Cầm, phường Linh Xuân\" (UBND phường Linh Xuân cũ); giữ địa chỉ trang phường vì mới hơn.",
   "provenance": {
    "address": {
     "source_id": "trang-xa-79-2026",
@@ -121039,6 +121126,35 @@
   "address_full": "934 Tỉnh lộ 43, phường Tam Bình, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26803-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26803",
+  "unit_name": "Tam Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "934 Tỉnh lộ 43, phường Tam Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Bình Chiểu cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "934 Tỉnh lộ 43, phường Tam Bình, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26809-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -121066,6 +121182,64 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "46 Lý Tế Xuyên, phường Hiệp Bình, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26809-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26809",
+  "unit_name": "Hiệp Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "721 Quốc lộ 13, phường Hiệp Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "721 Quốc lộ 13, phường Hiệp Bình, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26809-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26809",
+  "unit_name": "Hiệp Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "2 đường số 5, phường Hiệp Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Hiệp Bình Chánh cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "2 đường số 5, phường Hiệp Bình, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26824-cong_an-1",
@@ -121131,6 +121305,35 @@
   "address_full": "2 Nguyễn Công Trứ, phường Thủ Đức, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26824-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26824",
+  "unit_name": "Thủ Đức",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "17 đường Chân Lý, phường Thủ Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Bình Thọ cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "17 đường Chân Lý, phường Thủ Đức, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26833-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -121153,6 +121356,35 @@
    "address": {
     "source_id": "hcm-ca-168-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "325 Nguyễn Văn Tăng, phường Long Bình, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26833-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26833",
+  "unit_name": "Long Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "325 Nguyễn Văn Tăng, phường Long Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Long Thạnh Mỹ cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
     "verification": "transcribed"
    }
   },
@@ -121189,6 +121421,35 @@
   "address_full": "185 Đình Phong Phú, phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26842-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26842",
+  "unit_name": "Tăng Nhơn Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "29 Lê Văn Việt, phường Tăng Nhơn Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Tăng Nhơn Phú A cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "29 Lê Văn Việt, phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26848-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -121216,6 +121477,35 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "616 Đỗ Xuân Hợp, phường Phước Long, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26848-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26848",
+  "unit_name": "Phước Long",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "183 Đỗ Xuân Hợp, phường Phước Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Phước Long B cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "183 Đỗ Xuân Hợp, phường Phước Long, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26857-cong_an-1",
@@ -121247,6 +121537,35 @@
   "address_full": "34 Ích Thạnh, phường Long Phước, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26857-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26857",
+  "unit_name": "Long Phước",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "239 khu phố Long Thuận, phường Long Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Long Phước cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "239 khu phố Long Thuận, phường Long Phước, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26860-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -121274,6 +121593,35 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "893/1 Nguyễn Duy Trinh, phường Long Trường, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26860-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26860",
+  "unit_name": "Long Trường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "1341 Nguyễn Duy Trinh, phường Long Trường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Long Trường cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "1341 Nguyễn Duy Trinh, phường Long Trường, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26876-cong_an-1",
@@ -122171,6 +122519,35 @@
   "address_full": "159 Nguyễn Văn Trỗi, phường Phú Nhuận, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27073-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27073",
+  "unit_name": "Phú Nhuận",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "159 Nguyễn Văn Trỗi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/ten-phuong-xa-moi-sap-nhap-o-tphcm-phuong-phu-nhuan-co-net-gi-rieng-185250629161001036.htm (1/7/2025)",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "159 Nguyễn Văn Trỗi, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27094-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -122198,6 +122575,64 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "27 Lương Định Của, phường An Khánh, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27094-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27094",
+  "unit_name": "An Khánh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "171/1 Lương Định Của",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/ten-phuong-xa-moi-sap-nhap-o-tphcm-phuong-an-khanh-co-pho-nha-giau-thao-dien-185250706014742966.htm (10/7/2025)",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "171/1 Lương Định Của, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27094-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27094",
+  "unit_name": "An Khánh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "10 đường D2, phường An Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Thủ Thiêm cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "10 đường D2, phường An Khánh, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27097-cong_an-1",
@@ -122229,6 +122664,35 @@
   "address_full": "193-195 Nguyễn Duy Trinh, phường Bình Trưng, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27097-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27097",
+  "unit_name": "Bình Trưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "8 Hồ Thị Nhung, khu phố 4, phường Bình Trưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Bình Trưng Đông cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "8 Hồ Thị Nhung, khu phố 4, phường Bình Trưng, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27112-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -122256,6 +122720,35 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "480 Nguyễn Thị Định, phường Cát Lái, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27112-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27112",
+  "unit_name": "Cát Lái",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "560 Trương Gia Mô, phường Cát Lái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi trụ sở đặt tại UBND phường Thạnh Mỹ Lợi cũ.",
+  "provenance": {
+   "address": {
+    "source_id": "tn-thuduc-12-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "560 Trương Gia Mô, phường Cát Lái, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27139-cong_an-1",
@@ -122529,6 +123022,35 @@
   "address_full": "148 Ông Ích Khiêm, phường Hòa Bình, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27211-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27211",
+  "unit_name": "Hòa Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "347 Lạc Long Quân, phường Hòa Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/ten-phuong-xa-moi-sap-nhap-o-tphcm-phuong-hoa-binh-dat-chat-nguoi-dong-185250712152439764.htm (13/7/2025)",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "347 Lạc Long Quân, phường Hòa Bình, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27226-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -122556,6 +123078,35 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "299/2/9 Lý Thường Kiệt, phường Phú Thọ, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27226-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27226",
+  "unit_name": "Phú Thọ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "233 - 235 Lê Đại Hành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/ten-phuong-xa-moi-sap-nhap-o-tphcm-phuong-phu-tho-co-cu-xa-truong-dua-ngua-185250703234653522.htm (5/7/2025)",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "233 - 235 Lê Đại Hành, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27232-cong_an-1",
@@ -123468,6 +124019,64 @@
   "address_full": "1205 Huỳnh Tấn Phát, phường Phú Thuận, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27484-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27484",
+  "unit_name": "Phú Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "1203 Huỳnh Tấn Phát, phường Phú Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/tphcm-phuong-phu-thuan-tan-dung-loi-the-cua-ngo-phia-nam-de-phat-trien-185250815164538362.htm (15/8/2025); cùng trụ sở UBND phường",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "1203 Huỳnh Tấn Phát, phường Phú Thuận, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27484-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27484",
+  "unit_name": "Phú Thuận",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "1203 Huỳnh Tấn Phát, phường Phú Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/tphcm-phuong-phu-thuan-tan-dung-loi-the-cua-ngo-phia-nam-de-phat-trien-185250815164538362.htm (15/8/2025); bài ghi thêm \"(trụ sở UBND phường Phú Thuận cũ)\"",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "1203 Huỳnh Tấn Phát, phường Phú Thuận, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27487-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -124139,6 +124748,64 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "515 - 517 Quốc lộ 50, ấp 13, xã Bình Hưng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27619-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27619",
+  "unit_name": "Bình Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "A10/26A, đường số 10, khu dân cư Bình Hưng, ấp 6, xã Bình Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/xa-binh-hung-o-tphcm-dat-muc-tieu-thanh-phuong-185250814115221076.htm (14/8/2025); cùng trụ sở UBND xã",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "A10/26A, đường số 10, khu dân cư Bình Hưng, ấp 6, xã Bình Hưng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27619-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27619",
+  "unit_name": "Bình Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "A10/26A, đường số 10, khu dân cư Bình Hưng, ấp 6, xã Bình Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài https://thanhnien.vn/xa-binh-hung-o-tphcm-dat-muc-tieu-thanh-phuong-185250814115221076.htm (14/8/2025)",
+  "provenance": {
+   "address": {
+    "source_id": "tn-tphcm-phuong-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "A10/26A, đường số 10, khu dân cư Bình Hưng, ấp 6, xã Bình Hưng, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27628-cong_an-1",
