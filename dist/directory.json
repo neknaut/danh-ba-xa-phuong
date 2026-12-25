@@ -56912,7 +56912,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "30292-ubnd-1"
+    ]
    },
    {
     "unit_code": "30301",
@@ -56946,7 +56948,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "30307-ubnd-1"
+    ]
    },
    {
     "unit_code": "30313",
@@ -58206,7 +58210,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "30886-ubnd-1"
+    ]
    },
    {
     "unit_code": "30898",

@@ -160020,6 +160020,40 @@
   "address_full": "ấp Tân An, xã Tân Phú Trung, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "30292-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30292",
+  "unit_name": "Bình Đức",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 169 đường Hàm Nghi, phường Bình Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://binhduc.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang \"Thông tin đơn vị\" của phường.",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 169 đường Hàm Nghi, phường Bình Đức, Tỉnh An Giang"
+ },
+ {
   "office_id": "30301-ubnd-1",
   "level": "xa",
   "province_code": "91",
@@ -160062,6 +160096,50 @@
   },
   "province_name": "An Giang",
   "address_full": "Số 162 đường Trần Quang Khải, khóm Trung An, phường Mỹ Thới, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30307-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30307",
+  "unit_name": "Long Xuyên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 99 Nguyễn Thái Học nối dài, phường Long Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02963.833.618",
+  "email": "longxuyen@angiang.gov.vn",
+  "website": "https://longxuyen.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang giới thiệu ghi \"trụ sở làm việc của ĐVHC: số 99 Nguyễn Thái Học nối dài, phường Long Xuyên\".",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Số 99 Nguyễn Thái Học nối dài, phường Long Xuyên, Tỉnh An Giang"
  },
  {
   "office_id": "30313-ubnd-1",
@@ -162388,6 +162466,40 @@
   },
   "province_name": "An Giang",
   "address_full": "215 ấp Đông Phước, xã Thạnh Đông, Tỉnh An Giang"
+ },
+ {
+  "office_id": "30886-ubnd-1",
+  "level": "xa",
+  "province_code": "91",
+  "unit_code": "30886",
+  "unit_name": "Thạnh Lộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Ấp Phước Ninh, xã Thạnh Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://thanhloc.angiang.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang \"Thông tin đơn vị\" của xã.",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-91-2026",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "An Giang",
+  "address_full": "Ấp Phước Ninh, xã Thạnh Lộc, Tỉnh An Giang"
  },
  {
   "office_id": "30904-ubnd-1",
