@@ -2761,7 +2761,9 @@
     "postal_source_id": "bkhcn-2334-2025",
     "source_id": "nso-1027-2025",
     "updated_by": "",
-    "offices": []
+    "offices": [
+     "01339-ubnd-1"
+    ]
    },
    {
     "unit_code": "01351",
@@ -16694,7 +16696,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "04792-hcc-1"
+     "04792-hcc-1",
+     "04792-ubnd-1"
     ]
    },
    {
@@ -41183,7 +41186,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "22390-cong_an-1"
+     "22390-cong_an-1",
+     "22390-ubnd-1"
     ]
    },
    {

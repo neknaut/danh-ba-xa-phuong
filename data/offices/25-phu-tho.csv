@@ -1,5 +1,6 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 04792-hcc-1,xa,25,04792,Tân Hòa,hcc,,"Tổ 6, phường Tân Hòa",,,,hcctanhoa@phutho.gov.vn,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác Email theo danh sách TTPVHCC của UBND tỉnh (pt-ttpvhcc-ds-2025).
+04792-ubnd-1,xa,25,04792,Tân Hòa,ubnd,,"Đường Triệu Phúc Lịch, tổ 4, phường Tân Hòa",,,,,https://tanhoa.phutho.gov.vn,,,,,trang-xa-25-2026,2026-12-25,transcribed,
 04795-ubnd-1,xa,25,04795,Hòa Bình,ubnd,,"Đường Lý Nam Đế, phường Hòa Bình",,,,,,,,,,pt-tru-so-148-2025,2026-12-25,transcribed,"Nguồn ghi thêm ""(Trụ sở UBND TP Hòa Bình cũ)""."
 04828-hcc-1,xa,25,04828,Thống Nhất,hcc,,"Tổ 6, phường Thống Nhất",,,,hccthongnhat@phutho.gov.vn,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác Email theo danh sách TTPVHCC của UBND tỉnh (pt-ttpvhcc-ds-2025).
 04831-hcc-1,xa,25,04831,Đà Bắc,hcc,,"Tiểu khu Liên Phương, xã Đà Bắc",,,,hccdabac@phutho.gov.vn,,,,,,pt-ttpvhcc-148-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác Email theo danh sách TTPVHCC của UBND tỉnh (pt-ttpvhcc-ds-2025).
