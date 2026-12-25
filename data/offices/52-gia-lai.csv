@@ -1,59 +1,117 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
+21553-hcc-1,xa,52,21553,Quy Nhơn Bắc,hcc,,"Khu vực 6, phường Quy Nhơn Bắc",,,02563848336,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21553-ubnd-1,xa,52,21553,Quy Nhơn Bắc,ubnd,,"Số 09 Thuận Ninh, phường Quy Nhơn Bắc",,,,,https://quynhonbac.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21583-hcc-1,xa,52,21583,Quy Nhơn,hcc,,"Số 127, đường Hai Bà Trưng, phường Quy Nhơn",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21583-ubnd-1,xa,52,21583,Quy Nhơn,ubnd,,"Số 32 Nguyễn Huệ, phường Quy Nhơn",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21589-hcc-1,xa,52,21589,Quy Nhơn Tây,hcc,,"Số 242, đường Âu Cơ, Phường Quy Nhơn Tây",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21589-ubnd-1,xa,52,21589,Quy Nhơn Tây,ubnd,,"Số 242 Âu cơ, phường Quy Nhơn Tây",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21592-hcc-1,xa,52,21592,Quy Nhơn Nam,hcc,,"Số 127, đường Hai Bà Trưng, phường Quy Nhơn",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép; Địa chỉ ghi ở phường Quy Nhơn (trụ sở chung với Trung tâm cấp tỉnh)"
 21592-ubnd-1,xa,52,21592,Quy Nhơn Nam,ubnd,,"Số 146-148 Cần Vương, phường Quy Nhơn Nam",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21601-hcc-1,xa,52,21601,Quy Nhơn Đông,hcc,,"Thôn Hội Tân, phường Quy Nhơn Đông",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21601-ubnd-1,xa,52,21601,Quy Nhơn Đông,ubnd,,Trụ sở Ban Quản lý Khu kinh tế tỉnh Bình Định trước đây (Số 281 Trần Hưng Đạo),,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21607-hcc-1,xa,52,21607,Nhơn Châu,hcc,,"Thôn Tây, xã Nhơn Châu",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
+21609-hcc-1,xa,52,21609,An Lão,hcc,,"Số 35, đường Nguyễn Lữ, xã An Lão",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21609-ubnd-1,xa,52,21609,An Lão,ubnd,,"Số 35 Nguyễn Lữ, xã An Lão",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21616-hcc-1,xa,52,21616,An Vinh,hcc,,"Thôn 2, xã An Vinh",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21616-ubnd-1,xa,52,21616,An Vinh,ubnd,,"Thôn 3, xã An Vinh",,,,hopthucongvu@anvinh.gialai.gov.vn,https://anvinh.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21622-hcc-1,xa,52,21622,An Toàn,hcc,,"Thôn 2, xã An Toàn",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21622-ubnd-1,xa,52,21622,An Toàn,ubnd,,"Thôn 1, xã An Toàn",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21628-hcc-1,xa,52,21628,An Hòa,hcc,,"Thôn Xuân Phong Bắc, xã An Hoà",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21628-ubnd-1,xa,52,21628,An Hòa,ubnd,,"Thôn Xuân Phong Bắc, xã An Hòa",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21637-hcc-1,xa,52,21637,Tam Quan,hcc,,"Số 480, đường Quang Trung, khu phố 5, phường Tam Quan",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
+21640-hcc-1,xa,52,21640,Bồng Sơn,hcc,,"Số 2729, đường Quang Trung, phường Bồng Sơn",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21640-ubnd-1,xa,52,21640,Bồng Sơn,ubnd,,"Số 6 đường 28/3, phường Bồng Sơn",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21655-hcc-1,xa,52,21655,Hoài Nhơn Bắc,hcc,,"Số 282, đường Nguyễn Chí Thanh, khu phố Tấn Thành 1, phường Hoài Nhơn Bắc",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21655-ubnd-1,xa,52,21655,Hoài Nhơn Bắc,ubnd,,"Số 282 Nguyễn Chí Thanh, khu phố Tân Thành 1, phường Hoài Nhơn Bắc",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21661-hcc-1,xa,52,21661,Hoài Nhơn Tây,hcc,,"Số 214, đường Bùi Đức Sơn, phường Hoài Nhơn Tây",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21661-ubnd-1,xa,52,21661,Hoài Nhơn Tây,ubnd,,"Số 214 đường Bùi Đức Sơn, khu phố Tấn Thạnh 1, phường Hoài Nhơn Tây",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21664-hcc-1,xa,52,21664,Hoài Nhơn,hcc,,"Khu phố Tài Lương 1, phường Hoài Nhơn",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21664-ubnd-1,xa,52,21664,Hoài Nhơn,ubnd,,"Tổ dân phố Tài Lương, phường Hoài Nhơn",,,02563903799,ubnd@hoainhon.gialai.gov.vn,https://hoainhon.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21670-hcc-1,xa,52,21670,Hoài Nhơn Đông,hcc,,"Số 50, đường Văn Tiến Dũng, khu phố Nhuận An Đông, phường Hoài Nhơn Đông",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21670-ubnd-1,xa,52,21670,Hoài Nhơn Đông,ubnd,,"Số 50 Văn Tiến Dũng, khu phố Nhuận An Đông, phường Hoài Nhơn Đông",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21673-hcc-1,xa,52,21673,Hoài Nhơn Nam,hcc,,"Số 2376, đường Quang Trung, khu phố Đệ Đức 3, phường Hoài Nhơn Nam",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21673-ubnd-1,xa,52,21673,Hoài Nhơn Nam,ubnd,,"Số 2376 Quang Trung, phường Hoài Nhơn Nam",,,,ubnd@hoainhonnam.gialai.gov.vn,https://hoainhonnam.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21688-hcc-1,xa,52,21688,Hoài Ân,hcc,,"Số 109, đường Quang Trung, xã Hoài Ân",,,02563770970,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21688-ubnd-1,xa,52,21688,Hoài Ân,ubnd,,"Số 4 Lê Duẩn, xã Hoài Ân",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21697-hcc-1,xa,52,21697,Ân Hảo,hcc,,"Thôn Vạn Hoà, xã Ân Hảo",,,02563872594,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21697-ubnd-1,xa,52,21697,Ân Hảo,ubnd,,"Thôn Vạn Hòa, xã Ân Hảo",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21703-hcc-1,xa,52,21703,Vạn Đức,hcc,,"Thôn Thế Thạnh 2, xã Vạn Đức",,,02563874277,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21703-ubnd-1,xa,52,21703,Vạn Đức,ubnd,,"Thôn Thế Thạnh 2, xã Vạn Đức",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21715-hcc-1,xa,52,21715,Ân Tường,hcc,,"Thôn Liên Hội, xã Ân Tường",,,02563873079,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21715-ubnd-1,xa,52,21715,Ân Tường,ubnd,,"Thôn Liên Hội, xã Ân Tường",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21727-hcc-1,xa,52,21727,Kim Sơn,hcc,,"Thôn Kim Sơn, xã Kim Sơn",,,02566506789,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21727-ubnd-1,xa,52,21727,Kim Sơn,ubnd,,"Thôn Kim Sơn, xã Kim Sơn",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21730-hcc-1,xa,52,21730,Phù Mỹ,hcc,,"Số 07, đường Nguyễn Văn Trỗi, xã Phù Mỹ",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21730-ubnd-1,xa,52,21730,Phù Mỹ,ubnd,,"Số 09 đường 02 tháng 9, xã Phù Mỹ",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21733-hcc-1,xa,52,21733,Bình Dương,hcc,,"Số 78, đường Nguyễn Nhạc, Dương Liễu Tây, xã Bình Dương",,,02563505400,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21733-ubnd-1,xa,52,21733,Bình Dương,ubnd,,"Số 78 đường Nguyễn Nhạc, xã Bình Dương",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21739-hcc-1,xa,52,21739,Phù Mỹ Bắc,hcc,,"Thôn Vạn An, xã Phù Mỹ Bắc",,,02563700999,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21739-ubnd-1,xa,52,21739,Phù Mỹ Bắc,ubnd,,"Thôn Vạn An, xã Phù Mỹ Bắc",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21751-hcc-1,xa,52,21751,Phù Mỹ Đông,hcc,,"Thôn Chánh Giáo, xã Phù Mỹ Đông",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21751-ubnd-1,xa,52,21751,Phù Mỹ Đông,ubnd,,"Thôn Chánh Giáo, xã Phù Mỹ Đông",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21757-hcc-1,xa,52,21757,Phù Mỹ Tây,hcc,,"Thôn Trung Hội, xã Phù Mỹ Tây",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21757-ubnd-1,xa,52,21757,Phù Mỹ Tây,ubnd,,"Thôn Trung Hội, xã Phù Mỹ Tây",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21769-hcc-1,xa,52,21769,An Lương,hcc,,"Thôn Chánh Thiện, xã An Lương",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21769-ubnd-1,xa,52,21769,An Lương,ubnd,,"Thôn Chánh Thiện, xã An Lương",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21775-hcc-1,xa,52,21775,Phù Mỹ Nam,hcc,,"QL1A, thôn Đại Thuận, xã Phù Mỹ Nam",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21775-ubnd-1,xa,52,21775,Phù Mỹ Nam,ubnd,,"Thôn Đại Thuận, xã Phù Mỹ Nam",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21786-hcc-1,xa,52,21786,Vĩnh Thạnh,hcc,,"140 Nguyễn Huệ, xã Vĩnh Thạnh",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21786-ubnd-1,xa,52,21786,Vĩnh Thạnh,ubnd,,"Số 140 Nguyễn Huệ, xã Vĩnh Thạnh",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21787-hcc-1,xa,52,21787,Vĩnh Sơn,hcc,,"Thôn K2, xã Vĩnh Sơn",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21787-ubnd-1,xa,52,21787,Vĩnh Sơn,ubnd,,"Thôn K2, xã Vĩnh Sơn",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21796-hcc-1,xa,52,21796,Vĩnh Thịnh,hcc,,"Thôn Vĩnh Khương, xã Vĩnh Thịnh",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21796-ubnd-1,xa,52,21796,Vĩnh Thịnh,ubnd,,"Thôn Vĩnh Khương, xã Vĩnh Thịnh",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21805-hcc-1,xa,52,21805,Vĩnh Quang,hcc,,"Thôn Định Thái, xã Vĩnh Quang",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21805-ubnd-1,xa,52,21805,Vĩnh Quang,ubnd,,"Thôn Định Thái, xã Vĩnh Quang",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21808-hcc-1,xa,52,21808,Tây Sơn,hcc,,"Số 59, đường Phan Đình Phùng, xã Tây Sơn",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21808-ubnd-1,xa,52,21808,Tây Sơn,ubnd,,"Số 59 Phan Đình Phùng, xã Tây Sơn",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21817-hcc-1,xa,52,21817,Bình Hiệp,hcc,,"Thôn Hòa Mỹ, xã Bình Hiệp",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21817-ubnd-1,xa,52,21817,Bình Hiệp,ubnd,,"Thôn Thuận Nhứt, xã Bình Hiệp",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21820-hcc-1,xa,52,21820,Bình Khê,hcc,,"Thôn Thượng Giang 2, xã Bình Khê",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21820-ubnd-1,xa,52,21820,Bình Khê,ubnd,,"Thôn Thượng Giang 2, xã Bình Khê",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21829-hcc-1,xa,52,21829,Bình An,hcc,,"Thôn Trường Định 2, xã Bình An",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21829-ubnd-1,xa,52,21829,Bình An,ubnd,,"Thôn Trường Định 2, xã Bình An",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21835-hcc-1,xa,52,21835,Bình Phú,hcc,,"Thôn Hòa Trung, xã Bình Phú",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21835-ubnd-1,xa,52,21835,Bình Phú,ubnd,,"Thôn Hòa Trung, xã Bình Phú",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21853-hcc-1,xa,52,21853,Phù Cát,hcc,,"Đường Đào Tấn, xã Phù Cát",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21853-ubnd-1,xa,52,21853,Phù Cát,ubnd,,"Số 141 Quang Trung, xã Phù Cát",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21859-hcc-1,xa,52,21859,Đề Gi,hcc,,"Thôn Gia Thạnh, xã Đề Gi",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21859-ubnd-1,xa,52,21859,Đề Gi,ubnd,,"Thôn Gia Thạnh, xã Đề Gi",,,,,https://degi.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21868-hcc-1,xa,52,21868,Hội Sơn,hcc,,"Thôn An Điềm, xã Hội Sơn",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21868-ubnd-1,xa,52,21868,Hội Sơn,ubnd,,"Thôn An Điềm, xã Hội Sơn",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21871-hcc-1,xa,52,21871,Hòa Hội,hcc,,"Thôn Vĩnh Trường, xã Hòa Hội",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21871-ubnd-1,xa,52,21871,Hòa Hội,ubnd,,"thôn Cát Hanh, xã Hòa Hội",,,,tun@hoahoi.gialai.gov.vn,https://hoahoi.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21880-hcc-1,xa,52,21880,Cát Tiến,hcc,,"Thôn Tân Thanh, xã Cát Tiến",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21880-ubnd-1,xa,52,21880,Cát Tiến,ubnd,,"Thôn Cát Hải Nam, xã Cát Tiến",,,,banbientap@cattien.gialai.gov.vn,https://cattien.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-25,transcribed,
+21892-hcc-1,xa,52,21892,Xuân An,hcc,,"Thôn Xuân An, xã Xuân An",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21892-ubnd-1,xa,52,21892,Xuân An,ubnd,,"Thôn Xuân An, xã Xuân An",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21901-hcc-1,xa,52,21901,Ngô Mây,hcc,,"Thôn Vĩnh Phú, xã Ngô Mây",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21901-ubnd-1,xa,52,21901,Ngô Mây,ubnd,,"Thôn Vĩnh Phú, xã Ngô Mây",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21907-hcc-1,xa,52,21907,Bình Định,hcc,,"Số 79, đường Lê Hồng Phong, phường Bình Định",,,02563835333,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21907-ubnd-1,xa,52,21907,Bình Định,ubnd,,"78 Lê Hồng Phong, phường Bình Định",,,0256 3822294,,https://binhdinh.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-25,transcribed,
+21910-hcc-1,xa,52,21910,An Nhơn,hcc,,"Số 82, đường Huỳnh Đăng Thơ, phường An Nhơn",,,02563839200,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21910-ubnd-1,xa,52,21910,An Nhơn,ubnd,,"Số 82 Huỳnh Đăng Thơ, tổ dân phố Đông Phương Danh, phường An Nhơn",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21925-hcc-1,xa,52,21925,An Nhơn Bắc,hcc,,"Khu phố Trung Lý, phường An Nhơn Bắc",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21925-ubnd-1,xa,52,21925,An Nhơn Bắc,ubnd,,"Tổ dân phố Trung Lý, phường An Nhơn Bắc",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21934-hcc-1,xa,52,21934,An Nhơn Đông,hcc,,"244 Trường Chinh, phường An Nhơn Đông",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21934-ubnd-1,xa,52,21934,An Nhơn Đông,ubnd,,"244 Trường Chinh, phường An Nhơn Đông",,,,,https://annhondong.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
+21940-hcc-1,xa,52,21940,An Nhơn Tây,hcc,,"Số 331, đường ĐT638, xã An Nhơn Tây",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21940-ubnd-1,xa,52,21940,An Nhơn Tây,ubnd,,"Số 331 đường ĐT638, thôn Tân Lập, xã An Nhơn Tây",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21943-hcc-1,xa,52,21943,An Nhơn Nam,hcc,,"Số 182, đường Lê Quý Đôn, phường An Nhơn Nam",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21943-ubnd-1,xa,52,21943,An Nhơn Nam,ubnd,,"182 Lê Quý Đôn, phường An Nhơn Nam",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21952-hcc-1,xa,52,21952,Tuy Phước,hcc,,"Số 238, đường Đào Tấn, xã Tuy Phước",,,02563633363,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21952-ubnd-1,xa,52,21952,Tuy Phước,ubnd,,"290 Nguyễn Huệ, xã Tuy Phước",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21964-hcc-1,xa,52,21964,Tuy Phước Bắc,hcc,,"Thôn Định Thiện Tây, xã Tuy Phước Bắc",,,02563835251,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21964-ubnd-1,xa,52,21964,Tuy Phước Bắc,ubnd,,"Thôn Định Thiện Tây, xã Tuy Phước Bắc",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21970-hcc-1,xa,52,21970,Tuy Phước Đông,hcc,,"Thôn Phụng Sơn, xã Tuy Phước Đông",,,02563830118,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21970-ubnd-1,xa,52,21970,Tuy Phước Đông,ubnd,,"Thôn Phụng Sơn, xã Tuy Phước Đông",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21985-hcc-1,xa,52,21985,Tuy Phước Tây,hcc,,"Thôn An Sơn 1, xã Tuy Phước Tây",,,02563777160,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,
 21985-ubnd-1,xa,52,21985,Tuy Phước Tây,ubnd,,"Thôn An Sơn 1, xã Tuy Phước Tây",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21994-hcc-1,xa,52,21994,Vân Canh,hcc,,"Số 525, đường Quang Trung, xã Vân Canh",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21994-ubnd-1,xa,52,21994,Vân Canh,ubnd,,"Số 525 Quang Trung, Thịnh Văn 2, xã Vân Canh",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+21997-hcc-1,xa,52,21997,Canh Liên,hcc,,"Làng Hà Giao, xã Canh Liên",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 21997-ubnd-1,xa,52,21997,Canh Liên,ubnd,,"Làng Hà Giao, xã Canh Liên",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
+22006-hcc-1,xa,52,22006,Canh Vinh,hcc,,"Thôn Hiệp Vinh 1, xã Canh Vinh",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Nguồn ghi số di động làm đường dây nóng, không chép"
 22006-ubnd-1,xa,52,22006,Canh Vinh,ubnd,,"Thôn Hiệp Vinh 1, xã Canh Vinh",,,,ubnd@canhvinh.gialai.gov.vn,https://canhvinh.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
 23563-ubnd-1,xa,52,23563,Diên Hồng,ubnd,,"Số 18B đường Wừu, phường Diên Hồng",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
 23575-ubnd-1,xa,52,23575,Pleiku,ubnd,,"81 Hùng Vương, phường Pleiku",,,,ubnd@pleiku.gialai.gov.vn,https://pleiku.gialai.gov.vn,,,,,trang-xa-52-2026,2026-12-23,transcribed,
@@ -125,6 +183,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 24109-ubnd-1,xa,52,24109,Uar,ubnd,,"thôn Thanh Bình, xã Uar",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
 24112-ubnd-1,xa,52,24112,Ia Rsai,ubnd,,"Thôn Mới, xã Ia Rsai",,,,,,,,,,ct-gialai-135-2025,2026-12-25,transcribed,
 52-cong_an-1,tinh,52,,,cong_an,Công an tỉnh Gia Lai,"01A Trần Phú, Phường Quy Nhơn",,,,,https://congan.gialai.gov.vn,,,,,congan-gialai-2026,2026-12-23,transcribed,"Chép ở chân trang (25/12/2026); hộp thư ở chân trang là gmail, không chép"
+52-hcc-1,tinh,52,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Gia Lai,"số 127 đường Hai Bà Trưng, phường Quy Nhơn",,,,,,,,"Thứ Hai đến thứ Sáu: 07 giờ 15 - 11 giờ 15, 13 giờ 30 - 16 giờ 45",,gl-ttpvhcc-tinh-2025,2026-12-23,transcribed,"Cơ sở 1, theo Thông báo 264/TB-UBND ngày 25/6/2025 (Sở Xây dựng dẫn lại); bài không ghi các cơ sở khác"
+52-hcc-2,tinh,52,,,hcc,Trung tâm Phục vụ hành chính công tỉnh Gia Lai,"69 đường Hùng Vương, phường Pleiku",,,,,,,,,,ld-gl-ttpvhcc-58-2025,2026-12-23,transcribed,"Cơ sở 2 ghi trong thân bài; số đường dây nóng là số di động, không chép"
 52-thue-1,tinh,52,,,thue,Thuế tỉnh Gia Lai,"Lô số CC - 02, Khu Đô thị - Du lịch - Văn hóa - Thể thao hồ Phú Hòa, phường Quy Nhơn Nam",,,0256.3821936,,https://gialai.gdt.gov.vn,,,,,gdt-gialai-2026,2026-12-23,transcribed,Trang ghi thêm 1 số điện thoại khác
 52-thue-1001,tinh,52,,,thue,Thuế cơ sở 10 tỉnh Gia Lai,"807 Hùng Vương, xã Chư Sê",,,0269.3506009,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,
 52-thue-101,tinh,52,,,thue,Thuế cơ sở 1 tỉnh Gia Lai,"đường Điện Biên Phủ, phường Quy Nhơn Đông",,,,,https://gialai.gdt.gov.vn,,,,,gdt-dc-gialai-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"

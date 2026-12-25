@@ -1,0 +1,125 @@
+stt,ten_don_vi,tru_so_ubnd,trung_tam_hcc,cong_an,dien_thoai,ten_co_quan,ghi_chu
+1,phường Thanh Đức,,,"19, đường 8 tháng 3, phường Thanh Đức",02703823508,,
+2,phường Long Châu,,,"78A, Lê Văn Tám, phường Long Châu",02703823536,,
+3,phường Phước Hậu,,,"54, Mậu Thân, phường Phước Hậu",02703829463,,
+4,phường Tân Hạnh,,,"39/13, Khóm Tân An, phường Tân Hạnh",02703811941,,
+5,phường Tân Ngãi,,,"39B, Quốc lộ 80, Khóm Mỹ Phú, phường Tân Ngãi",02703822821,,
+6,phường Bình Minh,,,"208 Nguyễn Văn Thành, Tổ 1, Khóm 5",02703742128,,
+7,phường Cái Vồn,,,"41, Nguyễn Văn Thành, Khóm 1, phường Cái Vồn",02703890325,,
+8,phường Đông Thành,,,"49, Lưu Nhơn Sâm, Khóm Đông Thuận, phường Đông Thành",02703722999,,
+9,xã Cái Nhum,,,"21, Nguyễn Trãi, Khóm 1, xã Cái Nhum",02703933339,,
+10,xã Tân Long Hội,,,"Tổ 12, ấp Tân Hiền, xã Tân Long Hội",02703841636,,
+11,xã Nhơn Phú,,,"Tổ 17, ấp Cái Kè, xã Nhơn Phú",02703849614,,
+12,xã Bình Phước,,,"Ấp Phước Tường, xã Bình Phước",02703937233,,"Nguồn viết ""Áp"""
+13,xã An Bình,,,"Ấp Phú Mỹ 2, xã An Bình",02703859245,,"Nguồn viết ""Áp"""
+14,xã Long Hồ,,,"Khóm 1, xã Long Hồ",02703851852,,
+15,xã Phú Quới,,,"Ấp Phước Long, xã Phú Quới",02703811090,,"Nguồn viết ""Áp"""
+16,xã Quới Thiện,,,"Ấp Thái Bình, xã Quới Thiện",02703980745,,"Nguồn viết ""Áp"""
+17,xã Trung Thành,,,"99, Nguyễn Thị Hồng, ấp Phong Thới, xã Trung Thành",02703976350,,
+18,xã Trung Ngãi,,,"Ấp Phú Tiên, xã Trung Ngãi",02703978456,,"Nguồn viết ""Áp"""
+19,xã Quới An,,,"Ấp Rạch Đôi, xã Quới An",02703993158,,"Nguồn viết ""Áp"""
+20,xã Trung Hiệp,,,"Ấp 8, xã Trung Hiệp",02703874200,,"Nguồn viết ""Áp"""
+21,xã Hiếu Phụng,,,"Ấp Tân Quang, xã Hiếu Phụng",02703874354,,"Nguồn viết ""Áp"""
+22,xã Hiếu Thành,,,"Ấp Hiếu Trung A, xã Hiếu Thành",02703990888,,"Nguồn viết ""Áp"""
+23,xã Lục Sĩ Thành,,,"Ấp Tân An, xã Lục Sĩ Thành",02703780708,,"Nguồn viết ""Áp"""
+24,xã Trà Ôn,,,"99, Trưng Nhị, Khu 5, xã Trà Ôn",02703770268,,
+25,xã Trà Côn,,,"Tổ 8, Ấp Mỹ An, xã Trà Côn",02703723327,,"Nguồn viết ""Áp"""
+26,xã Vĩnh Xuân,,,"Ấp Khu Phố, xã Vĩnh Xuân",02703884213; 02703889147,,"Nguồn viết ""Áp"""
+27,xã Hòa Bình,,,"Tổ 18, ấp Tường Hưng, xã Hòa Bình",02703722301,,
+28,xã Hòa Hiệp,,,"Ấp 10, xã Hòa Hiệp",02703716198,,"Nguồn viết ""Áp"""
+29,xã Tam Bình,,,"19/7, Khóm 3, xã Tam Bình",02703860843,,
+30,xã Ngãi Tứ,,,"Ấp An Phong, xã Ngãi Tứ",02703720217,,"Nguồn viết ""Áp"""
+31,xã Song Phú,,,"Ấp Phú Sơn A, xã Song Phú",02703864543,,"Nguồn viết ""Áp"""
+32,xã Cái Ngang,,,"Đường tỉnh 909, ấp 9, xã Cái Ngang",02703717616,,
+33,xã Tân Quới,,,"Số 717, Tổ 16, ấp Tân Thuận, xã Tân Quới",02703760676,,
+34,xã Tân Lược,,,"ấp Tân Lộc, xã Tân Lược",02703754136,,
+35,xã Mỹ Thuận,,,"Tổ 4, ấp Thành Thuận, xã Mỹ Thuận",02703764789,,
+36,Phường An Hội,,,"05, Lê Quí Đôn, phường An Hội",02753829687,,
+37,Phường Phú Khương,,,"Số 838, Khu phố Phú Thành, phường Phú Khương",02753211334,,
+38,Phường Bến Tre,,,"Số 379C1, Khu phố 3, phường Bến Tre",02753832066,,
+39,Phường Sơn Đông,,,"868/A, Khu phố 2, phường Sơn Đông",02753824521,,
+40,Phường Phú Tân,,,"Khu Phố 1, phường Phú Tân",02753561145,,
+41,Xã Phú Túc,,,"Ấp 2, xã Phú Túc",02753613613,,"Nguồn viết ""Áp"""
+42,Xã Giao Long,,,"Ấp Quới Thạnh Đông, xã Giao Long",02753637102,,"Nguồn viết ""Áp"""
+43,Xã Tiên Thủy,,,"Ấp Chánh, xã Tiên Thủy",02753868403,,"Nguồn viết ""Áp"""
+44,Xã Tân Phú,,,"Ấp Tân Bắc, xã Tân Phú",02753867955,,"Nguồn viết ""Áp"""
+45,Xã Phú Phụng,,,"Ấp Sơn Lân, xã Phú Phụng",02753871434,,"Nguồn viết ""Áp"""
+46,Xã Chợ Lách,,,"Khu Phố 1, xã Chợ Lách",02753871230,,
+47,Xã Vĩnh Thành,,,"Ấp Vĩnh Hưng 1, xã Vĩnh Thành",02753898028,,"Nguồn viết ""Áp"""
+48,Xã Hưng Khánh Trung,,,"Ấp Cái Tắc, xã Hưng Khánh Trung",02753692813,,"Nguồn viết ""Áp"""
+49,Xã Phước Mỹ Trung,,,"Ấp Phước Trung, xã Phước Mỹ Trung",02753845550,,"Nguồn viết ""Áp"""
+50,xã Tân Thành Bình,,,"Ấp Chợ Xếp, xã Tân Thành Bình",02753840115,,"Nguồn viết ""Áp"""
+51,Xã Nhuận Phú Tân,,,"Ấp Giồng Trôm, xã Nhuận Phú Tân",02753846122,,"Nguồn viết ""Áp"""
+52,Xã Đồng Khởi,,,"Ấp Định Nhơn, xã Đồng Khởi",02753843060,,"Nguồn viết ""Áp"""
+53,Xã Mỏ Cày,,,"Khu phố 3, xã Mỏ Cày",02753843293,,
+54,Xã Thành Thới,,,"Ấp An Lợi, xã Thành Thới",02753847240,,"Nguồn viết ""Áp"""
+55,Xã An Định,,,"ấp Phú Đông 1, xã An Định",02753847104,,
+56,Xã Hương Mỹ,,,"Ấp Thị, xã Hương Mỹ",02753684569,,"Nguồn viết ""Áp"""
+57,Xã Đại Điền,,,"Ấp Khu phố, xã Đại Điền",02753727113,,"Nguồn viết ""Áp"""
+58,Xã Quới Điền,,,"Ấp Quí Hòa, xã Quới Điền",02753739609,,"Nguồn viết ""Áp"""
+59,xã Thạnh Phú,,,"Khu phố 4, xã Thạnh Phú",02753870805,,
+60,xã An Qui,,,"Ấp An Phú, Xã An Qui",02753889500,,"Nguồn viết ""Áp"""
+61,xã Thạnh Hải,,,"Ấp Giang Hà, xã Thạnh Hải",02753889274,,"Nguồn viết ""Áp"""
+62,xã Thạnh Phong,,,"Ấp Thạnh Phước, xã Thạnh Phong",02753886303,,"Nguồn viết ""Áp"""
+63,xã Tân Thủy,,,"Ấp An Lợi, xã Tân Thủy",02753856596,,"Nguồn viết ""Áp"""
+64,xã Bảo Thạnh,,,"Ấp Thạnh Khương, xã Bảo Thạnh",02753881315,,"Nguồn viết ""Áp"""
+65,xã Ba Tri,,,"Khu phố 6, xã Ba Tri",02753850055,,
+66,xã Tân Xuân,,,"Ấp Tân Thị, xã Tân Xuân",02753858811,,"Nguồn viết ""Áp"""
+67,xã Mỹ Chánh Hòa,,,"Ấp Gò Da, xã Mỹ Chánh Hòa",02753858394,,"Nguồn viết ""Áp"""
+68,xã An Ngãi Trung,,,"Ấp Mỹ Trung, xã An Ngãi Trung",02753858397,,"Nguồn viết ""Áp"""
+69,xã An Hiệp,,,"Ấp Giồng Quéo, xã An Hiệp",02753859871,,"Nguồn viết ""Áp"""
+70,xã Hưng Nhượng,,,"Ấp Hưng Hòa Tây, xã Hưng Nhượng",02753642213,,"Nguồn viết ""Áp"""
+71,xã Giồng Trôm,,,"Ấp Bình An, xã Giồng Trôm",02753640345,,"Nguồn viết ""Áp"""
+72,xã Tân Hào,,,"ấp Giồng Chủ, xã Tân Hào",02753863626,,
+73,xã Phước Long,,,"Ấp Linh Long, xã Phước Long",02753656269,,"Nguồn viết ""Áp"""
+74,xã Lương Phú,,,"Ấp Phú Thuận, xã Lương Phú",02753862387,,"Nguồn viết ""Áp"""
+75,xã Châu Hòa,,,"Ấp Bình Phú, xã Châu Hòa",02753887175,,"Nguồn viết ""Áp"""
+76,xã Lương Hòa,,,"Ấp Giồng Sậy, xã Lương Hòa",02753862700,,"Nguồn viết ""Áp"""
+77,xã Thới Thuận,,,"Ấp Thới Lợi 1, xã Thới Thuận",02753852903,,"Nguồn viết ""Áp"""
+78,xã Thạnh Phước,,,"Ấp Tân Long, xã Thạnh Phước",02753884016,,"Nguồn viết ""Áp"""
+79,xã Bình Đại,,,"Khu Phố 1, xã Bình Đại",02753851514,,
+80,xã Thạnh Trị,,,"Ấp Ao Vuông, xã Thạnh Trị",02753855510,,"Nguồn viết ""Áp"""
+81,xã Lộc Thuận,,,"Ấp Phú Mỹ, xã Lộc Thuận",02753855533,,"Nguồn viết ""Áp"""
+82,xã Châu Hưng,,,"Ấp Hưng Chánh, xã Châu Hưng",02753853720,,"Nguồn viết ""Áp"""
+83,xã Phú Thuận,,,"Ấp Phú Thạnh, xã Phú Thuận",02753853991,,"Nguồn viết ""Áp"""
+84,phường Long Đức,,,"07, Lý Tự Trọng, Khóm 1, phường Long Đức",02943852497,,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
+85,phường Trà Vinh,,,"15, Trần Quốc Tuấn, Khóm 4, P. Trà Vinh",02943856505,,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
+86,phường Nguyệt Hoá,,,"Ấp Cổ Tháp B, phường Nguyệt Hoá",02943842692,,"Nguồn viết ""Áp"""
+87,phường Hoà Thuận,,,"Số 01, đường Hùng Vương, phường Hoà Thuận",02943855107,,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
+88,phường Duyên Hải,,,"Số 23, đường 3/2, Khóm 1, phường Duyên Hải",02942216423,,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
+89,phường Trường Long Hoà,,,"Ấp Ba Động, phường Trường Long Hoà",02943839456,,"Nguồn viết ""Áp"""
+90,xã An Trường,,,"Ấp 9B, xã An Trường",02943887888,,"Nguồn viết ""Áp"""
+91,xã Tân An,,,"Ấp Tân An Chợ, xã Tân An",02943886937,,"Nguồn viết ""Áp"""
+92,xã Càng Long,,,"QL 53, Khóm 3, xã Càng Long",02943882381,,
+93,xã Nhị Long,,,"Ấp Mỹ Hiệp, xã Nhị Long",02943889020,,"Nguồn viết ""Áp"""
+94,xã Bình Phú,,,"Ấp Đầu Giồng, xã Bình Phú",02943880059,,"Nguồn viết ""Áp"""
+95,xã Song Lộc,,,"Đường Lê Văn Tám, ấp Sâm Bua, xã Song Lộc",02943898006,,
+96,xã Châu Thành,,,"Số 299, đường 2/9, Khóm 2, xã Châu Thành",02943872064,,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ"
+97,xã Hưng Mỹ,,,"Ấp Đại Thôn, xã Hưng Mỹ",02943890539,,"Nguồn viết ""Áp"""
+98,xã Hoà Minh,,,"Ấp Đại Thôn A, Xã Hoà Minh",02943899477,,"Nguồn viết ""Áp"""
+99,xã Long Hoà,,,"Ấp Rạch Gốc, Xã Long Hoà",02943799319,,"Nguồn viết ""Áp"""
+100,xã Cầu Kè,,,"Khóm 4, xã Cầu Kè",02943834046,,
+101,xã Phong Thạnh,,,"Ấp 3, xã Phong Thạnh",02943816656,,"Nguồn viết ""Áp"""
+102,xã An Phú Tân,,,"Ấp Chông Nô 3, xã An Phú Tân",02943715113,,"Nguồn viết ""Áp"""
+103,xã Tam Ngãi,,,"Ấp Ngọc Hồ, xã Tam Ngãi",02943950368,,"Nguồn viết ""Áp"""
+104,xã Tân Hoà,,,"Khóm 4, xã Tân Hoà",02943824113,,
+105,xã Hùng Hoà,,,"Ấp Từ Ô, xã Hùng Hoà",02943640618,,"Nguồn ghi ""Trụ sở chính:"" trước địa chỉ; Nguồn viết ""Áp"""
+106,xã Tiểu Cần,,,"Khóm 2, xã Tiểu Cần",02943614051,,
+107,xã Tập Ngãi,,,"Ấp Tân Đại, xã Tập Ngãi",02943618641,,"Nguồn viết ""Áp"""
+108,xã Mỹ Long,,,"Ấp Bến Kinh, xã Mỹ Long",02943531700,,"Nguồn viết ""Áp"""
+109,xã Vinh Kim,,,"Ấp Trà Cuôn, xã Vinh Kim",02943827888,,"Nguồn viết ""Áp"""
+110,xã Cầu Ngang,,,Ấp Mỹ Cẩm B,02943823893,,"Nguồn ghi ""Cơ sở chính:"" trước địa chỉ; Nguồn viết ""Áp"""
+111,xã Nhị Trường,,,"Ấp Sóc Cụt, xã Nhị Trường",02943720070,,"Nguồn viết ""Áp"""
+112,xã Hiệp Mỹ,,,"Ấp Sơn Lang, xã Hiệp Mỹ",02943820155,,"Nguồn viết ""Áp"""
+113,xã Lưu Nghiệp Anh,,,"Ấp Chợ, xã Lưu Nghiệp Anh",02943871279,,"Nguồn viết ""Áp"""
+114,xã Đại An,,,"Khóm 3, xã Đại An",02943686614,,
+115,xã Hàm Giang,,,"Ấp Chợ, xã Hàm Giang",02943550387,,"Nguồn viết ""Áp"""
+116,xã Trà Cú,,,"Khóm 4, Xã Trà Cú",02943875050,,
+117,xã Long Hiệp,,,"Ấp Nô Men, xã Long Hiệp",02943675286,,"Nguồn viết ""Áp"""
+118,xã Tập Sơn,,,"Ấp Chợ Dưới, xã Trà Cú",02943877352,,"Nguồn viết ""Áp""; Nguồn ghi địa chỉ ở xã Trà Cú"
+119,xã Long Hữu,,,"Ấp 17, xã Long Hữu",02943836346,,"Nguồn viết ""Áp"""
+120,xã Long Thành,,,"Khóm 6, xã Long Thành",02943837349,,
+121,xã Đông Hải,,,"Ấp Định An, xã Đông Hải",02943737342,,"Nguồn viết ""Áp"""
+122,xã Long Vĩnh,,,"Ấp Kênh Đào, xã Long Vĩnh",02943830068,,"Nguồn viết ""Áp"""
+123,xã Đôn Châu,,,"Ấp Lang Ban Chợ, xã Đôn Châu",02943776093,,"Nguồn viết ""Áp"""
+124,xã Ngũ Lạc,,,"Ấp Mé Láng, xã Ngũ Lạc",,,"Nguồn viết ""Áp""; Nguồn ghi số trực ban 029438838428 (12 chữ số), không chép"

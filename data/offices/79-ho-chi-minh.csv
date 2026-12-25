@@ -54,20 +54,43 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26545-cong_an-1,xa,79,26545,Long Sơn,cong_an,,"Thôn 1, xã Long Sơn",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 26560-cong_an-1,xa,79,26560,Bà Rịa,cong_an,,"163 Bạch Đằng, phường Bà Rịa",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 26560-hcc-1,xa,79,26560,Bà Rịa,hcc,,"221 Cách mạng Tháng Tám, phường Bà Rịa",,,02543.711.781,,,,,,,hcm-to-dia-ban-38-2025,2026-12-25,transcribed,
+26560-ubnd-1,xa,79,26560,Bà Rịa,ubnd,,137 đường 27.4,,,,,,,,,,ld-hcm-baria-2025,2026-12-23,transcribed,Bài ghi kèm: UBND: trụ sở UBND TP Bà Rịa cũ; Trung tâm: trụ sở bộ phận một cửa TP Bà Rịa cũ
 26566-cong_an-1,xa,79,26566,Long Hương,cong_an,,"36 Trần Xuân Soạn, phường Long Hương",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26566-hcc-1,xa,79,26566,Long Hương,hcc,,1538 Trịnh Đình Thảo,,,,,,,,,,ld-hcm-baria-2025,2026-12-23,transcribed,Bài ghi kèm: UBND: trụ sở UBND phường Kim Dinh cũ; Trung tâm: bài ghi cũng là trụ sở UBND phường Kim Dinh cũ
+26566-ubnd-1,xa,79,26566,Long Hương,ubnd,,1536 Trịnh Đình Thảo,,,,,,,,,,ld-hcm-baria-2025,2026-12-23,transcribed,Bài ghi kèm: UBND: trụ sở UBND phường Kim Dinh cũ; Trung tâm: bài ghi cũng là trụ sở UBND phường Kim Dinh cũ
 26572-cong_an-1,xa,79,26572,Tam Long,cong_an,,"100 Hoàng Hoa Thám, phường Tam Long",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26572-hcc-1,xa,79,26572,Tam Long,hcc,,237 Tỉnh lộ 52,,,,,,,,,,ld-hcm-baria-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Hòa Long cũ
+26572-ubnd-1,xa,79,26572,Tam Long,ubnd,,237 Tỉnh lộ 52,,,,,,,,,,ld-hcm-baria-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Hòa Long cũ
 26575-cong_an-1,xa,79,26575,Ngãi Giao,cong_an,,"354 Hùng Vương, xã Ngãi Giao",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 26575-hcc-1,xa,79,26575,Ngãi Giao,hcc,,"70 Trần Hưng Đạo, xã Ngãi Giao",,,0254.3881125,,,,,,,hcm-to-dia-ban-38-2025,2026-12-25,transcribed,
+26575-ubnd-1,xa,79,26575,Ngãi Giao,ubnd,,70 Trần Hưng Đạo,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND huyện Châu Đức cũ
 26584-cong_an-1,xa,79,26584,Xuân Sơn,cong_an,,"Tổ 2, Thôn Sơn Thuận, xã Xuân Sơn",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26584-hcc-1,xa,79,26584,Xuân Sơn,hcc,,thôn Xuân Tân,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Xuân Sơn cũ
+26584-ubnd-1,xa,79,26584,Xuân Sơn,ubnd,,thôn Xuân Tân,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Xuân Sơn cũ
 26590-cong_an-1,xa,79,26590,Bình Giã,cong_an,,"Ấp Vĩnh Bình, xã Bình Giã",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26590-hcc-1,xa,79,26590,Bình Giã,hcc,,ấp Vĩnh Bình,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Bình Giã cũ
+26590-ubnd-1,xa,79,26590,Bình Giã,ubnd,,ấp Vĩnh Bình,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Bình Giã cũ
 26596-cong_an-1,xa,79,26596,Châu Đức,cong_an,,"Quốc lộ 56, Ấp Liên Lộc, xã Châu Đức",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26596-hcc-1,xa,79,26596,Châu Đức,hcc,,ấp Liên Lộc,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Xà Bang cũ
+26596-ubnd-1,xa,79,26596,Châu Đức,ubnd,,ấp Liên Lộc,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Xà Bang cũ
 26608-cong_an-1,xa,79,26608,Kim Long,cong_an,,"Tổ 43, Thôn Tân Hiệp, xã Kim Long",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26608-hcc-1,xa,79,26608,Kim Long,hcc,,Quốc lộ 56,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND - Trung tâm VHTT-HTCĐ thị trấn Kim Long cũ
+26608-ubnd-1,xa,79,26608,Kim Long,ubnd,,Quốc lộ 56,,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND - Trung tâm VHTT-HTCĐ thị trấn Kim Long cũ
 26617-cong_an-1,xa,79,26617,Nghĩa Thành,cong_an,,"Quốc lộ 56, Thôn Sông Cầu, xã Nghĩa Thành",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26617-hcc-1,xa,79,26617,Nghĩa Thành,hcc,,"Đường số 6, thôn Sông Cầu",,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Nghĩa Thành cũ
+26617-ubnd-1,xa,79,26617,Nghĩa Thành,ubnd,,"Đường số 6, thôn Sông Cầu",,,,,,,,,,ld-hcm-chauduc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Nghĩa Thành cũ
 26620-cong_an-1,xa,79,26620,Hồ Tràm,cong_an,,"284 Quốc lộ 55, xã Hồ Tràm",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 26620-hcc-1,xa,79,26620,Hồ Tràm,hcc,,"Hẻm 147, Quốc lộ 55, xã Hồ Tràm",,,0918.509160,,,,,,,hcm-to-dia-ban-38-2025,2026-12-25,transcribed,
+26620-ubnd-1,xa,79,26620,Hồ Tràm,ubnd,,151 Quốc lộ 55,,,,,,,,,,ld-hcm-xuyenmoc-2025,2026-12-23,transcribed,Bài ghi kèm: UBND: trụ sở UBND huyện Xuyên Mộc cũ; Trung tâm: trụ sở bộ phận một cửa huyện Xuyên Mộc cũ
 26632-cong_an-1,xa,79,26632,Xuyên Mộc,cong_an,,"Ấp Trang Hoàng, xã Xuyên Mộc",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26632-hcc-1,xa,79,26632,Xuyên Mộc,hcc,,"Quốc lộ 55, ấp Trang Hoàng",,,,,,,,,,ld-hcm-xuyenmoc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Bông Trang cũ
+26632-ubnd-1,xa,79,26632,Xuyên Mộc,ubnd,,"Quốc lộ 55, ấp Trang Hoàng",,,,,,,,,,ld-hcm-xuyenmoc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Bông Trang cũ
 26638-cong_an-1,xa,79,26638,Bàu Lâm,cong_an,,"Ấp 2 Đông, xã Bàu Lâm",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26638-hcc-1,xa,79,26638,Bàu Lâm,hcc,,"Tỉnh lộ 328, ấp 2 Đông",,,,,,,,,,ld-hcm-xuyenmoc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Bàu Lâm cũ
+26638-ubnd-1,xa,79,26638,Bàu Lâm,ubnd,,"Tỉnh lộ 328, ấp 2 Đông",,,,,,,,,,ld-hcm-xuyenmoc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Bàu Lâm cũ
 26641-cong_an-1,xa,79,26641,Hòa Hội,cong_an,,"Ấp 4, xã Hòa Hội",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26641-hcc-1,xa,79,26641,Hòa Hội,hcc,,"Tỉnh lộ 328, ấp 4",,,,,,,,,,ld-hcm-xuyenmoc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Hòa Bình cũ
+26641-ubnd-1,xa,79,26641,Hòa Hội,ubnd,,"Tỉnh lộ 328, ấp 4",,,,,,,,,,ld-hcm-xuyenmoc-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Hòa Bình cũ
 26647-cong_an-1,xa,79,26647,Hòa Hiệp,cong_an,,"Ấp Phú Bình, xã Hòa Hiệp",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 26656-cong_an-1,xa,79,26656,Bình Châu,cong_an,,"Ấp Khu 1, xã Bình Châu",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 26659-cong_an-1,xa,79,26659,Long Điền,cong_an,,"409 Võ Thị Sáu, Khu phố Long Tân, xã Long Điền",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
@@ -78,11 +101,18 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 26686-ubnd-1,xa,79,26686,Phước Hải,ubnd,,"đường Võ Thị Sáu, ấp Hội Mỹ, xã Phước Hải",,,02543651279,ubnd.phuochai@tphcm.gov.vn,https://phuochai.hochiminhcity.gov.vn,,,,,trang-xa-79-2026,2026-12-23,transcribed,
 26704-cong_an-1,xa,79,26704,Phú Mỹ,cong_an,,"Trường Chinh, Khu phố Vạn Hạnh, phường Phú Mỹ",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 26704-hcc-1,xa,79,26704,Phú Mỹ,hcc,,"Số 412 Độc lập, phường Phú Mỹ",,,025.43822239,,,,,,,hcm-to-dia-ban-38-2025,2026-12-25,transcribed,
+26704-ubnd-1,xa,79,26704,Phú Mỹ,ubnd,,412 Độc Lập (Quốc lộ 51) khu phố Vạn Hạnh,,,,,,,,,,ld-hcm-phumy-2025,2026-12-23,transcribed,Bài ghi kèm: UBND: trụ sở UBND TP Phú Mỹ cũ
 26710-cong_an-1,xa,79,26710,Tân Hải,cong_an,,"Khu phố Phước Long, phường Tân Hải",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26710-ubnd-1,xa,79,26710,Tân Hải,ubnd,,"quốc lộ 51, khu phố Láng Cát",,,,,,,,,,ld-hcm-phumy-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND phường Tân Hải cũ; bài không ghi Trung tâm Phục vụ hành chính công
 26713-cong_an-1,xa,79,26713,Tân Phước,cong_an,,"Khu phố Tân Lộc, phường Tân Phước",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26713-hcc-1,xa,79,26713,Tân Phước,hcc,,2102 đường Độc Lập (Quốc lộ 51),,,,,,,,,,ld-hcm-phumy-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND phường Phước Hòa cũ
 26713-ubnd-1,xa,79,26713,Tân Phước,ubnd,,"Số 2102, Quốc lộ 51, KP. Tân Lộc, phường Tân Phước",,,0254 3936807,,https://phuongtanphuoc.gov.vn,,,,,trang-xa-79-2026,2026-12-25,checked,Khớp tên đường với danh sách trụ sở trên tphcm.chinhphu.vn (26/6/2025).
 26725-cong_an-1,xa,79,26725,Tân Thành,cong_an,,"133 Tô Nguyệt Đình, phường Tân Thành",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26725-hcc-1,xa,79,26725,Tân Thành,hcc,,152 Bình Giã,,,,,,,,,,ld-hcm-phumy-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở phường Hắc Dịch cũ
+26725-ubnd-1,xa,79,26725,Tân Thành,ubnd,,152 Bình Giã,,,,,,,,,,ld-hcm-phumy-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở phường Hắc Dịch cũ
 26728-cong_an-1,xa,79,26728,Châu Pha,cong_an,,"Thôn Tân Lễ B, xã Châu Pha",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+26728-hcc-1,xa,79,26728,Châu Pha,hcc,,Thôn Tân Lễ B,,,,,,,,,,ld-hcm-phumy-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Châu Pha cũ
+26728-ubnd-1,xa,79,26728,Châu Pha,ubnd,,Thôn Tân Lễ B,,,,,,,,,,ld-hcm-phumy-2025,2026-12-23,transcribed,Bài ghi kèm: Trụ sở UBND xã Châu Pha cũ
 26732-cong_an-1,xa,79,26732,Côn Đảo,cong_an,,"10 Nguyễn Huệ, Đặc khu Côn Đảo",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 26732-hcc-1,xa,79,26732,Côn Đảo,hcc,,"Số 28, Tôn Đức Thắng, đặc khu Côn Đảo",,,0254.3830.176,,,,,,,hcm-to-dia-ban-38-2025,2026-12-25,transcribed,
 26737-cong_an-1,xa,79,26737,Tân Định,cong_an,,"62 Bà Lê Chân, phường Tân Định",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
