@@ -5551,6 +5551,64 @@
   "address_full": "Thôn 2 Đông Mỹ, xã Nam Phù, Thành phố Hà Nội"
  },
  {
+  "office_id": "00691-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00691",
+  "unit_name": "Hà Giang 2",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số nhà 306, đường Trần Phú, tổ 4, phường Hà Giang 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Số nhà 306, đường Trần Phú, tổ 4, phường Hà Giang 2, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00721-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00721",
+  "unit_name": "Đồng Văn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 6, xã Đồng Văn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 6, xã Đồng Văn, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00721-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -5624,6 +5682,35 @@
   "address_full": "Thôn Lũng Cẩm, xã Sà Phìn, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00745-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00745",
+  "unit_name": "Phố Bảng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Chúng Pả A, xã Phố Bảng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Chúng Pả A, xã Phố Bảng, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00763-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -5663,6 +5750,35 @@
   "address_full": "Thôn Cán Pẩy Hở A, xã Lũng Phìn, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00769-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00769",
+  "unit_name": "Mèo Vạc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 4, xã Mèo Vạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 4, xã Mèo Vạc, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00769-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -5695,6 +5811,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Đường 3/2, Thôn Chúng Pả, xã Mèo Vạc, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00778-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00778",
+  "unit_name": "Sơn Vĩ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Lùng Vần Chải, xã Sơn Vĩ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Lùng Vần Chải, xã Sơn Vĩ, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00787-ubnd-1",
@@ -5838,6 +5983,151 @@
   "address_full": "Thôn Niêm Đồng, xã Niêm Sơn, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00820-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00820",
+  "unit_name": "Yên Minh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 4, xã Yên Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 4, xã Yên Minh, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00865-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00865",
+  "unit_name": "Đường Thượng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Lũng Hồ 3, xã Đường Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Lũng Hồ 3, xã Đường Thượng, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00874-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00874",
+  "unit_name": "Quản Bạ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 2, xã Quản Bạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 2, xã Quản Bạ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00901-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00901",
+  "unit_name": "Lùng Tám",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Hợp Tiến, xã Lùng Tám",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Hợp Tiến, xã Lùng Tám, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00913-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00913",
+  "unit_name": "Vị Xuyên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 1, xã Vị Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 1, xã Vị Xuyên, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00925-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -5979,6 +6269,35 @@
   "address_full": "Thôn Hát, xã Việt Lâm, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00970-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00970",
+  "unit_name": "Linh Hồ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Khuổi Vài, xã Linh Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Khuổi Vài, xã Linh Hồ, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00976-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -6016,6 +6335,64 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Phai xã Bạch Ngọc, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00991-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00991",
+  "unit_name": "Bắc Mê",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 1, xã Bắc Mê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 1, xã Bắc Mê, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00994-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00994",
+  "unit_name": "Minh Ngọc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nà Sài, xã Minh Ngọc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Nà Sài, xã Minh Ngọc, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01-cong_an-1",
@@ -6172,6 +6549,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Văn phòng UBND xã Yên Cường, thôn Bản Chung, xã Yên Cường, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01021-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01021",
+  "unit_name": "Hoàng Su Phì",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 2, xã Hoàng Su Phì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 2, xã Hoàng Su Phì, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01021-ubnd-1",
@@ -6344,6 +6750,93 @@
   "address_full": "Thôn Bản Giàng, xã Thông Nguyên, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01096-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01096",
+  "unit_name": "Pà Vầy Sủ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 2, xã Pà Vầy Sủ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 2, xã Pà Vầy Sủ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01147-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01147",
+  "unit_name": "Khuôn Lùng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phố, xã Khuôn Lùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Phố, xã Khuôn Lùng, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01153-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01153",
+  "unit_name": "Bắc Quang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 4, xã Bắc Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 4, xã Bắc Quang, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01153-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -6376,6 +6869,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Trung tâm Dịch vụ công xã Bắc Quang, SN 966, Đường Trường Chinh, xã Bắc Quang, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01156-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01156",
+  "unit_name": "Vĩnh Tuy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phố Mới, xã Vĩnh Tuy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Phố Mới, xã Vĩnh Tuy, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01156-ubnd-1",
@@ -6548,6 +7070,35 @@
   "address_full": "Thôn Tân Tiến, xã Tiên Nguyên, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01237-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01237",
+  "unit_name": "Quang Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 3, xã Quang Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 3, xã Quang Bình, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01243-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -6580,6 +7131,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Lủ Thượng, xã Tân Trịnh, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01255-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01255",
+  "unit_name": "Xuân Giang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Chang, xã Xuân Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Chang, xã Xuân Giang, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01261-ubnd-1",
@@ -10112,6 +10692,35 @@
   "address_full": "Số 429, đường Trường Chinh, phường Minh Xuân, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "02221-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02221",
+  "unit_name": "Nà Hang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 3, xã Nà Hang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn 3, xã Nà Hang, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "02221-hcc-1",
   "level": "xa",
   "province_code": "08",
@@ -10214,6 +10823,35 @@
   "address_full": "Thôn Nà Thưa, xã Côn Lôn, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "02248-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02248",
+  "unit_name": "Yên Hoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Thành, xã Yên Hoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Tân Thành, xã Yên Hoa, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "02248-hcc-1",
   "level": "xa",
   "province_code": "08",
@@ -10311,6 +10949,35 @@
   "address_full": "Thôn Xá Thị, xã Hồng Thái, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "02266-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02266",
+  "unit_name": "Lâm Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Bản Khiển, xã Lâm Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ dân phố Bản Khiển, xã Lâm Bình, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "02266-hcc-1",
   "level": "xa",
   "province_code": "08",
@@ -10377,6 +11044,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Nà Liềm, xã Thượng Lâm, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "02287-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02287",
+  "unit_name": "Chiêm Hóa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ Vĩnh Tiến, xã Chiêm Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ Vĩnh Tiến, xã Chiêm Hóa, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "02287-hcc-1",
@@ -10479,6 +11175,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Nà Cọn, xã Bình An, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "02302-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02302",
+  "unit_name": "Minh Quang",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Nà Mè, xã Minh Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Nà Mè, xã Minh Quang, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "02302-hcc-1",
@@ -10996,6 +11721,35 @@
   "address_full": "Thôn Chắng Hạ, xã Hòa An, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "02359-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02359",
+  "unit_name": "Tri Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tiến Thành 1, xã Tri Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Tiến Thành 1, xã Tri Phú, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "02359-hcc-1",
   "level": "xa",
   "province_code": "08",
@@ -11098,6 +11852,35 @@
   "address_full": "Thôn Nhân Thọ 2, xã Yên Nguyên, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "02374-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02374",
+  "unit_name": "Hàm Yên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Cống Đôi, xã Hàm Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Cống Đôi, xã Hàm Yên, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "02374-hcc-1",
   "level": "xa",
   "province_code": "08",
@@ -11169,6 +11952,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Bắc Mục, Xã Hàm Yên, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "02380-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02380",
+  "unit_name": "Bạch Xa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Phù Hương, xã Bạch Xa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Phù Hương, xã Bạch Xa, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "02380-hcc-1",
@@ -11637,6 +12449,35 @@
   "address_full": "Thôn Cóoc, xã Hùng Lợi, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "02458-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02458",
+  "unit_name": "Trung Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn 1, xã Trung Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn 1, xã Trung Sơn, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "02458-hcc-1",
   "level": "xa",
   "province_code": "08",
@@ -11703,6 +12544,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn 5, xã Tân Long, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "02473-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02473",
+  "unit_name": "Yên Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Làng Chẩu, xã Yên Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Làng Chẩu, xã Yên Sơn, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "02473-hcc-1",
@@ -11773,6 +12643,35 @@
   "address_full": "Thôn 4, xã Thái Bình, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "02509-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02509",
+  "unit_name": "Mỹ Lâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 02, phường Mỹ Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 02, phường Mỹ Lâm, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "02509-hcc-1",
   "level": "xa",
   "province_code": "08",
@@ -11839,6 +12738,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Tổ dân phố Lập Thành, phường Mỹ Lâm, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "02512-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02512",
+  "unit_name": "An Tường",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Cầu Đá, phường An Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ dân phố Cầu Đá, phường An Tường, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "02512-hcc-1",
@@ -11941,6 +12869,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Đồng Giản, xã Nhữ Khê, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "02536-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02536",
+  "unit_name": "Sơn Dương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Tân Phúc, xã Sơn Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Tân Phúc, xã Sơn Dương, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "02536-hcc-1",
@@ -12247,6 +13204,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Khổng, xã Hồng Sơn, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "02611-cong_an-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "02611",
+  "unit_name": "Phú Lương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Thôn Gia Cát, xã Phú Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm cấp căn cước, định danh điện tử do Công an xã, phường thực hiện.",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Gia Cát, xã Phú Lương, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "02611-hcc-1",
@@ -14328,6 +15314,35 @@
   "address_full": "Bản Xẻ, xã Mường Nhà, Tỉnh Điện Biên"
  },
  {
+  "office_id": "03388-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03388",
+  "unit_name": "Đoàn Kết",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 03, phường Đoàn Kết",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Tổ 03, phường Đoàn Kết, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03388-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -14401,6 +15416,35 @@
   "address_full": "68- Võ Nguyên Giáp -Tổ dân phố Quyết Tiến 7, phường Đoàn Kết - Lai Châu, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03390-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03390",
+  "unit_name": "Bình Lư",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Thác cạn, xã Bình Lư",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Thác cạn, xã Bình Lư, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03390-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -14459,6 +15503,35 @@
   "address_full": "Số 2 đường Lê Hồng Phong, xã Bình Lư, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03394-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03394",
+  "unit_name": "Sin Suối Hồ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Lở Thàng 2, xã Sin Suối Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Lở Thàng 2, xã Sin Suối Hồ, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03394-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -14486,6 +15559,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Đông Phong, xã Sin Suối Hồ, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03405-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03405",
+  "unit_name": "Tả Lèng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Giang Ma, xã Tả Lèng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Giang Ma, xã Tả Lèng, Tỉnh Lai Châu"
  },
  {
   "office_id": "03405-hcc-1",
@@ -14604,6 +15706,35 @@
   "address_full": "Phố Trần Đại Nghĩa, phường Tân Phong, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03424-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03424",
+  "unit_name": "Bản Bo",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Hưng Phong, xã Bản Bo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Hưng Phong, xã Bản Bo, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03424-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -14660,6 +15791,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Hưng Phong, xã Bản Bo, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03430-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03430",
+  "unit_name": "Khun Há",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nậm Đích, xã Khun Há",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nậm Đích, xã Khun Há, Tỉnh Lai Châu"
  },
  {
   "office_id": "03430-hcc-1",
@@ -14720,6 +15880,35 @@
   "address_full": "Bản Bản Hon, xã Khun Há, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03433-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03433",
+  "unit_name": "Bum Tở",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu 8, xã Bum Tở",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Khu 8, xã Bum Tở, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03433-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -14776,6 +15965,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Khu phố 8, xã Bum Tở, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03434-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03434",
+  "unit_name": "Nậm Hàng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Pá Kéo, xã Nậm Hàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Tổ dân phố Pá Kéo, xã Nậm Hàng, Tỉnh Lai Châu"
  },
  {
   "office_id": "03434-hcc-1",
@@ -14894,6 +16112,35 @@
   "address_full": "Bản Mé Gióng, xã Thu Lũm, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03442-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03442",
+  "unit_name": "Pa Ủ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Thăm Pa, xã Pa Ủ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Thăm Pa, xã Pa Ủ, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03442-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -14950,6 +16197,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Thăm Pa, xã Pa Ủ, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03445-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03445",
+  "unit_name": "Mường Tè",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Pắc Ma, xã Mường Tè",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Pắc Ma, xã Mường Tè, Tỉnh Lai Châu"
  },
  {
   "office_id": "03445-hcc-1",
@@ -15010,6 +16286,35 @@
   "address_full": "Bản Bó, xã Mường Tè, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03451-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03451",
+  "unit_name": "Mù Cả",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Mù Cả, xã Mù Cả",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Mù Cả, xã Mù Cả, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03451-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15066,6 +16371,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Mù Cả, xã Mù Cả, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03460-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03460",
+  "unit_name": "Hua Bum",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Chang Chảo Pá, xã Hua Bum",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Chang Chảo Pá, xã Hua Bum, Tỉnh Lai Châu"
  },
  {
   "office_id": "03460-hcc-1",
@@ -15126,6 +16460,35 @@
   "address_full": "Bản Chang Chảo Pá, xã Hua Bum, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03463-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03463",
+  "unit_name": "Tà Tổng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Cao Chải, xã Tà Tổng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Cao Chải, xã Tà Tổng, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03463-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15182,6 +16545,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Tà Tổng, xã Tà Tổng, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03466-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03466",
+  "unit_name": "Bum Nưa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nà Hẻ, xã Bum Nưa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nà Hẻ, xã Bum Nưa, Tỉnh Lai Châu"
  },
  {
   "office_id": "03466-hcc-1",
@@ -15242,6 +16634,35 @@
   "address_full": "Bản Nà Hẻ, xã Bum Nưa, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03472-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03472",
+  "unit_name": "Mường Mô",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Mường Mô, xã Mường Mô",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Mường Mô, xã Mường Mô, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03472-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15269,6 +16690,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Mường Mô, xã Mường Mô, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03478-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03478",
+  "unit_name": "Sìn Hồ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu phố 3, xã Sìn Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Khu phố 3, xã Sìn Hồ, Tỉnh Lai Châu"
  },
  {
   "office_id": "03478-hcc-1",
@@ -15329,6 +16779,35 @@
   "address_full": "Khu 3, xã Sìn Hồ, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03487-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03487",
+  "unit_name": "Lê Lợi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Chiềng Chăn 3, xã Lê Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Chiềng Chăn 3, xã Lê Lợi, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03487-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15385,6 +16864,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Chiềng Nưa 3, Xã Lê Lợi, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03503-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03503",
+  "unit_name": "Pa Tần",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nậm Sảo 2, xã Pa Tần",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nậm Sảo 2, xã Pa Tần, Tỉnh Lai Châu"
  },
  {
   "office_id": "03503-hcc-1",
@@ -15445,6 +16953,35 @@
   "address_full": "Bản Nậm Sảo 2, xã Pa Tần, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03508-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03508",
+  "unit_name": "Hồng Thu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nậm Mạ Thái, xã Hồng Thu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nậm Mạ Thái, xã Hồng Thu, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03508-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15501,6 +17038,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Nậm Mạ Thái, xã Hồng Thu, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03517-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03517",
+  "unit_name": "Nậm Tăm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nà Tăm 1, xã Nậm Tăm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nà Tăm 1, xã Nậm Tăm, Tỉnh Lai Châu"
  },
  {
   "office_id": "03517-hcc-1",
@@ -15561,6 +17127,35 @@
   "address_full": "Bản Phiêng Chá, xã Nậm Tăm, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03529-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03529",
+  "unit_name": "Tủa Sín Chải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nhiều Sáng, xã Tủa Sín Chải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nhiều Sáng, xã Tủa Sín Chải, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03529-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15617,6 +17212,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Nhiều Sáng, xã Tủa Sín Chải, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03532-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03532",
+  "unit_name": "Pu Sam Cáp",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Noong Hẻo 2, xã Pu Sam Cáp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Noong Hẻo 2, xã Pu Sam Cáp, Tỉnh Lai Châu"
  },
  {
   "office_id": "03532-hcc-1",
@@ -15677,6 +17301,35 @@
   "address_full": "Bản Noong Hẻo 2, xã Pu Sam Cáp, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03538-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03538",
+  "unit_name": "Nậm Mạ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nậm Ngá, xã Nậm Mạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nậm Ngá, xã Nậm Mạ, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03538-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15706,6 +17359,35 @@
   "address_full": "Bản Căn Co, xã Nậm Mạ, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03544-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03544",
+  "unit_name": "Nậm Cuổi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Tân Lập, xã Nậm Cuổi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Tân Lập, xã Nậm Cuổi, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03544-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15733,6 +17415,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Tân Lập, xã Nậm Cuổi, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03549-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03549",
+  "unit_name": "Phong Thổ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ dân phố Pa So, xã Phong Thổ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Tổ dân phố Pa So, xã Phong Thổ, Tỉnh Lai Châu"
  },
  {
   "office_id": "03549-hcc-1",
@@ -15793,6 +17504,35 @@
   "address_full": "Tổ dân phố Hữu Nghị, xã Phong Thổ, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03562-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03562",
+  "unit_name": "Sì Lở Lầu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Sì Choang, xã Sì Lở Lầu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Sì Choang, xã Sì Lở Lầu, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03562-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15849,6 +17589,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Mồ Sì San, xã Sì Lở Lầu, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03571-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03571",
+  "unit_name": "Dào San",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Hợp 2, xã Dào San",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Hợp 2, xã Dào San, Tỉnh Lai Châu"
  },
  {
   "office_id": "03571-hcc-1",
@@ -15909,6 +17678,35 @@
   "address_full": "Bản Hợp 2, xã Dào San, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03583-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03583",
+  "unit_name": "Khổng Lào",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Đớ, xã Khổng Lào",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Đớ, xã Khổng Lào, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03583-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -15936,6 +17734,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Khổng Lào, xã Khổng Lào, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03595-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03595",
+  "unit_name": "Than Uyên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu 7, xã Than Uyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Khu 7, xã Than Uyên, Tỉnh Lai Châu"
  },
  {
   "office_id": "03595-hcc-1",
@@ -15996,6 +17823,35 @@
   "address_full": "Khu 2, xã Than Uyên, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03598-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03598",
+  "unit_name": "Tân Uyên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tổ 26, xã Tân Uyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Tổ 26, xã Tân Uyên, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03598-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -16052,6 +17908,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Tổ dân phố 26, xã Tân Uyên, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03601-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03601",
+  "unit_name": "Mường Khoa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Mường Khoa, xã Mường Khoa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Mường Khoa, xã Mường Khoa, Tỉnh Lai Châu"
  },
  {
   "office_id": "03601-hcc-1",
@@ -16112,6 +17997,35 @@
   "address_full": "Bản Phiêng Tâm, xã Mường Khoa, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03613-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03613",
+  "unit_name": "Nậm Sỏ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nà Ngò, xã Nậm Sỏ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nà Ngò, xã Nậm Sỏ, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03613-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -16168,6 +18082,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Tổ dân phố 2, xã Tân Uyên, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03616-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03616",
+  "unit_name": "Pắc Ta",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Pắc Ta, xã Pắc Ta",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Pắc Ta, xã Pắc Ta, Tỉnh Lai Châu"
  },
  {
   "office_id": "03616-hcc-1",
@@ -16228,6 +18171,35 @@
   "address_full": "Tổ dân phố 26, xã Tân Uyên, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03618-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03618",
+  "unit_name": "Mường Than",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nậm Ngùa, xã Mường Than",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nậm Ngùa, xã Mường Than, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03618-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -16286,6 +18258,35 @@
   "address_full": "Bản Nậm Ngùa, xã Mường Than, Tỉnh Lai Châu"
  },
  {
+  "office_id": "03637-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03637",
+  "unit_name": "Mường Kim",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Nà Đình, xã Mường Kim",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Nà Đình, xã Mường Kim, Tỉnh Lai Châu"
+ },
+ {
   "office_id": "03637-hcc-1",
   "level": "xa",
   "province_code": "12",
@@ -16342,6 +18343,35 @@
   },
   "province_name": "Lai Châu",
   "address_full": "Bản Nà Khương, xã Mường Kim, Tỉnh Lai Châu"
+ },
+ {
+  "office_id": "03640-cong_an-1",
+  "level": "xa",
+  "province_code": "12",
+  "unit_code": "03640",
+  "unit_name": "Khoen On",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Bản Củng, xã Khoen On",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Địa điểm thu nhận hồ sơ căn cước, định danh điện tử.",
+  "provenance": {
+   "address": {
+    "source_id": "lc-ca-cancuoc-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Lai Châu",
+  "address_full": "Bản Củng, xã Khoen On, Tỉnh Lai Châu"
  },
  {
   "office_id": "03640-hcc-1",
