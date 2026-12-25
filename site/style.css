@@ -178,7 +178,7 @@ a.oname:hover { color: var(--accent); }
 .controls .filter { flex:1 1 260px }
 .hit { display:grid; gap:2px; padding:12px 6px; border-bottom:1px solid var(--line); text-decoration:none }
 .hit span { color:var(--muted); font-size:14px }
-.hit:hover, .explorer tr:hover { background:var(--accent-soft) }
+.hit:hover, .explorer table:not(.fields) tr:hover { background:var(--accent-soft) }
 .explorer { overflow-wrap:anywhere }
 .explorer pre,.scroll { background:var(--card); border:1px solid var(--line); border-radius:12px; margin:16px 0 }
 .explorer pre { padding:18px; max-height:50vh; white-space:pre-wrap; overflow-wrap:anywhere; overflow-y:auto }
@@ -203,14 +203,14 @@ a.oname:hover { color: var(--accent); }
 .metric-label { display:none }
 @media (max-width: 960px) {
   .scroll { border:0; background:none }
-  .explorer table { display:block }
-  .explorer thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
-  .explorer tbody { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr)); gap:12px }
-  .explorer tbody tr { display:block; padding:10px 15px; border-radius:12px; border:1px solid var(--line); background:var(--card) }
-  .explorer tbody tr:hover { background:var(--card) }
-  .explorer tbody td { display:grid; grid-template-columns:44% 1fr; align-items:baseline; gap:8px; padding:7px 0; min-width:0; font-variant-numeric:tabular-nums }
-  .explorer tbody td:first-child { display:block; min-width:0; position:static; padding:3px 0 10px; font-size:16px; font-weight:600 }
-  .explorer tbody td:last-child { border-bottom:0 }
+  .explorer table:not(.fields) { display:block }
+  .explorer table:not(.fields) thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+  .explorer table:not(.fields) tbody { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr)); gap:12px }
+  .explorer table:not(.fields) tbody tr { display:block; padding:10px 15px; border-radius:12px; border:1px solid var(--line); background:var(--card) }
+  .explorer table:not(.fields) tbody tr:hover { background:var(--card) }
+  .explorer table:not(.fields) tbody td { display:grid; grid-template-columns:44% 1fr; align-items:baseline; gap:8px; padding:7px 0; min-width:0; font-variant-numeric:tabular-nums }
+  .explorer table:not(.fields) tbody td:first-child { display:block; min-width:0; position:static; padding:3px 0 10px; font-size:16px; font-weight:600 }
+  .explorer table:not(.fields) tbody td:last-child { border-bottom:0 }
   .metric-label { display:block; color:var(--muted); text-align:left }
   .jump { position:static }
   .jump a { max-width:100% }
@@ -245,4 +245,88 @@ a.oname:hover { color: var(--accent); }
 @media (max-width:600px) {
   .formats { flex-basis:100% }
   .formats a { background:var(--accent-soft); border-radius:7px; padding:7px 9px }
+}
+
+/* Trang tài liệu API */
+.api-layout { display:grid; grid-template-columns:270px minmax(0,1fr); gap:32px; align-items:start }
+.api-layout aside { position:sticky; top:80px; max-height:calc(100vh - 96px); overflow-y:auto; scrollbar-width:thin; scrollbar-color:color-mix(in srgb, var(--muted) 45%, transparent) transparent }
+.api-toc > summary { display:none }
+.api-toc .filter { width:100%; max-width:none; height:38px; padding:0 12px; margin-bottom:10px; font-size:14px }
+.api-nav a { display:flex; align-items:baseline; gap:8px; padding:6px 10px; border-radius:8px; color:var(--ink); text-decoration:none; font-size:13.5px; line-height:1.35 }
+.api-nav a:hover { background:var(--soft) }
+.api-nav a[aria-current] { background:var(--accent-soft); color:var(--accent) }
+.api-nav-group > p { margin:14px 10px 4px; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.04em; color:var(--muted) }
+.nav-path { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.5px; overflow-wrap:normal; word-break:normal }
+.get { flex:none; font:600 10.5px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; padding:3px 5px; border-radius:5px; background:color-mix(in srgb, var(--ok) 16%, transparent); color:var(--ok) }
+.api-content { min-width:0 }
+.api-content h2 { margin:40px 0 4px; font-size:22px }
+.api-intro h2 { margin-top:24px }
+.api-intro .lead { margin-bottom:12px }
+.api-intro .label { margin:14px 0 6px; font-size:13px; font-weight:600; color:var(--muted) }
+.api-notes { padding-left:20px; color:var(--muted); font-size:14px; line-height:1.6 }
+.api-content code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.9em }
+.api-content :not(pre) > code:not(.path,.type) { background:var(--soft); padding:1px 5px; border-radius:5px }
+.endpoint { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; margin:14px 0 }
+.endpoint h3 { margin:0 0 10px; font-size:18px }
+.endpoint h4 { margin:20px 0 8px; font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.04em; color:var(--muted) }
+.endpoint-line { display:flex; align-items:center; gap:10px; padding:8px 8px 8px 12px; background:var(--soft); border-radius:10px }
+.endpoint-line .path { flex:1; font-size:14px; overflow-wrap:anywhere }
+.path .param { color:var(--accent) }
+.copy, .ghost { flex:none; min-height:30px; padding:4px 10px; font:inherit; font-size:13px; color:var(--muted); background:var(--card); border:1px solid var(--line); border-radius:8px; cursor:pointer }
+.copy:hover, .ghost:hover { color:var(--ink); border-color:color-mix(in srgb, var(--accent) 55%, var(--line)) }
+.table-scroll { overflow-x:auto }
+.explorer table.fields { font-size:14px }
+.explorer .fields :is(td,th) { text-align:left; min-width:0; padding:9px 12px 9px 0; vertical-align:top; position:static; background:none }
+.explorer .fields th { font-size:12px; color:var(--muted); font-weight:600 }
+.explorer .fields td:first-child { white-space:nowrap }
+.fields .type { color:var(--muted); white-space:nowrap }
+.req { display:block; margin-top:2px; font-size:11px; color:var(--warn) }
+.enum { display:flex; flex-wrap:wrap; gap:4px; margin-top:4px }
+.responses { list-style:none; padding:0; margin:0; display:grid; gap:6px; font-size:14px }
+.status { display:inline-block; min-width:38px; text-align:center; font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; padding:4px 6px; border-radius:6px }
+.status.ok { background:color-mix(in srgb, var(--ok) 16%, transparent); color:var(--ok) }
+.status.err { background:color-mix(in srgb, var(--warn) 16%, transparent); color:var(--warn) }
+.schema { margin-top:10px; border:1px solid var(--line); border-radius:10px; padding:0 14px }
+.schema > summary { padding:10px 0; cursor:pointer; font-size:14px; font-weight:500 }
+.schema[open] > summary { border-bottom:1px solid var(--line) }
+.codebox { position:relative; background:var(--soft); border:1px solid var(--line); border-radius:10px }
+.explorer .codebox pre { margin:0; padding:14px 16px; max-height:none; background:none; border:0; border-radius:0; font-size:13px; white-space:pre-wrap }
+.codebox > .copy { position:absolute; top:8px; right:8px }
+.codebox.inline pre { padding-right:80px }
+.codebox.sample pre { padding-top:10px }
+.code-tabs { display:flex; gap:2px; padding:6px 80px 0 8px; border-bottom:1px solid var(--line) }
+.code-tabs button { padding:7px 12px; font:inherit; font-size:13px; color:var(--muted); background:none; border:0; border-bottom:2px solid transparent; margin-bottom:-1px; cursor:pointer }
+.code-tabs button[aria-selected=true] { color:var(--ink); border-bottom-color:var(--accent) }
+.try { margin-top:6px }
+.try-row { display:flex; flex-wrap:wrap; align-items:end; gap:10px }
+.try-row label { display:grid; gap:4px; font-size:12px; color:var(--muted) }
+.try-row label span { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace }
+.try-row input { width:180px; height:38px; padding:0 12px; font:inherit; font-size:14px; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:8px }
+.try-row input:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft) }
+.try-btn { height:38px; padding:0 16px; font:inherit; font-size:14px; font-weight:600; color:light-dark(#fff, #0f1115); background:var(--accent); border:1px solid var(--accent); border-radius:8px; cursor:pointer }
+.try-btn:hover { filter:brightness(1.08) }
+.try-status { margin:10px 0 0; font-size:14px; color:var(--muted) }
+.try-status:empty { display:none }
+.try .ghost { margin-top:8px }
+.explorer .try-output { margin:10px 0 0; font-size:13px; max-height:420px; background:var(--soft) }
+@media (max-width: 900px) {
+  .api-layout { grid-template-columns:minmax(0,1fr); gap:8px }
+  .api-layout aside { position:static; max-height:none; overflow:visible }
+  .api-toc { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:0 14px }
+  .api-toc > summary { display:list-item; padding:12px 0; cursor:pointer; font-weight:600 }
+  .api-toc[open] { padding-bottom:10px }
+  .api-nav { max-height:60vh; overflow-y:auto }
+}
+@media (max-width: 600px) {
+  .endpoint { padding:16px 14px }
+  .try-row > * { flex:1 1 100% }
+  .try-row input { width:100% }
+  .explorer .fields thead { display:none }
+  .explorer .fields, .explorer .fields tbody { display:block; width:100% }
+  .explorer .fields td:first-child { white-space:normal; overflow-wrap:anywhere }
+  .explorer .fields .type { white-space:normal; overflow-wrap:anywhere }
+  .explorer .fields tr { display:grid; grid-template-columns:auto minmax(0,1fr); gap:4px 12px; padding:10px 0; border-bottom:1px solid var(--line) }
+  .explorer .fields td { padding:0; border:0 }
+  .explorer .fields td:nth-child(2) { text-align:right }
+  .explorer .fields td:last-child { grid-column:1 / -1 }
 }
