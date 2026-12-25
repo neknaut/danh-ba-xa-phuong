@@ -146607,6 +146607,40 @@
   "address_full": "ấp Cầu Muống, xã Gò Công Đông, Tỉnh Đồng Tháp"
  },
  {
+  "office_id": "28756-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28756",
+  "unit_name": "Phú Khương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đại lộ Đồng Khởi, phường Phú Khương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 822 536",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Đại lộ Đồng Khởi, phường Phú Khương, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28756-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -146649,6 +146683,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Số 557E, Đường Nguyễn Thị Định, Phường Phú Khương, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28777-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28777",
+  "unit_name": "An Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đại lộ Đồng Khởi, phường An Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 827 114",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Đại lộ Đồng Khởi, phường An Hội, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28777-ubnd-1",
@@ -146695,6 +146763,40 @@
   "address_full": "Số 7A, Đại lội Đồng Khởi, phường An Hội, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28783-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28783",
+  "unit_name": "Sơn Đông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 2, phường Sơn Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 829 019",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố 2, phường Sơn Đông, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28783-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -146737,6 +146839,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Số 99, Khu phố 3, phường Sơn Đông, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28789-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28789",
+  "unit_name": "Bến Tre",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Võ Văn Khánh, khu phố Bình Thành, phường Bến Tre",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 553 300",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Đường Võ Văn Khánh, khu phố Bình Thành, phường Bến Tre, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28789-ubnd-1",
@@ -146783,6 +146919,40 @@
   "address_full": "09, Đường Võ Văn Khánh, khu phố Bình Thành, phường Bến Tre, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28807-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28807",
+  "unit_name": "Giao Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Quới Thạnh Đông, xã Giao Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 611 112",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Quới Thạnh Đông, xã Giao Long, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28807-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -146825,6 +146995,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Quới Thạnh Đông, xã Giao Long, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28810-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28810",
+  "unit_name": "Phú Túc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 3, xã Phú Túc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 860 227",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố 3, xã Phú Túc, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28810-ubnd-1",
@@ -146871,6 +147075,40 @@
   "address_full": "Ấp Châu Thành, xã Phú Túc, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28840-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28840",
+  "unit_name": "Tân Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Bắc, xã Tân Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 867 108",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Tân Bắc, xã Tân Phú, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28840-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -146913,6 +147151,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Tân Bắc, xã Tân Phú, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28858-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28858",
+  "unit_name": "Phú Tân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hữu Thành, phường Phú Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 860 831",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Hữu Thành, phường Phú Tân, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28858-ubnd-1",
@@ -146959,6 +147231,40 @@
   "address_full": "ĐT.883, Khu phố Hữu Định, phường Phú Tân, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28861-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28861",
+  "unit_name": "Tiên Thủy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Chánh, xã Tiên Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 868 118",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố Chánh, xã Tiên Thủy, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28861-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147001,6 +147307,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Chánh, xã Tiên Thủy, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28870-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28870",
+  "unit_name": "Chợ Lách",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 2, xã Chợ Lách",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 871 899",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố 2, xã Chợ Lách, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28870-ubnd-1",
@@ -147047,6 +147387,40 @@
   "address_full": "Ấp Bình Sơn, xã Chợ Lách, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28879-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28879",
+  "unit_name": "Phú Phụng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lộc Hiệp, xã Phú Phụng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 712 779",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Lộc Hiệp, xã Phú Phụng, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28879-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147089,6 +147463,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Vĩnh Bình, xã Phú Phụng, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28894-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28894",
+  "unit_name": "Vĩnh Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vĩnh Hưng 1, xã Vĩnh Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 692 678",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Vĩnh Hưng 1, xã Vĩnh Thành, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28894-ubnd-1",
@@ -147135,6 +147543,40 @@
   "address_full": "ấp Vĩnh Hưng, xã Vĩnh Thành, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28901-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28901",
+  "unit_name": "Hưng Khánh Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Cái Tắc, xã Hưng Khánh Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 875 169",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Cái Tắc, xã Hưng Khánh Trung, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28901-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147177,6 +147619,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Cái Tắc, xã Hưng Khánh Trung, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28903-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28903",
+  "unit_name": "Mỏ Cày",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 5, xã Mỏ Cày",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 662 333",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố 5, xã Mỏ Cày, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28903-ubnd-1",
@@ -147223,6 +147699,40 @@
   "address_full": "ấp Hội Yên, xã Mỏ Cày, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28915-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28915",
+  "unit_name": "Phước Mỹ Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phước Hậu, xã Phước Mỹ Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 669 952",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phước Hậu, xã Phước Mỹ Trung, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28915-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147267,6 +147777,40 @@
   "address_full": "đường tỉnh 882, ấp Phước Hậu, xã Phước Mỹ Trung, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28921-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28921",
+  "unit_name": "Tân Thành Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Đông Thạnh, xã Tân Thành Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 840 144",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Đông Thạnh, xã Tân Thành Bình, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28921-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147304,6 +147848,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Đông Thạnh, xã Tân Thành Bình, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28945-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28945",
+  "unit_name": "Đồng Khởi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phước Lý, xã Đồng Khởi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 847 153",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phước Lý, xã Đồng Khởi, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28945-ubnd-1",
@@ -147350,6 +147928,40 @@
   "address_full": "ấp Bình Khánh, xã Đồng Khởi, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28948-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28948",
+  "unit_name": "Nhuận Phú Tân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Nhuận, xã Nhuận Phú Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 846 102",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Tân Nhuận, xã Nhuận Phú Tân, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28948-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147392,6 +148004,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Tân Nhuận, xã Nhuận Phú Tân, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28957-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28957",
+  "unit_name": "An Định",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Đông 1, xã An Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 847 103",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phú Đông 1, xã An Định, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28957-ubnd-1",
@@ -147438,6 +148084,40 @@
   "address_full": "Ấp Phú Đông, xã An Định tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28969-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28969",
+  "unit_name": "Thành Thới",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp An Lợi, xã Thành Thới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 847 131",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp An Lợi, xã Thành Thới, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28969-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147480,6 +148160,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp An Trạch Đông, xã Thành Thới, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28981-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28981",
+  "unit_name": "Hương Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thị, xã Hương Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 849 111",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Thị, xã Hương Mỹ, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28981-ubnd-1",
@@ -147526,6 +148240,40 @@
   "address_full": "ấp Thị, xã Hương Mỹ, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28984-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28984",
+  "unit_name": "Giồng Trôm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 2, xã Giồng Trôm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 861 039",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố 2, xã Giồng Trôm, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28984-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147568,6 +148316,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp 2, xã Giồng Trôm, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28987-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28987",
+  "unit_name": "Lương Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Giồng Sậy, xã Lương Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 862 276",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Giồng Sậy, xã Lương Hòa, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28987-ubnd-1",
@@ -147614,6 +148396,40 @@
   "address_full": "Ấp Giồng Sậy xã Lương Hòa tỉnh Vĩnh Long"
  },
  {
+  "office_id": "28993-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28993",
+  "unit_name": "Lương Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Căn Cứ, xã Lương Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 862 209",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Căn Cứ, xã Lương Phú, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "28993-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147656,6 +148472,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Căn Cứ, Xã Lương Phú, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "28996-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "28996",
+  "unit_name": "Châu Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Hòa, xã Châu Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 882 003",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phú Hòa, xã Châu Hòa, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "28996-ubnd-1",
@@ -147702,6 +148552,40 @@
   "address_full": "ấp Phú An, xã Châu Hòa, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29020-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29020",
+  "unit_name": "Phước Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Long Thị, xã Phước Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 863 102",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Long Thị, xã Phước Long, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29020-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147744,6 +148628,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Long Thị, xã Phước Long, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29029-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29029",
+  "unit_name": "Tân Hào",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Thị, xã Tân Hào",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 863 501",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Tân Thị, xã Tân Hào, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29029-ubnd-1",
@@ -147790,6 +148708,40 @@
   "address_full": "Ấp Tân Thị, xã Tân Hào, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29044-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29044",
+  "unit_name": "Hưng Nhượng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hưng Hòa Tây, xã Hưng Nhượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 864 102",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Hưng Hòa Tây, xã Hưng Nhượng, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29044-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147832,6 +148784,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Hưng Hòa Tây, Xã Hưng Nhượng, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29050-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29050",
+  "unit_name": "Bình Đại",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 2, xã Bình Đại",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 851 963",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố 2, xã Bình Đại, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29050-ubnd-1",
@@ -147878,6 +148864,40 @@
   "address_full": "QL57B, ấp Bình Đại, xã Bình Đại, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29062-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29062",
+  "unit_name": "Phú Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Thạnh, xã Phú Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 853 113",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phú Thạnh, xã Phú Thuận, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29062-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -147920,6 +148940,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Phú Thạnh, xã Phú Thuận, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29077-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29077",
+  "unit_name": "Lộc Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lộc Hòa, xã Lộc Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 855 109",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Lộc Hòa, xã Lộc Thuận, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29077-ubnd-1",
@@ -147966,6 +149020,40 @@
   "address_full": "ấp Lộc Hòa, xã Lộc Thuận, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29083-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29083",
+  "unit_name": "Châu Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Giồng Bông, xã Châu Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 854 102",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Giồng Bông, xã Châu Hưng, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29083-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148008,6 +149096,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Giồng Bông, xã Châu Hưng, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29089-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29089",
+  "unit_name": "Thạnh Trị",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Ao Vuông, xã Thạnh Trị",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 855 147",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Ao Vuông, xã Thạnh Trị, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29089-ubnd-1",
@@ -148054,6 +149176,40 @@
   "address_full": "Ấp Ao Vuông, xã Thạnh Trị, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29104-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29104",
+  "unit_name": "Thạnh Phước",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Long, xã Thạnh Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 884 002",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Tân Long, xã Thạnh Phước, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29104-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148096,6 +149252,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Tân Long, xã Thạnh Phước, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29107-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29107",
+  "unit_name": "Thới Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thới Lợi 1, xã Thới Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 852 763",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Thới Lợi 1, xã Thới Thuận, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29107-ubnd-1",
@@ -148142,6 +149332,40 @@
   "address_full": "ấp Thới Lợi 1, xã Thới Thuận, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29110-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29110",
+  "unit_name": "Ba Tri",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 2, xã Ba Tri",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 850 006",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố 2, xã Ba Tri, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29110-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148184,6 +149408,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "số 3A, đường Trần Hưng Đạo, ấp 2, xã Ba Tri, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29122-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29122",
+  "unit_name": "Mỹ Chánh Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Gò Da, xã Mỹ Chánh Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 858 106",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Gò Da, xã Mỹ Chánh Hòa, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29122-ubnd-1",
@@ -148230,6 +149488,40 @@
   "address_full": "ấp Mỹ Chánh, xã Mỹ Chánh Hòa, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29125-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29125",
+  "unit_name": "Bảo Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thạnh Nghĩa, xã Bảo Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 881 147",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Thạnh Nghĩa, xã Bảo Thạnh, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29125-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148272,6 +149564,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Thạnh Nghĩa, xã Bảo Thạnh, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29137-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29137",
+  "unit_name": "Tân Xuân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Thuận, xã Tân Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 858 813",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phú Thuận, xã Tân Xuân, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29137-ubnd-1",
@@ -148318,6 +149644,40 @@
   "address_full": "ấp Phú Thuận, xã Tân Xuân, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29143-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29143",
+  "unit_name": "An Ngãi Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp An Định 1, xã An Ngãi Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 857 102",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp An Định 1, xã An Ngãi Trung, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29143-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148360,6 +149720,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp An Định 1, xã An Ngãi Trung, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29158-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29158",
+  "unit_name": "An Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Giồng Quéo, xã An Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 857 126",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Giồng Quéo, xã An Hiệp, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29158-ubnd-1",
@@ -148406,6 +149800,40 @@
   "address_full": "ấp Giồng Quéo, xã An Hiệp, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29167-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29167",
+  "unit_name": "Tân Thủy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Bình, xã Tân Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 850 026",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Tân Bình, xã Tân Thủy, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29167-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148443,6 +149871,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Tân Bình, xã Tân Thủy, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29182-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29182",
+  "unit_name": "Thạnh Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố 3, xã Thạnh Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 870 943",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khu phố 3, xã Thạnh Phú, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29182-ubnd-1",
@@ -148489,6 +149951,40 @@
   "address_full": "Số 212/3, Đường Trần Thị Tiết, Ấp Thạnh Trị Hạ, Xã Thạnh Phú, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29191-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29191",
+  "unit_name": "Quới Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Quí Đức B, xã Quới Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 877 145",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Quí Đức B, xã Quới Điền, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29191-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148528,6 +150024,40 @@
   "address_full": "ấp Quí Đức B, xã Quới Điền, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29194-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29194",
+  "unit_name": "Đại Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thạnh A, xã Đại Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 877 101",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Thạnh A, xã Đại Điền, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29194-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148565,6 +150095,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Thạnh A, xã Đại Điền, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29221-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29221",
+  "unit_name": "Thạnh Hải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thạnh Hưng B, xã Thạnh Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 886 015",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Thạnh Hưng B, xã Thạnh Hải, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29221-ubnd-1",
@@ -148611,6 +150175,40 @@
   "address_full": "Ấp Thạnh Thới A, xã Thạnh Hải, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29224-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29224",
+  "unit_name": "An Qui",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp An Hòa, xã An Qui",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 822 215",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp An Hòa, xã An Qui, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29224-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148655,6 +150253,40 @@
   "address_full": "ấp An Hòa, xã An Qui, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29227-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29227",
+  "unit_name": "Thạnh Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Giao Hòa A, xã Thạnh Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02753 876 107",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Giao Hòa A, xã Thạnh Phong, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29227-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148694,6 +150326,40 @@
   "address_full": "ấp Giao Hòa A, xã Thạnh Phong, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29242-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29242",
+  "unit_name": "Trà Vinh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 09 Lê Thánh Tôn, phường Trà Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0949 390 528",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 09 Lê Thánh Tôn, phường Trà Vinh, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29242-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148731,6 +150397,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Số 09 Lê Thánh Tôn, phường Trà Vinh, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29254-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29254",
+  "unit_name": "Nguyệt Hóa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 52, đường Sơn Thông, Khóm 1, phường Nguyệt Hóa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984 647 684",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 52, đường Sơn Thông, Khóm 1, phường Nguyệt Hóa, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29254-ubnd-1",
@@ -148777,6 +150477,40 @@
   "address_full": "Số 25, đường Võ Nguyên Giáp, phường Nguyệt Hóa, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29263-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29263",
+  "unit_name": "Long Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 62, đường 30/4, phường Long Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919 328 528",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 62, đường 30/4, phường Long Đức, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29263-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148814,6 +150548,74 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Số 62, Đường 30/4, khóm Vĩnh Hội, phường Long Đức, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29266-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29266",
+  "unit_name": "Càng Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 3, xã Càng Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0383 399 319",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 3, xã Càng Long, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29275-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29275",
+  "unit_name": "An Trường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 7A, xã An Trường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 575 447",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp 7A, xã An Trường, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29275-ubnd-1",
@@ -148860,6 +150662,40 @@
   "address_full": "ấp 7, xã An Trường, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29278-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29278",
+  "unit_name": "Tân An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Lưu Tư, xã Tân An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0939 987 372",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Lưu Tư, xã Tân An, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29278-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148897,6 +150733,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Lưu Tư, Xã Tân An, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29287-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29287",
+  "unit_name": "Bình Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Nguyệt Lãng A, xã Bình Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 888 339",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Nguyệt Lãng A, xã Bình Phú, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29287-ubnd-1",
@@ -148938,6 +150808,40 @@
   "address_full": "Ấp Nguyệt Lãng A xã Bình Phú tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29302-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29302",
+  "unit_name": "Nhị Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Đon, xã Nhị Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0888 942 929",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Đon, xã Nhị Long, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29302-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -148975,6 +150879,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ủy ban nhân dân xã Nhị Long, ấp Dừa Đỏ, xã Nhị Long, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29308-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29308",
+  "unit_name": "Cầu Kè",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 4, xã Cầu Kè",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0388 674 601",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 4, xã Cầu Kè, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29308-ubnd-1",
@@ -149021,6 +150959,40 @@
   "address_full": "Số 27, Trần Phú, ấp 3, xã Cầu Kè, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29317-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29317",
+  "unit_name": "An Phú Tân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp An Trại, xã An Phú Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0982 995 252",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp An Trại, xã An Phú Tân, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29317-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149063,6 +151035,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp An Trại, xã An Phú Tân, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29329-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29329",
+  "unit_name": "Phong Thạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 1, xã Phong Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0988 654 182",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp 1, xã Phong Thạnh, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29329-ubnd-1",
@@ -149109,6 +151115,40 @@
   "address_full": "Ấp Chợ, xã Phong Thạnh, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29335-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29335",
+  "unit_name": "Tam Ngãi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Ô Chích, xã Tam Ngãi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0987 785 234",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Ô Chích, xã Tam Ngãi, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29335-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149151,6 +151191,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Ô Chích, xã Tam Ngãi, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29341-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29341",
+  "unit_name": "Tiểu Cần",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 4, xã Tiểu Cần",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0977 806 858",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 4, xã Tiểu Cần, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29341-ubnd-1",
@@ -149197,6 +151271,40 @@
   "address_full": "Ấp Cần Chông, xã Tiểu Cần, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29362-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29362",
+  "unit_name": "Hùng Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chợ, xã Hùng Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0962 369 139",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Chợ, xã Hùng Hòa, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29362-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149239,6 +151347,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Rạch Lợp, xã Hùng Hòa, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29365-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29365",
+  "unit_name": "Tập Ngãi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Ngãi Trung, xã Tập Ngãi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0909 218 799",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Ngãi Trung, xã Tập Ngãi, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29365-ubnd-1",
@@ -149285,6 +151427,40 @@
   "address_full": "Ấp Ngãi Trung, xã Tập Ngãi, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29371-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29371",
+  "unit_name": "Tân Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Thành Đông, xã Tân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0901 072 589",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Tân Thành Đông, xã Tân Hòa, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29371-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149327,6 +151503,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp 7, xã Tân Hoà, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29374-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29374",
+  "unit_name": "Châu Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 208, đường 2/9, Khóm 2, xã Châu Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 567 567",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 208, đường 2/9, Khóm 2, xã Châu Thành, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29374-ubnd-1",
@@ -149373,6 +151583,40 @@
   "address_full": "Số 208, đường 2/9, Ấp Đa Lộc, xã Châu Thành, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29386-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29386",
+  "unit_name": "Song Lộc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hòa Lạc C, xã Song Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 896 990",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Hòa Lạc C, xã Song Lộc, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29386-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149415,6 +151659,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Hòa Lạc, xã Song Lộc, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29398-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29398",
+  "unit_name": "Hòa Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 244, đường Hùng Vương nối dài, ấp Đa Cần, phường Hòa Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0839 470 999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 244, đường Hùng Vương nối dài, ấp Đa Cần, phường Hòa Thuận, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29398-ubnd-1",
@@ -149461,6 +151739,40 @@
   "address_full": "Số 151 đường Hùng Vương, khóm Bích Trì, phường Hòa Thuận, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29407-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29407",
+  "unit_name": "Hưng Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Rạch Vồn, xã Hưng Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 599 236",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Rạch Vồn, xã Hưng Mỹ, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29407-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149503,6 +151815,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Rạch Vồn, xã Hưng Mỹ, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29410-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29410",
+  "unit_name": "Hòa Minh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Đại Thôn A, xã Hòa Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0949 214 709",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Đại Thôn A, xã Hòa Minh, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29410-ubnd-1",
@@ -149549,6 +151895,40 @@
   "address_full": "Ấp Đại Thôn A, xã Hòa Minh, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29413-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29413",
+  "unit_name": "Long Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Rạch Gốc, xã Long Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 799 102",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Rạch Gốc, xã Long Hòa, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29413-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149591,6 +151971,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Rạch Gốc, xã Long Hòa, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29416-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29416",
+  "unit_name": "Cầu Ngang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm Minh Thuận A, xã Cầu Ngang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0917 455 315",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm \"(TT Cầu Ngang cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm Minh Thuận A, xã Cầu Ngang, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29416-ubnd-1",
@@ -149637,6 +152051,40 @@
   "address_full": "Ấp Minh Thuận A, Xã Cầu Ngang, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29419-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29419",
+  "unit_name": "Mỹ Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm II, xã Mỹ Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0984 132 756",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm \"(TT Mỹ Long cũ)\".",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm II, xã Mỹ Long, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29419-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149679,6 +152127,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Bến Đáy, xã Mỹ Long, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29431-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29431",
+  "unit_name": "Vinh Kim",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chà Và, xã Vinh Kim",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0389 771 224",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Chà Và, xã Vinh Kim, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29431-ubnd-1",
@@ -149725,6 +152207,40 @@
   "address_full": "Ấp Chà Và, xã Vinh Kim, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29446-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29446",
+  "unit_name": "Nhị Trường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Nô Lựa A, xã Nhị Trường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0974 829 849",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Nô Lựa A, xã Nhị Trường, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29446-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149769,6 +152285,40 @@
   "address_full": "Ấp Nô Lựa A, xã Nhị Trường, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29455-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29455",
+  "unit_name": "Hiệp Mỹ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chợ, xã Hiệp Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0979 179 046",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Chợ, xã Hiệp Mỹ, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29455-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149806,6 +152356,74 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Ô Lắc, Xã Hiệp Mỹ, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29461-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29461",
+  "unit_name": "Trà Cú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 5, xã Trà Cú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 875 070",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 5, xã Trà Cú, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29467-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29467",
+  "unit_name": "Tập Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Đông Sơn, xã Tập Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0294 879 090",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Đông Sơn, xã Tập Sơn, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29467-ubnd-1",
@@ -149852,6 +152470,40 @@
   "address_full": "ấp Ô, xã Tập Sơn, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29476-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29476",
+  "unit_name": "Lưu Nghiệp Anh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chợ, xã Lưu Nghiệp Anh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 871 007",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Chợ, xã Lưu Nghiệp Anh, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29476-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149894,6 +152546,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Chợ, xã Lưu Nghiệp Anh, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29489-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29489",
+  "unit_name": "Hàm Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vàm Ray A, xã Hàm Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 696 488",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Vàm Ray A, xã Hàm Giang, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29489-ubnd-1",
@@ -149940,6 +152626,40 @@
   "address_full": "Ấp Vàm Ray, xã Hàm Giang, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29491-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29491",
+  "unit_name": "Đại An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chợ, xã Đại An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 878 137",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Chợ, xã Đại An, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29491-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -149982,6 +152702,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Chợ, xã Đại An, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29497-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29497",
+  "unit_name": "Đôn Châu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chợ, xã Đôn Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0907 078 786",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Chợ, xã Đôn Châu, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29497-ubnd-1",
@@ -150028,6 +152782,40 @@
   "address_full": "ấp Chợ, xã Đôn Châu, tỉnh Vinh Long, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29506-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29506",
+  "unit_name": "Long Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chợ, xã Long Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 671 133",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Chợ, xã Long Hiệp, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29506-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150065,6 +152853,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Chợ, xã Long Hiệp, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29512-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29512",
+  "unit_name": "Duyên Hải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 1, phường Duyên Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0367 269 789",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 1, phường Duyên Hải, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29512-ubnd-1",
@@ -150111,6 +152933,40 @@
   "address_full": "Số 14, Đường 3/2, Khóm 1, Phường Duyên Hải, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29513-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29513",
+  "unit_name": "Long Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 3, xã Long Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0386 939 495",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 3, xã Long Thành, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29513-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150153,6 +153009,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp 3, xã Long Thành, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29516-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29516",
+  "unit_name": "Trường Long Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 1, phường Trường Long Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0988 003 041",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 1, phường Trường Long Hòa, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29516-ubnd-1",
@@ -150199,6 +153089,40 @@
   "address_full": "Số 265, khóm Bến Giá, phường Trường Long Hòa, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29518-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29518",
+  "unit_name": "Long Hữu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 17, xã Long Hữu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0919 895 656",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp 17, xã Long Hữu, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29518-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150243,6 +153167,40 @@
   "address_full": "ấp 17, xã Long Hữu, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29530-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29530",
+  "unit_name": "Ngũ Lạc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Mé Láng, xã Ngũ Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 737 303",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Mé Láng, xã Ngũ Lạc, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29530-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150280,6 +153238,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Mé Láng, xã Ngũ Lạc, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29533-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29533",
+  "unit_name": "Long Vĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Kinh Đào, xã Long Vĩnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 738 005",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Kinh Đào, xã Long Vĩnh, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29533-ubnd-1",
@@ -150326,6 +153318,40 @@
   "address_full": "Ấp Kinh Đào, xã Long Vĩnh, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29536-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29536",
+  "unit_name": "Đông Hải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Định An, xã Đông Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02943 830 023",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Định An, xã Đông Hải, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29536-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150368,6 +153394,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Định An, xã Đông Hải, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29551-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29551",
+  "unit_name": "Long Châu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 8, đường Võ Văn Kiệt, phường Long Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 823 446",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 8, đường Võ Văn Kiệt, phường Long Châu, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29551-ubnd-1",
@@ -150414,6 +153474,40 @@
   "address_full": "Số 08 đường Võ Văn Kiệt, phường Long Châu, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29557-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29557",
+  "unit_name": "Phước Hậu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 54, đường Mậu Thân, phường Phước Hậu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 888 138",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 54, đường Mậu Thân, phường Phước Hậu, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29557-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150458,6 +153552,40 @@
   "address_full": "54 Mậu Thân, Phường Phước Hậu, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29566-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29566",
+  "unit_name": "Tân Ngãi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm Tân Phú, phường Tân Ngãi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 823 954",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm Tân Phú, phường Tân Ngãi, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29566-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150495,6 +153623,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "38D Khóm Tân Phú, Phường Tân Ngãi, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29584-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29584",
+  "unit_name": "An Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Thuận 1, xã An Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 859 901",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Bình Thuận 1, xã An Bình, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29584-ubnd-1",
@@ -150541,6 +153703,74 @@
   "address_full": "Ấp Hòa Ninh, xã An Bình, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29590-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29590",
+  "unit_name": "Thanh Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm Thanh Mỹ 1, phường Thanh Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 850 331",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm Thanh Mỹ 1, phường Thanh Đức, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29593-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29593",
+  "unit_name": "Tân Hạnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 39/13, khóm Tân An, phường Tân Hạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 811 345",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 39/13, khóm Tân An, phường Tân Hạnh, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29593-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150583,6 +153813,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Số 39/13 Khóm Tân An, phường Tân Hạnh, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29602-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29602",
+  "unit_name": "Long Hồ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 5, xã Long Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 850 348",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 5, xã Long Hồ, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29602-ubnd-1",
@@ -150629,6 +153893,40 @@
   "address_full": "ấp Phú Đức, xã Long Hồ, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29611-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29611",
+  "unit_name": "Phú Quới",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Long A, xã Phú Quới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 811 124",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phú Long A, xã Phú Quới, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29611-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150671,6 +153969,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Phú Long A, xã Phú Quới, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29623-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29623",
+  "unit_name": "Nhơn Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Chợ, xã Nhơn Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 849 915",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Chợ, xã Nhơn Phú, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29623-ubnd-1",
@@ -150717,6 +154049,40 @@
   "address_full": "Ấp Chợ, xã Nhơn Phú, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29638-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29638",
+  "unit_name": "Bình Phước",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Bình Tịnh B, xã Bình Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 840 287",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Bình Tịnh B, xã Bình Phước, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29638-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150759,6 +154125,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Phước Trinh, xã Bình Phước, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29641-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29641",
+  "unit_name": "Cái Nhum",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 1, xã Cái Nhum",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 840 941",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 1, xã Cái Nhum, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29641-ubnd-1",
@@ -150805,6 +154205,40 @@
   "address_full": "Khóm 1, xã Cái Nhum, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29653-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29653",
+  "unit_name": "Tân Long Hội",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Hiệp, xã Tân Long Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 933 260",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Tân Hiệp, xã Tân Long Hội, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29653-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150842,6 +154276,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Tân Hiệp, xã Tân Long Hội, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29659-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29659",
+  "unit_name": "Trung Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 2, xã Trung Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 871 274",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 2, xã Trung Thành, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29659-ubnd-1",
@@ -150888,6 +154356,40 @@
   "address_full": "Ấp Trung Thành, xã Trung Thành, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29668-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29668",
+  "unit_name": "Quới An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vàm An, xã Quới An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0909 142 248",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Vàm An, xã Quới An, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29668-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -150930,6 +154432,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Vàm An, xã Quới An, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29677-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29677",
+  "unit_name": "Quới Thiện",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thái Bình, xã Quới Thiện",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 980 632",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Thái Bình, xã Quới Thiện, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29677-ubnd-1",
@@ -150976,6 +154512,40 @@
   "address_full": "ấp Thái Bình xã Quới Thiện tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29683-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29683",
+  "unit_name": "Trung Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Rạch Ngay, xã Trung Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0354 485 098",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Rạch Ngay, xã Trung Hiệp, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29683-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151020,6 +154590,40 @@
   "address_full": "Ấp Mướp Sát, xã Trung Hiệp, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29698-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29698",
+  "unit_name": "Trung Ngãi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Giồng Ké, xã Trung Ngãi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 870 403",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Giồng Ké, xã Trung Ngãi, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29698-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151057,6 +154661,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Giồng Ké, xã Trung Ngãi, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29701-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29701",
+  "unit_name": "Hiếu Phụng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Cường, xã Hiếu Phụng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 987 550",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phú Cường, xã Hiếu Phụng, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29701-ubnd-1",
@@ -151103,6 +154741,40 @@
   "address_full": "ấp Phú Cường xã Hiếu Phụng tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29713-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29713",
+  "unit_name": "Hiếu Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hiếu Xuân Tây, xã Hiếu Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 874 078",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Hiếu Xuân Tây, xã Hiếu Thành, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29713-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151145,6 +154817,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Hiếu Xuân, xã Hiếu Thành, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29719-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29719",
+  "unit_name": "Tam Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 1, xã Tam Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 711 773",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 1, xã Tam Bình, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29719-ubnd-1",
@@ -151191,6 +154897,40 @@
   "address_full": "Đường Lưu Văn Liệt, Ấp 1, xã Tam Bình, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29728-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29728",
+  "unit_name": "Cái Ngang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 5B, xã Cái Ngang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 718 021",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp 5B, xã Cái Ngang, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29728-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151233,6 +154973,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Rạch Gỗ, xã Cái Ngang, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29734-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29734",
+  "unit_name": "Hòa Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp 2A, xã Hòa Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 860 556",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp 2A, xã Hòa Hiệp, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29734-ubnd-1",
@@ -151279,6 +155053,40 @@
   "address_full": "ấp Hòa Thuận, xã Hòa Hiệp, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29740-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29740",
+  "unit_name": "Song Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Phú Trường Yên, xã Song Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 864 228",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Phú Trường Yên, xã Song Phú, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29740-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151316,6 +155124,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Phú Trường Yên, xã Song Phú, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29767-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29767",
+  "unit_name": "Ngãi Tứ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp An Phú Tân, xã Ngãi Tứ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 719 888",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp An Phú Tân, xã Ngãi Tứ, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29767-ubnd-1",
@@ -151362,6 +155204,40 @@
   "address_full": "Ấp An Phú Tân, xã Ngãi Tứ, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29770-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29770",
+  "unit_name": "Cái Vồn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khóm 1, phường Cái Vồn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 543 567",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Khóm 1, phường Cái Vồn, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29770-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151404,6 +155280,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Khóm 1, Phường Cái vồn, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29771-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29771",
+  "unit_name": "Bình Minh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 194, đường Nguyễn Văn Thảnh, Khóm 5, phường Bình Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 891 990",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 194, đường Nguyễn Văn Thảnh, Khóm 5, phường Bình Minh, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29771-ubnd-1",
@@ -151450,6 +155360,40 @@
   "address_full": "số 194, đường Nguyễn Văn Thảnh, phường Bình Minh, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29785-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29785",
+  "unit_name": "Tân Lược",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Tân Vĩnh, xã Tân Lược",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 754 666",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Tân Vĩnh, xã Tân Lược, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29785-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151492,6 +155436,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ẤP Tân Vĩnh, xã Tân Lược, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29788-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29788",
+  "unit_name": "Mỹ Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Hòa Thới, xã Mỹ Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0909 101 114",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Hòa Thới, xã Mỹ Thuận, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29788-ubnd-1",
@@ -151538,6 +155516,40 @@
   "address_full": "ấp Hòa Thới, xã Mỹ Thuận, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29800-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29800",
+  "unit_name": "Tân Quới",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Thành Quới, xã Tân Quới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 766 226",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Thành Quới, xã Tân Quới, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29800-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151580,6 +155592,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "ấp Thành Quới, xã Tân Quới, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29812-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29812",
+  "unit_name": "Đông Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 13, Đông Hậu, phường Đông Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 890 101",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Tổ 13, Đông Hậu, phường Đông Thành, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29812-ubnd-1",
@@ -151626,6 +155672,40 @@
   "address_full": "Tổ 11, khóm Đông Hậu, phường Đông Thành, Tỉnh Vĩnh Long"
  },
  {
+  "office_id": "29821-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29821",
+  "unit_name": "Trà Ôn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 180, đường 30/4, Khu 5, xã Trà Ôn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 772 200",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Số 180, đường 30/4, Khu 5, xã Trà Ôn, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29821-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151668,6 +155748,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "số 180, đường 30/4, xã Trà Ôn, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29830-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29830",
+  "unit_name": "Hòa Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Ngãi Hòa, xã Hòa Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 722 228",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Ngãi Hòa, xã Hòa Bình, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29830-ubnd-1",
@@ -151714,6 +155828,40 @@
   "address_full": "Ủy ban nhân dân xã Hòa Bình (ấp Hiệp Hòa, xã Hòa Bình, tỉnh Vĩnh Long)"
  },
  {
+  "office_id": "29836-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29836",
+  "unit_name": "Trà Côn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Trà Ngoa, xã Trà Côn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "0918 639 833",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Trà Ngoa, xã Trà Côn, Tỉnh Vĩnh Long"
+ },
+ {
   "office_id": "29836-ubnd-1",
   "level": "xa",
   "province_code": "86",
@@ -151756,6 +155904,40 @@
   },
   "province_name": "Vĩnh Long",
   "address_full": "Ấp Trà Ngoa, xã Trà Côn, Tỉnh Vĩnh Long"
+ },
+ {
+  "office_id": "29845-hcc-1",
+  "level": "xa",
+  "province_code": "86",
+  "unit_code": "29845",
+  "unit_name": "Vĩnh Xuân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Ấp Vĩnh Trinh, xã Vĩnh Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "02703 884 237",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "vl-ttpvhcc-124-2025",
+    "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Vĩnh Long",
+  "address_full": "Ấp Vĩnh Trinh, xã Vĩnh Xuân, Tỉnh Vĩnh Long"
  },
  {
   "office_id": "29845-ubnd-1",

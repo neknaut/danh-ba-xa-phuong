@@ -173,6 +173,7 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 | Hải Phòng | Báo Hải Phòng "Địa chỉ cụ thể của công an 114 xã, phường, đặc khu" (8/7/2025) | 109 công an xã | Thành Đông, Thiên Hương còn ghi "(cũ)"; Thạch Khôi bị cắt ("phường Thạch"); Quyết Thắng viết "Quết Thắng"; Nam Đồ Sơn ghi địa chỉ ở phường Dương Kinh |
 | Đồng Tháp | Báo Ấp Bắc "Địa chỉ và số điện thoại 102 Công an xã, phường" (9/7/2025) | 98 công an xã | Ba Sao, Mỹ Hiệp, Thanh Hòa chỉ ghi tên xã, phường; Tân Phú Trung ghi thêm "(trụ sở: ấp Tân Phú...)" |
 | Cao Bằng | Danh sách trụ sở 56 xã, phường kèm Thông báo 1826/TB-UBND ngày 20/6/2025 (ảnh trên báo Cao Bằng 29/6/2025) | 0 | Mọi ô ghi "Trụ sở UBND phường/xã X, thành phố/huyện Y" theo địa giới cũ |
+| Vĩnh Long | Đồ họa "Địa chỉ trụ sở và số điện thoại đường dây nóng của TTPVHCC cấp tỉnh, cấp xã" (báo Vĩnh Long 4/7/2025, ảnh đã chỉnh) | 123 TTPVHCC xã | Lục Sĩ Thành: báo viết "Lục Sỹ Thành" |
 | An Giang | Báo Đại biểu Nhân dân "Chi tiết địa chỉ 102 xã, phường và 3 đặc khu" (2/7/2025) | 0 | Gần như mọi dòng ghi "trụ sở UBND xã X (cũ/hiện nay)"; vài phường có số nhà nhưng tả theo trụ sở cũ |
 | Khánh Hòa | Phụ lục Thông báo 253/TB-UBND ngày 27/6/2025 (ảnh trong bài Tuổi Trẻ 28/6/2025) | 0 | Mọi ô ghi "Trụ sở UBND phường/xã X cũ (địa chỉ theo địa giới cũ)" |
 | An Giang, Hà Tĩnh | Bài Tuổi Trẻ 25–30/6/2025 | 0 | Chỉ ghi "trụ sở đặt tại xã X hiện nay" |
