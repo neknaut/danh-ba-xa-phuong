@@ -50535,7 +50535,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "27058-cong_an-1"
+     "27058-cong_an-1",
+     "27058-hcc-1",
+     "27058-ubnd-1"
     ]
    },
    {
@@ -51109,7 +51111,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "27457-cong_an-1"
+     "27457-cong_an-1",
+     "27457-ubnd-1"
     ]
    },
    {
