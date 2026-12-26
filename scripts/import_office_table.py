@@ -99,6 +99,8 @@ TABLES = [
     ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/vnn-hcm-binhduong-2025.csv", "vnn-hcm-binhduong-2025", {}, {"keep_other": True}),
     ("56", "56-khanh-hoa.csv", "56-khanh-hoa/tb-kh-tru-so-259-2025.csv", "kh-tru-so-259-2025", {}, {"keep_other": True, "drop_cu": True}),
     ("08", "08-tuyen-quang.csv", "08-tuyen-quang/tb-tq-ttpvhcc-08-2025.csv", "tq-ttpvhcc-08-2025", {}, {"keep_other": True}),
+    ("91", "91-an-giang.csv", "91-an-giang/cv-ag-tru-so-2002-2025.csv", "ag-tru-so-2002-2025", {}, {"keep_other": True, "drop_cu": True, "own_unit_only": True}),
+    ("37", "37-ninh-binh.csv", "37-ninh-binh/tb-nb-ttpvhcc-156-2026.csv", "nb-ttpvhcc-156-2026", {}, {"keep_other": True}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
@@ -141,10 +143,16 @@ def clean(addr, province_name):
     return re.sub(r"\s*,\s*,", ",", addr).strip(" ,.")
 
 
+def own_unit_bad(addr, unit_name):
+    """Địa chỉ không ghi xã, phường, đặc khu nào, hoặc ghi tên khác với đơn vị của dòng."""
+    names = re.findall(r"\b(?:xã|phường|đặc khu)\s+([^,()]+)", addr, re.I)
+    return not names or any(norm_name(x) != norm_name(unit_name) for x in names)
+
+
 def run(code, out_name, raw, source_id, alias, opts, provinces, units):
     """opts (không bắt buộc): cols = đổi tên cột của bản chép sang cột chuẩn; keep = (cột, {giá trị:
     ghi chú}) chỉ nạp dòng có giá trị đó; phone_note = ghi chú thêm cho dòng có số điện thoại;
-    paren_note = coi "(trụ sở ...)" cuối địa chỉ là ghi chú dù không ghi "cũ"; old_mid = bỏ (và in ra) địa chỉ còn "(... cũ)" ở giữa; drop_cu = bỏ (và in ra) địa chỉ còn chữ "cũ" ở bất kỳ đâu; keep_other = office_id đã có từ nguồn khác
+    paren_note = coi "(trụ sở ...)" cuối địa chỉ là ghi chú dù không ghi "cũ"; old_mid = bỏ (và in ra) địa chỉ còn "(... cũ)" ở giữa; drop_cu = bỏ (và in ra) địa chỉ còn chữ "cũ" ở bất kỳ đâu; own_unit_only = bỏ (và in ra) địa chỉ không ghi tên xã, phường hoặc ghi tên khác với đơn vị của dòng; keep_other = office_id đã có từ nguồn khác
     với địa chỉ khác thì giữ dòng đã có, bỏ dòng của bảng này và in ra."""
     prov = provinces[code]
     by_name = {norm_name(u["unit_name"]): u for u in units.values() if u["province_code"] == code}
@@ -215,7 +223,8 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
                 skipped.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
             if ((opts.get("old_mid") and OLD_MID_RE.search(addr)) or (opts.get("drop_cu") and re.search(r"\bcũ\b", addr, re.I))
-                    or list(old_unit_names(addr, code, units))):
+                    or list(old_unit_names(addr, code, units))
+                    or (opts.get("own_unit_only") and not top and own_unit_bad(addr, u["unit_name"]))):
                 skipped.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
             if address_lacks_detail(addr, set(by_name) | {norm_name(pname)}):
