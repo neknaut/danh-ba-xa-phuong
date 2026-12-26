@@ -90107,6 +90107,40 @@
   "address_full": "Thôn Cầu, xã Xuân Bình, Tỉnh Thanh Hóa"
  },
  {
+  "office_id": "16177-ubnd-1",
+  "level": "xa",
+  "province_code": "38",
+  "unit_code": "16177",
+  "unit_name": "Xuân Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bãi Trành, Xã Xuân Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://xuanbinh.thanhhoa.gov.vn/lien-he",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-38-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-38-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Thanh Hóa",
+  "address_full": "Thôn Bãi Trành, Xã Xuân Bình, Tỉnh Thanh Hóa"
+ },
+ {
   "office_id": "16186-cong_an-1",
   "level": "xa",
   "province_code": "38",
