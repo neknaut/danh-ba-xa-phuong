@@ -83,7 +83,7 @@ python scripts/export_domain.py villages --out ./exports
 
 ## Hiện có gì
 
-Cập nhật 24/12/2026. Chi tiết theo tỉnh: [COVERAGE.md](COVERAGE.md). Ô trống nghĩa là **chưa
+Cập nhật 26/12/2026. Chi tiết theo tỉnh: [COVERAGE.md](COVERAGE.md). Ô trống nghĩa là **chưa
 có nguồn**; dự án không điền giá trị đoán.
 
 | Phần | Tình trạng |
@@ -94,8 +94,8 @@ có nguồn**; dự án không điền giá trị đoán.
 | Đơn vị hải đảo (`is_island`) | ✅ 21 đơn vị (Công văn 10996/BNV-CQĐP) |
 | Ranh giới, diện tích | 🟡 34/34 tỉnh, 3.320/3.321 xã (có quần đảo Hoàng Sa, Trường Sa) từ OpenStreetMap; hình tỉnh ghép từ hình xã; diện tích tính từ hình, không phải số chính thức |
 | Tên thôn, tổ dân phố | 🟡 47.983 tên ở 3.318/3.321 đơn vị cấp xã. 18.203 dòng có nguồn ngoài bảng tổng hợp. Hà Tĩnh, Thanh Hóa và Hải Phòng không còn tên dùng nguồn tạm. Còn 29.780 dòng `compiled_list` ở 31 tỉnh, thành. Cồn Cỏ không tổ chức thôn, tổ dân phố theo Quyết định 3972/QĐ-UBND. Hoàng Sa và Trường Sa chưa có dòng tên trong repo. [Đối chiếu ngày 24/12/2026](docs/doi-chieu-thon-2026-12-24.md) |
-| Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 1.349 xã; công an 1.013; UBND 1.707 (chỉ tính địa chỉ có số nhà, đường, thôn, tổ hoặc khu) |
-| Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 162/350; trung tâm phục vụ hành chính công 19 tỉnh; Công an tỉnh 24; UBND tỉnh 30 |
+| Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 2.191 xã; công an 1.963; UBND 2.280, trên 3.321 (chỉ tính địa chỉ có số nhà, đường, thôn, tổ hoặc khu) |
+| Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 210/350; trung tâm phục vụ hành chính công 30 tỉnh; Công an tỉnh 27; UBND tỉnh 31 |
 
 Chỉ nạp địa chỉ ghi theo địa giới sau 1/7/2025. Nguồn còn ghi quận, huyện, thị trấn thì dòng đó
 để trống, chờ nguồn mới.
@@ -140,7 +140,7 @@ python -m unittest discover -s tests        # kiểm thử
 
 ## Đóng góp
 
-Ưu tiên hiện tại: đối chiếu tên thôn, bổ sung lịch sử xã và xác minh địa chỉ cơ quan.
+Ưu tiên hiện tại: đối chiếu tên thôn, bổ sung lịch sử xã và xác minh địa chỉ cơ quan. Chỗ còn thiếu nhiều nhất (UBND, trung tâm phục vụ hành chính công và công an xã ở một số tỉnh) kèm lý do nằm ở [mục độ phủ còn thiếu](docs/nguon-da-biet.md#độ-phủ-còn-thiếu-rà-26122026-utc).
 
 [Báo sai](../../issues/new?template=bao-sai.yml) ·
 [Thêm cơ quan](../../issues/new?template=them-co-quan.yml) ·

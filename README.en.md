@@ -83,7 +83,7 @@ python scripts/export_domain.py villages --out ./exports
 
 ## Coverage
 
-As of 24 December 2026. Per province: [COVERAGE.md](COVERAGE.md). An empty cell means **no
+As of 26 December 2026. Per province: [COVERAGE.md](COVERAGE.md). An empty cell means **no
 source yet**; nothing is guessed.
 
 | Part | Status |
@@ -93,8 +93,8 @@ source yet**; nothing is guessed.
 | Postal codes | 🟡 3,319 of 3,321 communes (Decision 2334/QĐ-BKHCN) |
 | Island units (`is_island`) | ✅ 21 units |
 | Boundaries, area | 🟡 34/34 provinces, 3,320/3,321 communes (including the Hoàng Sa and Trường Sa archipelagos) from OpenStreetMap; province shapes merged from commune shapes; area computed from shapes, not official |
-| Commune offices | 🟡 Public service centers 1,349 communes; police 1,013; People's Committees 1,707 (only addresses with a house number, street, hamlet or block) |
-| Province offices | 🟡 Provincial tax 31/34; local tax units (Thuế cơ sở) 162/350; public service centers in 19 provinces; provincial police 24; provincial People's Committee 30 |
+| Commune offices | 🟡 Public service centers 2,191 communes; police 1,963; People's Committees 2,280, of 3,321 (only addresses with a house number, street, hamlet or block) |
+| Province offices | 🟡 Provincial tax 31/34; local tax units (Thuế cơ sở) 210/350; public service centers in 30 provinces; provincial police 27; provincial People's Committee 31 |
 
 Only addresses written in the post-1 July 2025 divisions are loaded.
 
