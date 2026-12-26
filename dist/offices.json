@@ -157787,6 +157787,64 @@
   "address_full": "171 Hoàng Hoa Thám, phường Vũng Tàu, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26506-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26506",
+  "unit_name": "Vũng Tàu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "87-89 đường Lý Thường Kiệt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND TP Vũng Tàu cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-vungtau-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "87-89 đường Lý Thường Kiệt, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26506-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26506",
+  "unit_name": "Vũng Tàu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "87-89 đường Lý Thường Kiệt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND TP Vũng Tàu cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-vungtau-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "87-89 đường Lý Thường Kiệt, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26526-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -157814,6 +157872,64 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "603A Nguyễn An Ninh, phường Tam Thắng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26526-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26526",
+  "unit_name": "Tam Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "603 đường Nguyễn An Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND phường Nguyễn An Ninh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-vungtau-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "603 đường Nguyễn An Ninh, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26526-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26526",
+  "unit_name": "Tam Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "603 đường Nguyễn An Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND phường Nguyễn An Ninh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-vungtau-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "603 đường Nguyễn An Ninh, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26536-cong_an-1",
@@ -157845,6 +157961,64 @@
   "address_full": "136 Thanh Tịnh, phường Rạch Dừa, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26536-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26536",
+  "unit_name": "Rạch Dừa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "138 đường Thanh Tịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND Phường 10 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-vungtau-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "138 đường Thanh Tịnh, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26536-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26536",
+  "unit_name": "Rạch Dừa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "138 đường Thanh Tịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND Phường 10 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-vungtau-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "138 đường Thanh Tịnh, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26542-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -157872,6 +158046,64 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "05 Nguyễn Gia Thiều, phường Phước Thắng, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26542-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26542",
+  "unit_name": "Phước Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "7A đường Nguyễn Gia Thiều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND Phường 12 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-vungtau-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "7A đường Nguyễn Gia Thiều, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26542-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26542",
+  "unit_name": "Phước Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "7A đường Nguyễn Gia Thiều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND Phường 12 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-vungtau-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "7A đường Nguyễn Gia Thiều, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26545-cong_an-1",
@@ -159136,6 +159368,64 @@
   "address_full": "409 Võ Thị Sáu, Khu phố Long Tân, xã Long Điền, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "26659-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26659",
+  "unit_name": "Long Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "1939 Quốc lộ 55",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trung tâm hành chính huyện Long Điền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-longdat-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "1939 Quốc lộ 55, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26659-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26659",
+  "unit_name": "Long Điền",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "1939 Quốc lộ 55",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trung tâm hành chính huyện Long Điền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-longdat-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "1939 Quốc lộ 55, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "26662-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -159163,6 +159453,64 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "Ấp Hải Lâm, xã Long Hải, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26662-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26662",
+  "unit_name": "Long Hải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "45 Hương lộ 5, ấp Phước Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Phước Tỉnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-longdat-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "45 Hương lộ 5, ấp Phước Lợi, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26662-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26662",
+  "unit_name": "Long Hải",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "45 Hương lộ 5, ấp Phước Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND xã Phước Tỉnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-longdat-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "45 Hương lộ 5, ấp Phước Lợi, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26680-cong_an-1",
@@ -159226,6 +159574,35 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "Đường Lê Hồng Phong, ấp Hiệp Hòa, xã Đất Đỏ, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "26680-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "26680",
+  "unit_name": "Đất Đỏ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tỉnh lộ 44B, khu phố Hiệp Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: UBND: trụ sở UBND huyện Long Đất cũ; Trung tâm: trụ sở Bộ phận một cửa UBND huyện Long Đất cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-longdat-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "Tỉnh lộ 44B, khu phố Hiệp Hòa, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "26686-cong_an-1",
@@ -161474,6 +161851,35 @@
   "address_full": "387A Trường Chinh, phường Tân Bình, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27004-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27004",
+  "unit_name": "Tân Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "387A Trường Chinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND quận Tân Bình cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-tru-so-moi-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "387A Trường Chinh, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27007-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -162718,6 +163124,64 @@
   "address_full": "258F Lê Hồng Phong, phường Chợ Quán, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27301-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27301",
+  "unit_name": "Chợ Quán",
+  "office_type": "hcc",
+  "name": "",
+  "address": "53A Trần Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trung tâm: trụ sở UBND Phường 4 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-tru-so-moi-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "53A Trần Phú, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27301-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27301",
+  "unit_name": "Chợ Quán",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "211 An Dương Vương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trung tâm: trụ sở UBND Phường 4 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-tru-so-moi-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "211 An Dương Vương, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27316-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -162781,6 +163245,35 @@
   "address_full": "45 Phước Hưng, phường An Đông, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27316-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27316",
+  "unit_name": "An Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "203 An Dương Vương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: UBND: trụ sở UBND Quận 5 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-tru-so-moi-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "203 An Dương Vương, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27343-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -162808,6 +163301,35 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "208A-B-C-D-E Hồng Bàng, phường Chợ Lớn, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27343-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27343",
+  "unit_name": "Chợ Lớn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "527 Hồng Bàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở UBND Phường 14 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-hcm-tru-so-moi-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "527 Hồng Bàng, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27349-cong_an-1",

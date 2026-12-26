@@ -49231,7 +49231,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "26506-cong_an-1"
+     "26506-cong_an-1",
+     "26506-hcc-1",
+     "26506-ubnd-1"
     ]
    },
    {
@@ -49249,7 +49251,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "26526-cong_an-1"
+     "26526-cong_an-1",
+     "26526-hcc-1",
+     "26526-ubnd-1"
     ]
    },
    {
@@ -49267,7 +49271,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "26536-cong_an-1"
+     "26536-cong_an-1",
+     "26536-hcc-1",
+     "26536-ubnd-1"
     ]
    },
    {
@@ -49285,7 +49291,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "26542-cong_an-1"
+     "26542-cong_an-1",
+     "26542-hcc-1",
+     "26542-ubnd-1"
     ]
    },
    {
@@ -49617,7 +49625,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "26659-cong_an-1"
+     "26659-cong_an-1",
+     "26659-hcc-1",
+     "26659-ubnd-1"
     ]
    },
    {
@@ -49635,7 +49645,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "26662-cong_an-1"
+     "26662-cong_an-1",
+     "26662-hcc-1",
+     "26662-ubnd-1"
     ]
    },
    {
@@ -49654,7 +49666,8 @@
     "updated_by": "",
     "offices": [
      "26680-cong_an-1",
-     "26680-hcc-1"
+     "26680-hcc-1",
+     "26680-ubnd-1"
     ]
    },
    {
@@ -50425,7 +50438,8 @@
     "updated_by": "",
     "offices": [
      "27004-cong_an-1",
-     "27004-hcc-1"
+     "27004-hcc-1",
+     "27004-ubnd-1"
     ]
    },
    {
@@ -50908,7 +50922,9 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "27301-cong_an-1"
+     "27301-cong_an-1",
+     "27301-hcc-1",
+     "27301-ubnd-1"
     ]
    },
    {
@@ -50927,7 +50943,8 @@
     "updated_by": "",
     "offices": [
      "27316-cong_an-1",
-     "27316-hcc-1"
+     "27316-hcc-1",
+     "27316-ubnd-1"
     ]
    },
    {
@@ -50945,7 +50962,8 @@
     "source_id": "nso-1027-2025",
     "updated_by": "",
     "offices": [
-     "27343-cong_an-1"
+     "27343-cong_an-1",
+     "27343-hcc-1"
     ]
    },
    {
