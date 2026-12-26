@@ -94,6 +94,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17230-hcc-1,xa,40,17230,Bình Chuẩn,hcc,,"bản Tông, xã Bình Chuẩn",,,0972304707,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Bình Chuẩn (cũ)
 17239-hcc-1,xa,40,17239,Mậu Thạch,hcc,,"Bản Đồng Tâm, xã Mậu Thạch",,,0915797289,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Thạch Ngàn (cũ)
 17242-hcc-1,xa,40,17242,Cam Phục,hcc,,"Bản Phục, xã Cam Phục",,,0854880388,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Đôn Phục (cũ)
+17242-ubnd-1,xa,40,17242,Cam Phục,ubnd,,"Bản Phục, xã Cam Phục",,,,,https://camphuc.nghean.gov.vn/danh-ba-dien-thoai,,,,,trang-xa-40-2026,2026-12-26,transcribed,"Trang danh bạ ghi địa chỉ chung của Đảng ủy, HĐND, UBND xã"
 17248-hcc-1,xa,40,17248,Châu Khê,hcc,,"thôn Khe Choang, xã châu khê",,,0943862726,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Châu Khê
 17254-hcc-1,xa,40,17254,Con Cuông,hcc,,"Khối 2, xã Con Cuông",,,0869884688,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Con Cuông (cũ)
 17263-hcc-1,xa,40,17263,Môn Sơn,hcc,,"bản Thái Sơn 1, xã Môn Sơn",,,0985727366,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Môn Sơn (cũ)
@@ -103,6 +104,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 17272-ubnd-1,xa,40,17272,Tân Phú,ubnd,,"Xóm Tân Thái, xã Tân Phú",,,,tanphu@nghean.gov.vn,https://tanphu.nghean.gov.vn,,,,,trang-xa-40-2026,2026-12-23,transcribed,
 17284-hcc-1,xa,40,17284,Nghĩa Đồng,hcc,,"xóm 06, xã Nghĩa Đồng",,,0986230237,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17287-hcc-1,xa,40,17287,Tiên Đồng,hcc,,,,,0941189777,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi địa chỉ ở xã Đồng Văn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Xóm Tiến Đồng, xã Đồng Văn); chưa nạp."
+17287-ubnd-1,xa,40,17287,Tiên Đồng,ubnd,,"Xóm Tân Diên, xã Tiên Đồng",,,,tiendong@nghean.gov.vn,https://tiendong.nghean.gov.vn/danh-ba-dien-thoai,,,,,trang-xa-40-2026,2026-12-26,transcribed,Trang danh bạ ghi địa chỉ mục HĐND - UBND xã
 17305-hcc-1,xa,40,17305,Tân An,hcc,,"xóm Thị Tứ, xã Tân An",,,0919525037,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,
 17329-cong_an-1,xa,40,17329,Anh Sơn,cong_an,,"Tổ dân số 3, xã Anh Sơn",,,,,,,,,,na-ca-cancuoc-2025,2026-12-25,transcribed,"Địa điểm thu nhận căn cước, định danh điện tử."
 17329-hcc-1,xa,40,17329,Anh Sơn,hcc,,Tổ dân phố 3 xã Anh Sơn,,,0852487892,,,,,,,na-ttpvhcc-513-2025,2026-12-23,transcribed,"Văn bản ghi thêm: Tổ dân phố 3 thị trấn Kim Nhan (cũ), huyện Anh Sơn"

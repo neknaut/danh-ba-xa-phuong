@@ -96043,6 +96043,40 @@
   "address_full": "Bản Phục, xã Cam Phục, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17242-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17242",
+  "unit_name": "Cam Phục",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Phục, xã Cam Phục",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "https://camphuc.nghean.gov.vn/danh-ba-dien-thoai",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang danh bạ ghi địa chỉ chung của Đảng ủy, HĐND, UBND xã",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-40-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-40-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Phục, xã Cam Phục, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17248-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -96342,6 +96376,45 @@
   },
   "province_name": "Nghệ An",
   "address_full": ""
+ },
+ {
+  "office_id": "17287-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17287",
+  "unit_name": "Tiên Đồng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Tân Diên, xã Tiên Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "tiendong@nghean.gov.vn",
+  "website": "https://tiendong.nghean.gov.vn/danh-ba-dien-thoai",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang danh bạ ghi địa chỉ mục HĐND - UBND xã",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-40-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-40-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-40-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Tân Diên, xã Tiên Đồng, Tỉnh Nghệ An"
  },
  {
   "office_id": "17305-hcc-1",
