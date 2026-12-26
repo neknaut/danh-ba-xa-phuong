@@ -5,7 +5,7 @@ Chỉ nhận địa chỉ theo địa giới sau 1/7/2025 (xem [CONTRIBUTING.md]
 
 ## Độ phủ còn thiếu (rà 26/12/2026 UTC)
 
-Chưa đủ. Trên 3.321 xã, phường, đặc khu: UBND 2.311, Trung tâm Phục vụ hành chính công (TTPVHCC) 2.221, công an xã 1.990. Số liệu từng tỉnh ở [COVERAGE.md](../COVERAGE.md). Các ô thiếu nhiều nhất và lý do chưa nạp:
+Chưa đủ. Trên 3.321 xã, phường, đặc khu: UBND 2.280, Trung tâm Phục vụ hành chính công (TTPVHCC) 2.191, công an xã 1.963. Số liệu từng tỉnh ở [COVERAGE.md](../COVERAGE.md). Các ô thiếu nhiều nhất và lý do chưa nạp:
 
 | Loại | Tỉnh thiếu nhiều | Lý do chính |
 |---|---|---|
