@@ -63879,6 +63879,35 @@
   "address_full": "Số 6 đường Hồng Bàng, phường Hồng Bàng, Thành phố Hải Phòng"
  },
  {
+  "office_id": "11311-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11311",
+  "unit_name": "Hồng Bàng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 1 Đinh Tiên Hoàng, phường Hồng Bàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: -Số 1 Đinh Tiên Hoàng (trụ sở Sở Tài chính) -Bộ phận một cửa ở số 203 đường Bạch Đằng",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Số 1 Đinh Tiên Hoàng, phường Hồng Bàng, Thành phố Hải Phòng"
+ },
+ {
   "office_id": "11329-cong_an-1",
   "level": "xa",
   "province_code": "31",
@@ -64154,6 +64183,35 @@
   },
   "province_name": "Hải Phòng",
   "address_full": "Số 10A Hồ Sen, phường Lê Chân, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "11383-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11383",
+  "unit_name": "Lê Chân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 10G, 10H, 10A Hồ Sen, phường Lê Chân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Số 10G; 10H; 10A Hồ Sen",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Số 10G, 10H, 10A Hồ Sen, phường Lê Chân, Thành phố Hải Phòng"
  },
  {
   "office_id": "11407-cong_an-1",
@@ -66063,6 +66121,35 @@
   "address_full": "Số 8, khu dân cư Cẩm Xuân, đường Mạc Thái Tổ, xã Kiến Thụy, Thành phố Hải Phòng"
  },
  {
+  "office_id": "11680-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11680",
+  "unit_name": "Kiến Thụy",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 8 Mạc Thái Tổ, xã Kiến Thụy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Trụ sở UBND huyện Kiến Thụy, số 8 Mạc Thái Tổ",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Số 8 Mạc Thái Tổ, xã Kiến Thụy, Thành phố Hải Phòng"
+ },
+ {
   "office_id": "11689-cong_an-1",
   "level": "xa",
   "province_code": "31",
@@ -66090,6 +66177,35 @@
   },
   "province_name": "Hải Phòng",
   "address_full": "Số 474, Mạc Đăng Doanh, phường Hưng Đạo, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "11689-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11689",
+  "unit_name": "Hưng Đạo",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Mạc Đăng Doanh, phường Hưng Đạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Trung tâm hành chính quận Dương Kinh, đường Mạc Đăng Doanh",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Đường Mạc Đăng Doanh, phường Hưng Đạo, Thành phố Hải Phòng"
  },
  {
   "office_id": "11692-cong_an-1",
@@ -66257,6 +66373,35 @@
   "address_full": "Thôn 4 Kiến Quốc, xã Nghi Dương, Thành phố Hải Phòng"
  },
  {
+  "office_id": "11713-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11713",
+  "unit_name": "Nghi Dương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 4, xã Nghi Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Trụ sở cũ của UBND Kiến Quốc, thôn 4",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Thôn 4, xã Nghi Dương, Thành phố Hải Phòng"
+ },
+ {
   "office_id": "11725-cong_an-1",
   "level": "xa",
   "province_code": "31",
@@ -66417,6 +66562,35 @@
   "address_full": "Thôn Cao Bộ, xã Kiến Hưng, Thành phố Hải Phòng"
  },
  {
+  "office_id": "11728-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11728",
+  "unit_name": "Kiến Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cao Bộ, xã Kiến Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Trụ sở UBND Kiến Hưng (trụ sở UBND Đại Hà cũ), thôn Cao Bộ",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Thôn Cao Bộ, xã Kiến Hưng, Thành phố Hải Phòng"
+ },
+ {
   "office_id": "11737-hcc-1",
   "level": "xa",
   "province_code": "31",
@@ -66444,6 +66618,35 @@
    "phone": {
     "source_id": "hp-ttpvhcc-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Tổ dân phố Đức Hậu, phường Nam Đồ Sơn, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "11737-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11737",
+  "unit_name": "Nam Đồ Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố Đức Hậu, phường Nam Đồ Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Trụ sở cũ của UBND Hợp Đức, tổ dân phố Đức Hậu",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -66507,6 +66710,35 @@
    "phone": {
     "source_id": "hp-ttpvhcc-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Thôn 3, xã Kiến Hải, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "11749-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11749",
+  "unit_name": "Kiến Hải",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 3, xã Kiến Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Trụ sở cũ của UBND Tú Sơn, thôn 3",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -66604,6 +66836,35 @@
    "phone": {
     "source_id": "hp-ttpvhcc-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Thôn Sinh Đan, xã Quyết Thắng, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "11761-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11761",
+  "unit_name": "Quyết Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Sinh Đan, xã Quyết Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Trụ sở cũ của UBND Tiên Cường, thôn Sinh Đan",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -66890,6 +67151,35 @@
    "phone": {
     "source_id": "hp-ttpvhcc-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hải Phòng",
+  "address_full": "Thôn Vấn Đông, xã Hùng Thắng, Thành phố Hải Phòng"
+ },
+ {
+  "office_id": "11809-ubnd-1",
+  "level": "xa",
+  "province_code": "31",
+  "unit_code": "11809",
+  "unit_name": "Hùng Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Vấn Đông, xã Hùng Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi: Trụ sở của UBND Hùng Thắng, thôn Vấn Đông",
+  "provenance": {
+   "address": {
+    "source_id": "vnb-hp-ubnd-114-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },

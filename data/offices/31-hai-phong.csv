@@ -146,6 +146,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11284-hcc-1,xa,31,11284,Nam Thanh Miện,hcc,,"Thôn Triều Dương, xã Nam Thanh Miện",,,02202.739.447,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11311-cong_an-1,xa,31,11311,Hồng Bàng,cong_an,,"Số 88, Điện Biên Phủ, phường Hồng Bàng",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11311-hcc-1,xa,31,11311,Hồng Bàng,hcc,,"Số 6 đường Hồng Bàng, phường Hồng Bàng",,,0902.297.929,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi cùng số điện thoại với xã Việt Khê
+11311-ubnd-1,xa,31,11311,Hồng Bàng,ubnd,,"Số 1 Đinh Tiên Hoàng, phường Hồng Bàng",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,Bài ghi: -Số 1 Đinh Tiên Hoàng (trụ sở Sở Tài chính) -Bộ phận một cửa ở số 203 đường Bạch Đằng
 11329-cong_an-1,xa,31,11329,Ngô Quyền,cong_an,,"Số 119, đường Đà Nẵng, phường Ngô Quyền",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11329-hcc-1,xa,31,11329,Ngô Quyền,hcc,,"Số 46 đường Lê Lai, phường Gia Viên",,,0822.066.888,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi địa chỉ ở phường Gia Viên
 11329-ubnd-1,xa,31,11329,Ngô Quyền,ubnd,,"46 Lê Lai, Phường Ngô Quyền",,,02253.666.122,phuongngoquyen@haiphong.gov.vn,https://ngoquyen.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-25,checked,
@@ -154,6 +155,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11359-ubnd-1,xa,31,11359,Gia Viên,ubnd,,"1/126 An Đà, phường Gia Viên",,,02253.969.866,phuonggiavien@haiphong.gov.vn,https://giavien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-25,checked,
 11383-cong_an-1,xa,31,11383,Lê Chân,cong_an,,"Số 6, Đường Thuyết, phường Lê Chân",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11383-hcc-1,xa,31,11383,Lê Chân,hcc,,"Số 10A Hồ Sen, phường Lê Chân",,,0936.611.955,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11383-ubnd-1,xa,31,11383,Lê Chân,ubnd,,"Số 10G, 10H, 10A Hồ Sen, phường Lê Chân",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,Bài ghi: Số 10G; 10H; 10A Hồ Sen
 11407-cong_an-1,xa,31,11407,An Biên,cong_an,,"Số 97, đường Thiên Lôi, phường An Biên",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11407-hcc-1,xa,31,11407,An Biên,hcc,,"Số 387 đường Thiên Lôi, phường An Biên",,,0904.389.005,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11407-ubnd-1,xa,31,11407,An Biên,ubnd,,"387 Thiên Lôi, Phường An Biên",,,,ubndpanbien@haiphong.gov.vn,https://anbien.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-25,checked,
@@ -212,23 +214,30 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11674-hcc-1,xa,31,11674,An Hưng,hcc,,"Thôn Trần Thành, xã An Hưng",,,0972.746.679,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 11680-cong_an-1,xa,31,11680,Kiến Thụy,cong_an,,"Số 1 Thọ Xuân, xã Kiến Thụy",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11680-hcc-1,xa,31,11680,Kiến Thụy,hcc,,"Số 8, khu dân cư Cẩm Xuân, đường Mạc Thái Tổ, xã Kiến Thụy",,,0816.165.589,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+11680-ubnd-1,xa,31,11680,Kiến Thụy,ubnd,,"Số 8 Mạc Thái Tổ, xã Kiến Thụy",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,"Bài ghi: Trụ sở UBND huyện Kiến Thụy, số 8 Mạc Thái Tổ"
 11689-cong_an-1,xa,31,11689,Hưng Đạo,cong_an,,"Số 474, Mạc Đăng Doanh, phường Hưng Đạo",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
+11689-ubnd-1,xa,31,11689,Hưng Đạo,ubnd,,"Đường Mạc Đăng Doanh, phường Hưng Đạo",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,"Bài ghi: Trung tâm hành chính quận Dương Kinh, đường Mạc Đăng Doanh"
 11692-cong_an-1,xa,31,11692,Dương Kinh,cong_an,,"Số 214, đường Đại Thắng, phường Dương Kinh",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11692-hcc-1,xa,31,11692,Dương Kinh,hcc,,"số 869, Phạm Văn Đồng Tổ 3, phường Dương Kinh",,,0868.662.696,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11692-ubnd-1,xa,31,11692,Dương Kinh,ubnd,,"Số 869 đường Phạm Văn Đồng, phường Dương Kinh",,,,phuongduongkinh@haiphong.gov.vn,https://duongkinh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-25,checked,
 11713-cong_an-1,xa,31,11713,Nghi Dương,cong_an,,"Thôn 5 Du Lễ, xã Nghi Dương",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11713-hcc-1,xa,31,11713,Nghi Dương,hcc,,"Thôn 4 Kiến Quốc, xã Nghi Dương",,,0912.342.741,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11713-ubnd-1,xa,31,11713,Nghi Dương,ubnd,,"Thôn 4, xã Nghi Dương",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,"Bài ghi: Trụ sở cũ của UBND Kiến Quốc, thôn 4"
 11725-cong_an-1,xa,31,11725,Kiến Minh,cong_an,,"Thôn Tân Linh, xã Kiến Minh",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11725-hcc-1,xa,31,11725,Kiến Minh,hcc,,"Thôn Vũ Vị, xã Kiến Minh",,,0946.291.396,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
 11725-ubnd-1,xa,31,11725,Kiến Minh,ubnd,,"Thôn Vũ Vị, xã Kiến Minh",,,,,https://kienminh.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-25,checked,
 11728-cong_an-1,xa,31,11728,Kiến Hưng,cong_an,,"Thôn Ngọc Tỉnh, xã Kiến Hưng",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11728-hcc-1,xa,31,11728,Kiến Hưng,hcc,,"Thôn Cao Bộ, xã Kiến Hưng",,,0904.555.739,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11728-ubnd-1,xa,31,11728,Kiến Hưng,ubnd,,"Thôn Cao Bộ, xã Kiến Hưng",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,"Bài ghi: Trụ sở UBND Kiến Hưng (trụ sở UBND Đại Hà cũ), thôn Cao Bộ"
 11737-hcc-1,xa,31,11737,Nam Đồ Sơn,hcc,,"Tổ dân phố Đức Hậu, phường Nam Đồ Sơn",,,0359.223.999,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11737-ubnd-1,xa,31,11737,Nam Đồ Sơn,ubnd,,"Tổ dân phố Đức Hậu, phường Nam Đồ Sơn",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,"Bài ghi: Trụ sở cũ của UBND Hợp Đức, tổ dân phố Đức Hậu"
 11749-cong_an-1,xa,31,11749,Kiến Hải,cong_an,,"Thôn Việt Tiến, xã Kiến Hải",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11749-hcc-1,xa,31,11749,Kiến Hải,hcc,,"Thôn 3, xã Kiến Hải",,,0989.123.216,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,Văn bản ghi thêm 1 số điện thoại khác
+11749-ubnd-1,xa,31,11749,Kiến Hải,ubnd,,"Thôn 3, xã Kiến Hải",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,"Bài ghi: Trụ sở cũ của UBND Tú Sơn, thôn 3"
 11755-cong_an-1,xa,31,11755,Tiên Lãng,cong_an,,"Số 9, Phạm Ngọc Đa, khu 2, xã Tiên Lãng",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11755-hcc-1,xa,31,11755,Tiên Lãng,hcc,,"Số 1, phố Cựu Đôi, xã Tiên Lãng",,,02253. 683.853,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11761-hcc-1,xa,31,11761,Quyết Thắng,hcc,,"Thôn Sinh Đan, xã Quyết Thắng",,,0795.317.645,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11761-ubnd-1,xa,31,11761,Quyết Thắng,ubnd,,"Thôn Sinh Đan, xã Quyết Thắng",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,"Bài ghi: Trụ sở cũ của UBND Tiên Cường, thôn Sinh Đan"
 11779-cong_an-1,xa,31,11779,Tân Minh,cong_an,,"Thôn Tiên Đôi Nội, xã Tân Minh",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11779-hcc-1,xa,31,11779,Tân Minh,hcc,,"Thôn Kinh Lương 4, xã Tân Minh",,,0833.052.018,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11791-cong_an-1,xa,31,11791,Tiên Minh,cong_an,,"Khu 5, xã Tiên Minh",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
@@ -238,6 +247,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 11806-ubnd-1,xa,31,11806,Chấn Hưng,ubnd,,"Thôn Bạch Xa Làng, Xã Chấn Hưng",,,,,https://chanhung.haiphong.gov.vn,,,,,trang-xa-31-2026,2026-12-25,checked,
 11809-cong_an-1,xa,31,11809,Hùng Thắng,cong_an,,"Thôn Đồn Nam, xã Hùng Thắng",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11809-hcc-1,xa,31,11809,Hùng Thắng,hcc,,"Thôn Vấn Đông, xã Hùng Thắng",,,0912.809.823,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
+11809-ubnd-1,xa,31,11809,Hùng Thắng,ubnd,,"Thôn Vấn Đông, xã Hùng Thắng",,,,,,,,,,vnb-hp-ubnd-114-2025,2026-12-26,transcribed,"Bài ghi: Trụ sở của UBND Hùng Thắng, thôn Vấn Đông"
 11824-cong_an-1,xa,31,11824,Vĩnh Bảo,cong_an,,"Số 20, đường 20/8, xã Vĩnh Bảo",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
 11824-hcc-1,xa,31,11824,Vĩnh Bảo,hcc,,"Đường 20/8, xã Vĩnh Bảo",,,0823.919.686,,,,,,,hp-ttpvhcc-2025,2026-12-23,transcribed,
 11836-cong_an-1,xa,31,11836,Vĩnh Thịnh,cong_an,,"Thôn Hà Phương, xã Vĩnh Thịnh",,,,,,,,,,hp-ca-114-2025,2026-12-25,transcribed,
