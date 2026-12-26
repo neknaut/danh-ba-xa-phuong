@@ -196304,6 +196304,35 @@
   "address_full": "Ấp I, đặc khu Kiên Hải, Tỉnh An Giang"
  },
  {
+  "office_id": "31120-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31120",
+  "unit_name": "Cái Khế",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 234, đường Phạm Ngũ Lão, phường Cái Khế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở Công an phường An Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 234, đường Phạm Ngũ Lão, phường Cái Khế, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31120-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -196375,6 +196404,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 177 Nguyễn Văn Cừ, phường Cái Khế, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31135-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31135",
+  "unit_name": "Ninh Kiều",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 72, đường Phan Đình Phùng, phường Ninh Kiều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường Tân An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 72, đường Phan Đình Phùng, phường Ninh Kiều, Thành phố Cần Thơ"
  },
  {
   "office_id": "31135-hcc-1",
@@ -196453,6 +196511,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "215 đường Nguyễn Trãi, phường Ninh Kiều, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31147-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31147",
+  "unit_name": "Tân An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 02, đường Nguyễn Tri Phương, phường Tân An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường An Khánh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 02, đường Nguyễn Tri Phương, phường Tân An, Thành phố Cần Thơ"
  },
  {
   "office_id": "31147-hcc-1",
@@ -196536,6 +196623,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 536 đường 30/4, phường Tân An, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31150-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31150",
+  "unit_name": "An Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 268, đường Hoàng Quốc Việt, phường An Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường An Bình cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 268, đường Hoàng Quốc Việt, phường An Bình, Thành phố Cần Thơ"
  },
  {
   "office_id": "31150-hcc-1",
@@ -196860,6 +196976,35 @@
   "address_full": "232, đường Tôn Đức Thắng, khu vực Thới Thuận, Phường Phước Thới, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31168-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31168",
+  "unit_name": "Bình Thủy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 02, đường số 21 Khu dân cư Ngân Thuận, phường Bình Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường Bình Thủy cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 02, đường số 21 Khu dân cư Ngân Thuận, phường Bình Thủy, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31168-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -196943,6 +197088,35 @@
   "address_full": "Khu dân cư Ngân Thuận, phường Bình Thủy, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31174-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31174",
+  "unit_name": "Thới An Đông",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 49 đường Lê Hồng Phong, phường Thới An Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở UBND phường Trà Nóc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 49 đường Lê Hồng Phong, phường Thới An Đông, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31174-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -197019,6 +197193,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Tổ 10, Khu vực Thới Thuận, phường Thới An Đông, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31183-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31183",
+  "unit_name": "Long Tuyền",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 1318, đường Bùi Hữu Nghĩa, phường Long Tuyền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường Long Tuyền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 1318, đường Bùi Hữu Nghĩa, phường Long Tuyền, Thành phố Cần Thơ"
  },
  {
   "office_id": "31183-hcc-1",
@@ -197102,6 +197305,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 1316 đường Bùi Hữu Nghĩa, phường Long Tuyền, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31186-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31186",
+  "unit_name": "Cái Răng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 09, đường số 5 Khu tái định cư Trung tâm văn hóa Tây Đô, phường Cái Răng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường Hưng Thạnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 09, đường số 5 Khu tái định cư Trung tâm văn hóa Tây Đô, phường Cái Răng, Thành phố Cần Thơ"
  },
  {
   "office_id": "31186-hcc-1",
@@ -197592,6 +197824,35 @@
   "address_full": "QL91 Khu vực Phụng Thạnh 1, phường Thuận Hưng, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31231-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31231",
+  "unit_name": "Thạnh An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Phụng Quới A, xã Thạnh An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị trấn Thạnh An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Phụng Quới A, xã Thạnh An, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31231-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -197634,6 +197895,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Phụng Quới A, xã Thạnh An, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31232-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31232",
+  "unit_name": "Vĩnh Thạnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Vĩnh Quới, xã Vĩnh Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị trấn Vĩnh Thạnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Vĩnh Quới, xã Vĩnh Thạnh, Thành phố Cần Thơ"
  },
  {
   "office_id": "31232-hcc-1",
@@ -197719,6 +198009,35 @@
   "address_full": "ấp Vĩnh Tiến, xã Vĩnh Thạnh, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31237-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31237",
+  "unit_name": "Vĩnh Trinh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Vĩnh Quy, xã Vĩnh Trinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Vĩnh Trinh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Vĩnh Quy, xã Vĩnh Trinh, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31237-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -197761,6 +198080,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Vĩnh Thành, xã Vĩnh Trinh, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31246-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31246",
+  "unit_name": "Thạnh Quới",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Quốc lộ 80, ấp Phụng Phụng, xã Thạnh Quới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Thạnh Tiến cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Quốc lộ 80, ấp Phụng Phụng, xã Thạnh Quới, Thành phố Cần Thơ"
  },
  {
   "office_id": "31246-ubnd-1",
@@ -197807,6 +198155,35 @@
   "address_full": "ấp Qui Lân 6, xã Thạnh Quới, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31249-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31249",
+  "unit_name": "Thạnh Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 921, ấp Phước Lộc, xã Thạnh Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"(không thay đổi), trụ sở đặt tại\"",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 921, ấp Phước Lộc, xã Thạnh Phú, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31249-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -197844,6 +198221,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Phước Lộc, xã Thạnh Phú, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31255-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31255",
+  "unit_name": "Trung Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 921, ấp Thạnh Quới 1, xã Trung Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Trung Hưng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 921, ấp Thạnh Quới 1, xã Trung Hưng, Thành phố Cần Thơ"
  },
  {
   "office_id": "31255-ubnd-1",
@@ -198007,6 +198413,35 @@
   "address_full": "ấp Thới Thuận B, xã Thới Lai, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31261-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31261",
+  "unit_name": "Cờ Đỏ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 68, đường Lê Đức Thọ, xã Cờ Đỏ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Cờ Đỏ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 68, đường Lê Đức Thọ, xã Cờ Đỏ, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31261-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -198090,6 +198525,35 @@
   "address_full": "ấp Thới Hòa, xã Cờ Đỏ, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31264-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31264",
+  "unit_name": "Thới Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 2, Nông Trường Sông Hậu, xã Thới Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"(không thay đổi), trụ sở đặt tại\"",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 2, Nông Trường Sông Hậu, xã Thới Hưng, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31264-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -198132,6 +198596,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp 2, Xã Thới Hưng, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31273-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31273",
+  "unit_name": "Đông Hiệp",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 922, ấp Thới Hiệp, xã Đông Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Đông Thắng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 922, ấp Thới Hiệp, xã Đông Hiệp, Thành phố Cần Thơ"
  },
  {
   "office_id": "31273-hcc-1",
@@ -198212,6 +198705,35 @@
   "address_full": "Trụ sở Đảng ủy - UBND xã Đông Hiệp, ấp Thới Hữu, xã Đông Hiệp, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31282-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31282",
+  "unit_name": "Đông Thuận",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Đông Thắng, xã Đông Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Đông Bình cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Đông Thắng, xã Đông Thuận, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31282-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -198249,6 +198771,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Đông Hiển, xã Đông Thuận, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31288-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31288",
+  "unit_name": "Trường Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Dân cư vượt lũ, ấp Định Mỹ, xã Trường Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Định Môn cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Khu Dân cư vượt lũ, ấp Định Mỹ, xã Trường Thành, Thành phố Cần Thơ"
  },
  {
   "office_id": "31288-hcc-1",
@@ -198334,6 +198885,35 @@
   "address_full": "Định Mỹ, xã Trường Thành, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31294-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31294",
+  "unit_name": "Trường Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường huyện 17, ấp Trường Khương A, xã Trường Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Trường Xuân B cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường huyện 17, ấp Trường Khương A, xã Trường Xuân, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31294-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -198417,6 +198997,35 @@
   "address_full": "ấp Phú Thọ, xã Trường Xuân, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31299-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31299",
+  "unit_name": "Phong Điền",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Nhơn Lộc 2, xã Phong Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị trấn Phong Điền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Nhơn Lộc 2, xã Phong Điền, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31299-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -198490,6 +199099,35 @@
   "address_full": "Ấp Nhơn Lộc 2, xã Phong Điền, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31309-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31309",
+  "unit_name": "Trường Long",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Trường Thọ A, xã Trường Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"(không thay đổi), trụ sở đặt tại\"",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Trường Thọ A, xã Trường Long, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31309-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -198527,6 +199165,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "số 450, Ấp Trường Thuận, xã Trường Long, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31315-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31315",
+  "unit_name": "Nhơn Ái",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 926, ấp Nhơn Thọ 2, xã Nhơn Ái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Nhơn Ái cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 926, ấp Nhơn Thọ 2, xã Nhơn Ái, Thành phố Cần Thơ"
  },
  {
   "office_id": "31315-ubnd-1",
@@ -198573,6 +199240,35 @@
   "address_full": "Ấp Thị Tứ Vàm Xáng, xã Nhơn Ái, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31321-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31321",
+  "unit_name": "Vị Thanh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 69, đường 30/4, phường Vị Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở UBND phường I TP Vị Thanh, tỉnh Hậu Giang cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 69, đường 30/4, phường Vị Thanh, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31321-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -198615,6 +199311,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 01, Quốc lộ 61C, Phường Vị Thanh, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31333-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31333",
+  "unit_name": "Vị Tân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 47, đường Nguyễn Trãi, phường Vị Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường IV, TP Vị Thanh, tỉnh Hậu Giang cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 47, đường Nguyễn Trãi, phường Vị Tân, Thành phố Cần Thơ"
  },
  {
   "office_id": "31333-ubnd-1",
@@ -198661,6 +199386,35 @@
   "address_full": "Số: 255 Đường Lê Hồng Phong, Phường Vị Tân, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31338-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31338",
+  "unit_name": "Hỏa Lựu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Thạnh An, xã Hỏa Lựu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Hỏa Tiến cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Thạnh An, xã Hỏa Lựu, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31338-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -198703,6 +199457,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "số 83A QL61 ấp mỹ Hiệp 1, xã Hoả Lựu, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31340-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31340",
+  "unit_name": "Ngã Bảy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 68, đường 3/2, khu vực 7, phường Ngã Bảy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an TP Ngã Bảy cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 68, đường 3/2, khu vực 7, phường Ngã Bảy, Thành phố Cần Thơ"
  },
  {
   "office_id": "31340-ubnd-1",
@@ -198749,6 +199532,35 @@
   "address_full": "Số 01 Phạm Hùng, phường Ngã Bảy, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31342-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31342",
+  "unit_name": "Tân Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 9A, đường Nguyễn Trung Trực, xã Tân Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Châu Thành A cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 9A, đường Nguyễn Trung Trực, xã Tân Hòa, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31342-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -198793,6 +199605,35 @@
   "address_full": "Ấp Nhơn Thuận, xã Tân Hòa, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31348-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31348",
+  "unit_name": "Trường Long Tây",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Trường Hòa, xã Trường Long Tây",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở UBND xã Trường Long A cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Trường Hòa, xã Trường Long Tây, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31348-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -198830,6 +199671,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Trường Thọ, xã Trường Long Tây, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31360-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31360",
+  "unit_name": "Thạnh Xuân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Thạnh Lợi, xã Thạnh Xuân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Tân Phú Thạnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Thạnh Lợi, xã Thạnh Xuân, Thành phố Cần Thơ"
  },
  {
   "office_id": "31360-ubnd-1",
@@ -198918,6 +199788,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "ấp Ngã Sáu, xã Châu Thành, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31369-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31369",
+  "unit_name": "Đông Phước",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Tân Phú A, xã Đông Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị trấn Cái Tắc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Tân Phú A, xã Đông Phước, Thành phố Cần Thơ"
  },
  {
   "office_id": "31369-ubnd-1",
@@ -199030,6 +199929,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Phú Lợi A, xã Phú Hữu, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31393-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31393",
+  "unit_name": "Hòa An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 8, xã Hòa An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Hòa An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 8, xã Hòa An, Thành phố Cần Thơ"
  },
  {
   "office_id": "31393-ubnd-1",
@@ -199149,6 +200077,35 @@
   "address_full": "Ấp Mỹ Lợi, xã Hiệp Hưng, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31399-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31399",
+  "unit_name": "Tân Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Thạnh Mỹ C, xã Tân Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Bình Thành cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Thạnh Mỹ C, xã Tân Bình, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31399-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -199186,6 +200143,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Tân Phú, xã Tân Bình, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31408-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31408",
+  "unit_name": "Thạnh Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "QL1A, ấp Thành Lợi A1, xã Thạnh Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Tân Long cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "QL1A, ấp Thành Lợi A1, xã Thạnh Hòa, Thành phố Cần Thơ"
  },
  {
   "office_id": "31408-ubnd-1",
@@ -199232,6 +200218,35 @@
   "address_full": "Số 12, ấp Trường Khánh, xã Thạnh Hòa, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31411-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31411",
+  "unit_name": "Đại Thành",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 413, đường Nguyễn Minh Quang, phường Đại Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Đại Thành, TP Ngã Bảy cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 413, đường Nguyễn Minh Quang, phường Đại Thành, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31411-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -199276,6 +200291,35 @@
   "address_full": "Số 9 đường 3 tháng 2, phường Đại Thành, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31420-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31420",
+  "unit_name": "Phụng Hiệp",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Mỹ Thuận 1, xã Phụng Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Phụng Hiệp cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Mỹ Thuận 1, xã Phụng Hiệp, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31420-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -199313,6 +200357,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 359, tỉnh lộ 928, ấp Mỹ Thành, xã Phụng Hiệp, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31426-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31426",
+  "unit_name": "Phương Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Phương An A, xã Phương Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Phương Phú cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Phương An A, xã Phương Bình, Thành phố Cần Thơ"
  },
  {
   "office_id": "31426-ubnd-1",
@@ -199357,6 +200430,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Phương Lạc, xã Phương Bình, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31432-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31432",
+  "unit_name": "Tân Phước Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Tân Phú, xã Tân Phước Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị trấn Búng Tàu cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Tân Phú, xã Tân Phước Hưng, Thành phố Cần Thơ"
  },
  {
   "office_id": "31432-ubnd-1",
@@ -199481,6 +200583,35 @@
   "address_full": "số 1 Đường Ngô Quốc Trị, xã Vị Thủy, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31453-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31453",
+  "unit_name": "Vĩnh Thuận Đông",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 3, xã Vĩnh Thuận Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở UBND xã Vĩnh Thuận Tây cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 3, xã Vĩnh Thuận Đông, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31453-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -199525,6 +200656,35 @@
   "address_full": "ấp 11 xã Vĩnh Thuận Đông, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31459-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31459",
+  "unit_name": "Vĩnh Tường",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 3, xã Vĩnh Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Vĩnh Trung cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 3, xã Vĩnh Tường, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31459-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -199564,6 +200724,35 @@
   "address_full": "ấp Vĩnh Thuận, xã Vĩnh Tường, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31465-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31465",
+  "unit_name": "Vị Thanh 1",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 1A, xã Vị Thanh 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Vị Đông cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 1A, xã Vị Thanh 1, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31465-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -199601,6 +200790,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp 1, xã Vị Thanh 1, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31471-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31471",
+  "unit_name": "Long Mỹ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 9, quốc lộ 61B, khu vực 6, phường Long Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị xã Long Mỹ, tỉnh Hậu Giang cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 9, quốc lộ 61B, khu vực 6, phường Long Mỹ, Thành phố Cần Thơ"
  },
  {
   "office_id": "31471-ubnd-1",
@@ -199645,6 +200863,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Đường 3/2, Khu vực 2, Phường Long Mỹ, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31473-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31473",
+  "unit_name": "Long Bình",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "khu vực An Hòa, ấp Bình Lợi, phường Long Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường Bình Thạnh, TX Long Mỹ, tỉnh Hậu Giang cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "khu vực An Hòa, ấp Bình Lợi, phường Long Bình, Thành phố Cần Thơ"
  },
  {
   "office_id": "31473-ubnd-1",
@@ -199769,6 +201016,35 @@
   "address_full": "Khu vực Long Hòa, phường Long Phú 1, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31489-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31489",
+  "unit_name": "Vĩnh Viễn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 1, xã Vĩnh Viễn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Long Mỹ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 1, xã Vĩnh Viễn, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31489-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -199811,6 +201087,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp 1, xã Vĩnh Viễn, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31492-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31492",
+  "unit_name": "Lương Tâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 7, xã Lương Tâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Lương Nghĩa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 7, xã Lương Tâm, Thành phố Cần Thơ"
  },
  {
   "office_id": "31492-ubnd-1",
@@ -199857,6 +201162,35 @@
   "address_full": "Ấp 3, xã Lương Tâm, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31495-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31495",
+  "unit_name": "Xà Phiên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 8, xã Xà Phiên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"xã Xã Phiên\"; Bài ghi kèm: Trụ sở Công an xã Thuận Hưng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 8, xã Xà Phiên, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31495-ubnd-1",
   "level": "xa",
   "province_code": "92",
@@ -199899,6 +201233,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "ấp Ngã Cạy, xã Xà Phiên, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31507-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31507",
+  "unit_name": "Sóc Trăng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 18, đường Hùng Vương, phường Sóc Trăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an tỉnh Sóc Trăng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 18, đường Hùng Vương, phường Sóc Trăng, Thành phố Cần Thơ"
  },
  {
   "office_id": "31507-hcc-1",
@@ -199979,6 +201342,35 @@
   "address_full": "Trụ sở HĐND và UBND Phường Sóc Trăng; đường Kênh 30/4, Phường Sóc Trăng, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31510-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31510",
+  "unit_name": "Phú Lợi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 54, đường Phạm Ngũ Lão, phường Phú Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an TP Sóc Trăng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 54, đường Phạm Ngũ Lão, phường Phú Lợi, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31510-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -200055,6 +201447,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở UBND phường Phú Lợi, số 93 đường Phú Lợi, Phường Phú Lợi, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31528-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31528",
+  "unit_name": "Kế Sách",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường 3/2, ấp An Thành, xã Kế Sách",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Kế Sách cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường 3/2, ấp An Thành, xã Kế Sách, Thành phố Cần Thơ"
  },
  {
   "office_id": "31528-hcc-1",
@@ -200135,6 +201556,35 @@
   "address_full": "Số 15, đường 3/2, ấp An Thành, xã Kế Sách, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31531-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31531",
+  "unit_name": "An Lạc Thôn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Vàm, ấp An ninh 2, xã An Lạc Thôn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị trấn An Lạc Thôn cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường Vàm, ấp An ninh 2, xã An Lạc Thôn, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31531-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -200172,6 +201622,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp An Ninh, xã An Lạc Thôn, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31537-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31537",
+  "unit_name": "Phong Nẫm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Ven Đê, ấp Phong Hòa, xã Phong Nẫm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"(Không thay đổi), trụ sở chính đặt tại\"",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường Ven Đê, ấp Phong Hòa, xã Phong Nẫm, Thành phố Cần Thơ"
  },
  {
   "office_id": "31537-hcc-1",
@@ -200257,6 +201736,35 @@
   "address_full": "Trụ sở Đảng ủy - UBND xã Phong Nẫm, ấp Phong Hòa, xã Phong Nẫm, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31540-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31540",
+  "unit_name": "Thới An Hội",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp An Hòa, xã Thới An Hội",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã An Lạc Tây cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp An Hòa, xã Thới An Hội, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31540-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -200340,6 +201848,35 @@
   "address_full": "Trụ sở UBND xã Thới An Hội, ấp An Hòa, xã Thới An Hội, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31552-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31552",
+  "unit_name": "Nhơn Mỹ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Nam Sông Hậu, ấp Mỹ Huề, xã Nhơn Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Nhơn Mỹ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường Nam Sông Hậu, ấp Mỹ Huề, xã Nhơn Mỹ, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31552-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -200416,6 +201953,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Mỹ Huề, xã Nhơn Mỹ, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31561-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31561",
+  "unit_name": "Đại Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Huyện lộ 2, ấp Mang Cá, xã Đại Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Đại Hải cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Huyện lộ 2, ấp Mang Cá, xã Đại Hải, Thành phố Cần Thơ"
  },
  {
   "office_id": "31561-hcc-1",
@@ -200501,6 +202067,35 @@
   "address_full": "Trụ sở Ủy ban nhân dân xã Đại Hải, ấp Mang Cá, xã Đại Hải, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31567-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31567",
+  "unit_name": "Mỹ Tú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Hùng Vương, ấp Cầu Đồn, xã Mỹ Tú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Mỹ Tú cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường Hùng Vương, ấp Cầu Đồn, xã Mỹ Tú, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31567-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -200582,6 +202177,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở UBND xã Mỹ Tú, đường Trần Phú, ấp Cầu Đồn, xã Mỹ Tú, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31569-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31569",
+  "unit_name": "Phú Tâm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 14, ấp Trà Quýt A, xã Phú Tâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Châu Thành cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 14, ấp Trà Quýt A, xã Phú Tâm, Thành phố Cần Thơ"
  },
  {
   "office_id": "31569-hcc-1",
@@ -200667,6 +202291,35 @@
   "address_full": "Đường Hùng Vương, ấp Xây Cáp, xã Phú Tâm, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31570-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31570",
+  "unit_name": "Hồ Đắc Kiện",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Đắc Lực, xã Hồ Đắc Kiện",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Hồ Đắc Kiện cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Đắc Lực, xã Hồ Đắc Kiện, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31570-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -200704,6 +202357,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Đắc Thắng, xã Hồ Đắc Kiện, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31579-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31579",
+  "unit_name": "Long Hưng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Mỹ Khánh A, xã Long Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Long Hưng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Mỹ Khánh A, xã Long Hưng, Thành phố Cần Thơ"
  },
  {
   "office_id": "31579-hcc-1",
@@ -200789,6 +202471,35 @@
   "address_full": "Trụ sở UBND xã Long Hưng, ấp Mỹ Khánh A, xã Long Hưng, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31582-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31582",
+  "unit_name": "Thuận Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 932, ấp Phước Hòa, xã Thuận Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Phú Tân cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 932, ấp Phước Hòa, xã Thuận Hòa, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31582-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -200870,6 +202581,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "ấp Phước Hòa, xã Thuận Hoà, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31591-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31591",
+  "unit_name": "Mỹ Hương",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Xẻo Gừa, xã Mỹ Hương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Mỹ Hương cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Xẻo Gừa, xã Mỹ Hương, Thành phố Cần Thơ"
  },
  {
   "office_id": "31591-hcc-1",
@@ -200955,6 +202695,35 @@
   "address_full": "Ấp Xẻo Gừa, xã Mỹ Hương, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31594-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31594",
+  "unit_name": "An Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 217 QL1A, ấp An Trạch, xã An Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã An Hiệp cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 217 QL1A, ấp An Trạch, xã An Ninh, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31594-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -201033,6 +202802,35 @@
   "address_full": "Số 188B Quốc lộ 1, ấp An Trạch, xã An Ninh, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31603-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31603",
+  "unit_name": "Mỹ Phước",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Phước An B, xã Mỹ Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"(Không thay đối), trụ sở chính đặt tại\"",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Phước An B, xã Mỹ Phước, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31603-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -201106,6 +202904,35 @@
   "address_full": "ấp Phước An, xã Mỹ Phước, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31615-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31615",
+  "unit_name": "An Thạnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Huyện lộ 8, ấp Phước Hòa B, xã An Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Cù Lao Dung cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Huyện lộ 8, ấp Phước Hòa B, xã An Thạnh, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31615-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -201177,6 +203004,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Ấp Phước Hòa B, xã An Thạnh, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31633-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31633",
+  "unit_name": "Cù Lao Dung",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp An Bình, xã Cù Lao Dung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã An Thạnh 3 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp An Bình, xã Cù Lao Dung, Thành phố Cần Thơ"
  },
  {
   "office_id": "31633-hcc-1",
@@ -201262,6 +203118,35 @@
   "address_full": "Ấp An Hưng, xã Cù Lao Dung, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31639-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31639",
+  "unit_name": "Long Phú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 933, ấp 4, xã Long Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Long Phú cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 933, ấp 4, xã Long Phú, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31639-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -201340,6 +203225,35 @@
   "address_full": "Trụ sở UBND xã Long Phú, Ấp 4, xã Long Phú, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31645-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31645",
+  "unit_name": "Đại Ngãi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 205, đường 30/4, ấp Ngãi Hội 2, xã Đại Ngãi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị trấn Đại Ngãi cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 205, đường 30/4, ấp Ngãi Hội 2, xã Đại Ngãi, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31645-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -201416,6 +203330,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở HĐND-UBND xã Đại Ngãi, ấp Ngãi Hội 2, xã, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31654-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31654",
+  "unit_name": "Trường Khánh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Quốc lộ 60, ấp Trường Thành A, xã Trường Khánh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Trường Khánh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Quốc lộ 60, ấp Trường Thành A, xã Trường Khánh, Thành phố Cần Thơ"
  },
  {
   "office_id": "31654-hcc-1",
@@ -201501,6 +203444,35 @@
   "address_full": "Trụ sở HĐND và UBND xã Trường Khánh, ĐC: Ấp Trường Thành, xã Trường Khánh, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31666-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31666",
+  "unit_name": "Tân Thạnh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 933, xã Tân Thạnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở UBND xã Tân Thạnh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 933, xã Tân Thạnh, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31666-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -201582,6 +203554,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở UBND xã Tân Thạnh, ấp Tân Qui A, xã Tân Thạnh, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31673-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31673",
+  "unit_name": "Trần Đề",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 10, tỉnh lổ 934B, xã Trần Đề",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Trân Đề cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 10, tỉnh lổ 934B, xã Trần Đề, Thành phố Cần Thơ"
  },
  {
   "office_id": "31673-hcc-1",
@@ -201667,6 +203668,35 @@
   "address_full": "Khu hành chính xã Trần Đề, ấp Đầu Giồng, xã Trần Đề, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31675-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31675",
+  "unit_name": "Liêu Tú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 934, ấp Đào Viên, xã Liêu Tú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Viên Bình cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 934, ấp Đào Viên, xã Liêu Tú, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31675-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -201743,6 +203773,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở HĐND - UBND xã Liêu Tú, ấp Đại Nôn, xã Liêu Tú, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31679-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31679",
+  "unit_name": "Lịch Hội Thượng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 934, ấp Hội Trung, xã Lịch Hội Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị trấn Lịch Hội Thượng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 934, ấp Hội Trung, xã Lịch Hội Thượng, Thành phố Cần Thơ"
  },
  {
   "office_id": "31679-hcc-1",
@@ -201828,6 +203887,35 @@
   "address_full": "Trụ sở HĐND - UBND xã Lịch Hội Thượng, ấp Hội Trung, xã Lịch Hội Thượng, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31684-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31684",
+  "unit_name": "Mỹ Xuyên",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 36, đường Trần Hưng Đạo, phường Mỹ Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Mỹ Xuyên, tỉnh Sóc Trăng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 36, đường Trần Hưng Đạo, phường Mỹ Xuyên, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31684-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -201904,6 +203992,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 143B, Lê Lợi, ấp Châu Thành, phường Mỹ Xuyên, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31687-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31687",
+  "unit_name": "Tài Văn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường tỉnh 934, ấp Bưng Sa, xã Tài Văn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Viên An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường tỉnh 934, ấp Bưng Sa, xã Tài Văn, Thành phố Cần Thơ"
  },
  {
   "office_id": "31687-hcc-1",
@@ -201989,6 +204106,35 @@
   "address_full": "Trụ sở HĐND - UBND xã Tài Văn, ấp Chắc Tung, xã Tài Văn, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31699-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31699",
+  "unit_name": "Thạnh Thới An",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Tắc Bướm, xã Thạnh Thới An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Thạnh Thới An cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Tắc Bướm, xã Thạnh Thới An, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31699-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -202065,6 +204211,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở Đảng ủy - HĐND - UBND xã Thạnh Thới An, ấp An Hòa 1, xã Thạnh Thới An, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31708-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31708",
+  "unit_name": "Nhu Gia",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "QL1A, ấp khu 2, xã Nhu Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Thạnh Phú cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "QL1A, ấp khu 2, xã Nhu Gia, Thành phố Cần Thơ"
  },
  {
   "office_id": "31708-hcc-1",
@@ -202150,6 +204325,35 @@
   "address_full": "Ấp Khu 1, xã Nhu Gia, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31717-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31717",
+  "unit_name": "Hòa Tú",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Huyện lộ 13, xã Hòa Tú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Hòa Tú 1 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Huyện lộ 13, xã Hòa Tú, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31717-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -202226,6 +204430,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Số 27 ấp Hòa Phuông, xã Hòa Tú, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31723-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31723",
+  "unit_name": "Ngọc Tố",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Huyện lộ 12, ấp Cổ Cò, xã Ngọc Tố",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Ngọc Tố cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Huyện lộ 12, ấp Cổ Cò, xã Ngọc Tố, Thành phố Cần Thơ"
  },
  {
   "office_id": "31723-hcc-1",
@@ -202311,6 +204544,35 @@
   "address_full": "ấp Cổ Cò, xã Ngọc Tố, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31726-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31726",
+  "unit_name": "Gia Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Vĩnh A, xã Gia Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Gia Hòa 2 cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Vĩnh A, xã Gia Hòa, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31726-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -202382,6 +204644,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "UBND xã Gia Hòa, ấp Bình Hòa, xã Gia Hòa, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31732-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31732",
+  "unit_name": "Ngã Năm",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 09, Quản lộ Phụng Hiệp, phường Ngã Năm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an TX Ngã Năm, tỉnh Sóc Trăng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 09, Quản lộ Phụng Hiệp, phường Ngã Năm, Thành phố Cần Thơ"
  },
  {
   "office_id": "31732-hcc-1",
@@ -202467,6 +204758,35 @@
   "address_full": "Số 22 Nguyễn Văn Linh, Khu vực 3, phường Ngã Năm, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31741-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31741",
+  "unit_name": "Tân Long",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "QL61B, ấp Long Thạnh, xã Tân Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Tân Long cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "QL61B, ấp Long Thạnh, xã Tân Long, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31741-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -202550,6 +204870,35 @@
   "address_full": "Quốc lộ 61B ấp Long Thạnh, xã Tân Long, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31753-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31753",
+  "unit_name": "Mỹ Quới",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường 937B, ấp Mỹ Thành, phường Mỹ Quới",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Mỹ Quới, TX Ngã Năm, tỉnh Sóc Trăng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường 937B, ấp Mỹ Thành, phường Mỹ Quới, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31753-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -202626,6 +204975,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Khu vực Mỹ Thành, phường Mỹ Quới, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31756-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31756",
+  "unit_name": "Phú Lộc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "QL1A, ấp 2, xã Phú Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an huyện Thạnh Trị cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "QL1A, ấp 2, xã Phú Lộc, Thành phố Cần Thơ"
  },
  {
   "office_id": "31756-hcc-1",
@@ -202711,6 +205089,35 @@
   "address_full": "ấp 1 xã Phú Lộc Tp Cần Thơ, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31759-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31759",
+  "unit_name": "Lâm Tân",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Huyện lộ 27, ấp Trung Hòa, xã Lâm Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở UBND xã Tuân Tức cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Huyện lộ 27, ấp Trung Hòa, xã Lâm Tân, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31759-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -202782,6 +205189,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở Đảng ủy - UBND xã Lâm Tân, ấp Kiết Nhất B, xã Lâm Tân, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31777-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31777",
+  "unit_name": "Vĩnh Lợi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp 15, xã Vĩnh Lợi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an xã Vĩnh Lợi cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp 15, xã Vĩnh Lợi, Thành phố Cần Thơ"
  },
  {
   "office_id": "31777-hcc-1",
@@ -202867,6 +205303,35 @@
   "address_full": "Trụ sở HĐND và UBND - Trung tâm Phục vụ hành chính công xã Vĩnh Lợi ấp 15, xã Vĩnh Lợi, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31783-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31783",
+  "unit_name": "Vĩnh Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 191, đường 30/4, phường Vĩnh Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an thị xã Vĩnh Châu, tỉnh Sóc Trăng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Số 191, đường 30/4, phường Vĩnh Châu, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31783-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -202950,6 +205415,35 @@
   "address_full": "số 308, Đường 30/4, Phường Vĩnh Châu, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31789-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31789",
+  "unit_name": "Khánh Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khóm Trà Niên, phường Khánh Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: Trụ sở Công an phường Khánh Hòa, TX Vĩnh Châu, tỉnh Sóc Trăng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Khóm Trà Niên, phường Khánh Hòa, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31789-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -203028,6 +205522,35 @@
   "address_full": "Trụ sở Đảng ủy - HĐND - UBND phường Khánh Hòa, Tỉnh lộ 935, Khóm Trà Niên, phường Khánh Hòa, Thành phố Cần Thơ"
  },
  {
+  "office_id": "31795-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31795",
+  "unit_name": "Vĩnh Hải",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Ấp Trà Sết, xã Vĩnh Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"(Không thay đối), trụ sở chính đặt tại\"",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Ấp Trà Sết, xã Vĩnh Hải, Thành phố Cần Thơ"
+ },
+ {
   "office_id": "31795-hcc-1",
   "level": "xa",
   "province_code": "92",
@@ -203104,6 +205627,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở Đảng ủy - HĐND - UBND xã Vĩnh Hải, Quốc lộ 91B (Nam Sông Hậu), Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31804-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31804",
+  "unit_name": "Vĩnh Phước",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Nam Sông Hậu, khóm Sở Tại B, phường Vĩnh Phước",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"trụ sở chính đặt tại\"; Bài ghi kèm: Trụ sở Công an phường Vĩnh Phước, TX Vĩnh Châu, tỉnh Sóc Trăng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường Nam Sông Hậu, khóm Sở Tại B, phường Vĩnh Phước, Thành phố Cần Thơ"
  },
  {
   "office_id": "31804-hcc-1",
@@ -203187,6 +205739,35 @@
   },
   "province_name": "Cần Thơ",
   "address_full": "Trụ sở Đảng ủy - HDND - UBND phường Vĩnh Phước, Quốc lộ 91B (Nam Sông Hậu), khóm Sở Tại A, phường Vĩnh Phước, Thành phố Cần Thơ"
+ },
+ {
+  "office_id": "31810-cong_an-1",
+  "level": "xa",
+  "province_code": "92",
+  "unit_code": "31810",
+  "unit_name": "Lai Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Đường Nam Sông Hậu, ấp Lai Hòa A, xã Lai Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi \"(Không thay đổi) trụ sở chính đặt tại\"",
+  "provenance": {
+   "address": {
+    "source_id": "ld-ct-ca-103-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Cần Thơ",
+  "address_full": "Đường Nam Sông Hậu, ấp Lai Hòa A, xã Lai Hòa, Thành phố Cần Thơ"
  },
  {
   "office_id": "31810-hcc-1",
