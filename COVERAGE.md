@@ -36,7 +36,7 @@ Tự sinh bởi `scripts/build.py`. Mỗi ô: số xã (hoặc tỉnh) đã có 
 | 82 | Đồng Tháp | 102 | 81 | 91 | 1 | 98 | 1 | · |
 | 86 | Vĩnh Long | 124 | 122 | 124 | · | 125 | 1 | · |
 | 91 | An Giang | 102 | 72 | 1 | · | 1 | 1 | · |
-| 92 | Cần Thơ | 103 | 100 | 69 | 1 | 6 | 1 | · |
+| 92 | Cần Thơ | 103 | 100 | 69 | 1 | 95 | 1 | · |
 | 96 | Cà Mau | 64 | 63 | 57 | 1 | 64 | 1 | · |
 
 Chú thích cột: `ubnd` = Uỷ ban nhân dân; `hcc` = Trung tâm phục vụ hành chính công; `diem_tiep_nhan` = Điểm tiếp nhận hồ sơ (ngoài trụ sở chính); `cong_an` = Công an; `thue` = Cơ quan thuế (Thuế tỉnh, thành phố; Thuế cơ sở); `khac` = Cơ quan hành chính công khác (ghi rõ ở name).
