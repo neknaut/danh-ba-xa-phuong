@@ -153288,6 +153288,35 @@
   "address_full": "Đường Hưng Định 31, phường Thuận An, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "25978-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "25978",
+  "unit_name": "Thuận An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "289 đường Hưng Định 31",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Bài ghi kèm: trụ sở phường Hưng Định cũ",
+  "provenance": {
+   "address": {
+    "source_id": "vnn-hcm-binhduong-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "289 đường Hưng Định 31, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "25987-cong_an-1",
   "level": "xa",
   "province_code": "79",
