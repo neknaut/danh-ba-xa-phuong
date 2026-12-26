@@ -3,6 +3,18 @@
 Đầu mối cho người đóng góp. Chép xong một nguồn thì khai trong `data/sources.csv` và xoá dòng ở đây.
 Chỉ nhận địa chỉ theo địa giới sau 1/7/2025 (xem [CONTRIBUTING.md](../CONTRIBUTING.md#quy-tắc)).
 
+## Độ phủ còn thiếu (rà 26/12/2026 UTC)
+
+Chưa đủ. Trên 3.321 xã, phường, đặc khu: UBND 2.311, Trung tâm Phục vụ hành chính công (TTPVHCC) 2.221, công an xã 1.990. Số liệu từng tỉnh ở [COVERAGE.md](../COVERAGE.md). Các ô thiếu nhiều nhất và lý do chưa nạp:
+
+| Loại | Tỉnh thiếu nhiều | Lý do chính |
+|---|---|---|
+| UBND | TP Hồ Chí Minh (109), Nghệ An (99), Phú Thọ (95), Thanh Hóa (83), Tuyên Quang (79), Lâm Đồng (63), Hải Phòng (62), Quảng Ngãi (60) | Danh sách báo chỉ tả tòa nhà cũ hoặc là ảnh; trang xã chỉ ghi tên xã, hoặc không mở được |
+| TTPVHCC | TP Hồ Chí Minh (102), Đắk Lắk (99), Bắc Ninh (98), Ninh Bình (128), Hưng Yên (103), Hà Tĩnh (69), Cao Bằng (55), Điện Biên (45), An Giang (81), Gia Lai (76), Quảng Trị (62) | HCM: Phụ lục II Thông báo 243 chỉ có trên `svhtt` (không mở được từ máy làm việc). Quảng Trị: văn bản chính thức chỉ ghi "Trụ sở UBND xã X" cho phần lớn xã. Các tỉnh khác chưa thấy danh sách toàn tỉnh trên trang nhà nước |
+| Công an xã | Gia Lai (134), Lâm Đồng (123), Phú Thọ (128), Quảng Trị (78), Quảng Ngãi (96), Đà Nẵng (94), Lào Cai (98), Thái Nguyên (91), Cao Bằng (55), Điện Biên (44), An Giang (85) | Chỉ thấy trang công ty luật, trang tổng hợp (không dùng); danh sách điểm căn cước không nói là trụ sở Công an |
+
+Ba điểm có thể mở khóa nhanh nhất: (1) bản PDF Phụ lục II Thông báo 243/TB-UBND từ mạng Việt Nam (khoảng 100 TTPVHCC HCM); (2) danh sách TTPVHCC xã của Bắc Ninh, Hưng Yên, Ninh Bình, Hà Tĩnh nếu trang tỉnh mở lại; (3) văn bản trụ sở Công an cấp xã do Công an tỉnh ký.
+
 ## Đầu mối cụ thể
 
 | Tỉnh | Văn bản | Nội dung | Ghi chú |
@@ -257,3 +269,5 @@ Cùng một số điện thoại hoặc địa chỉ thư xuất hiện ở châ
 
 | Quảng Trị (công an xã, phường) | Thông báo 20 địa điểm thu nhận hồ sơ căn cước, `congan.quangtri.gov.vn` (4/7/2025) | 0 | Chỉ liệt kê 20 điểm thu nhận hồ sơ căn cước, không nói đó là trụ sở Công an xã, phường nên không nạp. Chưa tìm được danh sách trụ sở Công an 78 xã, phường trên cổng nhà nước. |
 | Hưng Yên, Bắc Ninh, Cao Bằng, Điện Biên (TTPVHCC xã, phường) | Tìm trên `hungyen.gov.vn`, `bacninh.gov.vn`, `caobang.gov.vn` (26/12/2026) | 0 | Chỉ có trang giới thiệu từng xã (Hưng Yên) hoặc thông báo Trung tâm cấp tỉnh. Chưa thấy danh sách toàn tỉnh. |
+| Gia Lai (TTPVHCC xã thuộc Gia Lai cũ, 76 xã, phường; rà 26/12/2026 UTC) | Tìm trên `gialai.gov.vn` và trang từng xã | 0 | Thông báo 264/TB-UBND chỉ cho 58 xã, phường thuộc Bình Định cũ (đã nạp). Phần Gia Lai cũ chưa thấy văn bản tổng hợp; trang xã chỉ ghi địa chỉ UBND hoặc số di động lãnh đạo. |
+| Đắk Lắk (TTPVHCC; 26/12/2026 UTC) | UBND TP Buôn Ma Thuột "thông báo địa chỉ hoạt động" 27/6/2025, `daklak.gov.vn` | 0 | Chỉ 6 phường, xã. Toàn bộ địa chỉ tả theo trụ sở cũ ("địa chỉ cũ: 27 Trường Chinh – phường Tân Lợi") nên không nạp. Chưa thấy danh sách toàn tỉnh. |
