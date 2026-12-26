@@ -96,6 +96,7 @@ TABLES = [
     ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-vungtau-2025.csv", "ld-hcm-vungtau-2025", {}, {"keep_other": True}),
     ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-longdat-2025.csv", "ld-hcm-longdat-2025", {}, {"keep_other": True}),
     ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-tru-so-moi-2025.csv", "ld-hcm-tru-so-moi-2025", {}, {"keep_other": True}),
+    ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/vnn-hcm-binhduong-2025.csv", "vnn-hcm-binhduong-2025", {}, {"keep_other": True}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
