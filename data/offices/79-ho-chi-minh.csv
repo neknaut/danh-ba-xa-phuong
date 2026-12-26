@@ -180,6 +180,8 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 27031-hcc-1,xa,79,27031,Tân Phú,hcc,,"70A Thoại Ngọc Hầu, phường Tân Phú",,,028.39739900,,,,,,,hcm-to-dia-ban-38-2025,2026-12-25,transcribed,
 27043-cong_an-1,xa,79,27043,Đức Nhuận,cong_an,,"740F Nguyễn Kiệm, phường Đức Nhuận",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 27058-cong_an-1,xa,79,27058,Cầu Kiệu,cong_an,,"14 Nguyễn Công Hoan, phường Cầu Kiệu",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+27058-hcc-1,xa,79,27058,Cầu Kiệu,hcc,Trung tâm Phục vụ hành chính công phường Cầu Kiệu,"458 Phan Xích Long, phường Cầu Kiệu",,,028 39903742,,https://phuongcaukieu.gov.vn/offices,,,,,trang-xa-79-2026,2026-12-26,transcribed,Trang ghi số điện thoại (028) 39903742
+27058-ubnd-1,xa,79,27058,Cầu Kiệu,ubnd,,"18 Đoàn Thị Điểm, phường Cầu Kiệu",,,028 38440007,,https://phuongcaukieu.gov.vn/offices,,,,,trang-xa-79-2026,2026-12-26,transcribed,Trang ghi số điện thoại (028) 38440007
 27073-cong_an-1,xa,79,27073,Phú Nhuận,cong_an,,"238 Nguyễn Đình Chính, phường Đức Nhuận",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 27073-hcc-1,xa,79,27073,Phú Nhuận,hcc,,"159 Nguyễn Văn Trỗi, phường Phú Nhuận",,,028.38443921,,,,,,,hcm-to-dia-ban-38-2025,2026-12-25,transcribed,
 27073-ubnd-1,xa,79,27073,Phú Nhuận,ubnd,,159 Nguyễn Văn Trỗi,,,,,,,,,,tn-tphcm-phuong-2025,2026-12-25,transcribed,Bài https://thanhnien.vn/ten-phuong-xa-moi-sap-nhap-o-tphcm-phuong-phu-nhuan-co-net-gi-rieng-185250629161001036.htm (1/7/2025)
@@ -227,6 +229,7 @@ office_id,level,province_code,unit_code,unit_name,office_type,name,address,latit
 27448-cong_an-1,xa,79,27448,Bình Trị Đông,cong_an,,"276/66 Tân Hòa Đông, phường Bình Trị Đông",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 27448-ubnd-1,xa,79,27448,Bình Trị Đông,ubnd,,"162 Mã Lò, phường Bình Trị Đông",,,,binhtridong@tphcm.gov.vn,https://phuongbinhtridong.gov.vn,,,,,trang-xa-79-2026,2026-12-25,checked,Khớp tên đường với danh sách trụ sở trên tphcm.chinhphu.vn (26/6/2025).
 27457-cong_an-1,xa,79,27457,Tân Tạo,cong_an,,"1114 Quốc lộ 1A, phường Tân Tạo",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
+27457-ubnd-1,xa,79,27457,Tân Tạo,ubnd,,"1409 Tỉnh lộ 10, Phường Tân Tạo",,,,tantao@tphcm.gov.vn,https://phuongtantao.gov.vn,,,,,trang-xa-79-2026,2026-12-26,transcribed,
 27460-cong_an-1,xa,79,27460,An Lạc,cong_an,,"2A đường số 1A, KDC Nam Hùng Vương, phường An Lạc",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,
 27460-hcc-1,xa,79,27460,An Lạc,hcc,,"521 Kinh Dương Vương, phường An Lạc",,,0983.132.123,,,,,,,hcm-to-dia-ban-38-2025,2026-12-25,transcribed,
 27475-cong_an-1,xa,79,27475,Tân Hưng,cong_an,,"1 Đặng Đại Độ, phường Tân Hưng",,,,,,,,,,hcm-ca-168-2025,2026-12-23,transcribed,

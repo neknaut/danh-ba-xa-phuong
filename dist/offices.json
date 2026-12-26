@@ -160792,6 +160792,89 @@
   "address_full": "14 Nguyễn Công Hoan, phường Cầu Kiệu, Thành phố Hồ Chí Minh"
  },
  {
+  "office_id": "27058-hcc-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27058",
+  "unit_name": "Cầu Kiệu",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công phường Cầu Kiệu",
+  "address": "458 Phan Xích Long, phường Cầu Kiệu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028 39903742",
+  "email": "",
+  "website": "https://phuongcaukieu.gov.vn/offices",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi số điện thoại (028) 39903742",
+  "provenance": {
+   "name": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "458 Phan Xích Long, phường Cầu Kiệu, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27058-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27058",
+  "unit_name": "Cầu Kiệu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "18 Đoàn Thị Điểm, phường Cầu Kiệu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "028 38440007",
+  "email": "",
+  "website": "https://phuongcaukieu.gov.vn/offices",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Trang ghi số điện thoại (028) 38440007",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "phone": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "18 Đoàn Thị Điểm, phường Cầu Kiệu, Thành phố Hồ Chí Minh"
+ },
+ {
   "office_id": "27073-cong_an-1",
   "level": "xa",
   "province_code": "79",
@@ -162203,6 +162286,45 @@
   },
   "province_name": "Hồ Chí Minh",
   "address_full": "1114 Quốc lộ 1A, phường Tân Tạo, Thành phố Hồ Chí Minh"
+ },
+ {
+  "office_id": "27457-ubnd-1",
+  "level": "xa",
+  "province_code": "79",
+  "unit_code": "27457",
+  "unit_name": "Tân Tạo",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "1409 Tỉnh lộ 10, Phường Tân Tạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "tantao@tphcm.gov.vn",
+  "website": "https://phuongtantao.gov.vn",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "email": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "website": {
+    "source_id": "trang-xa-79-2026",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Hồ Chí Minh",
+  "address_full": "1409 Tỉnh lộ 10, Phường Tân Tạo, Thành phố Hồ Chí Minh"
  },
  {
   "office_id": "27460-cong_an-1",
