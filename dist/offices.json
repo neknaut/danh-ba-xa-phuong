@@ -125173,6 +125173,35 @@
   "address_full": "Số 01, đường Nguyễn Thượng Hiền, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22333-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22333",
+  "unit_name": "Bắc Nha Trang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "98 Điện Biên Phủ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi: UBND đặt tại Trụ sở UBND phường Vĩnh Phước cũ; Trung tâm đặt tại Trụ sở UBND Phường Vĩnh Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "98 Điện Biên Phủ, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22333-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -125239,6 +125268,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Số 17, đường Yersin, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22366-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22366",
+  "unit_name": "Nha Trang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 42 Lê Thánh Tôn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở HĐND và UBND TP cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Số 42 Lê Thánh Tôn, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22366-ubnd-1",
@@ -125309,6 +125367,35 @@
   "address_full": "Số 176, đường Thống Nhất, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22390-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22390",
+  "unit_name": "Tây Nha Trang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 7 thôn Vĩnh Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Vĩnh Ngọc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Tổ 7 thôn Vĩnh Châu, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22390-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -125375,6 +125462,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Số 1109, đường Lê Hồng Phong, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22402-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22402",
+  "unit_name": "Nam Nha Trang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "KĐT Mỹ Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Vĩnh Thái cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "KĐT Mỹ Gia, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22402-ubnd-1",
@@ -125586,6 +125702,35 @@
   "address_full": "Thôn Giải Phóng, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22423-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22423",
+  "unit_name": "Ba Ngòi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Lam Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND phường Ba Ngòi cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "TDP Lam Sơn, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22423-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -125652,6 +125797,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Số 460 đường 3/4, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22432-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22432",
+  "unit_name": "Cam Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "đường Điện Biên Phủ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND phường Cam Linh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "đường Điện Biên Phủ, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22432-ubnd-1",
@@ -125819,6 +125993,35 @@
   "address_full": "Thôn Thịnh Sơn, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22480-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22480",
+  "unit_name": "Nam Cam Ranh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Hòa Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở xã Cam Thịnh Đông cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Hòa Sơn, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22480-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -125892,6 +126095,35 @@
   "address_full": "Số 471 Hùng Vương, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22489-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22489",
+  "unit_name": "Vạn Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "469 Hùng Vương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở Trung tâm hành chính Vạn Ninh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "469 Hùng Vương, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22489-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -125958,6 +126190,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Tân Phước Trung, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22498-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22498",
+  "unit_name": "Tu Bông",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Long Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Vạn Long cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Long Hòa, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22498-ubnd-1",
@@ -126028,6 +126289,64 @@
   "address_full": "Thôn Đông Nam, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22504-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22504",
+  "unit_name": "Đại Lãnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Cổ Mã",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Vạn Thọ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Cổ Mã, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22504-ubnd-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22504",
+  "unit_name": "Đại Lãnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Cổ Mã",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Vạn Thọ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Cổ Mã, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22516-cong_an-1",
   "level": "xa",
   "province_code": "56",
@@ -126060,6 +126379,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Trung Dõng 1, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22516-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22516",
+  "unit_name": "Vạn Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Phú Hội 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Vạn Thắng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Phú Hội 1, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22516-ubnd-1",
@@ -126130,6 +126478,64 @@
   "address_full": "Thôn Xuân Vinh, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22525-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22525",
+  "unit_name": "Vạn Hưng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Xuân Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Vạn Hưng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Xuân Vinh, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22525-ubnd-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22525",
+  "unit_name": "Vạn Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Xuân Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Vạn Hưng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Xuân Vinh, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22528-cong_an-1",
   "level": "xa",
   "province_code": "56",
@@ -126162,6 +126568,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Đường 16/7, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22528-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22528",
+  "unit_name": "Ninh Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "999 Trần Quý Cáp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở HĐND và UBND thị xã Ninh Hòa cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "999 Trần Quý Cáp, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22528-ubnd-1",
@@ -126235,6 +126670,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Sơn Lộc, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22546-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22546",
+  "unit_name": "Bắc Ninh Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Lạc Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Ninh Thọ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Lạc Bình, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22546-ubnd-1",
@@ -126315,6 +126779,35 @@
   "address_full": "Thôn Tân Lập, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22552-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22552",
+  "unit_name": "Tây Ninh Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Tân Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Ninh Sim cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Tân Lập, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22552-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -126391,6 +126884,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Tân Tứ, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22558-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22558",
+  "unit_name": "Hòa Trí",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Đại Mỹ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Ninh Thân cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Đại Mỹ, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22558-ubnd-1",
@@ -126471,6 +126993,64 @@
   "address_full": "Số 346 đường Hòn Khói, TDP 8, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22561-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22561",
+  "unit_name": "Đông Ninh Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Phú Thọ 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND phường Ninh Diêm cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "TDP Phú Thọ 2, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22561-ubnd-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22561",
+  "unit_name": "Đông Ninh Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "TDP Phú Thọ 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND phường Ninh Diêm cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "TDP Phú Thọ 2, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22576-cong_an-1",
   "level": "xa",
   "province_code": "56",
@@ -126503,6 +127083,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Tuân Thừa, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22576-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22576",
+  "unit_name": "Tân Định",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phong Ấp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Ninh Bình cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Phong Ấp, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22576-ubnd-1",
@@ -126578,6 +127187,64 @@
   "address_full": "Đường N5, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22591-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22591",
+  "unit_name": "Hòa Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Thanh Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND phường Ninh Giang cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "TDP Thanh Châu, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22591-ubnd-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22591",
+  "unit_name": "Hòa Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "TDP Thanh Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND phường Ninh Giang cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "TDP Thanh Châu, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22597-cong_an-1",
   "level": "xa",
   "province_code": "56",
@@ -126610,6 +127277,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Phong Thạnh, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22597-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22597",
+  "unit_name": "Nam Ninh Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Tân Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Ninh Hưng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Tân Hưng, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22597-ubnd-1",
@@ -126678,6 +127374,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Số 47 Lê Hồng, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22609-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22609",
+  "unit_name": "Khánh Vĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "số 94 đường 02/8",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở HĐND và UBND huyện cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "số 94 đường 02/8, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22609-ubnd-1",
@@ -126753,6 +127478,35 @@
   "address_full": "Thôn Hòn Lay, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22612-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22612",
+  "unit_name": "Trung Khánh Vĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Hòa Lay",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Khánh Hiệp cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Hòa Lay, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22612-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -126814,6 +127568,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Bến Khế, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22615-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22615",
+  "unit_name": "Bắc Khánh Vĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Bến Khế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Khánh Bình cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Bến Khế, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22615-ubnd-1",
@@ -126879,6 +127662,35 @@
   "address_full": "Thôn Tà Gộc, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22624-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22624",
+  "unit_name": "Tây Khánh Vĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Trang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Khánh Thượng cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Trang, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22624-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -126940,6 +127752,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Trà Liên, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22648-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22648",
+  "unit_name": "Nam Khánh Vĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Bố Lang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Sơn Thái cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Bố Lang, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22648-ubnd-1",
@@ -127020,6 +127861,35 @@
   "address_full": "Số 126 đường Lý Tự Trọng, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22651-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22651",
+  "unit_name": "Diên Khánh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "149 Lý Tự Trọng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở HĐND và UBND huyện Diên Khánh cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "149 Lý Tự Trọng, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22651-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -127086,6 +127956,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Số 04 Quốc lộ 1A, thôn 3, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22657-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22657",
+  "unit_name": "Diên Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Diên Điền cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Trung 1, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22657-ubnd-1",
@@ -127166,6 +128065,35 @@
   "address_full": "Số 23 hương lộ 39, thôn Trung, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22660-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22660",
+  "unit_name": "Diên Lâm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Xuân Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Diên Xuân cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Xuân Đông, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22660-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -127237,6 +128165,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Cây Sung, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22672-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22672",
+  "unit_name": "Diên Thọ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phước Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Diên Thọ cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Phước Lương, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22672-ubnd-1",
@@ -127317,6 +128274,35 @@
   "address_full": "Thôn Quang Thạnh, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22678-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22678",
+  "unit_name": "Diên Lạc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Thanh Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Diên Lạc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Thanh Minh, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22678-ubnd-1",
   "level": "xa",
   "province_code": "56",
@@ -127388,6 +128374,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Quốc lộ 1A, thôn Cư Thạnh, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22702-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22702",
+  "unit_name": "Suối Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thủy Xương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Suối Hiệp cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Thủy Xương, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22702-ubnd-1",
@@ -127526,6 +128541,64 @@
   "address_full": "Số 04 Lê Duẩn, TDP Hạp Phú, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22714-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22714",
+  "unit_name": "Khánh Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "số 06 Lê Duẩn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND huyện Khánh Sơn cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "số 06 Lê Duẩn, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22714-ubnd-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22714",
+  "unit_name": "Khánh Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "số 06 Lê Duẩn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND huyện Khánh Sơn cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "số 06 Lê Duẩn, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22720-cong_an-1",
   "level": "xa",
   "province_code": "56",
@@ -127560,6 +128633,64 @@
   "address_full": "Thôn Du Oai, Tỉnh Khánh Hòa"
  },
  {
+  "office_id": "22720-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22720",
+  "unit_name": "Tây Khánh Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "thôn Du Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Sơn Lâm cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Du Oai, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22720-ubnd-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22720",
+  "unit_name": "Tây Khánh Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "thôn Du Oai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Sơn Lâm cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "thôn Du Oai, Tỉnh Khánh Hòa"
+ },
+ {
   "office_id": "22732-cong_an-1",
   "level": "xa",
   "province_code": "56",
@@ -127592,6 +128723,35 @@
   },
   "province_name": "Khánh Hòa",
   "address_full": "Thôn Ma O, Tỉnh Khánh Hòa"
+ },
+ {
+  "office_id": "22732-hcc-1",
+  "level": "xa",
+  "province_code": "56",
+  "unit_code": "22732",
+  "unit_name": "Đông Khánh Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Dốc Trầu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở UBND xã Ba Cụm Bắc cũ",
+  "provenance": {
+   "address": {
+    "source_id": "kh-tru-so-259-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Khánh Hòa",
+  "address_full": "Thôn Dốc Trầu, Tỉnh Khánh Hòa"
  },
  {
   "office_id": "22732-ubnd-1",

@@ -97,6 +97,7 @@ TABLES = [
     ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-longdat-2025.csv", "ld-hcm-longdat-2025", {}, {"keep_other": True}),
     ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/ld-hcm-tru-so-moi-2025.csv", "ld-hcm-tru-so-moi-2025", {}, {"keep_other": True}),
     ("79", "79-ho-chi-minh.csv", "79-ho-chi-minh/vnn-hcm-binhduong-2025.csv", "vnn-hcm-binhduong-2025", {}, {"keep_other": True}),
+    ("56", "56-khanh-hoa.csv", "56-khanh-hoa/tb-kh-tru-so-259-2025.csv", "kh-tru-so-259-2025", {}, {"keep_other": True, "drop_cu": True}),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
@@ -142,7 +143,7 @@ def clean(addr, province_name):
 def run(code, out_name, raw, source_id, alias, opts, provinces, units):
     """opts (không bắt buộc): cols = đổi tên cột của bản chép sang cột chuẩn; keep = (cột, {giá trị:
     ghi chú}) chỉ nạp dòng có giá trị đó; phone_note = ghi chú thêm cho dòng có số điện thoại;
-    paren_note = coi "(trụ sở ...)" cuối địa chỉ là ghi chú dù không ghi "cũ"; old_mid = bỏ (và in ra) địa chỉ còn "(... cũ)" ở giữa; keep_other = office_id đã có từ nguồn khác
+    paren_note = coi "(trụ sở ...)" cuối địa chỉ là ghi chú dù không ghi "cũ"; old_mid = bỏ (và in ra) địa chỉ còn "(... cũ)" ở giữa; drop_cu = bỏ (và in ra) địa chỉ còn chữ "cũ" ở bất kỳ đâu; keep_other = office_id đã có từ nguồn khác
     với địa chỉ khác thì giữ dòng đã có, bỏ dòng của bảng này và in ra."""
     prov = provinces[code]
     by_name = {norm_name(u["unit_name"]): u for u in units.values() if u["province_code"] == code}
@@ -212,7 +213,8 @@ def run(code, out_name, raw, source_id, alias, opts, provinces, units):
             if OLD_LEVEL_RE.search(addr) or re.search(r"\bTT\b", addr):
                 skipped.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
-            if (opts.get("old_mid") and OLD_MID_RE.search(addr)) or list(old_unit_names(addr, code, units)):
+            if ((opts.get("old_mid") and OLD_MID_RE.search(addr)) or (opts.get("drop_cu") and re.search(r"\bcũ\b", addr, re.I))
+                    or list(old_unit_names(addr, code, units))):
                 skipped.append(f"STT {r.get('stt', '')} {r['ten_don_vi']} ({typ}): {addr}")
                 continue
             if address_lacks_detail(addr, set(by_name) | {norm_name(pname)}):

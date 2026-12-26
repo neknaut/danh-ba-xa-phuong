@@ -1,74 +1,114 @@
 office_id,level,province_code,unit_code,unit_name,office_type,name,address,latitude,longitude,phone,email,website,facebook,zalo,working_hours,reception_schedule,source_id,checked_date,verification,notes
 22333-cong_an-1,xa,56,22333,Bắc Nha Trang,cong_an,,"Số 01, đường Nguyễn Thượng Hiền",,,02583.550022,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22333-hcc-1,xa,56,22333,Bắc Nha Trang,hcc,,98 Điện Biên Phủ,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi: UBND đặt tại Trụ sở UBND phường Vĩnh Phước cũ; Trung tâm đặt tại Trụ sở UBND Phường Vĩnh Hòa cũ
 22333-ubnd-1,xa,56,22333,Bắc Nha Trang,ubnd,,"744 Đường 2/4, phường Bắc Nha Trang",,,,,https://bacnhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-25,checked,
 22366-cong_an-1,xa,56,22366,Nha Trang,cong_an,,"Số 17, đường Yersin",,,02583.819494,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22366-hcc-1,xa,56,22366,Nha Trang,hcc,,Số 42 Lê Thánh Tôn,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở HĐND và UBND TP cũ
 22366-ubnd-1,xa,56,22366,Nha Trang,ubnd,,"Số 42 Lê Thánh Tôn, Phường Nha Trang",,,,,https://nhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-25,checked,
 22390-cong_an-1,xa,56,22390,Tây Nha Trang,cong_an,,"Số 176, đường Thống Nhất",,,02583.822294,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22390-hcc-1,xa,56,22390,Tây Nha Trang,hcc,,Tổ 7 thôn Vĩnh Châu,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Vĩnh Ngọc cũ
 22390-ubnd-1,xa,56,22390,Tây Nha Trang,ubnd,,"480 Lương Định Của, phường Tây Nha Trang",,,,,https://taynhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-25,transcribed,
 22402-cong_an-1,xa,56,22402,Nam Nha Trang,cong_an,,"Số 1109, đường Lê Hồng Phong",,,02583.884966,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 2 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22402-hcc-1,xa,56,22402,Nam Nha Trang,hcc,,KĐT Mỹ Gia,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Vĩnh Thái cũ
 22402-ubnd-1,xa,56,22402,Nam Nha Trang,ubnd,,"KĐT Mỹ Gia, TDP Thủy Tú;, phường Nam Nha Trang",,,,,https://namnhatrang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22411-cong_an-1,xa,56,22411,Bắc Cam Ranh,cong_an,,Số 451 Đại lộ Hùng Vương,,,02583.857867,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22411-ubnd-1,xa,56,22411,Bắc Cam Ranh,ubnd,,"Số 1103, đại lộ Hùng Vương, tổ dân phố Hòa Do 6B, phường Bắc Cam Ranh",,,0258.3857257,,https://baccamranh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22420-cong_an-1,xa,56,22420,Cam Ranh,cong_an,,Số 04 đường Phạm Hùng,,,02583.955789,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22420-ubnd-1,xa,56,22420,Cam Ranh,ubnd,,"Số 02 đường Phạm Văn Đồng, phường Cam Ranh",,,,,https://camranh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22423-cong_an-1,xa,56,22423,Ba Ngòi,cong_an,,Thôn Giải Phóng,,,02583.854381,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22423-hcc-1,xa,56,22423,Ba Ngòi,hcc,,TDP Lam Sơn,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND phường Ba Ngòi cũ
 22423-ubnd-1,xa,56,22423,Ba Ngòi,ubnd,,"TDP Sơn Long, Phường Ba Ngòi",,,,,https://bangoi.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22432-cong_an-1,xa,56,22432,Cam Linh,cong_an,,Số 460 đường 3/4,,,02583.950070,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22432-hcc-1,xa,56,22432,Cam Linh,hcc,,đường Điện Biên Phủ,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND phường Cam Linh cũ
 22432-ubnd-1,xa,56,22432,Cam Linh,ubnd,,"02 Điện Biên Phủ, TDP Xóm Cồn, Phường Cam Linh",,,0258 3854215,camlinh@khanhhoa.gov.vn,https://camlinh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22435-cong_an-1,xa,56,22435,Cam Hiệp,cong_an,,Tỉnh lộ 3,,,,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ; Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi"
 22453-cong_an-1,xa,56,22453,Cam Lâm,cong_an,,Đường Phạm Văn Đồng,,,,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22465-cong_an-1,xa,56,22465,Cam An,cong_an,,Tỉnh lộ 9,,,,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22480-cong_an-1,xa,56,22480,Nam Cam Ranh,cong_an,,Thôn Thịnh Sơn,,,02583.865770,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22480-hcc-1,xa,56,22480,Nam Cam Ranh,hcc,,thôn Hòa Sơn,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở xã Cam Thịnh Đông cũ
 22480-ubnd-1,xa,56,22480,Nam Cam Ranh,ubnd,,"3238, Quốc lộ 1A, Thôn Hoà sơn, xã Nam Cam Ranh, tỉnh Khánh Hoà",,,0258 3865 051,,https://namcamranh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22489-cong_an-1,xa,56,22489,Vạn Ninh,cong_an,,Số 471 Hùng Vương,,,02583.840313,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22489-hcc-1,xa,56,22489,Vạn Ninh,hcc,,469 Hùng Vương,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở Trung tâm hành chính Vạn Ninh cũ
 22489-ubnd-1,xa,56,22489,Vạn Ninh,ubnd,,"469 Hùng Vương, Thôn số 8, xã Vạn Ninh",,,,,https://vanninh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-25,checked,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 22498-cong_an-1,xa,56,22498,Tu Bông,cong_an,,Thôn Tân Phước Trung,,,02583.930015,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản viết “Thông Tân Phước Trung”; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22498-hcc-1,xa,56,22498,Tu Bông,hcc,,thôn Long Hòa,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Vạn Long cũ
 22498-ubnd-1,xa,56,22498,Tu Bông,ubnd,,"thôn Long Hòa, xã Tu Bông",,,,,https://tubong.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22504-cong_an-1,xa,56,22504,Đại Lãnh,cong_an,,Thôn Đông Nam,,,02583.842223,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi cùng số điện thoại với Công an xã Suối Hiệp; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22504-hcc-1,xa,56,22504,Đại Lãnh,hcc,,thôn Cổ Mã,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Vạn Thọ cũ
+22504-ubnd-1,xa,56,22504,Đại Lãnh,ubnd,,thôn Cổ Mã,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Vạn Thọ cũ
 22516-cong_an-1,xa,56,22516,Vạn Thắng,cong_an,,Thôn Trung Dõng 1,,,02583.841083,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22516-hcc-1,xa,56,22516,Vạn Thắng,hcc,,thôn Phú Hội 1,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Vạn Thắng cũ
 22516-ubnd-1,xa,56,22516,Vạn Thắng,ubnd,,"Thôn Phú Hội 1, xã Vạn Thắng",,,,,https://vanthang.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22525-cong_an-1,xa,56,22525,Vạn Hưng,cong_an,,Thôn Xuân Vinh,,,02583.910579,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22525-hcc-1,xa,56,22525,Vạn Hưng,hcc,,thôn Xuân Vinh,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Vạn Hưng cũ
+22525-ubnd-1,xa,56,22525,Vạn Hưng,ubnd,,thôn Xuân Vinh,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Vạn Hưng cũ
 22528-cong_an-1,xa,56,22528,Ninh Hòa,cong_an,,Đường 16/7,,,02583.631555,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22528-hcc-1,xa,56,22528,Ninh Hòa,hcc,,999 Trần Quý Cáp,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở HĐND và UBND thị xã Ninh Hòa cũ
 22528-ubnd-1,xa,56,22528,Ninh Hòa,ubnd,,"999, Trần Quý cáp, Phường Ninh Hòa",,,0258.3846316,,https://ninhhoa.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22546-cong_an-1,xa,56,22546,Bắc Ninh Hòa,cong_an,,Thôn Sơn Lộc,,,02583.621222,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22546-hcc-1,xa,56,22546,Bắc Ninh Hòa,hcc,,thôn Lạc Bình,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Ninh Thọ cũ
 22546-ubnd-1,xa,56,22546,Bắc Ninh Hòa,ubnd,,"Đường Dương Thị Chiến - Thôn Lạc Thọ, xã Bắc Ninh Hòa",,,0258.3621615,ubndbacninhhoa@khanhhoa.gov.vn,https://bacninhhoa.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22552-cong_an-1,xa,56,22552,Tây Ninh Hòa,cong_an,,Thôn Tân Lập,,,02583.848197,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22552-hcc-1,xa,56,22552,Tây Ninh Hòa,hcc,,thôn Tân Lập,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Ninh Sim cũ
 22552-ubnd-1,xa,56,22552,Tây Ninh Hòa,ubnd,,"Thôn Tân Lập, xã Tây Ninh Hòa",,,0258.3848071,ubndtayninhhoa@khanhhoa.gov.vn,https://tayninhhoa.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22558-cong_an-1,xa,56,22558,Hòa Trí,cong_an,,Thôn Tân Tứ,,,02583.663045,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22558-hcc-1,xa,56,22558,Hòa Trí,hcc,,thôn Đại Mỹ,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Ninh Thân cũ
 22558-ubnd-1,xa,56,22558,Hòa Trí,ubnd,,"Thôn Đại Mỹ, xã Hòa Trí",,,02583.610227,ubndhoatri@khanhhoa.gov.vn,https://hoatri.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22561-cong_an-1,xa,56,22561,Đông Ninh Hòa,cong_an,,"Số 346 đường Hòn Khói, TDP 8",,,02583.849345,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 1 nơi đăng ký cư trú; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22561-hcc-1,xa,56,22561,Đông Ninh Hòa,hcc,,TDP Phú Thọ 2,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND phường Ninh Diêm cũ
+22561-ubnd-1,xa,56,22561,Đông Ninh Hòa,ubnd,,TDP Phú Thọ 2,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND phường Ninh Diêm cũ
 22576-cong_an-1,xa,56,22576,Tân Định,cong_an,,Thôn Tuân Thừa,,,02583.641673,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22576-hcc-1,xa,56,22576,Tân Định,hcc,,Thôn Phong Ấp,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Ninh Bình cũ
 22576-ubnd-1,xa,56,22576,Tân Định,ubnd,,"Thôn Phong Ấp, xã Tân Định",,,,ubndtandinh@khanhhoa.gov.vn,https://tandinh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22591-cong_an-1,xa,56,22591,Hòa Thắng,cong_an,,Đường N5,,,02583.845119,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22591-hcc-1,xa,56,22591,Hòa Thắng,hcc,,TDP Thanh Châu,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND phường Ninh Giang cũ
+22591-ubnd-1,xa,56,22591,Hòa Thắng,ubnd,,TDP Thanh Châu,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND phường Ninh Giang cũ
 22597-cong_an-1,xa,56,22597,Nam Ninh Hòa,cong_an,,Thôn Phong Thạnh,,,02583.654064,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22597-hcc-1,xa,56,22597,Nam Ninh Hòa,hcc,,thôn Tân Hưng,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Ninh Hưng cũ
 22597-ubnd-1,xa,56,22597,Nam Ninh Hòa,ubnd,,"Thôn Tân Hưng, Xã Nam Ninh Hòa",,,,,https://namninhhoa.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22609-cong_an-1,xa,56,22609,Khánh Vĩnh,cong_an,,Số 47 Lê Hồng,,,02583.790226,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi tên “Công an xã Khánh”, nằm giữa các xã Khánh Vĩnh; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22609-hcc-1,xa,56,22609,Khánh Vĩnh,hcc,,số 94 đường 02/8,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở HĐND và UBND huyện cũ
 22609-ubnd-1,xa,56,22609,Khánh Vĩnh,ubnd,,"Số 11, đường 2/8, xã Khánh Vĩnh",,,,ubndkhanhvinh@khanhhoa.gov.vn,https://khanhvinh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22612-cong_an-1,xa,56,22612,Trung Khánh Vĩnh,cong_an,,Thôn Hòn Lay,,,02583.796009,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22612-hcc-1,xa,56,22612,Trung Khánh Vĩnh,hcc,,thôn Hòa Lay,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Khánh Hiệp cũ
 22612-ubnd-1,xa,56,22612,Trung Khánh Vĩnh,ubnd,,"Thôn Hòn Lay, xã Trung Khánh Vĩnh",,,,,https://trungkhanhvinh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22615-cong_an-1,xa,56,22615,Bắc Khánh Vĩnh,cong_an,,Thôn Bến Khế,,,,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản viết “Thông Bến Khế”, ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22615-hcc-1,xa,56,22615,Bắc Khánh Vĩnh,hcc,,thôn Bến Khế,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Khánh Bình cũ
 22615-ubnd-1,xa,56,22615,Bắc Khánh Vĩnh,ubnd,,"Thôn Bến Khế, xã Bắc Khánh Vĩnh",,,,,https://backhanhvinh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,"Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi"
 22624-cong_an-1,xa,56,22624,Tây Khánh Vĩnh,cong_an,,Thôn Tà Gộc,,,,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22624-hcc-1,xa,56,22624,Tây Khánh Vĩnh,hcc,,thôn Trang,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Khánh Thượng cũ
 22624-ubnd-1,xa,56,22624,Tây Khánh Vĩnh,ubnd,,"Thôn Tà Gộc, xã Tây Khánh Vĩnh",,,,,https://taykhanhvinh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22648-cong_an-1,xa,56,22648,Nam Khánh Vĩnh,cong_an,,Thôn Trà Liên,,,,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi số điện thoại đang cập nhật; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22648-hcc-1,xa,56,22648,Nam Khánh Vĩnh,hcc,,thôn Bố Lang,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Sơn Thái cũ
 22648-ubnd-1,xa,56,22648,Nam Khánh Vĩnh,ubnd,,"Thôn Bố Lang, xã Nam Khánh Vĩnh",,,0258 3790333,ubndnamkhanhvinh@khanhhoa.gov.vn,https://namkhanhvinh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22651-cong_an-1,xa,56,22651,Diên Khánh,cong_an,,Số 126 đường Lý Tự Trọng,,,02583.850310,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22651-hcc-1,xa,56,22651,Diên Khánh,hcc,,149 Lý Tự Trọng,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở HĐND và UBND huyện Diên Khánh cũ
 22651-ubnd-1,xa,56,22651,Diên Khánh,ubnd,,"Số 149 - Lý Tự Trọng, xã Diên Khánh",,,,,https://dienkhanh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22657-cong_an-1,xa,56,22657,Diên Điền,cong_an,,"Số 04 Quốc lộ 1A, thôn 3",,,02583.770704,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22657-hcc-1,xa,56,22657,Diên Điền,hcc,,Thôn Trung 1,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diên Điền cũ
 22657-ubnd-1,xa,56,22657,Diên Điền,ubnd,,"Thôn Trung 1, xã Diên Điền",,,0258.3909333,ubnddiendien@khanhhoa.gov.vn,https://diendien.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22660-cong_an-1,xa,56,22660,Diên Lâm,cong_an,,"Số 23 hương lộ 39, thôn Trung",,,02583.785015,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22660-hcc-1,xa,56,22660,Diên Lâm,hcc,,thôn Xuân Đông,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diên Xuân cũ
 22660-ubnd-1,xa,56,22660,Diên Lâm,ubnd,,"Thôn Đất Sét, xã Diên Lâm",,,,ubnddienlam@khanhhoa.gov.vn,https://dienlam.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22672-cong_an-1,xa,56,22672,Diên Thọ,cong_an,,Thôn Cây Sung,,,02583.783182,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22672-hcc-1,xa,56,22672,Diên Thọ,hcc,,Thôn Phước Lương,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diên Thọ cũ
 22672-ubnd-1,xa,56,22672,Diên Thọ,ubnd,,"Số 99, Tỉnh lộ 2 Thôn Phước Lương, xã Diên Thọ, Tỉnh Khánh",,,0258.3784350,ubnddientho@khanhhoa.gov.vn,https://dientho.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22678-cong_an-1,xa,56,22678,Diên Lạc,cong_an,,Thôn Quang Thạnh,,,02583.508897,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22678-hcc-1,xa,56,22678,Diên Lạc,hcc,,thôn Thanh Minh,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Diên Lạc cũ
 22678-ubnd-1,xa,56,22678,Diên Lạc,ubnd,,"thôn Thanh Minh 3, xã Diên Lạc",,,,ubnddienlac@khanhhoa.gov.vn,https://dienlac.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22702-cong_an-1,xa,56,22702,Suối Hiệp,cong_an,,"Quốc lộ 1A, thôn Cư Thạnh",,,02583.842.223,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi cùng số điện thoại với Công an xã Đại Lãnh; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22702-hcc-1,xa,56,22702,Suối Hiệp,hcc,,Thôn Thủy Xương,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Suối Hiệp cũ
 22702-ubnd-1,xa,56,22702,Suối Hiệp,ubnd,,"Thôn Thủy Xương, xã Suối Hiệp",,,,,https://suoihiep.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22708-cong_an-1,xa,56,22708,Suối Dầu,cong_an,,Thôn Tân Xương 1,,,02583.740260,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22708-ubnd-1,xa,56,22708,Suối Dầu,ubnd,,"Thôn Tân Xương 1, xã Suối Dầu",,,,,https://suoidau.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22714-cong_an-1,xa,56,22714,Khánh Sơn,cong_an,,"Số 04 Lê Duẩn, TDP Hạp Phú",,,02583.869205,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22714-hcc-1,xa,56,22714,Khánh Sơn,hcc,,số 06 Lê Duẩn,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Khánh Sơn cũ
+22714-ubnd-1,xa,56,22714,Khánh Sơn,ubnd,,số 06 Lê Duẩn,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND huyện Khánh Sơn cũ
 22720-cong_an-1,xa,56,22720,Tây Khánh Sơn,cong_an,,Thôn Du Oai,,,02583.509444,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22720-hcc-1,xa,56,22720,Tây Khánh Sơn,hcc,,thôn Du Oai,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Sơn Lâm cũ
+22720-ubnd-1,xa,56,22720,Tây Khánh Sơn,ubnd,,thôn Du Oai,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Sơn Lâm cũ
 22732-cong_an-1,xa,56,22732,Đông Khánh Sơn,cong_an,,Thôn Ma O,,,02583.509456,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
+22732-hcc-1,xa,56,22732,Đông Khánh Sơn,hcc,,Thôn Dốc Trầu,,,,,,,,,,kh-tru-so-259-2025,2026-12-26,transcribed,Văn bản ghi đặt tại Trụ sở UBND xã Ba Cụm Bắc cũ
 22732-ubnd-1,xa,56,22732,Đông Khánh Sơn,ubnd,,"Thôn Dốc Trầu, xã Đông Khánh Sơn",,,02583869555,ubnddongkhanhson@khanhhoa.gov.vn,https://dongkhanhson.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
 22738-cong_an-1,xa,56,22738,Đô Vinh,cong_an,,"Số 11A đường Minh Mạng, khu phố 4",,,02593.888112,,,,,,,kh-ca-64-2025,2026-12-23,transcribed,"Văn bản ghi thêm 1 trụ sở khác; Văn bản không ghi tên xã, phường và tỉnh trong địa chỉ"
 22738-ubnd-1,xa,56,22738,Đô Vinh,ubnd,,"11 Minh Mạng, phường Đô Vinh",,,,ubnddovinh@khanhhoa.gov.vn,https://dovinh.khanhhoa.gov.vn,,,,,trang-xa-56-2026,2026-12-23,transcribed,
