@@ -30715,6 +30715,35 @@
   "address_full": "Tổ 6, phường Thống Nhất, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "04831-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "04831",
+  "unit_name": "Đà Bắc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu Liên Phương, xã Đà Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Tiểu khu Liên Phương, xã Đà Bắc, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "04831-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -30883,6 +30912,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Xóm Xạ Múc, xã Thịnh Minh, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "04924-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "04924",
+  "unit_name": "Lương Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 11, xã Lương Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Tiểu khu 11, xã Lương Sơn, Tỉnh Phú Thọ"
  },
  {
   "office_id": "04924-hcc-1",
@@ -31079,6 +31137,35 @@
   "address_full": "Xóm Rậm, Xã Liên Sơn, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "04978-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "04978",
+  "unit_name": "Kim Bôi",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Đoàn Kết, xã Kim Bôi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu Đoàn Kết, xã Kim Bôi, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "05014-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -31249,6 +31336,35 @@
   "address_full": "Xóm Mý Thượng, xã Dũng Tiến, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "05089-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05089",
+  "unit_name": "Cao Phong",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 216, đường quốc lộ 6, xã Cao Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Số 216, đường quốc lộ 6, xã Cao Phong, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "05089-ubnd-1",
   "level": "xa",
   "province_code": "25",
@@ -31344,6 +31460,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Xóm Bằng, xã Mường Thàng, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "05128-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05128",
+  "unit_name": "Tân Lạc",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Tân Thịnh, xã Tân Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu Tân Thịnh, xã Tân Lạc, Tỉnh Phú Thọ"
  },
  {
   "office_id": "05128-ubnd-1",
@@ -31451,6 +31596,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Xóm Chù Bụa, xã Mường Bi, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "05200-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05200",
+  "unit_name": "Mai Châu",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Tiểu khu 2, xã Mai Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Tiểu khu 2, xã Mai Châu, Tỉnh Phú Thọ"
  },
  {
   "office_id": "05200-ubnd-1",
@@ -31694,6 +31868,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Xóm Nghẹ, xã Mai Hạ, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "05266-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05266",
+  "unit_name": "Lạc Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Phố Hữu Nghị, xã Lạc Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Phố Hữu Nghị, xã Lạc Sơn, Tỉnh Phú Thọ"
  },
  {
   "office_id": "05266-hcc-1",
@@ -32007,6 +32210,35 @@
   "address_full": "Xóm Re, xã Đại Đồng, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "05353-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05353",
+  "unit_name": "Yên Thủy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 22, đường Hùng Vương, xã Yên Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Số 22, đường Hùng Vương, xã Yên Thủy, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "05353-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -32170,6 +32402,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Khu 3, Xã Lạc Thủy, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "05395-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "05395",
+  "unit_name": "An Nghĩa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Đoàn Kết, xã An Nghĩa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu Đoàn Kết, xã An Nghĩa, Tỉnh Phú Thọ"
  },
  {
   "office_id": "05395-hcc-1",
@@ -48336,6 +48597,35 @@
   "address_full": "Đường Trường Chinh, khu 3, phường Vân Phú, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "07942-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "07942",
+  "unit_name": "Phú Thọ",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu An Ninh Trung, phường Phú Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu An Ninh Trung, phường Phú Thọ, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "07942-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -48523,6 +48813,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Đảng ủy-HĐND-UBND-MTTQ: Đường quốc lộ 2, phường Phong Châu (Trụ sở UBND xã Phú Hộ cũ) Trung tâm Hành chính công: Đường sông Hồng, khu dân cư Phú Hà, phường Phong Châu, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "07969-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "07969",
+  "unit_name": "Đoan Hùng",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu 4, xã Đoan Hùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu 4, xã Đoan Hùng, Tỉnh Phú Thọ"
  },
  {
   "office_id": "07969-ubnd-1",
@@ -48861,6 +49180,35 @@
   "address_full": "Khu 6, xã Chân Mộng, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08053-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08053",
+  "unit_name": "Hạ Hòa",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 5, đường Âu cơ, khu 8, xã Hạ Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Số 5, đường Âu cơ, khu 8, xã Hạ Hòa, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08053-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -49152,6 +49500,35 @@
   "address_full": "Thôn 12, xã Vĩnh Chân tỉnh Phú Thọ"
  },
  {
+  "office_id": "08152-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08152",
+  "unit_name": "Thanh Ba",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 147, đường Hàn Thuyên, xã Thanh Ba",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Số 147, đường Hàn Thuyên, xã Thanh Ba, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08152-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -49293,6 +49670,35 @@
   "address_full": "Khu 5 Đỗ Xuyên (cũ); xã Liên Minh, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08230-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08230",
+  "unit_name": "Phù Ninh",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 124, đường Chi Lăng, khu Núi Voi, xã Phù Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Số 124, đường Chi Lăng, khu Núi Voi, xã Phù Ninh, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08230-ubnd-1",
   "level": "xa",
   "province_code": "25",
@@ -49364,6 +49770,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Khu Đình, xã Bình Phú, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08290-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08290",
+  "unit_name": "Yên Lập",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Tân An 2, xã Yên Lập",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu Tân An 2, xã Yên Lập, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08290-hcc-1",
@@ -49568,6 +50003,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Khu Minh Đức, xã Minh Hòa, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08341-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08341",
+  "unit_name": "Cẩm Khê",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 303, đường Hoa Khê, xã Cẩm Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Số 303, đường Hoa Khê, xã Cẩm Khê, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08341-hcc-1",
@@ -50022,6 +50486,35 @@
   "address_full": "Số 11, xã Thọ Văn, Tỉnh Phú Thọ"
  },
  {
+  "office_id": "08494-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08494",
+  "unit_name": "Lâm Thao",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Số 39, Vũ Duệ, khu Lâm Thao, xã Lâm Thao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Số 39, Vũ Duệ, khu Lâm Thao, xã Lâm Thao, Tỉnh Phú Thọ"
+ },
+ {
   "office_id": "08494-hcc-1",
   "level": "xa",
   "province_code": "25",
@@ -50219,6 +50712,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Khu 3 (xã Cao Xá cũ), xã Bản Nguyên, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08542-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08542",
+  "unit_name": "Thanh Sơn",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu Tân Tiến, xã Thanh sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu Tân Tiến, xã Thanh sơn, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08545-hcc-1",
@@ -50758,6 +51280,35 @@
   },
   "province_name": "Phú Thọ",
   "address_full": "Khu 5, xã Đào Xá, Tỉnh Phú Thọ"
+ },
+ {
+  "office_id": "08674-cong_an-1",
+  "level": "xa",
+  "province_code": "25",
+  "unit_code": "08674",
+  "unit_name": "Thanh Thủy",
+  "office_type": "cong_an",
+  "name": "",
+  "address": "Khu 5, xã Thanh Thủy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Điểm tiếp nhận hồ sơ cấp đổi, cấp lại giấy phép lái xe tại trụ sở Công an xã, phường",
+  "provenance": {
+   "address": {
+    "source_id": "tt-pt-ca-gplx-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Phú Thọ",
+  "address_full": "Khu 5, xã Thanh Thủy, Tỉnh Phú Thọ"
  },
  {
   "office_id": "08686-hcc-1",
