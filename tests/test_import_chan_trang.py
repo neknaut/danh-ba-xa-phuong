@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from import_chan_trang import merge_rows  # noqa: E402
+from importers.chan_trang import merge_rows  # noqa: E402
 
 
 def row(oid, addr, **kw):

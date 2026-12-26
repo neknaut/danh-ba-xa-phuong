@@ -5,8 +5,8 @@ Nguồn: "Phụ lục I - Danh mục và mã số các đơn vị hành chính c
 https://www.nso.gov.vn/wp-content/uploads/2025/06/Danh-sach-va-ma-so-cac-don-vi-hanh-chinh-cap-xa.pdf
 
 Cách dùng:
-    python scripts/import_units_pdf.py Danh-sach-va-ma-so-cac-don-vi-hanh-chinh-cap-xa.pdf
-    python scripts/import_units_pdf.py danh-sach.txt      # nếu đã tự chuyển PDF sang text
+    python scripts/importers/units_pdf.py Danh-sach-va-ma-so-cac-don-vi-hanh-chinh-cap-xa.pdf
+    python scripts/importers/units_pdf.py danh-sach.txt      # nếu đã tự chuyển PDF sang text
 
 Cần lệnh `pdftotext` (gói poppler-utils) khi đọc PDF.
 Mã tỉnh không có trong phụ lục này: script gán mã tỉnh theo tên, dựa vào
@@ -17,6 +17,8 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from common import BASE_UNITS_CSV as UNITS_CSV, BASE_UNIT_FIELDS as UNIT_FIELDS, BASE_PROVINCES_CSV as PROVINCES_CSV, read_csv, write_csv
 from vn_text import nfc, norm_name

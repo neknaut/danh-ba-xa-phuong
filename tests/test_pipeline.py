@@ -75,7 +75,7 @@ class Pipeline(unittest.TestCase):
     def import_units(self, changes=None):
         txt = self.tmp / "fake.txt"
         txt.write_text(FAKE_PDF_TEXT, encoding="utf-8")
-        r = self.run_script("import_units_pdf.py", str(txt))
+        r = self.run_script("importers/units_pdf.py", str(txt))
         if changes is not None:
             write(self.tmp / "data/units/changes.csv", changes, self.c.CHANGE_FIELDS)
         a = self.run_script("apply_changes.py")
@@ -113,7 +113,7 @@ class Pipeline(unittest.TestCase):
     def test_change_with_wrong_old_value_fails(self):
         txt = self.tmp / "fake.txt"
         txt.write_text(FAKE_PDF_TEXT, encoding="utf-8")
-        self.run_script("import_units_pdf.py", str(txt))
+        self.run_script("importers/units_pdf.py", str(txt))
         write(self.tmp / "data/units/changes.csv", [{**{f: "" for f in self.c.CHANGE_FIELDS},
               "change_id": "c1", "effective_date": "2026-01-01", "level": "xa", "code": "99002",
               "field": "unit_type", "old_value": "Phường", "new_value": "Xã", "source_id": "fake-src"}],

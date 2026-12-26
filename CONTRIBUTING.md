@@ -59,8 +59,8 @@ tạo tệp mẫu cho một tỉnh.
    trung_tam_hcc, cong_an, dien_thoai, ghi_chu`. Cột văn bản không có thì bỏ. Dòng cấp tỉnh ghi
    `ten_don_vi = cấp tỉnh`.
 2. Khai nguồn trong `data/sources.csv`.
-3. Thêm một dòng vào `TABLES` trong `scripts/import_office_table.py`, rồi chạy
-   `python scripts/import_office_table.py <mã tỉnh>`. Script tự khớp tên xã với danh mục, bỏ các
+3. Thêm một dòng vào `TABLES` trong `scripts/importers/office_table.py`, rồi chạy
+   `python scripts/importers/office_table.py <mã tỉnh>`. Script tự khớp tên xã với danh mục, bỏ các
    dòng còn địa chỉ cũ và in chúng ra.
 
 ## Khai báo nguồn (`data/sources.csv`)
@@ -92,7 +92,7 @@ tạo tệp mẫu cho một tỉnh.
 |---|---|
 | `scripts/validate.py`, `build.py`, `apply_changes.py`, `build_api.py` | Kiểm tra dữ liệu; dựng `dist/` và `COVERAGE.md`; sinh danh mục hiện hành; dựng API tĩnh |
 | `scripts/common.py`, `offices.py`, `vn_text.py` | Hằng số, đọc và gộp dữ liệu cơ quan, chuẩn hóa tiếng Việt |
-| `scripts/import_*.py`, `scripts/importers/` | Nạp bảng đã chép vào `data/`; in ra các dòng bị bỏ |
+| `scripts/importers/` | Nạp bảng đã chép vào `data/`; in ra các dòng bị bỏ |
 | `scripts/lookup.py`, `serve.py`, `new_province.py` | Tra cứu, xem trang trên máy, tạo tệp mẫu một tỉnh |
 | `scripts/api/`, `domains/`, `exporters/`, `reports/`, `validators/`, `audits/` | Tài nguyên API bổ sung, xử lý theo nhóm, đóng gói, báo cáo, kiểm tra thôn, kiểm tra đường dẫn nguồn |
 | `site/` | Trang tra cứu tĩnh (không cần bước dựng) |

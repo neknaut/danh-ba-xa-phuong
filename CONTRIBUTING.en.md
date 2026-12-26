@@ -40,7 +40,7 @@ git add data/ dist/ COVERAGE.md && git commit -m "..." && git push origin my-cha
 ```
 
 To transcribe a whole list, copy it verbatim into `data/raw/<code>-<name>/`, register the source,
-add a line to `TABLES` in `scripts/import_office_table.py` and run it; rows with old addresses
+add a line to `TABLES` in `scripts/importers/office_table.py` and run it; rows with old addresses
 are skipped and printed.
 
 To add data from a second source to an existing office, add another row with the same
@@ -56,7 +56,7 @@ CITATION.cff, plus `cffconvert --validate`) on every pull request.
 |---|---|
 | `scripts/validate.py`, `build.py`, `apply_changes.py`, `build_api.py` | Validate data; build `dist/` and `COVERAGE.md`; generate the current unit lists; build the static API |
 | `scripts/common.py`, `offices.py`, `vn_text.py` | Constants, office loading and merging, Vietnamese text normalization |
-| `scripts/import_*.py`, `scripts/importers/` | Load transcribed tables into `data/`; print skipped rows |
+| `scripts/importers/` | Load transcribed tables into `data/`; print skipped rows |
 | `scripts/lookup.py`, `serve.py`, `new_province.py` | Lookup, local preview, province template |
 | `scripts/api/`, `domains/`, `exporters/`, `reports/`, `validators/`, `audits/` | Extra API resources, per-domain code, packaging, reports, village checks, source URL audit |
 | `site/` | Static viewer (no build step) |
