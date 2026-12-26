@@ -104,7 +104,7 @@ def mark_islands(units, srcs, errors):
 
 
 def mark_postal(units, srcs, errors):
-    """Điền mã bưu chính theo data/units/postal-codes.csv (sinh bởi scripts/import_postal_codes.py)."""
+    """Điền mã bưu chính theo data/units/postal-codes.csv (sinh bởi scripts/importers/postal.py)."""
     if not POSTAL_CSV.exists():
         return
     if read_header(POSTAL_CSV) != POSTAL_FIELDS:

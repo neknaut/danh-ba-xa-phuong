@@ -16,14 +16,18 @@ chưa có; dòng bản chép lệch với dòng đã có thì in ra để sửa 
 
 Chỉ nạp địa chỉ theo địa giới sau 1/7/2025 (xem CLAUDE.md); dòng bị bỏ được in ra.
 
-    python scripts/import_chan_trang.py
+    python scripts/importers/chan_trang.py
 """
 import re
+import sys
 from collections import defaultdict
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_rows, load_ref
-from import_office_table import clean, phone_ok
-from import_thue import SEP_RE, new_address_problem
+from importers.office_table import clean, phone_ok
+from importers.thue import SEP_RE, new_address_problem
 from new_province import slug
 from vn_text import norm_name
 

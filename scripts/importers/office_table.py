@@ -15,16 +15,21 @@ có nhiều điểm tiếp nhận; office_id đánh số theo thứ tự trong b
 Danh sách bảng và nguồn ở TABLES bên dưới. Chạy lại bao nhiêu lần cũng được: mỗi bảng chỉ
 thay các dòng có source_id của nó.
 
-    python scripts/import_office_table.py            # nạp tất cả
-    python scripts/import_office_table.py 12         # chỉ tỉnh mã 12
+    python scripts/importers/office_table.py            # nạp tất cả
+    python scripts/importers/office_table.py 12         # chỉ tỉnh mã 12
 """
 import re
 import sys
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import Optional
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_rows, load_ref
 from offices import PHONE_RE, OLD_LEVEL_RE, EMAIL_RE, old_unit_names
 from vn_text import address_lacks_detail, norm_name
+
 
 @dataclass(frozen=True)
 class Table:

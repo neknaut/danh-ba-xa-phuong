@@ -12,12 +12,17 @@ Chỉ nạp địa chỉ theo địa giới sau 1/7/2025 (xem CLAUDE.md): có t�
 của tỉnh, không còn quận, huyện, thị xã, thị trấn hay thành phố trực thuộc tỉnh. Chi cục Thuế, Đội
 Thuế (tổ chức cũ) không nạp. Dòng bị bỏ được in ra để người chép xem lại.
 
-    python scripts/import_thue.py
+    python scripts/importers/thue.py
 """
 import re
+import sys
 from collections import defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from common import ROOT, OFFICES_DIR, OFFICE_FIELDS, read_csv, replace_source_rows, load_ref
-from import_office_table import clean, phone_ok
+from importers.office_table import clean, phone_ok
 from new_province import slug
 from offices import OLD_LEVEL_RE
 from vn_text import address_lacks_detail, norm_name

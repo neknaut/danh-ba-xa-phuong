@@ -4,13 +4,16 @@ Nguồn: Danh mục Mã bưu chính quốc gia cho đối tượng là phường
 tương đương, kèm Quyết định 2334/QĐ-BKHCN ngày 24/8/2025 (đăng trên Cổng thông tin
 Bộ Khoa học và Công nghệ). Bản chép theo từng tỉnh: data/raw/00-ca-nuoc/qd-2334-2025-ma-buu-chinh.csv.
 
-    python scripts/import_postal_codes.py
+    python scripts/importers/postal.py
 
 Dòng nào văn bản ghi sai (mã không đủ 5 chữ số, tên bị lỗi) thì không nạp, in ra để xem.
 """
 import csv
 import re
 import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from common import ROOT, UNITS_CSV, POSTAL_CSV, POSTAL_FIELDS, read_csv, write_csv
 from vn_text import norm_name
