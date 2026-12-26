@@ -5580,6 +5580,151 @@
   "address_full": "Số nhà 306, đường Trần Phú, tổ 4, phường Hà Giang 2, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00691-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00691",
+  "unit_name": "Hà Giang 2",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 85A, đường Lâm Đồng, phường Hà Giang 2",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Số 85A, đường Lâm Đồng, phường Hà Giang 2, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00694-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00694",
+  "unit_name": "Hà Giang 1",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 61, đường Nguyễn Du, Tổ 16, phường Hà Giang 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Số 61, đường Nguyễn Du, Tổ 16, phường Hà Giang 1, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00700-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00700",
+  "unit_name": "Ngọc Đường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Sơn Hà, xã Ngọc Đường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Sơn Hà, xã Ngọc Đường, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00706-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00706",
+  "unit_name": "Phú Linh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà Ác, xã Phú Linh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Nà Ác, xã Phú Linh, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00715-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00715",
+  "unit_name": "Lũng Cú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thèn Pả, xã Lũng Cú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Thèn Pả, xã Lũng Cú, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00721-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -5607,6 +5752,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Tổ 6, xã Đồng Văn, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00721-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00721",
+  "unit_name": "Đồng Văn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 7, xã Đồng Văn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 7, xã Đồng Văn, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00721-ubnd-1",
@@ -5646,6 +5820,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Đồng Văn, xã Đồng Văn, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00733-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00733",
+  "unit_name": "Sà Phìn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đoàn Kết, xã Sà Phìn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Đoàn Kết, xã Sà Phìn, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00733-ubnd-1",
@@ -5709,6 +5912,64 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Chúng Pả A, xã Phố Bảng, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00745-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00745",
+  "unit_name": "Phố Bảng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Chúng Pả A, xã Phố Bảng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Chúng Pả A, xã Phố Bảng, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00763-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00763",
+  "unit_name": "Lũng Phìn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cán Pẩy Hở A, xã Lũng Phìn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Cán Pẩy Hở A, xã Lũng Phìn, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00763-ubnd-1",
@@ -5779,6 +6040,35 @@
   "address_full": "Tổ 4, xã Mèo Vạc, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00769-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00769",
+  "unit_name": "Mèo Vạc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 2, xã Mèo Vạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 2, xã Mèo Vạc, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00769-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -5842,6 +6132,64 @@
   "address_full": "Thôn Lùng Vần Chải, xã Sơn Vĩ, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00778-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00778",
+  "unit_name": "Sơn Vĩ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lùng Vần Chải, xã Sơn Vĩ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Lùng Vần Chải, xã Sơn Vĩ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00787-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00787",
+  "unit_name": "Sủng Máng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Sủng Nhỉ B, xã Sủng Máng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Sủng Nhỉ B, xã Sủng Máng, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00787-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -5874,6 +6222,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Sủng Trà, xã Sủng Máng, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00802-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00802",
+  "unit_name": "Khâu Vai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Sảng Chải A, xã Khâu Vai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Sảng Chải A, xã Khâu Vai, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00802-ubnd-1",
@@ -5910,6 +6287,35 @@
   "address_full": "Thôn Sảng Chải A xã Khâu Vai tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00808-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00808",
+  "unit_name": "Tát Ngà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà Trào, xã Tát Ngà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Nà Trào, xã Tát Ngà, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00808-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -5942,6 +6348,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Tát Ngà, xã Tát Ngà, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00817-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00817",
+  "unit_name": "Niêm Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Niêm Đồng, xã Niêm Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Niêm Đồng, xã Niêm Sơn, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00817-ubnd-1",
@@ -6012,6 +6447,151 @@
   "address_full": "Tổ 4, xã Yên Minh, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00820-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00820",
+  "unit_name": "Yên Minh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 4, xã Yên Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 4, xã Yên Minh, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00829-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00829",
+  "unit_name": "Thắng Mố",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Sàng Súng, xã Thắng Mố",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Sàng Súng, xã Thắng Mố, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00832-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00832",
+  "unit_name": "Bạch Đích",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Na Sàng 1, Xã Bạch Đích",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Na Sàng 1, Xã Bạch Đích, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00847-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00847",
+  "unit_name": "Mậu Duệ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phố Chợ, xã Mậu Duệ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Phố Chợ, xã Mậu Duệ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00859-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00859",
+  "unit_name": "Ngọc Long",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Rắn, xã Ngọc Long",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Bản Rắn, xã Ngọc Long, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00865-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -6039,6 +6619,64 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Lũng Hồ 3, xã Đường Thượng, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00865-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00865",
+  "unit_name": "Đường Thượng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lũng Hồ 3, xã Đường Thượng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Lũng Hồ 3, xã Đường Thượng, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00871-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00871",
+  "unit_name": "Du Già",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cốc Pảng, xã Du Già",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Cốc Pảng, xã Du Già, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00874-cong_an-1",
@@ -6070,6 +6708,122 @@
   "address_full": "Tổ 2, xã Quản Bạ, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00874-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00874",
+  "unit_name": "Quản Bạ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tam Sơn 2, xã Quản Bạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Tam Sơn 2, xã Quản Bạ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00883-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00883",
+  "unit_name": "Cán Tỷ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đầu Cầu 1, xã Cán Tỷ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Đầu Cầu 1, xã Cán Tỷ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00889-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00889",
+  "unit_name": "Nghĩa Thuận",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mã Hồng, xã Nghĩa Thuận",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Mã Hồng, xã Nghĩa Thuận, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00892-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00892",
+  "unit_name": "Tùng Vài",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Suối Vui, xã Tùng Vài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Suối Vui, xã Tùng Vài, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00901-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -6092,6 +6846,35 @@
    "address": {
     "source_id": "tq-ca-cancuoc-2025",
     "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Hợp Tiến, xã Lùng Tám, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00901-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00901",
+  "unit_name": "Lùng Tám",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hợp Tiến, xã Lùng Tám",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -6128,6 +6911,122 @@
   "address_full": "Tổ 1, xã Vị Xuyên, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00913-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00913",
+  "unit_name": "Vị Xuyên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 2, xã Vị Xuyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 2, xã Vị Xuyên, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00919-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00919",
+  "unit_name": "Minh Tân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bắc Xum, xã Minh Tân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Bắc Xum, xã Minh Tân, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00922-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00922",
+  "unit_name": "Thuận Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mịch A, xã Thuận Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Mịch A, xã Thuận Hòa, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00925-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00925",
+  "unit_name": "Tùng Bá",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hồng Tiến, xã Tùng Bá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Hồng Tiến, xã Tùng Bá, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00925-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -6160,6 +7059,93 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Hồng Tiến, xã Tùng Bá, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00928-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00928",
+  "unit_name": "Thanh Thủy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Giang Nam, xã Thanh Thuỷ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Giang Nam, xã Thanh Thuỷ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00937-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00937",
+  "unit_name": "Lao Chải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tả Ván, xã Lao Chải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Tả Ván, xã Lao Chải, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00952-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00952",
+  "unit_name": "Cao Bồ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thắc Tăng, xã Cao Bồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Thắc Tăng, xã Cao Bồ, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00952-ubnd-1",
@@ -6196,6 +7182,35 @@
   "address_full": "Thôn Thác Tăng, xã Cao Bồ, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00958-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00958",
+  "unit_name": "Thượng Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Vằng Luông, xã Thượng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Vằng Luông, xã Thượng Sơn, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00958-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -6228,6 +7243,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Vằng Luông, xã Thượng Sơn, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00967-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00967",
+  "unit_name": "Việt Lâm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hát, xã Việt Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Hát, xã Việt Lâm, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "00967-ubnd-1",
@@ -6298,6 +7342,64 @@
   "address_full": "Thôn Khuổi Vài, xã Linh Hồ, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00970-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00970",
+  "unit_name": "Linh Hồ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn khuổi vài, xã Linh Hồ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn khuổi vài, xã Linh Hồ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00976-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00976",
+  "unit_name": "Bạch Ngọc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phai, xã Bạch Ngọc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Phai, xã Bạch Ngọc, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00976-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -6337,6 +7439,64 @@
   "address_full": "Thôn Phai xã Bạch Ngọc, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "00982-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00982",
+  "unit_name": "Minh Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ngọc Trì, xã Minh Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Ngọc Trì, xã Minh Sơn, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00985-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00985",
+  "unit_name": "Giáp Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khâu Nhòa, xã Giáp Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Khâu Nhòa, xã Giáp Trung, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "00991-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -6359,6 +7519,35 @@
    "address": {
     "source_id": "tq-ca-cancuoc-2025",
     "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 1, xã Bắc Mê, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00991-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00991",
+  "unit_name": "Bắc Mê",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 1, xã Bắc Mê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -6393,6 +7582,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Nà Sài, xã Minh Ngọc, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "00994-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "00994",
+  "unit_name": "Minh Ngọc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nà Cau, xã Minh Ngọc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Nà Cau, xã Minh Ngọc, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01-cong_an-1",
@@ -7470,6 +8688,35 @@
   "address_full": "Số 16 phố Phúc Lý, phường Tây Tựu, Thành phố Hà Nội"
  },
  {
+  "office_id": "01006-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01006",
+  "unit_name": "Yên Cường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Chung, xã Yên Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Bản Chung, xã Yên Cường, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01006-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -7509,6 +8756,35 @@
   "address_full": "Văn phòng UBND xã Yên Cường, thôn Bản Chung, xã Yên Cường, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01012-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01012",
+  "unit_name": "Đường Hồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Độc Lập, xã Đường Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Độc Lập, xã Đường Hồng, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01021-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -7531,6 +8807,35 @@
    "address": {
     "source_id": "tq-ca-cancuoc-2025",
     "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 2, xã Hoàng Su Phì, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01021-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01021",
+  "unit_name": "Hoàng Su Phì",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 2, xã Hoàng Su Phì",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -7572,6 +8877,93 @@
   "address_full": "Thôn Pố Lũng, xã Hoàng Su Phì, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01024-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01024",
+  "unit_name": "Bản Máy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Máy, xã Bản Máy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Bản Máy, xã Bản Máy, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01033-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01033",
+  "unit_name": "Thàng Tín",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cóoc Có, xã Thàng Tín",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Cóoc Có, xã Thàng Tín, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01051-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01051",
+  "unit_name": "Tân Tiến",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bản Qua 2, xã Tân Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Bản Qua 2, xã Tân Tiến, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01051-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -7604,6 +8996,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Bản Qua, xã Tân Tiến, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01057-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01057",
+  "unit_name": "Pờ Ly Ngài",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Chàng Chảy, xã Pờ Ly Ngài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Chàng Chảy, xã Pờ Ly Ngài, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01057-ubnd-1",
@@ -7640,6 +9061,64 @@
   "address_full": "Thôn Chàng Chảy, xã Pờ Ly Ngài, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01075-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01075",
+  "unit_name": "Nậm Dịch",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 10, xã Nậm Dịch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn 10, xã Nậm Dịch, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01084-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01084",
+  "unit_name": "Hồ Thầu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn 1 Lê Hồng Phong, xã Hồ Thầu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn 1 Lê Hồng Phong, xã Hồ Thầu, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01084-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -7672,6 +9151,35 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn 1 Lê Hồng Phong, xã Hồ Thầu, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01090-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01090",
+  "unit_name": "Thông Nguyên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khu chợ, xã Thông Nguyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Khu chợ, xã Thông Nguyên, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01090-ubnd-1",
@@ -7737,6 +9245,151 @@
   "address_full": "Tổ 2, xã Pà Vầy Sủ, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01096-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01096",
+  "unit_name": "Pà Vầy Sủ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 2, xã Pà Vầy Sủ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 2, xã Pà Vầy Sủ, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01108-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01108",
+  "unit_name": "Xín Mần",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Xín Mần, xã Xín Mần",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Xín Mần, xã Xín Mần, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01117-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01117",
+  "unit_name": "Trung Thịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lùng Vai, xã Trung Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Lùng Vai, xã Trung Thịnh, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01141-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01141",
+  "unit_name": "Nấm Dẩn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tân Sơn, xã Nấm Dẩn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Tân Sơn, xã Nấm Dẩn, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01144-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01144",
+  "unit_name": "Quảng Nguyên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quảng Hạ, xã Quảng Nguyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Quảng Hạ, xã Quảng Nguyên, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01147-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -7766,6 +9419,35 @@
   "address_full": "Thôn Phố, xã Khuôn Lùng, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01147-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01147",
+  "unit_name": "Khuôn Lùng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phố, xã Khuôn Lùng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Phố, xã Khuôn Lùng, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01153-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -7788,6 +9470,35 @@
    "address": {
     "source_id": "tq-ca-cancuoc-2025",
     "checked_date": "2026-12-25",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 4, xã Bắc Quang, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01153-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01153",
+  "unit_name": "Bắc Quang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 4, xã Bắc Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -7858,6 +9569,35 @@
   "address_full": "Thôn Phố Mới, xã Vĩnh Tuy, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01156-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01156",
+  "unit_name": "Vĩnh Tuy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Phố Mới, xã Vĩnh Tuy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ dân phố Phố Mới, xã Vĩnh Tuy, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01156-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -7890,6 +9630,64 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Trung tâm Dịch vụ công xã Vĩnh Tuy, thôn Phố mới, xã Vĩnh Tuy, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01165-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01165",
+  "unit_name": "Đồng Tâm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phiến, xã Đồng Tâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Phiến, xã Đồng Tâm, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01171-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01171",
+  "unit_name": "Tân Quang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Vinh Quang, xã Tân Quang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Vinh Quang, xã Tân Quang, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01171-ubnd-1",
@@ -7926,6 +9724,64 @@
   "address_full": "Thôn Vinh Quang, xã Tân Quang, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01180-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01180",
+  "unit_name": "Bằng Hành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Minh Khai, xã Bằng Hành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Minh Khai, xã Bằng Hành, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01192-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01192",
+  "unit_name": "Liên Hiệp",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Tâm, xã Liên Hiệp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Trung Tâm, xã Liên Hiệp, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01192-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -7958,6 +9814,64 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "thôn Trung tâm, xã Liên Hiệp, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01201-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01201",
+  "unit_name": "Hùng An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tân Hùng, xã Hùng An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Tân Hùng, xã Hùng An, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01216-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01216",
+  "unit_name": "Đồng Yên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phố Cáo, xã Đồng Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Phố Cáo, xã Đồng Yên, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01216-ubnd-1",
@@ -7994,6 +9908,35 @@
   "address_full": "Thôn Kè Nhạn, xã Đồng Yên, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01225-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01225",
+  "unit_name": "Tiên Nguyên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Tân Tiến, xã Tiên Nguyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Tân Tiến, xã Tiên Nguyên, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01225-ubnd-1",
   "level": "xa",
   "province_code": "08",
@@ -8028,6 +9971,35 @@
   "address_full": "Thôn Tân Tiến, xã Tiên Nguyên, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01234-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01234",
+  "unit_name": "Yên Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Yên Thành, xã Yên Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Yên Thành, xã Yên Thành, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01237-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -8055,6 +10027,64 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Tổ 3, xã Quang Bình, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01237-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01237",
+  "unit_name": "Quang Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ 3, xã Quang Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Tổ 3, xã Quang Bình, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01243-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01243",
+  "unit_name": "Tân Trịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lủ Thượng, xã Tân Trịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Lủ Thượng, xã Tân Trịnh, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01243-ubnd-1",
@@ -8091,6 +10121,35 @@
   "address_full": "Thôn Lủ Thượng, xã Tân Trịnh, Tỉnh Tuyên Quang"
  },
  {
+  "office_id": "01246-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01246",
+  "unit_name": "Bằng Lang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung, xã Bằng Lang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Trung, xã Bằng Lang, Tỉnh Tuyên Quang"
+ },
+ {
   "office_id": "01255-cong_an-1",
   "level": "xa",
   "province_code": "08",
@@ -8118,6 +10177,64 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Thôn Chang, xã Xuân Giang, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01255-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01255",
+  "unit_name": "Xuân Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Chang, xã Xuân Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Chang, xã Xuân Giang, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "01261-hcc-1",
+  "level": "xa",
+  "province_code": "08",
+  "unit_code": "01261",
+  "unit_name": "Tiên Yên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Yên Chung, xã Tiên Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Thôn Yên Chung, xã Tiên Yên, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "01261-ubnd-1",
@@ -11636,8 +13753,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -11733,8 +13850,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -11767,8 +13884,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -11801,8 +13918,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -11864,8 +13981,8 @@
   "notes": "Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -11893,8 +14010,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -11990,8 +14107,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12024,8 +14141,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12087,8 +14204,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12121,8 +14238,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12218,8 +14335,8 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12286,8 +14403,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12354,8 +14471,8 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12427,8 +14544,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12495,8 +14612,8 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12563,8 +14680,8 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12631,8 +14748,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12665,8 +14782,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12762,8 +14879,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12796,8 +14913,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12893,8 +15010,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -12995,8 +15112,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13029,8 +15146,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13097,8 +15214,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13165,8 +15282,8 @@
   "notes": "Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -13194,8 +15311,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13228,8 +15345,8 @@
   "notes": "Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    }
   },
@@ -13257,8 +15374,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13325,8 +15442,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13359,8 +15476,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13393,8 +15510,8 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13427,8 +15544,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13524,8 +15641,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13587,8 +15704,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13621,8 +15738,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13684,8 +15801,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13781,8 +15898,8 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13815,8 +15932,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13849,8 +15966,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13912,8 +16029,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13946,8 +16063,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -13980,8 +16097,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -14014,8 +16131,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -14082,8 +16199,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -14116,8 +16233,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -14184,8 +16301,8 @@
   "notes": "Văn bản ghi thêm 1 số điện thoại khác",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -14247,8 +16364,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -14281,8 +16398,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -14315,8 +16432,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -48968,16 +51085,16 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Cơ sở 1",
   "provenance": {
    "name": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "address": {
-    "source_id": "tq-ttpvhcc-78-2025",
-    "checked_date": "2026-12-23",
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
     "verification": "transcribed"
    },
    "phone": {
@@ -48988,6 +51105,40 @@
   },
   "province_name": "Tuyên Quang",
   "address_full": "Số 609, đường Quang Trung, phường Minh Xuân, Tỉnh Tuyên Quang"
+ },
+ {
+  "office_id": "08-hcc-2",
+  "level": "tinh",
+  "province_code": "08",
+  "unit_code": "",
+  "unit_name": "",
+  "office_type": "hcc",
+  "name": "Trung tâm Phục vụ hành chính công tỉnh Tuyên Quang",
+  "address": "Số 519, đường Nguyễn Trãi, phường Hà Giang 1",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Cơ sở 2",
+  "provenance": {
+   "name": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   },
+   "address": {
+    "source_id": "tq-ttpvhcc-08-2025",
+    "checked_date": "2026-12-26",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Tuyên Quang",
+  "address_full": "Số 519, đường Nguyễn Trãi, phường Hà Giang 1, Tỉnh Tuyên Quang"
  },
  {
   "office_id": "08-thue-1",
